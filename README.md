@@ -1,0 +1,53 @@
+# Open source lessons you can copy, change and share
+
+These are Quarry School lessons as plain Markdown files. Read them here, download them, teach from them, translate them or build on them. The license is CC BY 4.0. You may use the lessons for any purpose, including commercial use, as long as you give credit.
+
+You can also study the lessons at [Quarry School](https://quarry.school), where each one has drawings and practice.
+
+## What is here
+
+Each lesson is one Markdown file, called a thread, in the [OpenQuarry](https://github.com/framerslab/openquarry) format. A lesson holds its explanation, a drawing given as a caption, a description and drawing parameters, worked examples, and quick checks with their answers.
+
+| Path | What it holds |
+|---|---|
+| `catalogue.yaml` | The courses in this repository and their subjects |
+| `weaves/<course>/weave.yaml` | A course: its title, description and license |
+| `weaves/<course>/<unit>/loom.yaml` | A unit of a course |
+| `weaves/<course>/<unit>/overview.md` | The unit's story and the order of its lessons |
+| `weaves/<course>/<unit>/<lesson>.md` | A lesson |
+| `fabric.yaml` | The format's name and version |
+
+## Download
+
+Use **Code > Download ZIP** on GitHub, or clone the repository:
+
+```
+git clone https://github.com/manicinc/quarry-school-lessons.git
+```
+
+To cite one exact version of a lesson, open its file on GitHub and press `y`. The address then names the commit and keeps pointing at the same words.
+
+## Give credit
+
+When you share a lesson or your own version of it:
+
+1. Name Quarry School and Manic Agency LLC.
+2. Keep the copyright notice and link to this repository.
+3. Link to the license: https://creativecommons.org/licenses/by/4.0/
+4. Say if you changed the lesson.
+
+A credit line to copy:
+
+> "Lesson title", Quarry School, https://github.com/manicinc/quarry-school-lessons. Copyright 2026 Manic Agency LLC. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changes: what you changed, or none.
+
+Don't suggest that Quarry School or Manic Agency LLC endorses you or how you use the lessons. As long as you follow the license, the permission can't be taken back.
+
+`NOTICE.md` has the full notice, the sources the lessons cite and what the license leaves out. `LICENSE` has the license's legal text.
+
+## Found a mistake?
+
+Write to team@quarry.school with the file's path and what is wrong. Questions about rights or privacy go to the same address. Pull requests and issues are closed for now, and `CONTRIBUTING.md` says what we can take today.
+
+## How the lessons are made
+
+Our team decides what to teach, which sources may be used and what a lesson must contain. Multiple AI models wrote and checked these lessons. Not every lesson has been read by a person, so compare anything that matters with your own course or textbook.

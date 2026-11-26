@@ -1,0 +1,12 @@
+id: quarry-school
+title: Quarry School
+subjects:
+- id: food-and-nutrition
+  title: Food and nutrition
+  broader: []
+entries:
+- slug: nutrition
+  home: food-and-nutrition
+  subjects:
+  - food-and-nutrition
+  requires: []
