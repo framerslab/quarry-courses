@@ -13,7 +13,7 @@ quarry:
     - Quarry School
     - Manic Agency LLC
     notice: Copyright 2026 Manic Agency LLC. Licensed under CC BY 4.0.
-    url: https://github.com/manicinc/quarry-school-lessons
+    url: https://github.com/framerslab/quarry-school-lessons
     licenseUrl: https://creativecommons.org/licenses/by/4.0/
   sources:
   - id: fda-percent-dv

@@ -1,0 +1,5 @@
+slug: inverse-functions
+title: Inverse functions
+kind: unit
+summary: A function takes an input to an output, and its inverse runs the other way, taking each output back to the input it came from.
+ordering: manual

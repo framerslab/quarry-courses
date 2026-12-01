@@ -6,7 +6,7 @@ The lessons in this repository are licensed under the Creative Commons Attributi
 
 ## What the license covers
 
-The license covers the files in this repository: the lesson text, the drawings as captions, descriptions and drawing parameters, the worked examples, and the practice questions with their answers.
+The license covers the files in this repository: the lesson text, the drawings as captions, descriptions and drawing parameters, the worked examples, the practice questions with their answers, and the code examples.
 
 AI models wrote these lessons, so copyright may not cover all of the text. The license covers the rights Manic Agency LLC holds in it. It gives no patent or trademark rights.
 
@@ -16,7 +16,7 @@ The lessons are offered as they are, with no warranties. Section 5 of the licens
 
 Give this credit when you share a lesson or your own version of it, and say if you changed it:
 
-> "Lesson title", Quarry School, https://github.com/manicinc/quarry-school-lessons. Copyright 2026 Manic Agency LLC. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changes: what you changed, or none.
+> "Lesson title", Quarry School, https://github.com/framerslab/quarry-school-lessons. Copyright 2026 Manic Agency LLC. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changes: what you changed, or none.
 
 Each lesson file carries the same credit in its `quarry.credit` field.
 
@@ -30,17 +30,159 @@ Names and marks of other organizations that appear in the lessons belong to thei
 
 The lessons cite these pages as sources of facts. Each source keeps its own terms, and the license above does not cover it.
 
+- British Journal of Sports Medicine. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. https://bjsm.bmj.com/content/54/24/1451
+- U.S. Department of Health and Human Services. Physical Activity Guidelines for Americans, 2nd edition. https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf
+- NHS inform. How to reduce your risk of injury from exercise or physical activity. https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/how-to-reduce-your-risk-of-injury-from-exercise-or-physical-activity/
+- NHS. Physical activity guidelines for adults aged 19 to 64. https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
+- Human Performance Resources by CHAMP (HPRC). Reduce delayed onset muscle soreness after workouts. https://www.hprc-online.org/articles/Delayed-muscle-soreness-after-exercise
+- Journal of Strength and Conditioning Research. VO2 requirements of boxing exercises. https://pubmed.ncbi.nlm.nih.gov/21217532/
+- Sports Medicine. Amateur boxing: physical and physiological attributes. https://pubmed.ncbi.nlm.nih.gov/25358529/
+- BMC Sports Science, Medicine and Rehabilitation. Feasibility and effectiveness of high-intensity boxing training versus moderate-intensity brisk walking in adults with abdominal obesity: a pilot study. https://pmc.ncbi.nlm.nih.gov/articles/PMC4429464/
+- Circulation. Exercise-Related Acute Cardiovascular Events and Potential Deleterious Adaptations Following Long-Term Exercise Training: Placing the Risks Into Perspective, An Update: A Scientific Statement From the American Heart Association. https://pubmed.ncbi.nlm.nih.gov/32100573/
+- Medicine & Science in Sports & Exercise. Updating ACSM's Recommendations for Exercise Preparticipation Health Screening. https://pubmed.ncbi.nlm.nih.gov/26473759/
+- Boxing Canada. Apprentice Coach Reference Material, version 1.4 (2016). https://www.fqbo.qc.ca/modules/publications/Apprentice%20Coach%20Manual-%20June%2020,%202016.pdf
+- England Boxing. Boxing Coaching Handbook, Part 1. https://www.englandboxing.org/wp-content/uploads/2022/03/EB_Boxing-Coaching-Handbook-Part-1_v8-002.pdf
+- NHS. Shin splints. https://www.nhs.uk/conditions/shin-splints/
+- AIBA. Coaches Manual. https://www.iba.sport/wp-content/uploads/2019/01/AIBA-Coach-Regulations-Manual_WEB_2019_01-1.pdf
+- FightCamp. The Punch Number System 1-6 Explained. https://blog.joinfightcamp.com/training/the-punch-number-system-1-6-explained/
+- England Boxing. Coaching Handbook, Level 2. https://www.englandboxing.org/wp-content/uploads/2022/03/Level-2-Coaching-Handbook-compressed.pdf
+- FightCamp. Boxing Terminology: Learn Boxing Lingo for Beginners. https://blog.joinfightcamp.com/training/boxing-terminology-learn-boxing-lingo-for-beginners
+- Boxing Canada. Club Coach Reference Material (2016). https://www.fqbo.qc.ca/modules/publications/Club%20Coach%20manual%20-%202016,%20June%2015.pdf
+- ExpertBoxing. How to Parry Punches. https://expertboxing.com/how-to-parry-punches
+- My Boxing Coach. Defensive Boxing Techniques: Lead Hand Parry Inside. https://myboxingcoach.com/boxing-techniques-parry-punches-lead-hand
+- Boxing Australia. Coach Manual, Bronze. https://cdn.revolutionise.com.au/cups/boxing/files/qxpguvjt2cgkasw6.pdf
+- England Boxing. Technical & Competition Rules 2026. https://www.englandboxing.org/wp-content/uploads/2026/01/EB-RB-26.2.pdf
+- Legends Boxing. Punch-Proof Yourself With These Basic Boxing Defense Moves, by Robby Welch. https://legendsboxing.com/blog/basic-boxing-defense-moves
+- ExpertBoxing. How to Shoulder Roll. https://expertboxing.com/how-to-shoulder-roll
+- FightCamp. What Is a Shoulder Roll In Boxing?. https://blog.joinfightcamp.com/training/what-is-a-shoulder-roll-in-boxing-boxing-training/
+- TITLE Boxing Club. First Class. https://www.titleboxingclub.com/first-class
+- Evolve MMA. What To Expect In Your First Boxing Class. https://evolve-mma.com/blog/what-to-expect-in-your-first-boxing-class/
+- England Boxing. Join England Boxing. https://www.englandboxing.org/get-involved/join-england-boxing/
+- ExpertBoxing. The Perfect Boxing Stance. https://expertboxing.com/the-perfect-boxing-stance
+- ExpertBoxing. How to Wrap Your Hands. https://expertboxing.com/how-to-wrap-your-hands
+- Everlast. How to Wrap Your Hands for Boxing: Step-by-Step Guide. https://www.everlast.com/blogs/how-to-guides/how-to-wrap-your-hands-for-boxing-step-by-step-guide
+- FightCamp. How to Choose & Use Boxing Wraps for Beginners. https://blog.joinfightcamp.com/boxing-equipment/how-to-use-boxing-hand-wraps-for-beginners/
+- Boxing Science. How to Wrap Hands for Boxing. https://boxingscience.co.uk/how-to-wrap-hands-for-boxing/
+- Sanabul. Glove & Hand Wrap Care 101: Keep Your Gear Fresh and Fight-Ready. https://sanabulsports.com/blogs/products/glove-handwrap-care-tips
+- ExpertBoxing. The BEGINNER’S Guide to Boxing. https://expertboxing.com/the-beginners-guide-to-boxing
+- CUNY Pressbooks. Basic Boxing Stance and Guard (The Practical Guide to Home Fitness). https://pressbooks.cuny.edu/homefitness/chapter/basic-boxing-stance-and-guard/
+- Wikimedia Commons. Open fist.jpg, a photograph by Cedar Tree. https://commons.wikimedia.org/wiki/File:Open_fist.jpg
+- Wikimedia Commons. Human fist different sides.svg, a drawing by Jean-Paul Gibert. https://commons.wikimedia.org/wiki/File:Human_fist_different_sides.svg
+- ExpertBoxing. 4 BASIC Boxing Footwork Drills. https://expertboxing.com/basic-boxing-footwork
+- FightCamp. 6 Types of Boxing Punches & Combinations. https://blog.joinfightcamp.com/training/six-6-basic-boxing-punches/
+- American Academy of Orthopaedic Surgeons. Hand Fractures. https://www.orthoinfo.org/en/diseases--conditions/hand-fractures/
+- NHS. Broken finger or thumb. https://www.nhs.uk/conditions/broken-finger/
+- NHS. Head injury and concussion. https://www.nhs.uk/conditions/head-injury-and-concussion/
+- England Boxing. England Boxing Level 1 Assistant Coach. https://www.englandboxing.org/england-boxing-level-1-assistant-coach/
+- USA Boxing. Grassroots Task Force Training Manual, v.01 (2014). https://d36m266ykvepgv.cloudfront.net/uploads/media/lYivrDbNV6/o/usab-gtf-trainingmanual-v-01-1.pdf
+- My Boxing Coach. The Boxing Overhand Right: Just a Great Shot. https://myboxingcoach.com/the-boxing-overhand-right-just-a-great-shot
+- Boxing News. Boxing masterclass, part II: the cross. https://boxingnewsonline.net/features/darren-barkers-boxing-masterclass-part-ii-the-cross/
+- ExpertBoxing. Corkscrew Punch Technique. https://expertboxing.com/corkscrew-punch-technique
+- England Boxing. Individual Membership Policy 2025-26. https://www.englandboxing.org/wp-content/uploads/2026/03/England-Boxing-Individual-Membership-Policy-2025-26-season-FINAL.pdf
+- USA Boxing. USA Boxing Membership. https://www.usaboxing.org/membership
+- USA Boxing. USA Boxing Clubs. https://usaboxing.webpoint.us/wp15/Companies/Clubs.wp
+- Boxing Canada. Membership. https://boxingcanada.org/membership/
+- Boxing Canada. Clubs. https://boxingcanada.org/clubs/
+- Boxing Canada. Find a boxing club. https://boxingcanada.org/find-a-boxing-club/
+- USA Boxing. National Rulebook, revised January 1, 2026. https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt5ff28f6e78e9624d/695ed2d8b45570d8a64b74b9/USA_Boxing_Rule_Book_Revisions_-_1.1.2026.pdf
+- USA Boxing. Masters Division. https://www.usaboxing.org/masters-division
+- British Journal of Sports Medicine. Boxing injury epidemiology in the Great Britain team: a 5-year surveillance study of medically diagnosed injury incidence and outcome. https://pubmed.ncbi.nlm.nih.gov/26192194/
+- Hand. Hand and Wrist Injuries in Elite Boxing: A Longitudinal Prospective Study (2005-2012) of the Great Britain Olympic Boxing Squad. https://pubmed.ncbi.nlm.nih.gov/28344531/
+- American Academy of Orthopaedic Surgeons. Hand Fractures. https://orthoinfo.aaos.org/en/diseases--conditions/hand-fractures/
+- NHS. Shoulder pain. https://www.nhs.uk/conditions/shoulder-pain/
+- NHS. Tennis elbow. https://www.nhs.uk/conditions/tennis-elbow/
+- NHS. Back pain. https://www.nhs.uk/conditions/back-pain/
+- Sport and Recreation Alliance. UK Concussion Guidelines for Non-Elite (Grassroots) Sport, November 2024. https://www.sportandrecreation.org.uk/files/uk-concussion-guidelines-for-non-elite-grassroots-sport---november-2024-update-accessible-version-061124084259.pdf
+- Department for Culture, Media and Sport. Landmark concussion guidance for grassroots sport published. https://www.gov.uk/government/news/landmark-concussion-guidance-for-grassroots-sport-published
+- CDC. Symptoms of Mild TBI and Concussion. https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html
+- British Journal of Sports Medicine. Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport, Amsterdam, October 2022. https://bjsm.bmj.com/content/57/11/695
+- NHS. Sprains and strains. https://www.nhs.uk/conditions/sprains-and-strains/
+- Google AI Edge. Pose Landmarker. https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker
+- Google. Model Card: BlazePose GHUM 3D. https://storage.googleapis.com/mediapipe-assets/Model%20Card%20BlazePose%20GHUM%203D.pdf
+- PAR-Q+ Collaboration. PAR-Q+ The Physical Activity Readiness Questionnaire for Everyone (2025). https://eparmedx.com/wp-content/uploads/2025/01/PARQPlus2025Fillable.pdf
+- PAR-Q+ Collaboration. PAR-Q+ and ePARmed-X+: International Standard for Pre-Participation Screening. https://eparmedx.com/
+- Pediatrics. Policy statement: Boxing participation by children and adolescents. https://pubmed.ncbi.nlm.nih.gov/21873697/
+- American College of Obstetricians and Gynecologists. Exercise During Pregnancy. https://www.acog.org/womens-health/faqs/exercise-during-pregnancy
+- NHS. Exercise in pregnancy. https://www.nhs.uk/pregnancy/keeping-well/exercise/
+- NHS. Physical activity guidelines for older adults. https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
+- NHS. How to warm up before exercising. https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/
+- NHS. Heart attack. https://www.nhs.uk/conditions/heart-attack/
+- Medicine & Science in Sports & Exercise. Applying the ACSM Preparticipation Screening Algorithm to U.S. Adults: NHANES 2001-04. https://pmc.ncbi.nlm.nih.gov/articles/PMC7059860/
+- MedlinePlus. Warning signs and symptoms of heart disease. https://medlineplus.gov/ency/patientinstructions/000775.htm
+- CDC. How to Measure Physical Activity Intensity. https://www.cdc.gov/physical-activity-basics/measuring/index.html
+- American Dental Association. Mouthguards. https://www.mouthhealthy.org/all-topics-a-z/mouthguards
+- Journal of Science and Medicine in Sport. Exploring the link between acute symptom changes and repetitive head impacts in boxing sparring. https://pubmed.ncbi.nlm.nih.gov/41672855/
+- Journal of Science and Medicine in Sport. Epidemiology of injuries in amateur boxing: A systematic review and meta-analysis. https://pubmed.ncbi.nlm.nih.gov/36195527/
+- The Physician and Sportsmedicine. Boxing injuries treated in United States emergency departments, 2000-2023. https://pubmed.ncbi.nlm.nih.gov/41992500/
+- Orthopaedic Journal of Sports Medicine. Incidence Rates and Pathology Types of Boxing-Specific Injuries: A Systematic Review and Meta-analysis of Epidemiology Studies in the 21st Century. https://pubmed.ncbi.nlm.nih.gov/37025124/
+- European Journal of Sport Science. Concussions, cuts and cracked bones: A systematic literature review on protective headgear and head injury prevention in Olympic boxing. https://pubmed.ncbi.nlm.nih.gov/33607924/
+- BMJ. Amateur boxing and risk of chronic traumatic brain injury: systematic review of observational studies. https://pubmed.ncbi.nlm.nih.gov/17916811/
+- British Journal of Sports Medicine. Examining later-in-life health risks associated with sport-related concussion and repetitive head impacts: a systematic review of case-control and cohort studies. https://pubmed.ncbi.nlm.nih.gov/37316187/
+- England Boxing. Sparring Resource. https://www.englandboxing.org/wp-content/uploads/2021/07/Sparring-Resource-Final.pdf
+- NHS. How to stretch after exercising. https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/
+- Medicine & Science in Sports & Exercise. American College of Sports Medicine position stand. Quantity and quality of exercise for developing and maintaining cardiorespiratory, musculoskeletal, and neuromotor fitness in apparently healthy adults: guidance for prescribing exercise. https://pubmed.ncbi.nlm.nih.gov/21694556/
+- OpenStax. Precalculus 2e. https://openstax.org/books/precalculus-2e/pages/3-1-complex-numbers (CC BY-NC-SA 4.0)
+- OpenStax. Precalculus 2e. https://openstax.org/books/precalculus-2e/pages/3-5-dividing-polynomials (CC BY-NC-SA 4.0)
+- OpenStax. Precalculus 2e. https://openstax.org/books/precalculus-2e/pages/3-4-graphs-of-polynomial-functions (CC BY-NC-SA 4.0)
+- OpenStax. Calculus Volume 1. https://openstax.org/books/calculus-volume-1/pages/4-3-maxima-and-minima (CC BY-NC-SA 4.0)
+- OpenStax. Precalculus 2e. https://openstax.org/books/precalculus-2e/pages/3-3-power-functions-and-polynomial-functions (CC BY-NC-SA 4.0)
+- OpenStax. Precalculus 2e. https://openstax.org/books/precalculus-2e/pages/3-2-quadratic-functions (CC BY-NC-SA 4.0)
+- OpenStax. Precalculus 2e. https://openstax.org/books/precalculus-2e/pages/3-6-zeros-of-polynomial-functions (CC BY-NC-SA 4.0)
+- Python Software Foundation. Built-in Types (Python 3.13 documentation). https://docs.python.org/3.13/library/stdtypes.html#boolean-operations-and-or-not (Python Software Foundation License Version 2)
+- University of Canterbury Computer Science Education Research Group. Programming Languages (Computer Science Field Guide). https://www.csfieldguide.org.nz/en/chapters/programming-languages/ (CC BY-SA 4.0 International)
+- Python Software Foundation. Python 3.13 documentation, Built-in Types — Boolean Type. https://docs.python.org/3.13/library/stdtypes.html#boolean-type-bool (Python Software Foundation License Version 2)
+- Headquarters, Department of the Army. TC 3-25.150, Combatives. https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN3118_TC%203-25x150%20FINAL%20WEB.pdf
+- Association of Boxing Commissions. Amateur Mixed Martial Arts Rules. https://abcboxing.com/ABC%20Amateur%20MMA%20Unified%20Rules.pdf
+- Association of Boxing Commissions and Combative Sports. Unified Rules of Mixed Martial Arts. https://www.abcboxing.com/wp-content/uploads/2026/08/Unified-Rules-of-MMA-8.2026.pdf
+- CDC. Athletes: MRSA Prevention and Control. https://www.cdc.gov/mrsa/prevention/athletes.html
+- International Brazilian Jiu-Jitsu Federation. IBJJF Rule Book, version 6.1. https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbTRaIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--c53798f1b94f5ebc202702cb44e9428a7606a19b/2024JUN_IBJJF_Rules_EN.pdf
+- Journal of Emergency Medicine. Cervical Artery Dissections and Ischemic Strokes Associated with Vascular Neck Compression Techniques (Sportive Chokes). https://pubmed.ncbi.nlm.nih.gov/35934648/
+- NHS. Symptoms of a stroke. https://www.nhs.uk/conditions/stroke/symptoms/
+- Association of Boxing Commissions. Health and Safety Information for Combat Sports. https://www.abcboxing.com/wp-content/uploads/2023/08/Health-and-Safety-Information-for-Combat-Sports.pdf
+- National Institute of Diabetes and Digestive and Kidney Diseases. Your Digestive System & How it Works. https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works#whyis (Original NIDDK text under the site's copyright-free default, subject to its listed exceptions (https://www.niddk.nih.gov/copyright))
+- U.S. Food and Drug Administration. How to Understand and Use the Nutrition Facts Label. https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label (Public domain unless otherwise noted under the FDA website policy (https://www.fda.gov/about-fda/about-website/website-policies#linking))
+- U.S. Food and Drug Administration. How to Understand and Use the Nutrition Facts Label. https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label#ServingInformation (FDA website text and graphics are in the public domain unless otherwise noted. See https://www.fda.gov/about-fda/about-website/website-policies#linking)
+- USDA Agricultural Research Service, FoodData Central. FoodData Central Foundation Foods Documentation. https://fdc.nal.usda.gov/Foundation_Foods_Documentation/ (CC0 1.0 for FDC data. Documentation cited for classification facts. See https://fdc.nal.usda.gov/api-guide/#bkmk-6)
+- U.S. Food and Drug Administration. How to Understand and Use the Nutrition Facts Label, The Percent Daily Value (%DV). https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label#PercentDailyValue (Public domain unless otherwise noted, per FDA Website Policies (https://www.fda.gov/about-fda/about-website/website-policies#linking))
+- National Institute of Standards and Technology. Metric (SI) Prefixes. https://www.nist.gov/pml/owm/metric-si-prefixes (Public information unless marked copyrighted (NIST website policy))
+- U.S. Department of Agriculture, Agricultural Research Service. FoodData Central Foundation Foods Documentation, Weights. https://fdc.nal.usda.gov/Foundation_Foods_Documentation/#bkmk-3 (CC0-1.0 (FoodData Central data only))
+- USDA Agricultural Research Service. FoodData Central Data Type Documentation. https://fdc.nal.usda.gov/data-documentation/#dataTypeComparison (CC0-1.0 (FDC data))
+- USDA Agricultural Research Service. FoodData Central API Guide. https://fdc.nal.usda.gov/api-guide/#bkmk-7 (CC0-1.0 (FDC data))
 - U.S. Food and Drug Administration. Serving Size on the Nutrition Facts Label. https://www.fda.gov/food/nutrition-facts-label/serving-size-nutrition-facts-label (Public domain unless otherwise noted)
-- U.S. Food and Drug Administration. How to Understand and Use the Nutrition Facts Label. https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label (Public domain unless otherwise noted)
-- U.S. Food and Drug Administration. How to Understand and Use the Nutrition Facts Label. https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label#ServingInformation (Public domain unless otherwise noted)
 - U.S. Food and Drug Administration. The Lows and Highs of Percent Daily Value on the Nutrition Facts Label. https://www.fda.gov/food/nutrition-facts-label/lows-and-highs-percent-daily-value-nutrition-facts-label (Public domain unless otherwise noted)
 - U.S. Food and Drug Administration. Daily Value on the Nutrition and Supplement Facts Labels. https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels (Public domain unless otherwise noted)
 - U.S. Food and Drug Administration. Guide for Developing and Using Data Bases for Nutrition Labeling. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-guide-developing-and-using-data-bases-nutrition-labeling (Public domain unless otherwise noted)
 - U.S. Food and Drug Administration. Added Sugars on the Nutrition Facts Label. https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label (Public domain unless otherwise noted)
+- Python Software Foundation. Python 3.13 Tutorial, 3.1.1. Numbers. https://docs.python.org/3.13/tutorial/introduction.html#numbers (Python Software Foundation License Version 2)
+- Python Software Foundation. Python 3.13 Tutorial, 3.1.2. Text. https://docs.python.org/3.13/tutorial/introduction.html#text (Python Software Foundation License Version 2)
+- Python Software Foundation. Python 3.13 Tutorial, Formatted String Literals. https://docs.python.org/3.13/tutorial/inputoutput.html#formatted-string-literals (Python Software Foundation License Version 2)
 
 ## Safety
 
+- Boxing: Stop at once on pain, dizziness or unusual breathlessness; for chest pain, call your local emergency number (999 in the UK, 911 in the US). Information for adults, not medical advice. Boxing is a contact sport; injury is a risk. Ask a doctor first if you have a health condition or injury, are pregnant or have long been inactive. Do partner or sparring work only in a club with a qualified coach.
+- Mixed martial arts (MMA): Stop at once on pain, dizziness or unusual breathlessness; for chest pain, call your local emergency number (999 in the UK, 911 in the US). Information for adults, not medical advice. MMA is a contact sport; injury, including to the head, is a risk. Ask a doctor first if you have a health condition or injury, or are pregnant. Do partner work only in a club with a qualified coach and a mouthguard.
 - Nutrition: General nutrition education only. For individual advice, speak with a qualified clinician or registered dietitian.
+
+## Held back
+
+These units are taught on Quarry School and are not in this repository. Each stays out for the reason beside it.
+
+- College Algebra, "Absolute value functions" (`college-algebra/absolute-value-functions`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
+- College Algebra, "Composition of functions" (`college-algebra/composition-of-functions`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
+- College Algebra, "Domain and range" (`college-algebra/domain-and-range`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
+- College Algebra, "Functions and function notation" (`college-algebra/functions-and-function-notation`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
+- College Algebra, "Graphs of linear functions" (`college-algebra/graphs-of-linear-functions`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
+- College Algebra, "Linear functions" (`college-algebra/linear-functions`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
+- College Algebra, "Rates of change and behavior of graphs" (`college-algebra/rates-of-change-and-behavior-of-graphs`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
+- College Algebra, "Transformation of functions" (`college-algebra/transformation-of-functions`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
+- Computer Science Foundations, "Information in bits" (`computer-science-foundations/information-in-bits`): it was drafted from a page licensed CC BY-SA 4.0, whose ShareAlike term keeps an adaptation under that license.
+- Programming in Python, "First programs" (`programming-in-python/first-programs`): it was drafted from published pages, and the rights read of its current words against those pages is not done.
+- Trigonometry, "Angles and their measure" (`trigonometry/angles-and-their-measure`): it is built from a class's instructor notes, which are not ours to license.
+- Trigonometry, "Graphs of sine and cosine" (`trigonometry/graphs-of-sine-and-cosine`): it is built from a class's instructor notes, which are not ours to license.
+- Trigonometry, "Graphs of the other four functions" (`trigonometry/graphs-of-the-other-four-functions`): it is built from a class's instructor notes, which are not ours to license.
+- Trigonometry, "Properties of the trigonometric functions" (`trigonometry/properties-of-the-trigonometric-functions`): it is built from a class's instructor notes, which are not ours to license.
+- Trigonometry, "Sinusoidal functions" (`trigonometry/sinusoidal-functions`): it is built from a class's instructor notes, which are not ours to license.
+- Trigonometry, "Trigonometric functions" (`trigonometry/trigonometric-functions`): it is built from a class's instructor notes, which are not ours to license.
 
 ## How the lessons are made
 

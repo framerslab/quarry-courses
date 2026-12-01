@@ -1,0 +1,14 @@
+slug: sparring-readiness
+title: Before you spar
+kind: unit
+summary: 'This unit covers knowledge for before sparring, never sparring itself: what injury studies count about where boxing injuries fall and what they leave open about head impacts, headguards and the long term; the three kinds of sparring as England Boxing''s handbooks and Boxing Canada''s 2016 manual describe them; what England Boxing, USA Boxing and Boxing Canada require before a person spars; the medical suspensions in England Boxing''s and USA Boxing''s 2026 rule books and the UK grassroots guidelines on a return after a suspected concussion; and the kit each body names for each stage, from solo work to competition.'
+ordering: manual
+relationships:
+- targetSlug: going-further-in-a-club
+  type: extends
+- targetSlug: defense
+  type: extends
+- targetSlug: looking-after-yourself
+  type: extends
+- targetSlug: ready-to-train
+  type: extends

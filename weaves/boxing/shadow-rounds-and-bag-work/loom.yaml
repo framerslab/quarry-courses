@@ -1,0 +1,16 @@
+slug: shadow-rounds-and-bag-work
+title: Shadow rounds and bag work
+kind: unit
+summary: This unit covers shadow boxing in timed rounds with a theme for each round, as England Boxing's handbook sets it out, practiced alone and slowly in the air with a round timer [src:england-boxing-handbook-shadow-boxing].
+ordering: manual
+relationships:
+- targetSlug: combinations-and-counters
+  type: extends
+- targetSlug: building-up
+  type: extends
+- targetSlug: warm-up-and-cool-down
+  type: extends
+- targetSlug: looking-after-yourself
+  type: extends
+- targetSlug: ready-to-train
+  type: extends

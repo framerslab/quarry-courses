@@ -1,0 +1,8 @@
+slug: building-up
+title: 'Building up: how much, how hard, and rest'
+kind: unit
+summary: This unit covers the weekly amounts of activity that health bodies give adults, the order they give for building up, and rest days, recovery days and soreness after training.
+ordering: manual
+relationships:
+- targetSlug: ready-to-train
+  type: extends

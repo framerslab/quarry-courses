@@ -1,0 +1,8 @@
+slug: first-class
+title: Your first MMA class
+kind: unit
+summary: This unit covers your first mixed martial arts class, from the questions to ask a coach to what to look for in a gym before you join.
+ordering: manual
+relationships:
+- targetSlug: ready-to-train
+  type: extends

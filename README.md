@@ -4,6 +4,20 @@ These are Quarry School lessons as plain Markdown files. Read them here, downloa
 
 You can also study the lessons at [Quarry School](https://quarry.school), where each one has drawings and practice.
 
+## Courses
+
+| Course | Units | Lessons | On Quarry School |
+|---|---|---|---|
+| [College Algebra](weaves/college-algebra/) | 9 | 56 | [Course page](https://quarry.school/college-algebra/) |
+| [Trigonometry](weaves/trigonometry/) | 5 | 37 | [Course page](https://quarry.school/trigonometry/) |
+| [Boxing](weaves/boxing/) | 15 | 91 | [Course page](https://quarry.school/boxing/) |
+| [Mixed martial arts (MMA)](weaves/mma/) | 3 | 18 | [Course page](https://quarry.school/mma/) |
+| [Programming in Python](weaves/programming-in-python/) | 1 | 5 | [Course page](https://quarry.school/programming-in-python/) |
+| [Computer Science Foundations](weaves/computer-science-foundations/) | 1 | 5 | [Course page](https://quarry.school/computer-science-foundations/) |
+| [Nutrition](weaves/nutrition/) | 2 | 10 | [Course page](https://quarry.school/nutrition/) |
+
+Each course folder holds its units, and each unit folder holds its lessons. [OpenQuarry](https://github.com/framerslab/openquarry) describes the format, and its `openquarry check` command reads a folder and reports any file that does not fit it.
+
 ## What is here
 
 Each lesson is one Markdown file, called a thread, in the [OpenQuarry](https://github.com/framerslab/openquarry) format. A lesson holds its explanation, a drawing given as a caption, a description and drawing parameters, worked examples, and quick checks with their answers.
@@ -22,7 +36,7 @@ Each lesson is one Markdown file, called a thread, in the [OpenQuarry](https://g
 Use **Code > Download ZIP** on GitHub, or clone the repository:
 
 ```
-git clone https://github.com/manicinc/quarry-school-lessons.git
+git clone https://github.com/framerslab/quarry-school-lessons.git
 ```
 
 To cite one exact version of a lesson, open its file on GitHub and press `y`. The address then names the commit and keeps pointing at the same words.
@@ -38,7 +52,7 @@ When you share a lesson or your own version of it:
 
 A credit line to copy:
 
-> "Lesson title", Quarry School, https://github.com/manicinc/quarry-school-lessons. Copyright 2026 Manic Agency LLC. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changes: what you changed, or none.
+> "Lesson title", Quarry School, https://github.com/framerslab/quarry-school-lessons. Copyright 2026 Manic Agency LLC. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changes: what you changed, or none.
 
 Don't suggest that Quarry School or Manic Agency LLC endorses you or how you use the lessons. As long as you follow the license, the permission can't be taken back.
 

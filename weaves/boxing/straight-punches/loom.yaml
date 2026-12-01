@@ -1,0 +1,10 @@
+slug: straight-punches
+title: Straight punches done right
+kind: unit
+summary: The unit covers the pivot of the hips and shoulders, the jab to the head and the body, the straight rear hand to the head and the body, the straight punches with a step, the blind jab, and an order for learning any punch.
+ordering: manual
+relationships:
+- targetSlug: stance-and-footwork
+  type: extends
+- targetSlug: ready-to-train
+  type: extends

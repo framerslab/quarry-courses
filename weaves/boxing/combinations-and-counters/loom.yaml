@@ -1,0 +1,12 @@
+slug: combinations-and-counters
+title: Combinations and counters
+kind: unit
+summary: This unit covers a beginner's first combinations and single counters as Boxing Canada's manual and England Boxing's handbooks set them out, each practiced alone, slowly and in the air with a round timer.
+ordering: manual
+relationships:
+- targetSlug: hooks-and-uppercuts
+  type: extends
+- targetSlug: defense
+  type: extends
+- targetSlug: ready-to-train
+  type: extends
