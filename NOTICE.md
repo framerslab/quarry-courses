@@ -1,14 +1,14 @@
 # Notice
 
-Copyright 2026 Manic Agency LLC.
+Copyright 2026 Framers Lab, Inc.
 
-The lessons in this repository are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). The legal text is in `LICENSE` and at https://creativecommons.org/licenses/by/4.0/legalcode. Manic Agency LLC is the licensor.
+The lessons in this repository are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). The legal text is in `LICENSE` and at https://creativecommons.org/licenses/by/4.0/legalcode. Framers Lab, Inc. is the licensor.
 
 ## What the license covers
 
 The license covers the files in this repository: the lesson text, the drawings as captions, descriptions and drawing parameters, the worked examples, the practice questions with their answers, and the code examples.
 
-AI models wrote these lessons, so copyright may not cover all of the text. The license covers the rights Manic Agency LLC holds in it. It gives no patent or trademark rights.
+AI models wrote these lessons, so copyright may not cover all of the text. The license covers the rights Framers Lab, Inc. holds in it. It gives no patent or trademark rights.
 
 The lessons are offered as they are, with no warranties. Section 5 of the license has the full disclaimer.
 
@@ -16,13 +16,13 @@ The lessons are offered as they are, with no warranties. Section 5 of the licens
 
 Give this credit when you share a lesson or your own version of it, and say if you changed it:
 
-> "Lesson title", Quarry School, https://github.com/framerslab/quarry-school-lessons. Copyright 2026 Manic Agency LLC. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changes: what you changed, or none.
+> "Lesson title", Quarry School, https://github.com/framerslab/quarry-school-lessons. Copyright 2026 Framers Lab, Inc. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changes: what you changed, or none.
 
-Each lesson file carries the same credit in its `quarry.credit` field.
+Each lesson file carries the same credit in its `quarry.credit` field. When you share a copy made before 1 December 2026, keep the credit and the notice that came with it.
 
 ## Names and marks
 
-The license does not cover the Quarry School name, its logo or any other mark of Manic Agency LLC. Use the name to give credit and to say where a lesson came from. Don't suggest that Quarry School or Manic Agency LLC endorses you or how you use the lessons.
+The license does not cover the Quarry School name, its logo or any other mark of Framers Lab, Inc. Use the name to give credit and to say where a lesson came from. Don't suggest that Quarry School or Framers Lab, Inc. endorses you or how you use the lessons.
 
 Names and marks of other organizations that appear in the lessons belong to their owners. Those organizations do not endorse the lessons.
 

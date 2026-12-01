@@ -45,16 +45,18 @@ To cite one exact version of a lesson, open its file on GitHub and press `y`. Th
 
 When you share a lesson or your own version of it:
 
-1. Name Quarry School and Manic Agency LLC.
+1. Name Quarry School and Framers Lab, Inc.
 2. Keep the copyright notice and link to this repository.
 3. Link to the license: https://creativecommons.org/licenses/by/4.0/
 4. Say if you changed the lesson.
 
 A credit line to copy:
 
-> "Lesson title", Quarry School, https://github.com/framerslab/quarry-school-lessons. Copyright 2026 Manic Agency LLC. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changes: what you changed, or none.
+> "Lesson title", Quarry School, https://github.com/framerslab/quarry-school-lessons. Copyright 2026 Framers Lab, Inc. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changes: what you changed, or none.
 
-Don't suggest that Quarry School or Manic Agency LLC endorses you or how you use the lessons. As long as you follow the license, the permission can't be taken back.
+When you share a copy made before 1 December 2026, keep the credit and the notice that came with it.
+
+Don't suggest that Quarry School or Framers Lab, Inc. endorses you or how you use the lessons. As long as you follow the license, the permission can't be taken back.
 
 `NOTICE.md` has the full notice, the sources the lessons cite and what the license leaves out. `LICENSE` has the license's legal text.
 

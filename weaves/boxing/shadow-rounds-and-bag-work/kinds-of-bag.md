@@ -11,8 +11,8 @@ quarry:
   credit:
     names:
     - Quarry School
-    - Manic Agency LLC
-    notice: Copyright 2026 Manic Agency LLC. Licensed under CC BY 4.0.
+    - Framers Lab, Inc.
+    notice: Copyright 2026 Framers Lab, Inc. Licensed under CC BY 4.0.
     url: https://github.com/framerslab/quarry-school-lessons
     licenseUrl: https://creativecommons.org/licenses/by/4.0/
   alone: false
