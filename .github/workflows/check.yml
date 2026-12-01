@@ -1,0 +1,49 @@
+name: check
+# The lessons' own check. It serves the author of a pull request and decides nothing: Quarry School builds its site from
+# this repository at a commit it pins, and checks a change again from its own code before it is released. The file is
+# written in the OpenQuarry YAML subset: quoted keys and values where plain ones would read as typed, block lists.
+"on":
+  pull_request:
+    branches:
+      - master
+  push:
+    branches:
+      - master
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Install the OpenQuarry command at the version tools/package-lock.json pins
+        run: |
+          mkdir -p "$RUNNER_TEMP/tools"
+          cp tools/package.json tools/package-lock.json "$RUNNER_TEMP/tools/"
+          npm ci --ignore-scripts --no-audit --no-fund --prefix "$RUNNER_TEMP/tools"
+      - name: Every file against the OpenQuarry format
+        run: '"$RUNNER_TEMP/tools/node_modules/.bin/openquarry" check .'
+      - name: A pull request changes the Markdown files of a unit's folder alone
+        if: "github.event_name == 'pull_request'"
+        env:
+          BASE: '${{ github.event.pull_request.base.sha }}'
+        run: |
+          git diff --name-only --no-renames "$BASE" HEAD > "$RUNNER_TEMP/changed.txt"
+          if grep -vE '^weaves/[a-z0-9-]+/[a-z0-9-]+/[a-z0-9-]+\.md$' "$RUNNER_TEMP/changed.txt"; then
+            echo "::error::a pull request here changes the Markdown files of a unit's folder alone"; exit 1
+          fi
+      - name: Every lesson file states the license and the credit
+        run: |
+          missing=$(find weaves -name '*.md' -print0 | xargs -0 grep -L -e '^  license: CC-BY-4.0$' || true)
+          credit=$(find weaves -name '*.md' -print0 | xargs -0 grep -L -e '^    url: https://github.com/framerslab/quarry-school-lessons$' || true)
+          if [ -n "$missing$credit" ]; then
+            printf '%s\n' $missing $credit | sort -u
+            echo "::error::every lesson file states license CC-BY-4.0 and the repository's credit"; exit 1
+          fi
