@@ -8,8 +8,8 @@ You can also study the lessons at [Quarry School](https://quarry.school), where 
 
 | Course | Units | Lessons | On Quarry School |
 |---|---|---|---|
-| [College Algebra](weaves/college-algebra/) | 9 | 56 | [Course page](https://quarry.school/college-algebra/) |
-| [Trigonometry](weaves/trigonometry/) | 5 | 37 | [Course page](https://quarry.school/trigonometry/) |
+| [College Algebra](weaves/college-algebra/) | 14 | 80 | [Course page](https://quarry.school/college-algebra/) |
+| [Trigonometry](weaves/trigonometry/) | 6 | 41 | [Course page](https://quarry.school/trigonometry/) |
 | [Boxing](weaves/boxing/) | 15 | 91 | [Course page](https://quarry.school/boxing/) |
 | [Mixed martial arts (MMA)](weaves/mma/) | 3 | 18 | [Course page](https://quarry.school/mma/) |
 | [Programming in Python](weaves/programming-in-python/) | 1 | 5 | [Course page](https://quarry.school/programming-in-python/) |
