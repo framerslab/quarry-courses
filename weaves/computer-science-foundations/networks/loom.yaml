@@ -1,0 +1,8 @@
+slug: networks
+title: Networks
+kind: unit
+summary: Send a message as numbered pieces on paper, the way data crosses the internet in packets.
+ordering: manual
+relationships:
+- targetSlug: algorithms-on-paper
+  type: extends
