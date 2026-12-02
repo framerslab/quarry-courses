@@ -1,0 +1,8 @@
+slug: functions
+title: Functions
+kind: unit
+summary: Give a block of lines a name, pass it values and get a result back.
+ordering: manual
+relationships:
+- targetSlug: decisions
+  type: extends

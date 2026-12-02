@@ -1,0 +1,8 @@
+slug: repeated-work
+title: Repeated work
+kind: unit
+summary: Repeat a block of lines with for and while loops.
+ordering: manual
+relationships:
+- targetSlug: decisions
+  type: extends

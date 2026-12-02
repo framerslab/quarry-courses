@@ -1,0 +1,8 @@
+slug: decisions
+title: Decisions
+kind: unit
+summary: Ask a true-or-false question about a value, run one block of lines or another, and test the values where a rule changes.
+ordering: manual
+relationships:
+- targetSlug: quantities-and-text
+  type: extends

@@ -8,13 +8,13 @@ You can also study the lessons at [Quarry School](https://quarry.school), where 
 
 | Course | Units | Lessons | On Quarry School |
 |---|---|---|---|
-| [College Algebra](weaves/college-algebra/) | 14 | 80 | [Course page](https://quarry.school/college-algebra/) |
+| [College Algebra](weaves/college-algebra/) | 17 | 95 | [Course page](https://quarry.school/college-algebra/) |
 | [Trigonometry](weaves/trigonometry/) | 6 | 41 | [Course page](https://quarry.school/trigonometry/) |
 | [Boxing](weaves/boxing/) | 15 | 91 | [Course page](https://quarry.school/boxing/) |
 | [Mixed martial arts (MMA)](weaves/mma/) | 3 | 18 | [Course page](https://quarry.school/mma/) |
-| [Programming in Python](weaves/programming-in-python/) | 1 | 5 | [Course page](https://quarry.school/programming-in-python/) |
-| [Computer Science Foundations](weaves/computer-science-foundations/) | 1 | 5 | [Course page](https://quarry.school/computer-science-foundations/) |
-| [Nutrition](weaves/nutrition/) | 2 | 10 | [Course page](https://quarry.school/nutrition/) |
+| [Programming in Python](weaves/programming-in-python/) | 5 | 25 | [Course page](https://quarry.school/programming-in-python/) |
+| [Computer Science Foundations](weaves/computer-science-foundations/) | 2 | 10 | [Course page](https://quarry.school/computer-science-foundations/) |
+| [Nutrition](weaves/nutrition/) | 3 | 15 | [Course page](https://quarry.school/nutrition/) |
 
 Each course folder holds its units, and each unit folder holds its lessons. [OpenQuarry](https://github.com/framerslab/openquarry) describes the format, and its `openquarry check` command reads a folder and reports any file that does not fit it.
 
