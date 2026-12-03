@@ -16,7 +16,7 @@ The lessons are offered as they are, with no warranties. Section 5 of the licens
 
 Give this credit when you share a lesson or your own version of it, and say if you changed it:
 
-> "Lesson title", Quarry School, https://github.com/framerslab/quarry-school-lessons. Copyright 2026 Framers Lab, Inc. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changes: what you changed, or none.
+> "Lesson title", Quarry School, https://github.com/framerslab/quarry-courses. Copyright 2026 Framers Lab, Inc. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changes: what you changed, or none.
 
 Each lesson file carries the same credit in its `quarry.credit` field. When you share a copy made before 1 December 2026, keep the credit and the notice that came with it.
 

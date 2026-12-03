@@ -1,5 +1,5 @@
 {
-  "name": "quarry-school-lessons-check",
+  "name": "quarry-courses-check",
   "private": true,
   "dependencies": {
     "openquarry": "0.3.0"

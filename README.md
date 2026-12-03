@@ -1,8 +1,21 @@
-# Open source lessons you can copy, change and share
+<p align="center">
+  <a href="https://quarry.school"><img src="https://quarry.school/icon.svg" width="72" height="72" alt="Quarry School"></a>
+</p>
 
-These are Quarry School lessons as plain Markdown files. Read them here, download them, teach from them, translate them or build on them. The license is CC BY 4.0. You may use the lessons for any purpose, including commercial use, as long as you give credit.
+<p align="center"><strong>Quarry School</strong> · Free online courses, one level deeper at a time</p>
 
-You can also study the lessons at [Quarry School](https://quarry.school), where each one has drawings and practice.
+<p align="center">
+  <a href="https://quarry.school">quarry.school</a> ·
+  <a href="https://quarry.school/courses/">Courses</a> ·
+  <a href="https://quarry.school/mission/">Mission</a> ·
+  <a href="https://openquarry.dev">OpenQuarry</a>
+</p>
+
+# Open source courses you can copy, change and share
+
+These are Quarry School's courses as plain Markdown files. Read them here, download them, teach from them, translate them or build on them. The license is CC BY 4.0. You may use the lessons for any purpose, including commercial use, as long as you give credit.
+
+You can also study the lessons at [Quarry School](https://quarry.school), where each one has drawings and practice. A sister repository, [Quarry Codex](https://github.com/framerslab/codex), keeps short notes in the same format.
 
 ## Courses
 
@@ -36,7 +49,7 @@ Each lesson is one Markdown file, called a thread, in the [OpenQuarry](https://g
 Use **Code > Download ZIP** on GitHub, or clone the repository:
 
 ```
-git clone https://github.com/framerslab/quarry-school-lessons.git
+git clone https://github.com/framerslab/quarry-courses.git
 ```
 
 To cite one exact version of a lesson, open its file on GitHub and press `y`. The address then names the commit and keeps pointing at the same words.
@@ -52,7 +65,7 @@ When you share a lesson or your own version of it:
 
 A credit line to copy:
 
-> "Lesson title", Quarry School, https://github.com/framerslab/quarry-school-lessons. Copyright 2026 Framers Lab, Inc. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changes: what you changed, or none.
+> "Lesson title", Quarry School, https://github.com/framerslab/quarry-courses. Copyright 2026 Framers Lab, Inc. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changes: what you changed, or none.
 
 When you share a copy made before 1 December 2026, keep the credit and the notice that came with it.
 
@@ -67,3 +80,22 @@ Write to team@quarry.school with the file's path and what is wrong. Questions ab
 ## How the lessons are made
 
 Our team decides what to teach, which sources may be used and what a lesson must contain. Multiple AI models wrote and checked these lessons. Not every lesson has been read by a person, so compare anything that matters with your own course or textbook.
+
+---
+
+<p align="center">
+  <a href="https://quarry.school"><img src="https://quarry.school/icon.svg" width="32" height="32" alt=""></a><br>
+  <strong>Quarry School</strong> is made by <a href="https://github.com/framerslab">Framers Lab, Inc.</a>
+</p>
+
+<p align="center">
+  <a href="https://quarry.school/courses/">Courses</a> ·
+  <a href="https://quarry.school/mission/">Mission</a> ·
+  <a href="https://quarry.school/faq/">FAQ</a> ·
+  <a href="https://quarry.school/blog/">Blog</a> ·
+  <a href="https://quarry.school/credits/">Credits</a> ·
+  <a href="https://quarry.school/terms/">Terms</a> ·
+  <a href="https://quarry.school/privacy/">Privacy</a>
+</p>
+
+<p align="center">Write to <a href="mailto:team@quarry.school">team@quarry.school</a> or use the <a href="https://quarry.school/contact/">contact page</a>.</p>

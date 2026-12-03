@@ -42,7 +42,7 @@ jobs:
       - name: Every lesson file states the license and the credit
         run: |
           missing=$(find weaves -name '*.md' -print0 | xargs -0 grep -L -e '^  license: CC-BY-4.0$' || true)
-          credit=$(find weaves -name '*.md' -print0 | xargs -0 grep -L -e '^    url: https://github.com/framerslab/quarry-school-lessons$' || true)
+          credit=$(find weaves -name '*.md' -print0 | xargs -0 grep -L -e '^    url: https://github.com/framerslab/quarry-courses$' || true)
           if [ -n "$missing$credit" ]; then
             printf '%s\n' $missing $credit | sort -u
             echo "::error::every lesson file states license CC-BY-4.0 and the repository's credit"; exit 1

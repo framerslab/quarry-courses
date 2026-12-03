@@ -13,7 +13,7 @@ quarry:
     - Quarry School
     - Framers Lab, Inc.
     notice: Copyright 2026 Framers Lab, Inc. Licensed under CC BY 4.0.
-    url: https://github.com/framerslab/quarry-school-lessons
+    url: https://github.com/framerslab/quarry-courses
     licenseUrl: https://creativecommons.org/licenses/by/4.0/
   lessons:
   - what-a-logarithm-asks
