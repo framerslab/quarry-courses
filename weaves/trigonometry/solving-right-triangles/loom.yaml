@@ -3,3 +3,6 @@ title: Solving right triangles
 kind: unit
 summary: This unit puts sine, cosine and tangent and their inverses to work on right triangles.
 ordering: manual
+relationships:
+- targetSlug: inverse-trigonometric-functions
+  type: extends

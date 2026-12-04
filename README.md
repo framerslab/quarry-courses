@@ -21,7 +21,7 @@ You can also study the lessons at [Quarry School](https://quarry.school), where 
 
 | Course | Units | Lessons | On Quarry School |
 |---|---|---|---|
-| [College Algebra](weaves/college-algebra/) | 17 | 95 | [Course page](https://quarry.school/college-algebra/) |
+| [College Algebra](weaves/college-algebra/) | 18 | 99 | [Course page](https://quarry.school/college-algebra/) |
 | [Trigonometry](weaves/trigonometry/) | 6 | 41 | [Course page](https://quarry.school/trigonometry/) |
 | [Boxing](weaves/boxing/) | 15 | 91 | [Course page](https://quarry.school/boxing/) |
 | [Mixed martial arts (MMA)](weaves/mma/) | 3 | 18 | [Course page](https://quarry.school/mma/) |
