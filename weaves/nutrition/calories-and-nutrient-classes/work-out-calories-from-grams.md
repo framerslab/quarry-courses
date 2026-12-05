@@ -62,7 +62,7 @@ The FDA’s sample lasagna label lists Total Fat 9 g, Total Carbohydrate 34 g an
 
 The USDA’s Food and Nutrition Information Center gives general numbers. Carbohydrates provide 4 calories per gram. [src:usda-fnic] Protein provides 4 calories per gram. [src:usda-fnic] Fat provides 9 calories per gram. [src:usda-fnic]
 
-**Calories per gram** means the calories that one gram of the nutrient supplies. [src:usda-fnic] The textbook *Human Nutrition* gives 4 kilocalories for each gram of digestible carbohydrate. [src:hawaii-nutrients] Fiber is a carbohydrate that digestive enzymes in the human intestine cannot break down. [src:hawaii-nutrients] The lasagna label lists Dietary Fiber 4 g within its 34 g of Total Carbohydrate, so 34 × 4 calories is an **estimate** for the carbohydrate, not an exact count. [src:fda-label-guide] [src:hawaii-nutrients]
+**Calories per gram** means the calories that one gram of the nutrient supplies. [src:usda-fnic] The textbook Human Nutrition gives 4 kilocalories for each gram of digestible carbohydrate. [src:hawaii-nutrients] Fiber is a carbohydrate that digestive enzymes in the human intestine cannot break down. [src:hawaii-nutrients] The lasagna label lists Dietary Fiber 4 g within its 34 g of Total Carbohydrate, so 34 × 4 calories is an **estimate** for the carbohydrate, not an exact count. [src:fda-label-guide] [src:hawaii-nutrients]
 
 ## Picture
 
@@ -97,7 +97,7 @@ drawing:
 
 ## Why it works
 
-The textbook *Human Nutrition* gives the same three numbers in kilocalories: nine per gram of lipids, four per gram of digestible carbohydrates and four per gram of proteins. [src:hawaii-nutrients]
+The textbook Human Nutrition gives the same three numbers in kilocalories: nine per gram of lipids, four per gram of digestible carbohydrates and four per gram of proteins. [src:hawaii-nutrients]
 
 The three results add because Calories on a label counts the energy from all sources in the serving. [src:fda-calories]
 

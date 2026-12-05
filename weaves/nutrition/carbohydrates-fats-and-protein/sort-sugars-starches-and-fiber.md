@@ -30,7 +30,7 @@ quarry:
 
 ## In plain words
 
-The textbook *Human Nutrition* sorts carbohydrates into two groups, simple and complex. [src:hawaii-carbs] **Simple carbohydrates**, also called sugars, are the monosaccharides and the disaccharides. [src:hawaii-carbs] **Complex carbohydrates** are polysaccharides, long chains of monosaccharides, in two main groups: starches and fibers. [src:hawaii-carbs]
+The textbook Human Nutrition sorts carbohydrates into two groups, simple and complex. [src:hawaii-carbs] **Simple carbohydrates**, also called sugars, are the monosaccharides and the disaccharides. [src:hawaii-carbs] **Complex carbohydrates** are polysaccharides, long chains of monosaccharides, in two main groups: starches and fibers. [src:hawaii-carbs]
 
 A **monosaccharide** is the simplest unit of a carbohydrate. [src:hawaii-carbs] Glucose, fructose and galactose are monosaccharides. [src:hawaii-carbs] A **disaccharide** is two monosaccharides linked together, and sucrose, lactose and maltose are disaccharides. [src:hawaii-carbs]
 

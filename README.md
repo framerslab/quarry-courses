@@ -25,9 +25,9 @@ You can also study the lessons at [Quarry School](https://quarry.school), where 
 | [Trigonometry](weaves/trigonometry/) | 6 | 41 | [Course page](https://quarry.school/trigonometry/) |
 | [Boxing](weaves/boxing/) | 15 | 91 | [Course page](https://quarry.school/boxing/) |
 | [Mixed martial arts (MMA)](weaves/mma/) | 3 | 18 | [Course page](https://quarry.school/mma/) |
-| [Programming in Python](weaves/programming-in-python/) | 5 | 25 | [Course page](https://quarry.school/programming-in-python/) |
-| [Computer Science Foundations](weaves/computer-science-foundations/) | 4 | 20 | [Course page](https://quarry.school/computer-science-foundations/) |
-| [Nutrition](weaves/nutrition/) | 4 | 20 | [Course page](https://quarry.school/nutrition/) |
+| [Programming in Python](weaves/programming-in-python/) | 8 | 40 | [Course page](https://quarry.school/programming-in-python/) |
+| [Computer Science Foundations](weaves/computer-science-foundations/) | 6 | 30 | [Course page](https://quarry.school/computer-science-foundations/) |
+| [Nutrition](weaves/nutrition/) | 11 | 55 | [Course page](https://quarry.school/nutrition/) |
 
 Each course folder holds its units, and each unit folder holds its lessons. [OpenQuarry](https://github.com/framerslab/openquarry) describes the format, and its `openquarry check` command reads a folder and reports any file that does not fit it.
 

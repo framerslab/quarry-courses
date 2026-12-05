@@ -38,7 +38,7 @@ quarry:
 
 ## In plain words
 
-The textbook *Human Nutrition* names three main types of lipids: triglycerides, phospholipids and sterols. [src:hawaii-lipids] **Lipids** are a family of compounds that mostly do not dissolve in water. [src:hawaii-lipids]
+The textbook Human Nutrition names three main types of lipids: triglycerides, phospholipids and sterols. [src:hawaii-lipids] **Lipids** are a family of compounds that mostly do not dissolve in water. [src:hawaii-lipids]
 
 A **triglyceride** is one glycerol molecule joined by three fatty acid chains. [src:hawaii-lipids-work] Triglycerides make up more than 95 percent of the lipids in the diet. [src:hawaii-lipids] The textbook calls triglycerides that are solid at room temperature fats, and those that are liquid oils. [src:hawaii-lipids]
 

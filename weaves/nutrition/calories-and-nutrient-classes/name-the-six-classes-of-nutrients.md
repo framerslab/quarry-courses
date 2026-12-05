@@ -58,7 +58,7 @@ quarry:
 
 ## In plain words
 
-The textbook *Human Nutrition* counts six classes of nutrients. [src:hawaii-nutrients] Maya has five note cards from her last card sort: carbohydrate, fat, protein, vitamin D and calcium. Her cards leave one class out.
+The textbook Human Nutrition counts six classes of nutrients. [src:hawaii-nutrients] Maya has five note cards from her last card sort: carbohydrate, fat, protein, vitamin D and calcium. Her cards leave one class out.
 
 A **nutrient** is a substance the body requires for its basic functions. [src:hawaii-nutrients] The textbook’s six **classes of nutrients** are carbohydrates, lipids, proteins, water, vitamins and minerals. [src:hawaii-nutrients] **Lipids** is the textbook’s word for the class that holds fats. [src:hawaii-nutrients] The Nutrition Facts label prints the word fat. [src:fda-label-guide]
 

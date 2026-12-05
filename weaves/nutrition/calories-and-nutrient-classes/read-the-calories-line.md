@@ -50,7 +50,7 @@ On a label, **Calories** is the total energy from all sources in one serving of 
 
 On a label like the sample, the Calories number belongs to one serving. [src:fda-label-guide] Some packages carry a dual-column label instead, with a second column for the whole package or for one unit. [src:fda-label-guide] The serving size line above the Calories says how much food one serving is. [src:fda-label-guide] On the sample label one serving of lasagna is 1 cup, so the label says that 1 cup of this lasagna supplies 280 calories. [src:fda-label-guide]
 
-The textbook *Human Nutrition* also writes this energy unit as the **kilocalorie**, or **kcal**. [src:hawaii-nutrients] The Calorie printed on a food label is the same amount of energy as one kilocalorie. [src:hawaii-nutrients]
+The textbook Human Nutrition also writes this energy unit as the **kilocalorie**, or **kcal**. [src:hawaii-nutrients] The Calorie printed on a food label is the same amount of energy as one kilocalorie. [src:hawaii-nutrients]
 
 ## Picture
 
