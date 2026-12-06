@@ -160,7 +160,7 @@ Stopping after the factors. [[x − 1|x + 2]] has the right crossing and the rig
 
 ```quarry-ways
 - label: As a picture
-  text: 'Flatten the graph onto the x-axis and keep only two kinds of marks. An open circle sits where a wall stands: the function has no output there, so that number goes into a bottom factor. A tick sits where the graph crosses: the output is 0 there, so that number goes into a top factor. For the graph above, the open circle at −1 gives (x + 1) on the bottom and the tick at 2 gives (x − 2) on the top.'
+  text: 'Flatten the graph onto the x-axis and keep only two kinds of marks. An open circle sits where a wall stands: the function has no output there, so that number goes into a bottom factor. A tick sits where the graph crosses: the output is 0 there, so that number goes into a top factor. For the lesson''s first graph, f(x) = [[3(x − 2)|x + 1]], the open circle at −1 gives (x + 1) on the bottom and the tick at 2 gives (x − 2) on the top.'
   visual:
     kind: number_line
     params:

@@ -351,7 +351,7 @@ flow:
 ## Practice ladder
 
 ```quarry-ladder
-- title: 'Rung 1, almost trivial: arctan(0)'
+- title: 'Rung 1, the middle: arctan(0)'
   q: Find arctan(0).
   steps:
   - do: 'Say what it asks: which angle θ, with −[[π|2]] < θ < [[π|2]], has tan θ = 0?'

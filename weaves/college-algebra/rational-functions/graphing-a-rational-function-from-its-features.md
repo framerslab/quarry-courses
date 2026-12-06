@@ -57,7 +57,7 @@ params:
   - - 3
     - 0.5
     - (3, 1/2)
-caption: 'A finished sketch of a second example, g(x) = [[2x − 4|x + 1]]: the dashed asymptotes go down first, then the plotted points, then one branch on each side of x = −1.'
+caption: 'A finished sketch of g(x) = [[2x − 4|x + 1]]: the dashed asymptotes go down first, then the plotted points, then one branch on each side of x = −1.'
 ```
 
 ## Why it works

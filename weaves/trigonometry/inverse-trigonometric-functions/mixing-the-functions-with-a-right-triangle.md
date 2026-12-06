@@ -396,7 +396,7 @@ flow:
   - do: 'Clear the root from the denominator: [[2|√{29}]] · [[√{29}|√{29}]] = [[2√{29}|29]].'
     because: '[[√{29}|√{29}]] equals 1, so multiplying by it does not change the value. Since √{29} · √{29} = 29, the bottom becomes a whole number, which is the form the question asks for.'
   a: cos(arctan(−[[5|2]])) = [[2√{29}|29]]
-  check: 'The same triangle gives sin θ = [[opp|hyp]] = [[−5|√{29}]]. Then sin²θ + cos²θ = [[25|29]] + [[4|29]] = 1, and [[sin θ|cos θ]] = [[−5|2]] = −[[5|2]], which is the tangent we started from. A calculator agrees: in degree mode, arctan(−2.5) ≈ −68.2° and cos(arctan(−2.5)) ≈ 0.3714, the same as [[2√{29}|29]] ≈ [[10.770|29]] ≈ 0.3714.'
+  check: The same triangle gives sin θ = [[opp|hyp]] = [[−5|√{29}]]. Then sin²θ + cos²θ = [[25|29]] + [[4|29]] = 1, and [[sin θ|cos θ]] = [[−5|2]] = −[[5|2]], which is the tangent we started from.
   write:
   - θ = arctan(−[[5|2]]), so tan θ = −[[5|2]]
   - 'Quadrant IV: −[[π|2]] < θ < 0'

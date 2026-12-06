@@ -290,7 +290,7 @@ flow:
 ## Practice ladder
 
 ```quarry-ladder
-- title: 'rung 1: almost trivial, arccos 1'
+- title: 'rung 1: the right end, arccos 1'
   q: 'Evaluate arccos 1. In words: the input is 1; find the angle from 0 to π whose cosine is 1.'
   steps:
   - do: 'Check the input: 1 is in [−1, 1].'

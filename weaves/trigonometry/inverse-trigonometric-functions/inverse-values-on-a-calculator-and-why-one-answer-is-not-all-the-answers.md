@@ -280,7 +280,7 @@ flow:
 ## Practice ladder
 
 ```quarry-ladder
-- title: 'rung 1: almost trivial, reading the mode from one key press'
+- title: 'rung 1: reading the mode from one key press'
   q: You press sin⁻¹(1) and the screen shows 90. Which mode is the calculator in, and what would the screen show in the other mode?
   steps:
   - do: 'Say what it asks: sin⁻¹(1) is the angle in [−[[π|2]], [[π|2]]] whose sine is 1. The number on the screen names that angle in the calculator''s current units.'

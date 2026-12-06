@@ -213,7 +213,7 @@ quarry:
     because: This curve can switch between above and below the x-axis only at an x-intercept or a vertical asymptote, so its side stays the same inside each interval.
   - do: 'Test one input from each interval, as in the table. The column under −3: p(−3) = [[−10|8]] = −1.25. Under 0: p(0) = 4. Under 1.5: p(1.5) = [[−1|1.25]] = −0.8. Under 3: p(3) = [[2|8]] = 0.25.'
     because: 'One output per interval tells you the side for the whole interval: negative means below the x-axis, positive means above.'
-  - do: 'Sketch. For x < −1 the curve is below the axis: it hugs y = 0 far left and dives as x → −1^{−}. Between −1 and 1 it is above: it comes down from very high, passes (0, 4) and climbs again as x → 1^{−}. Between 1 and 2 it is below: it rises from far down to (2, 0). For x > 2 it is a little above the axis: it rises to a low peak at x = 2 + √3, height 2 − √3, then sinks back toward y = 0.'
+  - do: 'Sketch. For x < −1 the curve is below the axis: it hugs y = 0 far left and dives as x → −1^{−}. Between −1 and 1 it is above: it comes down from very high, passes (0, 4) and climbs again as x → 1^{−}. Between 1 and 2 it is below: it rises from far down to (2, 0). For x > 2 it is a little above the axis: it rises from (2, 0) to a low high point, then sinks back toward y = 0. The test value p(3) = 0.25 shows how low that stretch stays.'
     because: Each piece must match its test point, pass through its intercepts and follow the asymptotes at its ends.
   a: |-
     Vertical asymptotes: x = −1 and x = 1.
