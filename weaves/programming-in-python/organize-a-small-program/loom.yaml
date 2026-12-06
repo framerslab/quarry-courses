@@ -1,0 +1,8 @@
+slug: organize-a-small-program
+title: Organize a small program
+kind: unit
+summary: Bring in a module from Python's standard library, choose how its names are written, draw random numbers you can repeat, document a function with a docstring, and give a program one place where it starts.
+ordering: manual
+relationships:
+- targetSlug: functions
+  type: extends
