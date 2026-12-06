@@ -4,5 +4,5 @@ kind: unit
 summary: Sort the thirteen vitamins into fat-soluble and water-soluble, say which the body stores, and match vitamins to their jobs, their food sources and the conditions linked with too little of them.
 ordering: manual
 relationships:
-- targetSlug: how-the-body-uses-energy-from-food
+- targetSlug: body-weight-and-its-measures
   type: extends
