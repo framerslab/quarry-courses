@@ -25,7 +25,7 @@ You can also study the lessons at [Quarry School](https://quarry.school), where 
 | [Trigonometry](weaves/trigonometry/) | 6 | 41 | [Course page](https://quarry.school/trigonometry/) |
 | [Boxing](weaves/boxing/) | 15 | 91 | [Course page](https://quarry.school/boxing/) |
 | [Mixed martial arts (MMA)](weaves/mma/) | 3 | 18 | [Course page](https://quarry.school/mma/) |
-| [Programming in Python](weaves/programming-in-python/) | 9 | 45 | [Course page](https://quarry.school/programming-in-python/) |
+| [Programming in Python](weaves/programming-in-python/) | 10 | 50 | [Course page](https://quarry.school/programming-in-python/) |
 | [Computer Science Foundations](weaves/computer-science-foundations/) | 6 | 30 | [Course page](https://quarry.school/computer-science-foundations/) |
 | [Nutrition](weaves/nutrition/) | 11 | 55 | [Course page](https://quarry.school/nutrition/) |
 

@@ -1,0 +1,8 @@
+slug: records-in-a-collection
+title: Records in a collection
+kind: unit
+summary: Keep a name and a count together as a pair, loop over a list of such records, number them with enumerate, sort numbers and words, and trace what happens when two names share one list.
+ordering: manual
+relationships:
+- targetSlug: lists-and-dictionaries
+  type: extends
