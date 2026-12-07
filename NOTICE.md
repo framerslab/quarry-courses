@@ -360,6 +360,7 @@ These units are taught on Quarry School and are not in this repository. Each sta
 - Trigonometry, "Graphs of sine and cosine" (`trigonometry/graphs-of-sine-and-cosine`): it is built from a class's instructor notes, which are not ours to license.
 - Trigonometry, "Graphs of the other four functions" (`trigonometry/graphs-of-the-other-four-functions`): it is built from a class's instructor notes, which are not ours to license.
 - Trigonometry, "Oblique triangles" (`trigonometry/oblique-triangles`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
+- Trigonometry, "Polar coordinates and polar graphs" (`trigonometry/polar-coordinates-and-graphs`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
 - Trigonometry, "Properties of the trigonometric functions" (`trigonometry/properties-of-the-trigonometric-functions`): it is built from a class's instructor notes, which are not ours to license.
 - Trigonometry, "Sinusoidal functions" (`trigonometry/sinusoidal-functions`): it is built from a class's instructor notes, which are not ours to license.
 - Trigonometry, "Trigonometric functions" (`trigonometry/trigonometric-functions`): it is built from a class's instructor notes, which are not ours to license.
