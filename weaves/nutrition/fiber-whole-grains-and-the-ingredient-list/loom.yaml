@@ -1,0 +1,8 @@
+slug: fiber-whole-grains-and-the-ingredient-list
+title: Fiber, whole grains and the ingredient list
+kind: unit
+summary: Tell soluble from insoluble fiber, sort whole grains from refined grains, read the order of an ingredient list, find the whole grain on it, and add up a made-up day's fiber against the Adequate Intake.
+ordering: manual
+relationships:
+- targetSlug: protein-quality-and-protein-needs
+  type: extends
