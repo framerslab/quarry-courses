@@ -46,6 +46,8 @@ params:
 caption: a_{n} = n² − 1 at the first five positions.
 ```
 
+![A table of the inputs n and the outputs a_(n): 1 gives 0, 2 gives 3, 3 gives 8, 4 gives 15 and 5 gives 24.](./sequences-and-explicit-formulas-picture-1.svg)
+
 ## Why it works
 
 The positions of a list are the counting numbers 1, 2, 3, …, and each position holds exactly one term. That is what a function is: one output for each input. So a sequence is a function with the positive integers (or the first k of them) as its domain, and a_{n} is another way to write f(n). An explicit formula is that function's rule, which is why any term can be computed from its position alone.

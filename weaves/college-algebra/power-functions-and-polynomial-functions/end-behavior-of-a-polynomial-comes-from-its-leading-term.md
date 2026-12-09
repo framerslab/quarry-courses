@@ -63,6 +63,8 @@ params:
 caption: 'Solid is y = x³ − 6x² + 12x − 5, which is (x − 2)³ + 3 multiplied out, and dashed is its leading term y = x³: from this far away the two curves are hard to tell apart and both arms point the same way.'
 ```
 
+![The graph of y = (x − 2)³ + 3 for x from −30 to 30, solid, beside y = x³, dashed.](./end-behavior-of-a-polynomial-comes-from-its-leading-term-picture-1.svg)
+
 ## Why it works
 
 Compare the sizes of two terms by dividing. Take f(x) = x³ − 10x² − 100 and a positive x. The size of the leading term divided by the size of the next term is x³ ÷ 10x² = [[x|10]]. At x = 10 that is 1: the two terms are tied. At x = 1,000 it is 100: the leading term is 100 times as big. A higher power carries at least one more factor of x than a lower one, and x has no ceiling, so no fixed coefficient can keep up. Far out, the other terms are pocket change, and the total takes the leading term's sign.

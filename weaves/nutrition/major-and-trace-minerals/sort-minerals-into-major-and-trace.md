@@ -20,7 +20,7 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Chapter 1, Introduction'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/1-introduction/
-    accessed: "2026-12-05"
+    accessed: "2026-12-07"
     license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
     section: What are Nutrients?; Micronutrients (Minerals)
     attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
@@ -30,9 +30,9 @@ quarry:
 
 ## In plain words
 
-The textbook Human Nutrition says minerals are solid inorganic substances that form crystals, and that they are classified by how much of them the body needs. [src:hawaii-nutrients] As a rough guide, it describes **macrominerals**, the major minerals, as required in hundreds of milligrams; its examples are calcium, magnesium, potassium, sodium and phosphorus. [src:hawaii-nutrients]
+The textbook Human Nutrition says minerals are solid inorganic substances that form crystals, and that they are classified by how much of them the body needs. [src:hawaii-nutrients] It describes **macrominerals**, the major minerals, as required in hundreds of milligrams; its examples are calcium, magnesium, potassium, sodium and phosphorus. [src:hawaii-nutrients]
 
-It describes **trace minerals** as required in a few milligrams or less, again as a rough guide. [src:hawaii-nutrients] Its examples are molybdenum, selenium, zinc, iron and iodine. [src:hawaii-nutrients]
+It describes **trace minerals** as required in a few milligrams or less. [src:hawaii-nutrients] Its examples are molybdenum, selenium, zinc, iron and iodine. [src:hawaii-nutrients]
 
 ## Picture
 
@@ -59,13 +59,15 @@ drawing:
   alt: A table in two columns, mineral and group, with four rows.
 ```
 
+![A table in two columns, mineral and group, with four rows.](./sort-minerals-into-major-and-trace-picture-1.svg)
+
 ## Why it works
 
 The textbook says many minerals are critical for enzyme function, and that others maintain fluid balance, build bone tissue, synthesize hormones, transmit nerve impulses or contract and relax muscles. [src:hawaii-nutrients]
 
 ## The rule
 
-Sort a mineral by the textbook’s lists: calcium, magnesium, potassium, sodium and phosphorus are major, and molybdenum, selenium, zinc, iron and iodine are trace; the amounts it gives for each group are rough guides. [src:hawaii-nutrients]
+Sort a mineral by the textbook’s lists: calcium, magnesium, potassium, sodium and phosphorus are major, and molybdenum, selenium, zinc, iron and iodine are trace. [src:hawaii-nutrients]
 
 ## How to do it
 

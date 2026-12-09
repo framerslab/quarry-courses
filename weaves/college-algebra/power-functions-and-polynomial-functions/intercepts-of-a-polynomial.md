@@ -54,6 +54,8 @@ params:
 caption: The graph of f(x) = x² − 2x − 3 = (x + 1)(x − 3) meets the x-axis at −1 and 3 and passes the y-axis at −3.
 ```
 
+![The graph of y = (x − 1)² − 4 for x from −3 to 5.](./intercepts-of-a-polynomial-picture-1.svg)
+
 ## Why it works
 
 Every point on the y-axis has x = 0, so the graph can meet that axis only at (0, f(0)). Every point on the x-axis has y = 0, so the graph meets that axis only where f(x) = 0. Factoring works because of a fact about zero: two numbers that are both not zero never multiply to zero. So when a product is 0, at least one factor must be 0. No other number behaves this way. A product of 6 could be 1 · 6, 2 · 3 or many other pairs, so it fixes neither factor's value; it tells you only that neither factor is 0.

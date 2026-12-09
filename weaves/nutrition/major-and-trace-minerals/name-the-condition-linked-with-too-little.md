@@ -20,10 +20,10 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Summary of Trace Minerals'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/11-summary-of-trace-minerals/
-    accessed: "2026-12-05"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Table 11.12 Summary of the Trace Minerals
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Name the condition linked with too little
@@ -54,6 +54,8 @@ drawing:
     focus: []
   alt: A table in two columns, mineral and condition, with two rows.
 ```
+
+![A table in two columns, mineral and condition, with two rows.](./name-the-condition-linked-with-too-little-picture-1.svg)
 
 ## Why it works
 

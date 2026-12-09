@@ -27,7 +27,7 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Chapter 1, Introduction'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/1-introduction/
-    accessed: "2026-12-02"
+    accessed: "2026-12-07"
     license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
     section: Micronutrients; Vitamins
     attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
@@ -66,6 +66,8 @@ drawing:
     focus: []
   alt: A table in three columns, group, vitamins and count, with one row for each of the two groups.
 ```
+
+![A table in three columns, group, vitamins and count, with one row for each of the two groups.](./sort-the-thirteen-vitamins-picture-1.svg)
 
 ## Why it works
 

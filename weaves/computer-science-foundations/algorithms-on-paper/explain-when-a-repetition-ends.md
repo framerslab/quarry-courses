@@ -67,6 +67,8 @@ drawing:
   alt: A table of row sizes and the number of comparisons the largest-card procedure makes in step 3. A row of 1 card needs 0 comparisons. A row of 2 cards needs 1. A row of 3 cards needs 2. A row of 10 cards needs 9. The last row is marked.
 ```
 
+![A table of row sizes and the number of comparisons the largest-card procedure makes in step 3. A row of 1 card needs 0 comparisons. A row of 2 cards needs 1. A row of 3 cards needs 2. A row of 10 cards needs 9. The last row is marked.](./explain-when-a-repetition-ends-picture-1.svg)
+
 ## Why it works
 
 A loop ends for a reason you can point to. In the largest-card procedure the reason has two parts. The row holds a fixed number of cards, and every pass takes one card that is never put back. After the last card has been taken, step 2 finds no card and sends the reader to step 5.

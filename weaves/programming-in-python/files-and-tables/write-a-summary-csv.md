@@ -111,6 +111,8 @@ drawing:
   alt: A table of three lists and the lines they become. The header list becomes variety,packets. The list of kale and the number 7 becomes kale,7. The list of basil and 12 becomes basil,12. The kale row is marked. [src:psf-csv-writer-objects]
 ```
 
+![A table of three lists and the lines they become. The header list becomes variety,packets. The list of kale and the number 7 becomes kale,7. The list of basil and 12 becomes basil,12. The kale row is marked.](./write-a-summary-csv-picture-1.svg)
+
 ## Why it works
 
 A dictionary keeps one total a key, and looping over it gives its keys in the order they were first added, so the summary lists kale before basil. [src:psf-dictionaries] The loop asks `variety in counts`: a variety already in the dictionary has its packets added to its total, and a new one is stored with its first count. [src:psf-dictionaries]

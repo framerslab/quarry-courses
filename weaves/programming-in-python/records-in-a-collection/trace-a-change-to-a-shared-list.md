@@ -79,6 +79,8 @@ drawing:
   alt: A table of three steps. After plan = beds, beds is kale and plan is the same list. After plan.append of pea, beds shows kale and pea, because plan is the same list. In a fresh run that starts again from beds = kale and makes plan with copy, beds stays kale and plan has its own list. The second row is marked. [src:psf-names-and-objects] [src:psf-more-on-lists]
 ```
 
+![A table of three steps. After plan = beds, beds is kale and plan is the same list. After plan.append of pea, beds shows kale and pea, because plan is the same list. In a fresh run that starts again from beds = kale and makes plan with copy, beds stays kale and plan has its own list. The second row is marked.](./trace-a-change-to-a-shared-list-picture-1.svg)
+
 ## Why it works
 
 Several names can be bound to the same object; this is called aliasing. [src:psf-names-and-objects] A list can be changed, so a change made through one name is seen through every name bound to it. [src:psf-names-and-objects] A tuple or a string cannot be changed in place, so no change can show through a second name. [src:psf-tuples] [src:psf-names-and-objects]

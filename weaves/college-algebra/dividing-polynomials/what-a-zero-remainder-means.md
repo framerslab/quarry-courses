@@ -40,6 +40,8 @@ params:
 caption: Notice that a zero remainder means the divisor and the quotient are the two sides of a rectangle that the dividend fills exactly.
 ```
 
+![Notice that a zero remainder means the divisor and the quotient are the two sides of a rectangle that the dividend fills exactly.](./what-a-zero-remainder-means-picture-1.svg)
+
 ## Why it works
 
 The division identity is dividend = divisor × quotient + remainder. When the remainder is zero, only the product remains. That makes the divisor a factor. Conversely, a polynomial written as divisor × quotient divides with nothing left over. A nonzero remainder prevents that exact product.

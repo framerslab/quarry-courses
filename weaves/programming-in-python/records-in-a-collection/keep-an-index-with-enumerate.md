@@ -73,6 +73,8 @@ drawing:
   alt: A table of the three passes of a loop over enumerate of kale, pea and leek. Pass 1 gives i 0 and name kale. Pass 2 gives i 1 and name pea. Pass 3 gives i 2 and name leek. The first row is marked. [src:psf-enumerate]
 ```
 
+![A table of the three passes of a loop over enumerate of kale, pea and leek. Pass 1 gives i 0 and name kale. Pass 2 gives i 1 and name pea. Pass 3 gives i 2 and name leek. The first row is marked.](./keep-an-index-with-enumerate-picture-1.svg)
+
 ## Why it works
 
 Each item that enumerate gives is a tuple of a count and an item, so the loop unpacks it as it would any pair. [src:psf-enumerate] [src:psf-tuples] The count starts at 0 by default, matching the list's own indexes, so `crops[i]` is the same item as `name`. [src:psf-enumerate]

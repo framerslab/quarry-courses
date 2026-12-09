@@ -71,6 +71,8 @@ drawing:
   alt: For false/false, both rules give true. For false/true and true/false, Rule 1 gives false and Rule 2 gives true. Those two rows are marked. For true/true, both rules give false.
 ```
 
+![For false/false, both rules give true. For false/true and true/false, Rule 1 gives false and Rule 2 gives true. Those two rows are marked. For true/true, both rules give false.](./check-two-rules-picture-1.svg)
+
 ## Why it works
 
 Hold `A` at `false` and try both values of `B`. Then hold `A` at `true` and try both values of `B` again. Those four rows cover every allowed pair because each input has exactly two possible values. [src:psf-python-313-boolean]

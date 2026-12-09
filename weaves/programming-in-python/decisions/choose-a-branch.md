@@ -99,6 +99,8 @@ drawing:
   alt: A table for the bag program with a column for the run where weight is 30 and a column for the run where weight is 18. On the if line the condition is True when weight is 30 and False when weight is 18. The if block runs in the first run and is skipped in the second. The else block is skipped in the first run and runs in the second. The last line runs in both.
 ```
 
+![A table for the bag program with a column for the run where weight is 30 and a column for the run where weight is 18. On the if line the condition is True when weight is 30 and False when weight is 18. The if block runs in the first run and is skipped in the second. The else block is skipped in the first run and runs in the second. The last line runs in both.](./choose-a-branch-picture-1.svg)
+
 ## Why it works
 
 Python reads the indentation at the start of each line to decide which lines form a group. Lines indented by the same amount under an `if` line belong to its block. A line with less indentation is outside the block. [src:psf-indentation]

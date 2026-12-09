@@ -50,6 +50,8 @@ params:
 caption: The graph of f(x) = [[2x + 1|x − 3]] never touches the dashed line x = 3 (the input it cannot take) or the dashed line y = 2 (the output it never gives).
 ```
 
+![The graph of y = 7/(x − 3) + 2 for x from −7 to 13, with the asymptotes marked.](./inverses-of-rational-functions-picture-1.svg)
+
 ## Why it works
 
 The inverse function answers one question: which input produced this output. Swapping x and y writes that question down, and solving for y answers it. Factoring is needed because xy − 2y holds y twice, and no single division can free a letter that appears twice. Written as y(x − 2), y appears once, times a bracket, and division undoes that. Domain and range trade because every pair (input, output) of f, read backward, is a pair of the inverse. So the inputs f accepts are the outputs its inverse returns, and the other way around.

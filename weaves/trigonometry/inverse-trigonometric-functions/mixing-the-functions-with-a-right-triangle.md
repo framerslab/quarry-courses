@@ -38,6 +38,8 @@ params:
 caption: The inside, arcsin([[3|5]]), gives opposite 3 and hypotenuse 5; the Pythagorean theorem fills in the ? as 4, and the outside, cos, reads adjacent over hypotenuse, [[4|5]].
 ```
 
+![A right triangle with the angle θ, its opposite side 3, its adjacent side ? and its hypotenuse 5, with the opposite side and hypotenuse highlighted.](./mixing-the-functions-with-a-right-triangle-picture-1.svg)
+
 ## Why it works
 
 An angle fixes the shape of its right triangle: right triangles with the same angle are copies at different sizes, so their side ratios agree. Saying sin θ = [[3|5]] fixes the shape (3, 4, 5, or 6, 8, 10, with the same ratios), and the range of the inverse sine, together with the sign of [[3|5]], fixes the quadrant. Every other trig value of θ is a ratio of sides of that shape, so it is already decided. The triangle lets you read it without finding θ, which matters: arcsin([[3|5]]) is not a special angle, and in degrees it is about 36.87°, with no neat exact form.

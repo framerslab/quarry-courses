@@ -87,6 +87,8 @@ drawing:
   alt: A table of three expressions. kale.name is the string kale. kale.packets is 3. pea.packets is 12, because pea is a separate object made from the same class. The third row is marked. [src:psf-instance-objects]
 ```
 
+![A table of three expressions. kale.name is the string kale. kale.packets is 3. pea.packets is 12, because pea is a separate object made from the same class. The third row is marked.](./make-an-object-from-a-class-picture-1.svg)
+
 ## Why it works
 
 The `class` statement runs like a `def` statement: it makes the class object and binds it to the name `Seed`. [src:psf-class-definition] Each call of the class makes a new, separate object, and `__init__` gives it its starting values. [src:psf-class-objects]

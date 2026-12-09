@@ -103,6 +103,8 @@ drawing:
   alt: A table of three lines of a CSV file and the two fields of the row csv.reader gives for each. The header line variety,packets gives the strings variety and packets. The line kale,3 gives the strings kale and 3. The line basil,12 gives the strings basil and 12. The kale row is marked. [src:psf-csv-reader]
 ```
 
+![A table of three lines of a CSV file and the two fields of the row csv.reader gives for each. The header line variety,packets gives the strings variety and packets. The line kale,3 gives the strings kale and 3. The line basil,12 gives the strings basil and 12. The kale row is marked.](./read-csv-rows-picture-1.svg)
+
 ## Why it works
 
 The reader does no conversion: a count such as `3` comes back as the string `'3'`. [src:psf-csv-reader] So a row's fields are reached by index, as in any list, with `row[0]` for the first. [src:psf-lists] `+` on two fields joins their text instead of adding numbers. [src:psf-text]

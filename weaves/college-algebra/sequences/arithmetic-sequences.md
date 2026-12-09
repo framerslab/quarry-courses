@@ -45,6 +45,8 @@ params:
 caption: 'Add 3 each time: an arithmetic sequence with a_{1} = 5 and d = 3.'
 ```
 
+![A table of the inputs n and the outputs a_(n): 1 gives 5, 2 gives 8, 3 gives 11, 4 gives 14 and 5 gives 17.](./arithmetic-sequences-picture-1.svg)
+
 ## Why it works
 
 Getting from the 1st term to the nth term takes n − 1 steps, and each step adds d. So the nth term is the first term plus d added n − 1 times: a_{n} = a_{1} + (n − 1)d. The count is n − 1 and not n because the first term is already there before any step is taken.

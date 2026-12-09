@@ -48,6 +48,8 @@ params:
 caption: 'Powers of 2 read backward: log_{2} of each output is the input above it.'
 ```
 
+![A table of the inputs y and the outputs 2^y: −2 gives 1/4, −1 gives 1/2, 0 gives 1, 1 gives 2, 2 gives 4 and 3 gives 8.](./what-a-logarithm-asks-picture-1.svg)
+
 ## Why it works
 
 The exponential function b^{x} with b > 0 and b ≠ 1 gives each positive output for exactly one input, so the question 'b to what power is x?' has one answer for each positive x. That answer is log_{b} x. A base of 1 is ruled out because 1 to every power is 1, so the question would have no answer for x = 5 and every answer for x = 1. A negative x has no answer, because b^{y} is positive for every y.

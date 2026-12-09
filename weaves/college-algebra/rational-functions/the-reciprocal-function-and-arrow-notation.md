@@ -48,6 +48,8 @@ params:
 caption: 'Each branch runs alongside both axes without touching them: steep beside the y-axis, flat beside the x-axis.'
 ```
 
+![The graph of y = 1/x for x from −5 to 5, with the asymptotes marked.](./the-reciprocal-function-and-arrow-notation-picture-1.svg)
+
 ## Why it works
 
 Dividing 1 by a number asks how many pieces of that size fit into 1. One hundred pieces of size [[1|100]] fit, so 1 ÷ [[1|100]] = 100. Shrink the piece and more fit. Dividing 1 by a large number cuts 1 into many parts: each part is tiny, yet never nothing, because 0 times any count is 0, never 1. That same fact rules out x = 0: no number times 0 gives 1. A negative input gives the same size with a minus sign. These are trends, not single values, so they get their own shorthand: arrow notation.

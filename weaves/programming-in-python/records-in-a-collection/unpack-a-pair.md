@@ -75,6 +75,8 @@ drawing:
   alt: A table of three ways to read the tuple kale, 3. seed index 0 gives the string kale. seed index 1 gives 3. Unpacking seed into n and p gives n the string kale and p the number 3. The third row is marked. [src:psf-tuples]
 ```
 
+![A table of three ways to read the tuple kale, 3. seed index 0 gives the string kale. seed index 1 gives 3. Unpacking seed into n and p gives n the string kale and p the number 3. The third row is marked.](./unpack-a-pair-picture-1.svg)
+
 ## Why it works
 
 Making a tuple from values is called packing, and unpacking reverses it: the names on the left are filled in order. [src:psf-tuples] A tuple fits a small record whose parts differ, such as a name and a count, while a list usually holds items of one kind. [src:psf-tuples]

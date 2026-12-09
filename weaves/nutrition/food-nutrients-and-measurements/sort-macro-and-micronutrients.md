@@ -72,6 +72,8 @@ drawing:
 text: Three cards under Macronutrients read Carbohydrate, Fat and Protein. The Micronutrients column shows Vitamin D and Calcium.
 ```
 
+![Three cards under Macronutrients read Carbohydrate, Fat and Protein. The Micronutrients column shows Vitamin D and Calcium.](./sort-macro-and-micronutrients-picture-1.svg)
+
 ## Why it works
 
 On the sample Nutrition Facts label, find the nutrient name and the amount per serving. The unit shows how that amount is measured. Maya copies the name calcium because that is the word she can look up under minerals. [src:fda-label] [src:fdc-foundation]

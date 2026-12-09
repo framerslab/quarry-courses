@@ -56,6 +56,8 @@ params:
 caption: 'The graph of y = x² falls, bottoms out at (0, 0) and rises: one turning point, which is all that degree 2 allows.'
 ```
 
+![The graph of y = x² for x from −3 to 3.](./turning-points-picture-1.svg)
+
 ## Why it works
 
 At a turning point the graph is level for an instant: at a peak it has stopped climbing and has not started down yet, and at a valley it has stopped falling and has not started up yet. Calculus proves that, for a polynomial of degree n of 1 or more, the steepness is described by a polynomial of degree n − 1. Take that one fact on trust here. A polynomial of degree n − 1 has at most n − 1 x-intercepts, because each x-intercept c uses up one factor (x − c). So the steepness can be zero in at most n − 1 places, and every turning point needs one. Some level spots do not turn, which is why the rule says at most.

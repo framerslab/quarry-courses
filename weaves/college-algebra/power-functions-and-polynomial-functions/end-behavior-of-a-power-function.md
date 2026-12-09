@@ -45,6 +45,8 @@ params:
 caption: The solid cup y = x² has both arms up, and the dashed y = −x² is the same curve turned upside down by a negative k, so both of its arms point down.
 ```
 
+![The graph of y = x² for x from −4 to 4, solid, beside y = −x², dashed.](./end-behavior-of-a-power-function-picture-1.svg)
+
 ## Why it works
 
 A power x^{p} is x multiplied by itself, p factors in all. Far from zero that product is huge, so the only open question is its sign. On the right, x is positive and so is x^{p}. On the left, x is negative. If p is even, the negative factors pair off and each pair multiplies to a positive, so x^{p} is positive there too. If p is odd, one negative factor is left without a partner, so x^{p} is negative. Last, k multiplies the result. A positive k keeps each sign. A negative k reverses both, which turns the whole graph upside down.

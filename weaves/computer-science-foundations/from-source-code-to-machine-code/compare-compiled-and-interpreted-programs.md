@@ -67,6 +67,8 @@ drawing:
   alt: A table comparing the unit's compiler and interpreter on the program c = a + b, d = c + c. After a run, both have left the results in c and d; the compiler has also left 7 instructions, and the interpreter no code. To run again, the compiled program needs only the Pocket computer, while the interpreted one needs the interpreter and the two lines. The compiler works the lines out once; the interpreter works them out on every run. The first row is marked.
 ```
 
+![A table comparing the unit's compiler and interpreter on the program c = a + b, d = c + c. After a run, both have left the results in c and d; the compiler has also left 7 instructions, and the interpreter no code. To run again, the compiled program needs only the Pocket computer, while the interpreted one needs the interpreter and the two lines. The compiler works the lines out once; the interpreter works them out on every run. The first row is marked.](./compare-compiled-and-interpreted-programs-picture-1.svg)
+
 ## Why it works
 
 The unit's compiler does its translation in an extra phase before the first run, as in the Field Guide's account of compiling. [src:fg-process] Its output, the instructions in cells 0 to 6, is all the Pocket computer needs to run the program again on new numbers. The unit's interpreter works the lines out while the program runs, so every run works them out again, and each run needs the interpreter present.

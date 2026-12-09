@@ -46,6 +46,8 @@ params:
 caption: After n half-lives, ([[1|2]])ⁿ of the start is left.
 ```
 
+![A table of the inputs half-lives and the outputs fraction left: 0 gives 1, 1 gives 1/2, 2 gives 1/4, 3 gives 1/8 and 4 gives 1/16.](./half-life-and-doubling-time-picture-1.svg)
+
 ## Why it works
 
 Exponential change multiplies by the same factor over every interval of the same length. Over one half-life that factor is [[1|2]], so after t units of time, which is [[t|h]] half-lives, the factor is ([[1|2]])^{t/h}. The starting value does not matter, which is why one half-life or one doubling time describes the whole curve.

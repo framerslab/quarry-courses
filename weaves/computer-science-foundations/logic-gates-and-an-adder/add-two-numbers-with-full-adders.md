@@ -61,6 +61,8 @@ drawing:
   alt: A table of two places of the sum 11 plus 01 and the answer. In the 1s place, A is 1, B is 1 and the carry in is 0, so the carry out is 1 and the sum bit is 0. In the 2s place, A is 1, B is 0 and the carry in is 1, so the carry out is 1 and the sum bit is 0. The answer row gives 11 plus 01 as 100, four. The second row is marked. [src:wp-adder]
 ```
 
+![A table of two places of the sum 11 plus 01 and the answer. In the 1s place, A is 1, B is 1 and the carry in is 0, so the carry out is 1 and the sum bit is 0. In the 2s place, A is 1, B is 0 and the carry in is 1, so the carry out is 1 and the sum bit is 0. The answer row gives 11 plus 01 as 100, four. The second row is marked.](./add-two-numbers-with-full-adders-picture-1.svg)
+
 ## Why it works
 
 The first adder, in the 1s place, has no place to its right, so its carry in is 0; it may be a half adder instead. [src:wp-adder] Each next full adder must wait for the carry from the adder before it, so a ripple-carry adder is relatively slow. [src:wp-adder]

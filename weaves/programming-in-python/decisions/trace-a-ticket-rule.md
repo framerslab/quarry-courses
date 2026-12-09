@@ -84,6 +84,8 @@ drawing:
   alt: 'A table of four test cases. Age 3, a member, pays 0. Age 15, not a member, pays 6. Age 16, not a member, pays 10. Age 16, a member, pays 8. The last row is marked: it is the case traced in this lesson.'
 ```
 
+![A table of four test cases. Age 3, a member, pays 0. Age 15, not a member, pays 6. Age 16, not a member, pays 10. Age 16, a member, pays 8. The last row is marked: it is the case traced in this lesson.](./trace-a-ticket-rule-picture-1.svg)
+
 ## Why it works
 
 Indentation tells Python which lines belong to which block, and so which `if` each `else` answers. An `else` line pairs with the `if` line that starts at the same depth. In the museum program the first `else` is at the margin, so it pairs with `if age < 5`. The second `else` is four spaces in, so it pairs with `if age < 16`. [src:psf-if-reference] [src:psf-indentation]

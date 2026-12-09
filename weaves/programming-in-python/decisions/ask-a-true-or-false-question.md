@@ -102,6 +102,8 @@ drawing:
   alt: A table of four comparisons and their answers. 7 > 5 gives True. 7 < 5 gives False. 7 == 7 gives True. 7 != 7 gives False. The two rows that give True are marked.
 ```
 
+![A table of four comparisons and their answers. 7 > 5 gives True. 7 < 5 gives False. 7 == 7 gives True. 7 != 7 gives False. The two rows that give True are marked.](./ask-a-true-or-false-question-picture-1.svg)
+
 ## Why it works
 
 Python treats a comparison as a calculation. `7 + 5` works out to the number 12. `7 > 5` works out to the value `True`. [src:psf-ref-comparisons] The answer is a value like any other, so a program can print it or give it a name.

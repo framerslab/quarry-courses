@@ -20,10 +20,10 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Water and Electrolyte Needs'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/16-water-and-electrolyte-needs/
-    accessed: "2026-12-05"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Water and Electrolyte Needs; Hyponatremia
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Say why water needs rise during exercise
@@ -58,6 +58,8 @@ drawing:
     focus: []
   alt: A table in two columns, job and what, with four rows.
 ```
+
+![A table in two columns, job and what, with four rows.](./say-why-water-needs-rise-during-exercise-picture-1.svg)
 
 ## Why it works
 

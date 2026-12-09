@@ -36,6 +36,8 @@ params:
 caption: If f and g are inverses, whatever goes into the first machine comes out of the second unchanged, and the same must hold with the machines in the other order.
 ```
 
+![Two machines in a row: x goes into g, g(x) comes out and goes into f, and x comes out.](./checking-that-two-functions-are-inverses-picture-1.svg)
+
 ## Why it works
 
 An inverse function sends each output back to its input. So if f(a) = b, the inverse must give g(b) = a. Chain those two facts: g(f(a)) = g(b) = a. That is the statement g(f(x)) = x, and it says g undoes f. But being inverses is a two-way promise: f must also undo g, which is f(g(x)) = x. One order can pass while the other fails. Squaring sends both 3 and −3 to 9. A square root machine sends 9 back to 3 only, so the trip that starts at −3 never gets home. Checking one order would miss that.

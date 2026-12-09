@@ -70,6 +70,8 @@ drawing:
   alt: A table in two columns, question and answer, with three rows.
 ```
 
+![A table in two columns, question and answer, with three rows.](./name-who-publishes-the-guidelines-picture-1.svg)
+
 ## Why it works
 
 The 2020–2025 edition says the law requires the Guidelines to be based on the preponderance of current scientific and medical knowledge. [src:dga-2020] The 2025–2030 edition says the calories a person needs depend on age, sex, height, weight and level of physical activity. [src:dga-2025]

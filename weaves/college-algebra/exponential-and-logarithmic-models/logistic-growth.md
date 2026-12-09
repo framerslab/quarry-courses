@@ -47,6 +47,8 @@ params:
 caption: 'An S-curve: P(t) = 600 ÷ (1 + 5e^{−0.4t}), rounded.'
 ```
 
+![A table of the inputs t and the outputs P(t): 0 gives 100, 2 gives 185, 4 gives 299, 6 gives 413, 8 gives 498 and 12 gives 576.](./logistic-growth-picture-1.svg)
+
 ## Why it works
 
 While ae^{−bt} is large compared with 1, which happens early on when a is large, P(t) ≈ [[c|a]]e^{bt}, which grows exponentially. As t grows, ae^{−bt} shrinks toward 0, the denominator shrinks toward 1, and P(t) approaches c from below.

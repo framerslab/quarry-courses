@@ -72,6 +72,8 @@ drawing:
   alt: A table in two columns, claim and sodium per RACC, with four rows.
 ```
 
+![A table in two columns, claim and sodium per RACC, with four rows.](./check-a-sodium-claim-against-its-definition-picture-1.svg)
+
 ## Why it works
 
 FDA says the rules for nutrient content claims help make sure terms such as high or low are used consistently for all types of food products. [src:fda-claims]

@@ -46,6 +46,8 @@ params:
 caption: y = e^{x} crosses the y-axis at (0, 1) and passes (1, e) ≈ (1, 2.718).
 ```
 
+![The graph of y = e^x for x from −3 to 3.](./the-number-e-and-continuous-growth-picture-1.svg)
+
 ## Why it works
 
 Paying interest more often means each payment is a smaller share, [[r|n]], taken more times, nt. For a positive rate, the total at the end of a whole year rises as n grows, but it closes in on a limit instead of growing without end: for $1 at 100% for one year the totals 2, 2.25, 2.44, 2.61 and 2.71 close in on e. That limit, Pe^{rt} for a deposit P at rate r for t years, is what continuous compounding pays. A quantity whose rate of change is a fixed multiple k of its current amount, growing or shrinking, follows the same kind of curve, ae^{kt}: over a short time Δt it changes by about the factor 1 + kΔt, and splitting t into n short steps gives about (1 + [[kt|n]])^{n}, the same expression as compounding n times, which closes in on e^{kt} as the steps shrink. Calculus makes that last step exact.

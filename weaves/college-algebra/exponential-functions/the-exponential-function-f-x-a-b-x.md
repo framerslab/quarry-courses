@@ -54,6 +54,8 @@ params:
 caption: f(x) = 3 · 2^{x} starts at 3 on the y-axis and doubles at every step of 1.
 ```
 
+![The graph of y = 3·2^x for x from −3 to 4.](./the-exponential-function-f-x-a-b-x-picture-1.svg)
+
 ## Why it works
 
 For a whole number x, multiplying by b once per step for x steps is multiplying by b^{x}, and the starting amount a is multiplied by that. For other inputs, b^{x} comes from the same rules of exponents, b^{−n} = [[1|b^{n}]] and b^{[[1|n]]} = the nth root of b, so the formula continues the same pattern before and between the whole steps; for an input that is not a fraction, such as √{2}, b^{x} is the value the powers at nearby fractions close in on. At x = 0 no step has happened, and b⁰ = 1, so f(0) = a: the a in front is the starting amount. Requiring b > 0 and b ≠ 1 keeps the outputs real for every input and keeps the function from being a constant.

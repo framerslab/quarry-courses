@@ -56,6 +56,8 @@ drawing:
   alt: A table in two columns, example statement and its kind, with three rows.
 ```
 
+![A table in two columns, example statement and its kind, with three rows.](./sort-a-label-claim-into-its-kind-picture-1.svg)
+
 ## Why it works
 
 FDA says statements about dietary patterns or general categories of foods, such as fruits and vegetables, in maintaining good health are dietary guidance, not health claims. [src:fda-claims] It says dietary guidance statements and structure/function claims, unlike health claims, are not subject to premarket review and authorization by FDA. [src:fda-claims]

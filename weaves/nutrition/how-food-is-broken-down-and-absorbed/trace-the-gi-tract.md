@@ -56,6 +56,8 @@ drawing:
   alt: A table in two columns, organs one to three and organs four to six, with three rows.
 ```
 
+![A table in two columns, organs one to three and organs four to six, with three rows.](./trace-the-gi-tract-picture-1.svg)
+
 ## Why it works
 
 The NIDDK names three parts of the small intestine: the duodenum first, the jejunum in the middle and the ileum at the end. [src:niddk-gi] The large intestine includes the cecum, the colon and the rectum, with the appendix attached to the cecum. [src:niddk-gi]

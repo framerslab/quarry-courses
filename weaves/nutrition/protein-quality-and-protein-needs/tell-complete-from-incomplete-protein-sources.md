@@ -21,9 +21,9 @@ quarry:
     title: 'Human Nutrition: 2020 Edition, Proteins, Diet, and Personal Choices'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/6-proteins-diet-and-personal-choices/
     accessed: "2026-12-07"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: How Much Protein Does a Person Need in Their Diet?; Protein Quality; Protein Digestibility Corrected Amino Acid Score (PDCAAS)
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Tell complete from incomplete protein sources
@@ -58,6 +58,8 @@ drawing:
     focus: []
   alt: A table in two columns, food and kind of source, with four rows.
 ```
+
+![A table in two columns, food and kind of source, with four rows.](./tell-complete-from-incomplete-protein-sources-picture-1.svg)
 
 ## Why it works
 

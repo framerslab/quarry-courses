@@ -76,6 +76,8 @@ params:
 caption: 'The solid U is y = x², an even power, and the dashed curve is y = x³, an odd power: both pass through (0, 0) and (1, 1), but on the left the even one climbs back to (−1, 1) while the odd one drops to (−1, −1).'
 ```
 
+![The graph of y = x² for x from −2 to 2, solid, beside y = x³, dashed.](./power-functions-picture-1.svg)
+
 ## Why it works
 
 The two shapes differ because of one sign rule: a negative times a negative is positive. Raise −2 to a power and the minus signs pair off and cancel. With an even power every minus sign has a partner, so (−2)⁴ = 16, the same as 2⁴. A negative input lands at the same height as its positive twin, so the left side is a mirror copy of the right. With an odd power one minus sign is left over, so (−2)³ = −8, the opposite of 2³ = 8. The left side is that mirror copy flipped upside down, so the curve comes up from below.

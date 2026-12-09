@@ -37,6 +37,8 @@ params:
 caption: '[[5π|6]] goes in, sine turns it into [[1|2]], and arcsin turns [[1|2]] into [[π|6]], not back into [[5π|6]]: this round trip does not return the starting angle.'
 ```
 
+![Two machines in a row: 5π/6 goes into sin, 1/2 comes out and goes into arcsin, and π/6 comes out.](./a-function-and-its-inverse-undo-each-other-with-conditions-picture-1.svg)
+
 ## Why it works
 
 arcsin x is, by definition, an angle whose sine is x. Take the sine of that angle and you must get x back: that is what the angle was chosen for. The only condition is that arcsin x exists, which needs x in [−1, 1], since every height on the unit circle is between −1 and 1. The other order loses information. Sine gives the same number for many angles, such as [[π|6]] and [[5π|6]], and arcsin answers with only one of them, the principal value in [−[[π|2]], [[π|2]]]. So arcsin(sin x) equals x only when x already lies in that interval.

@@ -58,6 +58,8 @@ drawing:
   alt: The label gives 11 g total sugars and marks the indented Includes 4 g Added Sugars line. One strip below has eleven cells, with four filled and seven open.
 ```
 
+![The label gives 11 g total sugars and marks the indented Includes 4 g Added Sugars line. One strip below has eleven cells, with four filled and seven open.](./total-and-added-sugars-picture-1.svg)
+
 ## Food labels
 
 ```quarry-labels

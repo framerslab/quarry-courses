@@ -20,10 +20,10 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Factors Affecting Energy Intake'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/8-factors-affecting-energy-intake/
-    accessed: "2026-12-05"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Physiology; Genetic Influences; Psychological/Behavioral Influences; Societal Influences
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Name what influences how much people eat
@@ -58,6 +58,8 @@ drawing:
     focus: []
   alt: A table in two columns, influence and example, with four rows.
 ```
+
+![A table in two columns, influence and example, with four rows.](./name-what-influences-how-much-people-eat-picture-1.svg)
 
 ## Why it works
 

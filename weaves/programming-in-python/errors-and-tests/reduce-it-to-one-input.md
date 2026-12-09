@@ -77,6 +77,8 @@ drawing:
   alt: A table of the calls the loop makes. share(12, 4) gives 3. share(12, 2) gives 6. share(12, 0) stops the program with a ZeroDivisionError, a division by zero. share(12, 3) never runs. The row for share(12, 0) is marked. [src:psf-zero-division-error]
 ```
 
+![A table of the calls the loop makes. share(12, 4) gives 3. share(12, 2) gives 6. share(12, 0) stops the program with a ZeroDivisionError, a division by zero. share(12, 3) never runs. The row for share(12, 0) is marked.](./reduce-it-to-one-input-picture-1.svg)
+
 ## Why it works
 
 In this loop `print` writes each call's result, so each line of output belongs to a call that returned, and the call after the last line printed is the one that failed. `share(12, 4)` and `share(12, 2)` return 3 and 6, which `print` writes, and the next call, `share(12, 0)`, divides by zero. [src:psf-zero-division-error]

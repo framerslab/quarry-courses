@@ -51,6 +51,8 @@ params:
 caption: The graph of f(x) = [[x − 2|x + 1]] crosses the y-axis at (0, −2), where x is 0, and the x-axis at (2, 0), where the top is 0.
 ```
 
+![The graph of y = −3/(x + 1) + 1 for x from −7 to 7, with the asymptotes marked.](./intercepts-of-a-rational-function-picture-1.svg)
+
 ## Why it works
 
 A fraction is a division: top ÷ bottom. Zero divided by any nonzero number is 0, and no other division gives 0. If the top is 5, no bottom can turn it into 0. So the output is 0 only where the top is 0. But if the bottom is 0 at that same input, the division has no answer, the input is not in the domain, and the graph has no point there. So the top finds the candidates and the bottom can strike them out. The y-intercept uses x = 0 because every point on the y-axis has x-coordinate 0.

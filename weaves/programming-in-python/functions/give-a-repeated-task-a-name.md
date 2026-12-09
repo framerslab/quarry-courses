@@ -89,6 +89,8 @@ drawing:
   alt: A table of three parts of a program and what each does. The def line names the body. The body waits to be run. A call runs the body. The row for the call is marked.
 ```
 
+![A table of three parts of a program and what each does. The def line names the body. The body waits to be run. A call runs the body. The row for the call is marked.](./give-a-repeated-task-a-name-picture-1.svg)
+
 ## Why it works
 
 Python reads a file from the top. When it reaches a `def` line it stores the body under the function's name and moves on to the first line after the body. Nothing is displayed, because the body has not run. [src:psf-function-definitions]

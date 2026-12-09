@@ -47,6 +47,8 @@ params:
 caption: The shadow of the graph on the x-axis covers the whole axis, and its shadow on the y-axis starts at −3, the vertex's y-value, and goes up.
 ```
 
+![The graph of y = (x − 2)² − 3 for x from −3 to 7, with the vertex, the domain and the range marked.](./domain-and-range-of-a-quadratic-picture-1.svg)
+
 ## Why it works
 
 The domain is everything because the rule only multiplies and adds. It never divides by x or takes a root of x, so no input breaks it. For the range, use the vertex form f(x) = a(x − h)² + k. The square (x − h)² is never negative and equals 0 only at x = h. With a positive, a(x − h)² is 0 or more, so every output is k or more. With a negative, a(x − h)² is 0 or less, so every output is k or less. The square grows without limit, so the outputs never stop on the open side.

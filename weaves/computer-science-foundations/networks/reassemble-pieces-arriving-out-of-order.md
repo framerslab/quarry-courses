@@ -69,6 +69,8 @@ drawing:
   alt: A table of three cards that arrive out of order. The first to arrive is piece 3 of 3, which fills slot 3. The second is piece 1 of 3, so slots 1 and 3 are filled. The third is piece 2 of 3, and all three slots are filled. The last row is marked. [src:ap-csp-ced]
 ```
 
+![A table of three cards that arrive out of order. The first to arrive is piece 3 of 3, which fills slot 3. The second is piece 1 of 3, so slots 1 and 3 are filled. The third is piece 2 of 3, and all three slots are filled. The last row is marked.](./reassemble-pieces-arriving-out-of-order-picture-1.svg)
+
 ## Why it works
 
 The order of arrival depends on the paths the pieces took, and one path can be faster or shorter than another. [src:fg-transport] In this unit's runs every usable card keeps the number the sender wrote, so the slots put the data back in the order the sender cut it.

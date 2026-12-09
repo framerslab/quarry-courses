@@ -20,7 +20,7 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Chapter 8, Introduction'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/8-introduction/
-    accessed: "2026-12-05"
+    accessed: "2026-12-07"
     license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
     section: Nutrient and Energy Flow
     attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
@@ -28,10 +28,10 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, The Atom'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/8-the-atom/
-    accessed: "2026-12-05"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: 'Metabolism Overview; Table 8.1 Metabolic Pathways; Catabolism: The Breakdown; Anabolism: The Building; Energy Storage'
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Follow food energy into ATP
@@ -66,6 +66,8 @@ drawing:
     focus: []
   alt: A table in two columns, goes in and comes out, with four rows.
 ```
+
+![A table in two columns, goes in and comes out, with four rows.](./follow-food-energy-into-atp-picture-1.svg)
 
 ## Why it works
 

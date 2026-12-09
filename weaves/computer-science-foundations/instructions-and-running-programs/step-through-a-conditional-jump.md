@@ -72,6 +72,8 @@ drawing:
   alt: A table of the countdown program. Cell 0 holds LOAD 13, which puts the counter in A. Cell 1 holds JUMPZERO 4, which sends the program to the HALT in cell 4 when A is 0. Cell 2 holds SUB 14, which takes 1 away. Cell 3 holds JUMP 1, which goes back to the test. The table shows cells 0 to 3 only. The JUMPZERO row is marked. [src:fg-machine-code]
 ```
 
+![A table of the countdown program. Cell 0 holds LOAD 13, which puts the counter in A. Cell 1 holds JUMPZERO 4, which sends the program to the HALT in cell 4 when A is 0. Cell 2 holds SUB 14, which takes 1 away. Cell 3 holds JUMP 1, which goes back to the test. The table shows cells 0 to 3 only. The JUMPZERO row is marked.](./step-through-a-conditional-jump-picture-1.svg)
+
 ## Why it works
 
 The test comes before the work. JUMPZERO in cell 1 looks at A before each SUB, so a counter that starts at 0 sends the PC straight to HALT and the SUB never runs. The JUMP in cell 3 sends the PC back to the test, and that jump back is what makes the loop. [src:fg-machine-code]

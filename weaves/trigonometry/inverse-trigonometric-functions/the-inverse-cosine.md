@@ -36,6 +36,8 @@ params:
 caption: 'Every answer of the inverse cosine lies on this half-turn over the top: 0 at the right, [[π|2]] straight up, π at the left. This is the cap in Sine takes the Side, Cosine takes the Cap.'
 ```
 
+![An angle of 180°, turned counterclockwise from the positive x axis.](./the-inverse-cosine-picture-1.svg)
+
 ## Why it works
 
 Why not reuse the inverse sine's right half, from −[[π|2]] to [[π|2]]? There the left-right position is never negative, so arccos(−[[1|2]]) would have no answer, and positions repeat: −[[π|3]] and [[π|3]] both sit at [[1|2]]. Over the top half, from 0 to π, the position slides from 1 down to −1 without turning back, so each number from −1 to 1 appears exactly once, passing the horizontal line test. The bottom half would work too. The top is the convention because it starts at 0 and puts inputs between 0 and 1 in the first quadrant, as right triangles do; calculators follow it, so another half would disagree with them.

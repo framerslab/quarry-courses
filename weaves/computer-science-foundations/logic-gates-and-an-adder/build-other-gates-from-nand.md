@@ -70,6 +70,8 @@ drawing:
   alt: A table of the input A, the output of a NAND gate with A on both inputs, and NOT A. For A = 0, both give 1. For A = 1, both give 0. The second row is marked. [src:wp-nand-logic]
 ```
 
+![A table of the input A, the output of a NAND gate with A on both inputs, and NOT A. For A = 0, both give 1. For A = 1, both give 0. The second row is marked.](./build-other-gates-from-nand-picture-1.svg)
+
 ## Why it works
 
 A NAND gate outputs 0 only when both of its inputs are 1. [src:wp-truth-table] With its inputs joined, the two inputs are always equal, so only the rows 00 and 11 can occur: 00 gives 1 and 11 gives 0, which is NOT. [src:wp-nand-logic] For AND, a first NAND gate gives N = A NAND B, and N NAND N is NOT N, which turns NAND back into AND. [src:wp-nand-logic]

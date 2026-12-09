@@ -89,6 +89,8 @@ drawing:
   alt: 'A table of three calls and what each gives back. subtotal(4, 3) gives back 12. with_fee(12) gives back 15. receipt(4, 3) gives back the text Total: 15 coins. The row for receipt is marked.'
 ```
 
+![A table of three calls and what each gives back. subtotal(4, 3) gives back 12. with_fee(12) gives back 15. receipt(4, 3) gives back the text Total: 15 coins. The row for receipt is marked.](./compose-two-small-functions-picture-1.svg)
+
 ## Why it works
 
 In `with_fee(subtotal(price, count))`, the argument of `with_fee` is itself a call. Python works out an argument before it makes the call that uses it, so `subtotal` runs first and its return value is passed to `with_fee`. [src:psf-calls]

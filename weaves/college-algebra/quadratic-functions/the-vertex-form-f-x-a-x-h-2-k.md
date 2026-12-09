@@ -70,6 +70,8 @@ params:
 caption: Notice that f(x) = (x − 2)² + 3 is the dashed y = x² moved 2 right and 3 up, so its vertex is (2, 3), the h and k in the formula.
 ```
 
+![The graph of y = (x − 2)² + 3 for x from −4 to 6, solid, beside y = x², dashed, with the vertex marked.](./the-vertex-form-f-x-a-x-h-2-k-picture-1.svg)
+
 ## Why it works
 
 The squared piece (x − h)² is never negative, because any number times itself is 0 or positive. Its smallest value is 0, and that happens only when x = h. When a is positive, a(x − h)² adds 0 or more to k, so no output is below k, and the output is exactly k at x = h. So (h, k) is the lowest point. When a is negative, the same piece takes away 0 or more, so (h, k) is the highest point. The minus in (x − h) is a convention: it makes h the vertex's own x-coordinate.

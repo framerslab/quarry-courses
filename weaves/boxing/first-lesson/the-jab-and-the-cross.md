@@ -145,6 +145,14 @@ If your fist comes back on a different line from the one it went out on, put it 
   caption: The cross from the side.
 ```
 
+![A boxer seen from the side throwing a jab in the orthodox stance: the left arm straight out at shoulder height, the right fist still by the chin, and arrows for the line out and back.](./the-jab-and-the-cross-picture-1.svg)
+
+![A boxer seen from the side throwing a jab in the southpaw stance: the right arm straight out at shoulder height, the left fist still by the chin, and arrows for the line out and back.](./the-jab-and-the-cross-picture-2.svg)
+
+![A boxer seen from the side throwing a cross in the orthodox stance: the right arm straight out at shoulder height, the rear heel turned up, the left fist back by the chin, and arrows for the line out and back.](./the-jab-and-the-cross-picture-3.svg)
+
+![A boxer seen from the side throwing a cross in the southpaw stance: the left arm straight out at shoulder height, the rear heel turned up, the right fist back by the chin, and arrows for the line out and back.](./the-jab-and-the-cross-picture-4.svg)
+
 ## Quick checks
 
 ```quarry-quick

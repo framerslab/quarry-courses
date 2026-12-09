@@ -61,6 +61,8 @@ params:
 caption: The solid y = sin 2t and the dashed y = sin t cross four times for 0 ≤ t < 2π, at 0, [[π|3]], π and [[5π|3]] (the crossing drawn at the right edge, 2π, is left out by the < sign), and dividing by sin t would lose the two crossings on the axis.
 ```
 
+![The graph of y = sin 2x for x from 0 to 2π, solid, beside y = sin x, dashed.](./equations-with-a-double-angle-picture-1.svg)
+
 ## Why it works
 
 The two sides use different angles, 2t and t, but the unit circle answers questions about one angle, so the double-angle formula rewrites sin 2t using t alone. Zero makes splitting possible: if two numbers multiply to 0, one of them is 0, but numbers that multiply to 5 could be 1 and 5, or 2 and 2.5. So everything goes to one side first. You may divide both sides only by something that is never 0. At t = 0 and t = π, sin t is 0 and both sides equal 0, so dividing by sin t deletes two true answers.

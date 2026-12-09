@@ -66,6 +66,8 @@ drawing:
   alt: A table of four turns. In turn 1 task X runs and is saved with PC 2 and A 4. In turn 2 task Y runs and is saved with PC 6 and A 10. In turn 3 task X is restored, halts and is saved with PC 4 and A 4. In turn 4 task Y is restored, halts and is saved with PC 8 and A 10. The third turn is marked. [src:wp-computer-multitasking]
 ```
 
+![A table of four turns. In turn 1 task X runs and is saved with PC 2 and A 4. In turn 2 task Y runs and is saved with PC 6 and A 10. In turn 3 task X is restored, halts and is saved with PC 4 and A 4. In turn 4 task Y is restored, halts and is saved with PC 8 and A 10. The third turn is marked.](./interleave-two-ready-tasks-picture-1.svg)
+
 ## Why it works
 
 If the switches did not save and restore A, Y's run would leave its 10 in A, and X's STORE would write 10 instead of X's 4. Saving and restoring the registers at each switch keeps the tasks apart although they share one A. [src:wp-computer-multitasking]

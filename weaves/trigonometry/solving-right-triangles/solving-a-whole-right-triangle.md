@@ -40,6 +40,8 @@ params:
 caption: A = 28° and c = 20 give a ≈ 9.39 and b ≈ 17.66.
 ```
 
+![A right triangle with the angle θ, its opposite side 9.39, its adjacent side 17.66 and its hypotenuse 20, with the opposite side, adjacent side and hypotenuse highlighted.](./solving-a-whole-right-triangle-picture-1.svg)
+
 ## Why it works
 
 The angles of a triangle add to 180°, and the right angle takes 90° of it, so the acute angles add to 90°: one gives the other. Two sides give the third by the Pythagorean theorem and an angle by an inverse ratio. A side and an angle give the other sides by the ratios. Two angles alone fix only the shape, not the size, so at least one side must be known.

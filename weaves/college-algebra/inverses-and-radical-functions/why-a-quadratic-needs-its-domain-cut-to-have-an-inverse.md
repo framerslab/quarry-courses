@@ -53,6 +53,8 @@ params:
 caption: The horizontal line at height 4 meets y = x² twice, once on each side of the vertex, so the output 4 comes from two inputs.
 ```
 
+![The graph of y = x² for x from −4 to 4, with the vertex marked.](./why-a-quadratic-needs-its-domain-cut-to-have-an-inverse-picture-1.svg)
+
 ## Why it works
 
 A parabola is a mirror image of itself across the vertical line through its vertex. Step the same distance d to the left and to the right of the vertex, to h − d and h + d, and the squared part is (−d)² on one side and d² on the other. Those are equal, so the two outputs are equal. Every output except the vertex's own comes from two inputs, one on each side. Keeping one side keeps exactly one input from each pair. Cut anywhere else and you keep both inputs of some pair, or lose outputs for no reason.

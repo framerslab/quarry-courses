@@ -63,6 +63,8 @@ drawing:
   alt: A table in three columns, stage, period and change in calories a day, with four rows.
 ```
 
+![A table in three columns, stage, period and change in calories a day, with four rows.](./read-the-calorie-changes-by-stage-picture-1.svg)
+
 ## Why it works
 
 The Guidelines say the figure for the first 6 months of lactation adds 500 calories a day for the energy needed for milk production, then subtracts 170 calories a day to account for weight loss in the first 6 months postpartum. [src:dga-2020] For the second 6 months they add 400 calories a day and assume weight stability. [src:dga-2020]

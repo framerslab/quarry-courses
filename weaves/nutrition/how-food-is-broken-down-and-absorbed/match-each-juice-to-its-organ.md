@@ -63,6 +63,8 @@ drawing:
   alt: A table in three columns, organ, juice and what it works on, with four rows.
 ```
 
+![A table in three columns, organ, juice and what it works on, with four rows.](./match-each-juice-to-its-organ-picture-1.svg)
+
 ## Why it works
 
 The small intestine makes a juice of its own, which mixes with bile and the pancreas's juice to complete the breakdown of proteins, carbohydrates and fats. [src:niddk-gi] The NIDDK notes that bacteria in the large intestine help break down the nutrients that remain and make vitamin K. [src:niddk-gi]

@@ -27,7 +27,7 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Chapter 4, Introduction (Carbohydrates)'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/4-introduction/
-    accessed: "2026-12-02"
+    accessed: "2026-12-07"
     license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
     section: Simple/Fast-Releasing Carbohydrates; Monosaccharides; Disaccharides; Complex/Slow-Releasing Carbohydrates; Starches; Dietary Fibers
     attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
@@ -69,6 +69,8 @@ drawing:
     focus: []
   alt: A table in three columns, label line, grams and where the grams are included, with one row for each of three label lines.
 ```
+
+![A table in three columns, label line, grams and where the grams are included, with one row for each of three label lines.](./read-the-carbohydrate-lines-picture-1.svg)
 
 ## Why it works
 

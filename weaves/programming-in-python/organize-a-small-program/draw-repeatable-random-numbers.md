@@ -93,6 +93,8 @@ drawing:
   alt: A table of three calls from the random module. randint of 1 and 6 can give any whole number from 1 to 6, both ends included. randint of 0 and 1 gives 0 or 1. choice of a list of crops gives one of its items. The first row is marked. [src:psf-random-randint] [src:psf-random-choice]
 ```
 
+![A table of three calls from the random module. randint of 1 and 6 can give any whole number from 1 to 6, both ends included. randint of 0 and 1 gives 0 or 1. choice of a list of crops gives one of its items. The first row is marked.](./draw-repeatable-random-numbers-picture-1.svg)
+
 ## Why it works
 
 Without a fixed seed, the generator starts from the current time or from a source the operating system provides, so separate runs can give different numbers. [src:psf-random-seed] With `random.seed(7)` first, the run is repeatable: a test, or a learner checking a trace, sees the same numbers each time. [src:psf-random-reproducibility] The library says the sequence should repeat when the seed is reused and several threads are not running; most of its algorithms may change across Python versions, so the numbers shown here are those of Python 3.13. [src:psf-random-reproducibility]

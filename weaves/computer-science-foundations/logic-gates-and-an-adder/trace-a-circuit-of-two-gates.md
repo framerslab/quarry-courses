@@ -76,6 +76,8 @@ drawing:
   alt: A table of the four input pairs of A and B with the output of the AND gate and the output of the NOT gate after it. For 0 and 0, AND gives 0 and NOT gives 1. For 0 and 1, AND gives 0 and NOT gives 1. For 1 and 0, AND gives 0 and NOT gives 1. For 1 and 1, AND gives 1 and NOT gives 0. The fourth row is marked. [src:wp-nand-logic]
 ```
 
+![A table of the four input pairs of A and B with the output of the AND gate and the output of the NOT gate after it. For 0 and 0, AND gives 0 and NOT gives 1. For 0 and 1, AND gives 0 and NOT gives 1. For 1 and 0, AND gives 0 and NOT gives 1. For 1 and 1, AND gives 1 and NOT gives 0. The fourth row is marked.](./trace-a-circuit-of-two-gates-picture-1.svg)
+
 ## Why it works
 
 The NOT gate cannot be worked out first, because its input is the AND gate's output, which is known only once A and B have gone through the AND gate. A column for each gate, filled from left to right, keeps that order.

@@ -65,6 +65,8 @@ drawing:
   alt: A table in two columns, criterion and amount per RACC, with four rows.
 ```
 
+![A table in two columns, criterion and amount per RACC, with four rows.](./check-a-food-against-the-healthy-claim-picture-1.svg)
+
 ## Why it works
 
 FDA says foods the Dietary Guidelines encourage, such as vegetables, fruits, whole grains, seafood, eggs, beans, nuts and seeds, with no added ingredients except water, automatically qualify for the claim. [src:fda-healthy] It names fortified white bread, highly sweetened yogurt and highly sweetened cereal as products that qualified under the original claim and do not under the updated one. [src:fda-healthy]

@@ -39,6 +39,8 @@ params:
 caption: The left oval is the domain of f and the right oval is its range, and following every arrow backward makes the two ovals trade jobs.
 ```
 
+![A mapping diagram: 1 goes to 5, 2 goes to 7 and 3 goes to 9. It is a function.](./domain-and-range-trade-places-picture-1.svg)
+
 ## Why it works
 
 Start from what an inverse does: f(a) = b says the same thing as f^{−1}(b) = a. A number b can go into f^{−1} only if there is some input a that f sent to b. That is exactly what it means for b to be an output of f. So the allowed inputs of f^{−1} are the outputs of f. In the same way, each answer f^{−1} gives is some a that f accepted, and every such a is given back from its own b. If you fed f^{−1} a number f never produced, there would be no input to send it back to.

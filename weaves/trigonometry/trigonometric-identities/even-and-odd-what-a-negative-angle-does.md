@@ -34,6 +34,8 @@ params:
 caption: 'Here t = 40°, so −t is a turn of 40° clockwise: it ends where 320° ends, straight below the point for 40°, at (cos t, −sin t).'
 ```
 
+![The unit circle with the point (cos t, −sin t) at 320° and its two legs to the axes.](./even-and-odd-what-a-negative-angle-does-picture-1.svg)
+
 ## Why it works
 
 The point for t is (cos t, sin t). Put a mirror on the x-axis. The starting side of every angle lies on the mirror, so it stays put, and the mirror turns counterclockwise into clockwise. So it carries the end of t onto the end of −t. It sends any point (x, y) to (x, −y), so the point for −t is (cos t, −sin t). By definition that same point is (cos(−t), sin(−t)). One point has one x and one y: cos(−t) = cos t and sin(−t) = −sin t. Tangent is sine over cosine, so only its top flips: tan(−t) = −tan t.

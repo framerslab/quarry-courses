@@ -48,6 +48,8 @@ drawing:
   alt: Four kit trays each contain six filled marks for clips and three open marks for rings. That is nine marks per kit and 36 marks in all.
 ```
 
+![Four kit trays each contain six filled marks for clips and three open marks for rings. That is nine marks per kit and 36 marks in all.](./group-a-calculation-picture-1.svg)
+
 ## Why it works
 
 You need the same set of pieces for each kit. Add six clips and three rings to get nine pieces for one kit. Multiplying that nine by four counts one set of pieces for each of the four kits.

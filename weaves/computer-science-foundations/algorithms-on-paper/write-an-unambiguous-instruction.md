@@ -74,6 +74,8 @@ drawing:
   alt: A table of two instructions and the card each of two readers picks from the row 4 9 2. Told to pick a big card, the first reader picks 9 and the second picks 4. Told to pick the largest card, both pick 9. The row for the largest card is marked.
 ```
 
+![A table of two instructions and the card each of two readers picks from the row 4 9 2. Told to pick a big card, the first reader picks 9 and the second picks 4. Told to pick the largest card, both pick 9. The row for the largest card is marked.](./write-an-unambiguous-instruction-picture-1.svg)
+
 ## Why it works
 
 An unambiguous step answers the questions a careful reader would ask. Which card comes first? Step 1 says the first card. What happens when a card equals the noted number? Step 3 acts only for a larger card, so an equal card changes nothing. When does the work end? Step 2 sends the reader to step 5 when no card is left.

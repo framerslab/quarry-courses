@@ -51,6 +51,8 @@ params:
 caption: 'The graph of y = [[2x + 1|x − 1]]: far to the left and far to the right the curve flattens toward the line y = 2, which is 2 ÷ 1, the leading coefficients.'
 ```
 
+![The graph of y = 3/(x − 1) + 2 for x from −8 to 10, with the asymptotes marked.](./horizontal-and-slant-asymptotes-picture-1.svg)
+
 ## Why it works
 
 Divide every term on the top and on the bottom by the highest power of x in the bottom. The value of the fraction does not change. For [[2x + 1|x − 1]] this gives (2 + [[1|x]]) ÷ (1 − [[1|x]]). You saw with the reciprocal function that [[1|x]] goes to 0 when x is huge, so the fraction goes to 2 ÷ 1 = 2. Only the leading terms survive. For a slant asymptote, division rewrites the function as a line plus a leftover fraction with a stronger bottom. The leftover fades to 0, so the graph closes in on the line.

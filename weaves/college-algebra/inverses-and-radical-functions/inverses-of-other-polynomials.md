@@ -56,6 +56,8 @@ params:
 caption: Each horizontal line meets the graph of y = x³ at one point, so every output comes from one input.
 ```
 
+![The graph of y = x³ for x from −2.5 to 2.5.](./inverses-of-other-polynomials-picture-1.svg)
+
 ## Why it works
 
 Cubing keeps the sign of a number: a positive cubed is positive, and a negative cubed is negative. Cubing also keeps the order: a larger number always has a larger cube. So two different inputs can never share an output, and every horizontal line meets the graph of y = x³ exactly once. Shifting, stretching or flipping that graph does not add a second meeting point. Each output has one input, so the cube root gives one answer and no ± choice is needed. Squaring throws the sign away, and that is the only reason a quadratic needed a restricted domain.

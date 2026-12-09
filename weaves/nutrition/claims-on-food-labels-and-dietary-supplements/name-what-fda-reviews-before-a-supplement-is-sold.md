@@ -75,6 +75,8 @@ drawing:
   alt: A table in two columns, notice to FDA and when it is due, with two rows.
 ```
 
+![A table in two columns, notice to FDA and when it is due, with two rows.](./name-what-fda-reviews-before-a-supplement-is-sold-picture-1.svg)
+
 ## Why it works
 
 FDA says it does not test dietary supplements before they are sold. [src:fda-supp] The NIH Office of Dietary Supplements says independent organizations offer quality testing and seals, and that these seals do not guarantee that a product is safe or effective. [src:ods]

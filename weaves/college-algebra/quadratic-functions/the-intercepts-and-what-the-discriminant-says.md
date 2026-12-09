@@ -53,6 +53,8 @@ params:
 caption: On the graph of f(x) = x² − 2x − 3, the two points on the x-axis have y = 0 and the one point on the y-axis has x = 0.
 ```
 
+![The graph of y = (x − 1)² − 4 for x from −3 to 5.](./the-intercepts-and-what-the-discriminant-says-picture-1.svg)
+
 ## Why it works
 
 Every point on the y-axis has x = 0, so plug in 0: f(0) = a·0² + b·0 + c = c. Every point on the x-axis has y = 0, so the x-intercepts come from solving ax² + bx + c = 0. The quadratic formula does that, and its only two-way choice is ± √{b² − 4ac}. A positive number under the root gives something real to add and to subtract: two answers. Zero adds and subtracts nothing: one answer. A negative number has no real square root: no answers, so the graph never reaches the x-axis.

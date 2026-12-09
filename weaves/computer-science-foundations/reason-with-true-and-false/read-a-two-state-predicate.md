@@ -56,6 +56,8 @@ drawing:
   alt: The four cart slots are labeled A through D. A, B and C hold books. D is empty and labeled Free. An arrow points to the question Is any slot free? and the result true.
 ```
 
+![The four cart slots are labeled A through D. A, B and C hold books. D is empty and labeled Free. An arrow points to the question Is any slot free? and the result true.](./read-a-two-state-predicate-picture-1.svg)
+
 ## Why it works
 
 Every slot in the drawing is either occupied or free. Subtracting the number of occupied slots from the total gives the number of free slots. A single free slot is enough to answer true.

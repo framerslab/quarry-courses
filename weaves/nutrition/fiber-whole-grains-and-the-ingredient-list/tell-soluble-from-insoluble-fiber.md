@@ -59,6 +59,8 @@ drawing:
   alt: A table in two columns, fiber and kind, with four rows.
 ```
 
+![A table in two columns, fiber and kind, with four rows.](./tell-soluble-from-insoluble-fiber-picture-1.svg)
+
 ## Why it works
 
 The textbook says soluble fibers are easier for bacterial enzymes in the large intestine to reach, so they are broken down to a greater extent than insoluble fibers, though some breakdown of cellulose and other insoluble fibers occurs too. [src:hn-intro]

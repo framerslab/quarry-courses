@@ -91,6 +91,8 @@ drawing:
   alt: A table of the first three passes of the vote count. The first vote, tea, is not a key, so tea is stored with 1. Milk is not a key either, so milk is stored with 1. The next tea is already a key, so its count becomes 2. The third row is marked. [src:psf-dictionaries]
 ```
 
+![A table of the first three passes of the vote count. The first vote, tea, is not a key, so tea is stored with 1. Milk is not a key either, so milk is stored with 1. The next tea is already a key, so its count becomes 2. The third row is marked.](./count-repeated-labels-picture-1.svg)
+
 ## Why it works
 
 The `if` decides between two different steps. `counts[vote] += 1` reads the old count, so it works only for a label already stored; for a new label that read would raise a KeyError. So a new label is stored with 1 instead. [src:psf-if-reference] [src:psf-key-error] [src:psf-augmented-assignment]

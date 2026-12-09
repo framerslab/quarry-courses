@@ -46,6 +46,8 @@ params:
 caption: 'The product (3 + 2i)(1 + 4i) as four cells: add them to get 3 + 12i + 2i − 8 = −5 + 14i.'
 ```
 
+![The product (3 + 2i)(1 + 4i) as four cells: add them to get 3 + 12i + 2i − 8 = −5 + 14i.](./multiplying-complex-numbers-picture-1.svg)
+
 ## Why it works
 
 The imaginary unit i was let into the number system on one promise: the familiar laws of arithmetic (order, grouping and distributing) keep working. The distributive law is one of those rules, so (a + bi)(c + di) must open up into four products: ac + adi + bci + bdi². The one new fact is i² = −1, so bdi² is bd · (−1) = −bd, a real number. That leaves two real numbers and two i terms, which you collect the way you did when adding. If you left i² in place, the answer would not be in a + bi form.

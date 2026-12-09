@@ -1,0 +1,8 @@
+slug: handling-storing-and-cooking-food
+title: Handling, storing and cooking food
+kind: unit
+summary: Name the four steps for handling food, tell a food infection from a food intoxication, read the minimum internal temperatures, keep food out of the danger zone, and name the agencies that oversee the food supply.
+ordering: manual
+relationships:
+- targetSlug: fiber-whole-grains-and-the-ingredient-list
+  type: extends

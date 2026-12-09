@@ -70,6 +70,8 @@ drawing:
   alt: A table in three columns, age, breastfed and formula-fed, with four rows.
 ```
 
+![A table in three columns, age, breastfed and formula-fed, with four rows.](./read-the-steps-for-feeding-in-the-first-year-picture-1.svg)
+
 ## Why it works
 
 The 2025–2030 Guidelines say potentially allergenic foods, including nut butters, eggs, shellfish and wheat, are introduced with other complementary foods at about 6 months. [src:dga-2025] They say a baby fed infant formula stops formula at 12 months of age and is given whole milk. [src:dga-2025]

@@ -31,6 +31,8 @@ params: {}
 caption: 'Read the sign of a missing value here: cosine is negative left of the y-axis (II and III), and sine is negative below the x-axis (III and IV).'
 ```
 
+![Read the sign of a missing value here: cosine is negative left of the y-axis (II and III), and sine is negative below the x-axis (III and IV).](./using-the-formulas-from-one-value-of-each-angle-picture-1.svg)
+
 ## Why it works
 
 Between 0° and 360°, two angles have sine [[8|17]]: one in Quadrant I and its mirror image across the y-axis in Quadrant II. Their points sit at the same height but on opposite sides of the y-axis, so their cosines are [[15|17]] and −[[15|17]]. The Pythagorean theorem, x² + y² = r², can only report the size 15, because 15² and (−15)² are both 225. The quadrant is the extra fact that picks one of the two mirror images. Once all four values are known, the sum formula and difference formula work exactly as before.

@@ -76,6 +76,8 @@ params:
 caption: Notice that the vertex (2, −1) is the lowest point, and that (0, 3) and (4, 3) sit at the same height, two steps left and two steps right of the fold line x = 2.
 ```
 
+![The graph of y = (x − 2)² − 1 for x from −1 to 5, with the vertex marked.](./the-parabola-and-its-parts-picture-1.svg)
+
 ## Why it works
 
 Start with the plainest quadratic function, f(x) = x². Squaring erases the sign: (−3)² and 3² are both 9. So the points three steps left and three steps right of 0 sit at the same height. That is the mirror. A square is never negative, so the lowest height is 0, reached only at x = 0. That is the vertex. The refresher on shifts and stretches showed that sliding, stretching or flipping a graph moves the whole picture as one piece, so the mirror line and the turning point travel with it. Every parabola in this unit is y = x² moved that way.

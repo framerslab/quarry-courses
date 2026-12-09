@@ -88,6 +88,8 @@ drawing:
   alt: A table of two method calls on a Seed object named k. In k.add of 2, self is k and n is 2. In k.seeds of 10, self is k and per_packet is 10. The first row is marked. [src:psf-method-objects]
 ```
 
+![A table of two method calls on a Seed object named k. In k.add of 2, self is k and n is 2. In k.seeds of 10, self is k and per_packet is 10. The first row is marked.](./give-a-class-a-method-picture-1.svg)
+
 ## Why it works
 
 When a method is called through an object, Python builds the argument list from the object followed by the arguments written, and calls the class's function with it. [src:psf-method-objects] That is why `add` has two parameters but `kale.add(2)` writes one argument. [src:psf-method-objects]

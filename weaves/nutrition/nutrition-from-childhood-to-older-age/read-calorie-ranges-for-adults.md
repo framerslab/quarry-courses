@@ -60,6 +60,8 @@ drawing:
   alt: A table in three columns, age, females and males, with three rows.
 ```
 
+![A table in three columns, age, females and males, with three rows.](./read-calorie-ranges-for-adults-picture-1.svg)
+
 ## Why it works
 
 The Guidelines name level of physical activity and body composition as other factors that affect calorie needs. [src:dga-2020] For older adults they say lower calorie needs result from less physical activity, changes in metabolism, and age-related loss in bone and muscle mass. [src:dga-2020]

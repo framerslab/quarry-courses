@@ -93,6 +93,8 @@ drawing:
   alt: A table of three names looked up on the Herb object basil. basil.name is found on the object. basil.add is found in Seed, the base class. basil.cuttings is found in Herb. The second row is marked. [src:psf-instance-objects] [src:psf-inheritance]
 ```
 
+![A table of three names looked up on the Herb object basil. basil.name is found on the object. basil.add is found in Seed, the base class. basil.cuttings is found in Herb. The second row is marked.](./build-a-class-on-another-picture-1.svg)
+
 ## Why it works
 
 Python remembers the base class when it makes the derived class, and when a name is not found in the class it searches the base class next. [src:psf-inheritance] Making a Herb runs the `__init__` found that way, Seed's, so `Herb("basil", 4)` stores a name and a count. [src:psf-inheritance] [src:psf-class-objects]

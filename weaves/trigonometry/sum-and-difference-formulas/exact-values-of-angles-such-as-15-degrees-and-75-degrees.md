@@ -36,6 +36,8 @@ params:
 caption: A 75° angle is a 45° wedge and a 30° wedge side by side, so sin 75° is sin(45° + 30°).
 ```
 
+![An angle of 75° split into 45° and 30°.](./exact-values-of-angles-such-as-15-degrees-and-75-degrees-picture-1.svg)
+
 ## Why it works
 
 The sum formula and the difference formula build the sine or cosine of a + b or a − b out of four numbers: sin a, cos a, sin b and cos b. When a and b are special angles, all four are known exactly, such as [[1|2]] and [[√{2}|2]]. The formula only multiplies them in pairs and adds or subtracts the products, and none of that rounds anything, so the answer is exact too. A rounded decimal would carry a small error into every later step; [[√{6} − √{2}|4]] is the true number. The decimal still has a job: it is the quickest check.

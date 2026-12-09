@@ -45,6 +45,8 @@ params:
 caption: Dividing the area x² + 5x + 6 by the side x + 2 gives the other side x + 3.
 ```
 
+![Dividing the area x² + 5x + 6 by the side x + 2 gives the other side x + 3.](./polynomial-long-division-picture-1.svg)
+
 ## Why it works
 
 Each round cancels the leading term. Divide the leading terms to choose a quotient term. Multiply it by the whole divisor, then subtract. The highest power disappears. Bring down the next term and repeat. When all terms are down, stop at zero or a degree below the divisor. Continuing would put x in a denominator instead of giving a polynomial quotient.

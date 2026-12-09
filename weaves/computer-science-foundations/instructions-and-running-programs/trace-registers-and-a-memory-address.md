@@ -84,6 +84,8 @@ drawing:
   alt: A table of the first four cells of the Pocket computer's memory, with their bits. Cell 0 holds LOAD 14, cell 1 holds ADD 15, cell 2 holds STORE 13 and cell 3 holds HALT. Elsewhere, cell 13 holds 0, cell 14 holds the number 5 and cell 15 holds 3. The STORE row is marked. [src:wp-program-counter]
 ```
 
+![A table of the first four cells of the Pocket computer's memory, with their bits. Cell 0 holds LOAD 14, cell 1 holds ADD 15, cell 2 holds STORE 13 and cell 3 holds HALT. Elsewhere, cell 13 holds 0, cell 14 holds the number 5 and cell 15 holds 3. The STORE row is marked.](./trace-registers-and-a-memory-address-picture-1.svg)
+
 ## Why it works
 
 Registers are the fastest storage a computer has, so a processor works on values there rather than in main memory. [src:wp-computer-data-storage] Every instruction of this program but HALT names its cell by address, so the same program adds other numbers put in cells 14 and 15: LOAD 14 and ADD 15 read the cells they name, and STORE 13 writes A into the cell it names. [src:wp-instruction-cycle]

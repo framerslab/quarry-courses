@@ -75,6 +75,8 @@ drawing:
   alt: A table of the parts of a longer docstring. The first line holds the summary. The second line is blank. The lines after it hold more detail, such as how to call the function. The first row is marked. [src:psf-documentation-strings]
 ```
 
+![A table of the parts of a longer docstring. The first line holds the summary. The second line is blank. The lines after it hold more detail, such as how to call the function. The first row is marked.](./document-a-function-with-a-docstring-picture-1.svg)
+
 ## Why it works
 
 A docstring is usually written in triple double quotes, `"""`, as PEP 257 recommends; they also let it run over several lines. [src:pep-257] Only a string that is the first statement of the body counts: a string placed after another statement is an ordinary expression, and a function with no docstring has `__doc__` equal to `None`. [src:psf-defining-functions] [src:psf-function-doc]

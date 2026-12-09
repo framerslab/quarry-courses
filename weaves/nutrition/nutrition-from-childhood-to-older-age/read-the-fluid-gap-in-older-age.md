@@ -56,6 +56,8 @@ drawing:
   alt: A table in two columns, reason and what it is, with three rows.
 ```
 
+![A table in two columns, reason and what it is, with three rows.](./read-the-fluid-gap-in-older-age-picture-1.svg)
+
 ## Why it works
 
 The Guidelines name unsweetened beverages such as 100% fruit or vegetable juice and low-fat or fat-free milk or fortified soy beverage, besides water, as drinks that count toward fluid intake. [src:dga-2020]

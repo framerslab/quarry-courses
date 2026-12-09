@@ -21,9 +21,9 @@ quarry:
     title: 'Human Nutrition: 2020 Edition, Defining Protein'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/6-defining-protein/
     accessed: "2026-12-07"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Essential and Nonessential Amino Acids
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Name the essential amino acids
@@ -56,6 +56,8 @@ drawing:
     focus: []
   alt: A table in two columns, kind of amino acid and how many, with three rows.
 ```
+
+![A table in two columns, kind of amino acid and how many, with three rows.](./name-the-essential-amino-acids-picture-1.svg)
 
 ## Why it works
 

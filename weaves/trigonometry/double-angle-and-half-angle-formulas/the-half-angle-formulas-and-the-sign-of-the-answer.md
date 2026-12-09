@@ -34,6 +34,8 @@ params:
 caption: 'For t = 300°, which ends in Quadrant IV, the half angle 150° ends here in Quadrant II: left of the y-axis, so cos 150° is negative although cos 300° is positive.'
 ```
 
+![The unit circle with the point t/2 = 150° at 150° and its legs labelled x = cos θ and y = sin θ.](./the-half-angle-formulas-and-the-sign-of-the-answer-picture-1.svg)
+
 ## Why it works
 
 Each half-angle formula is a power-reducing formula read with a new letter. The power-reducing formula says cos² u = [[1 + cos 2u|2]] for every angle u. Put u = [[t|2]]; then 2u = t, so cos² [[t|2]] = [[1 + cos t|2]]. Undo the square with a square root: cos [[t|2]] = ±√{[[1 + cos t|2]]}. The same move on sin² u = [[1 − cos 2u|2]] gives the sine formula. The ± is there because squaring erases signs: ([[3|5]])² and (−[[3|5]])² are both [[9|25]]. The root can only report the size, so the sign must come from the angle being asked about, [[t|2]].

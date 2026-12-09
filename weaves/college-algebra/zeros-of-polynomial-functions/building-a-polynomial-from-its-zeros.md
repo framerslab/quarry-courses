@@ -75,6 +75,8 @@ params:
 caption: Both curves cross the x axis at −3 and 1, but only the solid one, −2(x − 1)(x + 3), passes through (0, 6).
 ```
 
+![The graph of y = −2(x + 1)² + 8 for x from −5 to 3, solid, beside y = (x + 1)² − 4, dashed.](./building-a-polynomial-from-its-zeros-picture-1.svg)
+
 ## Why it works
 
 The Factor Theorem turns each zero c into a factor x − c. Multiplying by a nonzero constant preserves those zeros. Substituting a point gives an equation for that constant. Conjugate factors multiply to (x − p)² + q², so their imaginary terms cancel and leave real coefficients.

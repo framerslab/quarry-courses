@@ -45,6 +45,8 @@ params:
 caption: 'Multiply by 2 each time: a geometric sequence with a_{1} = 3 and r = 2.'
 ```
 
+![A table of the inputs n and the outputs a_(n): 1 gives 3, 2 gives 6, 3 gives 12, 4 gives 24 and 5 gives 48.](./geometric-sequences-picture-1.svg)
+
 ## Why it works
 
 Getting from the 1st term to the nth term takes n − 1 steps, and each step multiplies by r. So the nth term is the first term times r multiplied in n − 1 times: a_{n} = a_{1} · r^{n−1}. The count of steps sits in the exponent, which is what ties geometric sequences to exponential functions.

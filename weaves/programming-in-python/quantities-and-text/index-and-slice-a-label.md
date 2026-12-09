@@ -50,6 +50,8 @@ drawing:
   alt: Six tiles read R, A, C, K, 2, 7. Their indexes are 0 through 5. The shaded slice covers C, K and 2. A stop line sits before the 7, at index 5.
 ```
 
+![Six tiles read R, A, C, K, 2, 7. Their indexes are 0 through 5. The shaded slice covers C, K and 2. A stop line sits before the 7, at index 5.](./index-and-slice-a-label-picture-1.svg)
+
 ## Why it works
 
 One number inside square brackets picks the character in that box as a string with one character. Two numbers separated by a colon pick a **slice**, a piece of the string. For the slices here, start at the box named by the first number. If the second number names a box, stop immediately before it. If it equals the character count, stop at the right edge of the last box. The slice is text, even if it contains only digits. [src:python-313-text]

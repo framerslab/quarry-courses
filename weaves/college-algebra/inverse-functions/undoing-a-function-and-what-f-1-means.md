@@ -44,6 +44,8 @@ params:
 caption: 'Each arrow is f going forward. Follow an arrow from its tip back to its tail and you are using f^{−1}: the arrow from 3 to 7 gives f^{−1}(7) = 3.'
 ```
 
+![A mapping diagram: 1 goes to 5, 2 goes to 9, 3 goes to 7, 4 goes to 2 and 7 goes to 10. It is a function.](./undoing-a-function-and-what-f-1-means-picture-1.svg)
+
 ## Why it works
 
 Undoing means getting back what you started with. If f sends a to b, the only way to return to a is to send b to a. So f(a) = b forces f^{−1}(b) = a. The symbol itself is a convention. People chose −1 because undoing a function is a little like dividing after multiplying: both take you back to where you began. But here the −1 sits on the name f, not on a number, so it does not mean 1 over f. Ignore that and answers break: with f(x) = 2x + 3, f^{−1}(11) = 4, while [[1|f(11)]] = [[1|25]].

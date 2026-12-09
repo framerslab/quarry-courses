@@ -72,6 +72,8 @@ drawing:
   alt: A table in two columns, age and sodium limit, with four rows.
 ```
 
+![A table in two columns, age and sodium limit, with four rows.](./check-sodium-and-saturated-fat-picture-1.svg)
+
 ## Why it works
 
 The edition says highly processed foods that are high in sodium should be avoided. [src:dga-2025] The 2020–2025 edition also set sodium at less than 2,300 milligrams a day, and less for children younger than 14, and saturated fat at less than 10 percent of calories a day from age 2. [src:dga-2020]

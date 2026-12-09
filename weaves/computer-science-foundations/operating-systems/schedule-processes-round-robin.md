@@ -67,6 +67,8 @@ drawing:
   alt: A table of three processes that all arrive at time 0, scheduled round robin with slices of 100 milliseconds in the order P1, P2, P3. P1 needs 250 milliseconds of processor time and finishes at 500. P2 needs 100 and finishes at 200. P3 needs 150 and finishes at 450. The first row is marked. [src:wp-round-robin]
 ```
 
+![A table of three processes that all arrive at time 0, scheduled round robin with slices of 100 milliseconds in the order P1, P2, P3. P1 needs 250 milliseconds of processor time and finishes at 500. P2 needs 100 and finishes at 200. P3 needs 150 and finishes at 450. The first row is marked.](./schedule-processes-round-robin-picture-1.svg)
+
 ## Why it works
 
 Round robin is fair: each process gets an equal share in turn, and none waits forever, since every process in the queue comes to the front. [src:wp-round-robin] It is preemptive: the scheduler forces a process off the processor when its slice runs out, even if it could go on. [src:wp-round-robin]

@@ -44,6 +44,8 @@ params:
 caption: "2^{x} = 40: the answer lies between 5 and 6, and the logarithm gives about 5.3219."
 ```
 
+![A table of the inputs x and the outputs 2^x: 4 gives 16, 5 gives 32, 6 gives 64 and 7 gives 128.](./take-a-logarithm-of-both-sides-picture-1.svg)
+
 ## Why it works
 
 Equal positive numbers have equal logarithms, because a logarithm gives each positive input one value. So from b^{x} = c with c > 0, log(b^{x}) = log c, and the rule log(b^{x}) = x · log b, which follows from b = 10^{log b}, gives x · log b = log c. For b > 0 and b ≠ 1, log b ≠ 0, so dividing gives x = [[log c|log b]].

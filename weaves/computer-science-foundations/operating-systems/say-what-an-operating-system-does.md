@@ -57,6 +57,8 @@ drawing:
   alt: A table of three resources and what the operating system gives each program of them. Of the processor, it gives turns of time. Of memory, it gives each program a space of its own. Of the disk and the network, it gives a common way to use them. The first row is marked. [src:wp-operating-system]
 ```
 
+![A table of three resources and what the operating system gives each program of them. Of the processor, it gives turns of time. Of memory, it gives each program a space of its own. Of the disk and the network, it gives a common way to use them. The first row is marked.](./say-what-an-operating-system-does-picture-1.svg)
+
 ## Why it works
 
 People often want several programs to run at once, while the computer's hardware is limited, so the operating system gives each program a share of each resource. [src:wp-operating-system] For input, output and memory, it acts as an intermediary between programs and the hardware: a program asks the operating system for such a service with a **system call**. [src:wp-operating-system]

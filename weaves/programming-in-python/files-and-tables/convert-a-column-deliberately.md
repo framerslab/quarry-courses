@@ -115,6 +115,8 @@ drawing:
   alt: A table of three text fields. The field 3 gives 3 with int and 3.0 with float. The field 2.5 raises ValueError with int and gives 2.5 with float. The field seven raises ValueError with both. The 2.5 row is marked. [src:psf-int] [src:psf-float] [src:psf-value-error]
 ```
 
+![A table of three text fields. The field 3 gives 3 with int and 3.0 with float. The field 2.5 raises ValueError with int and gives 2.5 with float. The field seven raises ValueError with both. The 2.5 row is marked.](./convert-a-column-deliberately-picture-1.svg)
+
 ## Why it works
 
 `+` joins two strings and `*` repeats one, while on numbers they add and multiply, so `'3' + '3'` is `'33'` and `3 + 3` is 6. [src:psf-text] [src:psf-numbers] A column left as text gives no error when it is joined, only a wrong answer. [src:psf-text]

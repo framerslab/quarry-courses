@@ -69,6 +69,8 @@ drawing:
   alt: A lists 180 mg sodium per 30 g and B lists 220 mg per 55 g. At the same 60 g portion, the estimates beneath them are about 360 mg for A and 240 mg for B.
 ```
 
+![A lists 180 mg sodium per 30 g and B lists 220 mg per 55 g. At the same 60 g portion, the estimates beneath them are about 360 mg for A and 240 mg for B.](./compare-two-labels-picture-1.svg)
+
 ## Food labels
 
 ```quarry-labels

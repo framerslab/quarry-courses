@@ -63,6 +63,8 @@ drawing:
   alt: A table in three columns, age, females and males, with four rows.
 ```
 
+![A table in three columns, age, females and males, with four rows.](./read-calorie-ranges-for-children-and-teenagers-picture-1.svg)
+
 ## Why it works
 
 The Guidelines say that during adolescence the range of calorie intakes widens to support diverse growth trajectories. [src:dga-2020] For males the range is 600 calories wide at ages 2 through 4 and 1,200 wide at ages 14 through 18. [src:dga-2020]

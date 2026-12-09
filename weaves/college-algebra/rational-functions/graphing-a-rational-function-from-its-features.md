@@ -60,6 +60,8 @@ params:
 caption: 'A finished sketch of g(x) = [[2x − 4|x + 1]]: the dashed asymptotes go down first, then the plotted points, then one branch on each side of x = −1.'
 ```
 
+![The graph of y = −6/(x + 1) + 2 for x from −9 to 7, with the asymptotes marked.](./graphing-a-rational-function-from-its-features-picture-1.svg)
+
 ## Why it works
 
 A fraction is positive when its top and bottom have the same sign and negative when their signs differ. The top and the bottom are polynomials, and a polynomial can change sign only by passing through zero. So the whole function can change sign only where the top is zero or where the bottom is zero. Each such place is an x-intercept, a vertical asymptote or a hole. Between two neighboring places like that, the graph is stuck on one side of the x-axis, so one test point speaks for the whole interval. The asymptotes then say what the curve does at the edges, which leaves very little freedom.

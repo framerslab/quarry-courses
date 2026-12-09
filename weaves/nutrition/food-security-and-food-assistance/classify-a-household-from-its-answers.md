@@ -54,6 +54,8 @@ drawing:
   alt: A table in two columns, household and number of questions, with two rows.
 ```
 
+![A table in two columns, household and number of questions, with two rows.](./classify-a-household-from-its-answers-picture-1.svg)
+
 ## Why it works
 
 The service says about 40,000 households answer the food security questions each December, in a supplement to the Current Population Survey. [src:ers-measure]

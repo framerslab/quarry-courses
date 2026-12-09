@@ -89,6 +89,8 @@ drawing:
   alt: 'A table of the six classes of nutrients in two columns. Under Supply calories: carbohydrates, lipids (fats) and proteins. Under No calories: water, vitamins and minerals.'
 ```
 
+![A table of the six classes of nutrients in two columns. Under Supply calories: carbohydrates, lipids (fats) and proteins. Under No calories: water, vitamins and minerals.](./name-the-six-classes-of-nutrients-picture-1.svg)
+
 ## Why it works
 
 The textbook also sorts the classes by amount. It names three classes of **macronutrients**, nutrients needed in large amounts: carbohydrates, lipids and proteins. [src:hawaii-nutrients] Water sits beside them because the body requires a large amount of it. [src:hawaii-nutrients] Nutrients needed in smaller amounts are **micronutrients**: the vitamins and the minerals. [src:hawaii-nutrients]

@@ -59,6 +59,8 @@ params:
 caption: y = x² − 4x + 5, which is (x − 2)² + 1, never reaches the x-axis, yet this degree 2 polynomial still has 2 zeros, the complex conjugate pair 2 + i and 2 − i that a graph cannot show.
 ```
 
+![The graph of y = (x − 2)² + 1 for x from −1 to 5, with the vertex marked.](./the-fundamental-theorem-of-algebra-and-complex-conjugate-pairs-picture-1.svg)
+
 ## Why it works
 
 Every nonconstant polynomial has a complex zero; its proof needs more advanced mathematics. Dividing out a zero lowers the degree by one. Repeating gives n linear factors for degree n. With real coefficients, conjugating every calculation leaves the coefficients unchanged, so the conjugate of a zero also gives zero.

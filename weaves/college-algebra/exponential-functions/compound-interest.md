@@ -44,6 +44,8 @@ params:
 caption: '$1,000 at 6% paid monthly: the smooth curve A(t) = 1,000 · 1.005^{12t} joins the month-end balances, about $1,348.85 after 5 years; the balance itself changes only when a payment is made.'
 ```
 
+![The graph of y = 1000·1.0617^x for x from 0 to 10.](./compound-interest-picture-1.svg)
+
 ## Why it works
 
 One payment adds [[r|n]] of the balance B to B, which leaves B(1 + [[r|n]]). Every payment does the same to whatever balance is there, so t years of n payments multiply P by 1 + [[r|n]], nt times over: P(1 + [[r|n]])^{nt}. The balance never jumps by a fixed amount; it multiplies by a fixed factor, so the account grows exponentially.

@@ -48,6 +48,8 @@ params:
 caption: 'Break-even: cost C = 1,200 + 15x (solid) meets revenue R = 35x (dashed) at (60, 2,100).'
 ```
 
+![The graph of y = 15x + 1200 for x from 0 to 100, solid, beside y = 35x, dashed.](./writing-a-system-from-a-story-picture-1.svg)
+
 ## Why it works
 
 Each fact is a statement that the unknown amounts must make true, so each becomes an equation. With both equations written as ax + by = c in the same order of unknowns, when neither pair of coefficients (a, b) is a multiple of the other (so the lines are not parallel), two facts about two unknowns give a system with exactly one solution, and that pair is the only one consistent with both facts. It still has to make sense in the story: a count of tickets or coins must be a whole number that is not negative, so a fractional count means the facts cannot all be true.

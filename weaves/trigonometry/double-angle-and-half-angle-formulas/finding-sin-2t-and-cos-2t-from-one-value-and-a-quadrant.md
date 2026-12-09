@@ -33,6 +33,8 @@ params:
 caption: The point (−12, 5) on the terminal side of t sits 5 up and 12 to the left, at r = 13 from the center, so sin t = [[5|13]] and cos t = −[[12|13]].
 ```
 
+![The point P(−12, 5), the ray from the origin through it and the right triangle it makes with the x axis.](./finding-sin-2t-and-cos-2t-from-one-value-and-a-quadrant-picture-1.svg)
+
 ## Why it works
 
 Both double-angle formulas need sin t and cos t: sin 2t = 2 sin t cos t multiplies them, and cos 2t = cos² t − sin² t squares both. One value fixes the size of the other: divide x² + y² = r² by r² and you get cos² t + sin² t = 1. The right triangle is that identity drawn as a picture. But squaring hides a sign: 12² and (−12)² are both 144. The quadrant gives the sign back, because it says whether the point sits left or right of the y-axis, above or below the x-axis.

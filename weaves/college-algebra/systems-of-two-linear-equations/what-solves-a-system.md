@@ -49,6 +49,8 @@ params:
 caption: y = −x + 5 and y = 2x − 1 meet at (2, 3).
 ```
 
+![The graph of y = −x + 5 for x from −2 to 6, solid, beside y = 2x − 1, dashed.](./what-solves-a-system-picture-1.svg)
+
 ## Why it works
 
 The graph of a linear equation in x and y is the set of all pairs that make it true. A pair that makes two equations true lies on both graphs, and a point on both graphs makes both equations true. Two different lines cross at one point at most, so a system of two linear equations whose lines cross has exactly one solution.

@@ -52,6 +52,8 @@ params:
 caption: The flat line at height 4 meets y = x² twice, so the inputs −2 and 2 share the output 4 and squaring cannot be undone.
 ```
 
+![The graph of y = x² for x from −3 to 3.](./one-to-one-functions-and-the-horizontal-line-test-picture-1.svg)
+
 ## Why it works
 
 An inverse function must itself be a function, so it must send each of its inputs to exactly one place. Suppose f(a) = b and f(c) = b with a and c different. Then f^{−1}(b) would have to equal a and also c. That is two outputs for one input, which no function allows. So a shared output blocks the inverse. The picture test says the same thing. Every point on a horizontal line has the same height, which means the same output. If the line meets the graph at two points, those are two different inputs with one output.

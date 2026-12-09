@@ -51,6 +51,8 @@ params:
 caption: 'Plot the height sin t for one turn: the flat line at 0.4 crosses it twice, and the second crossing sits as far before π as the first sits after 0.'
 ```
 
+![The graph of y = sin x for x from 0 to 2π.](./equations-a-calculator-finishes-picture-1.svg)
+
 ## Why it works
 
 A key can show only one number, so the calculator's makers had to pick one angle for each value. For arcsin they picked angles from −[[π|2]] to [[π|2]], the right half of the circle, because every height from −1 to 1 shows up there exactly once. Call that angle α. The other angle with the same sine sits on the left half at the same height: the mirror image across the vertical axis, the angle π − α. Rounding waits for the end because every rounded number carries a small error, and arithmetic on rounded numbers piles those errors up.

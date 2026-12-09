@@ -43,6 +43,8 @@ params:
 caption: y = log_{2} x (solid) and y = 2^{x} (dashed) are mirror images across the line y = x.
 ```
 
+![The graph of y = log₂ x for x from −4 to 8, solid, beside y = 2^x, dashed.](./the-logarithmic-function-its-domain-and-its-graph-picture-1.svg)
+
 ## Why it works
 
 A logarithm is defined only for a positive input, so the domain of log_{b} x is x > 0, and the domain of log_{b} (g(x)) is every x where g(x) > 0. Every real number is a logarithm of some positive number, since log_{b} (b^{y}) = y, so the range is all real numbers. The graph is the exponential graph flipped across y = x because the two functions undo each other: if b^{a} = c, then log_{b} c = a.

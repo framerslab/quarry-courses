@@ -82,6 +82,8 @@ drawing:
   alt: A table of two calls on the list 12, 3, 5. sorted of counts returns the new list 3, 5, 12 and leaves counts as 12, 3, 5. counts.sort returns None and leaves counts as 3, 5, 12. The first row is marked. [src:psf-sorted] [src:psf-list-sort]
 ```
 
+![A table of two calls on the list 12, 3, 5. sorted of counts returns the new list 3, 5, 12 and leaves counts as 12, 3, 5. counts.sort returns None and leaves counts as 3, 5, 12. The first row is marked.](./sort-numbers-and-strings-picture-1.svg)
+
 ## Why it works
 
 `sort` works on the list in place and does not return the sorted list; it returns `None`. [src:psf-list-sort] [src:psf-more-on-lists] `sorted` builds a new list from the items it is given and returns it; the items must be ones Python can compare with each other, such as numbers with numbers or strings with strings. [src:psf-sorted] [src:psf-comparisons]

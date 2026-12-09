@@ -111,6 +111,8 @@ drawing:
   alt: 'A truth table with one row for each pair of values of A and B. When A and B are both True, A and B is True and A or B is True. When A is True and B is False, A and B is False and A or B is True. When A is False and B is True, A and B is False and A or B is True. When both are False, A and B is False and A or B is False. The first and last rows are marked: A and B is True only in the first, and A or B is False only in the last.'
 ```
 
+![A truth table with one row for each pair of values of A and B. When A and B are both True, A and B is True and A or B is True. When A is True and B is False, A and B is False and A or B is True. When A is False and B is True, A and B is False and A or B is True. When both are False, A and B is False and A or B is False. The first and last rows are marked: A and B is True only in the first, and A or B is False only in the last.](./combine-two-conditions-picture-1.svg)
+
 ## Why it works
 
 Python groups the parts of a condition in a fixed order. Arithmetic binds most tightly, then comparisons, then `not`, then `and`, and `or` last. So `height >= 120 and has_ticket` is read as `(height >= 120) and has_ticket`. Parentheses change the grouping, as they do in arithmetic. [src:psf-precedence]

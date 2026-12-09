@@ -67,6 +67,8 @@ drawing:
   alt: A table of three lines run by the unit's interpreter with a = 5 and b = 3. c = a + b is done and leaves c = 8. d = c + c is done and leaves d = 16. c = d + f stops the run, because f has no cell in the name table. The third row is marked.
 ```
 
+![A table of three lines run by the unit's interpreter with a = 5 and b = 3. c = a + b is done and leaves c = 8. d = c + c is done and leaves d = 16. c = d + f stops the run, because f has no cell in the name table. The third row is marked.](./interpret-a-program-one-line-at-a-time-picture-1.svg)
+
 ## Why it works
 
 Because each line is done before the next is read, the lines before a faulty line have already run. In this unit's interpreter, a name missing from the name table stops the run at its line, so in the program above c and d are already changed when the run stops at the third line. The unit's compiler, which translates the whole program before anything runs, stops at the same missing name before any instruction has run.

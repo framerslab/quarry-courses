@@ -56,6 +56,8 @@ params:
 caption: The graph of f(x) = 2x² − 12x + 13 turns at (3, −5), the vertex that the vertex form 2(x − 3)² − 5 shows on sight.
 ```
 
+![The graph of y = 2(x − 3)² − 5 for x from −1 to 7, with the vertex marked.](./from-general-form-to-vertex-form-picture-1.svg)
+
 ## Why it works
 
 Adding a number and subtracting it right away changes nothing, so the function stays the same while its look on the page changes. Factor a out of the first two terms: a(x² + [[b|a]]x) + c. Half of [[b|a]] is [[b|2a]], and its square is [[b²|4a²]]. Add and subtract that square inside the parentheses. The first three terms fold into (x + [[b|2a]])². The subtracted square leaves the parentheses multiplied by a, as −[[b²|4a]]. The result is a(x + [[b|2a]])² + c − [[b²|4a]]. Matching it to a(x − h)² + k gives h = −[[b|2a]].

@@ -74,6 +74,8 @@ drawing:
   alt: A table of four tests of the changed procedure, with the expected output and the announced output of each. For the row 4 9 2 both are 9. For the row 7 both are 7. For the row 5 5 3 both are 5. For the row -3 -8 the expected output is -3 and the procedure announces 0. That last row is marked as the counterexample.
 ```
 
+![A table of four tests of the changed procedure, with the expected output and the announced output of each. For the row 4 9 2 both are 9. For the row 7 both are 7. For the row 5 5 3 both are 5. For the row -3 -8 the expected output is -3 and the procedure announces 0. That last row is marked as the counterexample.](./check-a-procedure-against-a-counterexample-picture-1.svg)
+
 ## Why it works
 
 The changed procedure starts with a noted number of `0`, whether or not any card shows `0`. For a row that holds a number above `0`, the first such card replaces the `0` on the slip, and the mistake stays hidden. For the row `-3 -8`, no card is larger than `0`, so the slip is never changed and the procedure announces `0`, a number that is not in the row.

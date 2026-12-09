@@ -67,6 +67,8 @@ drawing:
   alt: A table of a two-line program and its compiled instructions. The line c = a + b becomes LOAD, ADD and STORE in cells 0 to 2. The line d = c + c becomes LOAD, ADD and STORE in cells 3 to 5. The end of the program becomes HALT in cell 6. The second row is marked.
 ```
 
+![A table of a two-line program and its compiled instructions. The line c = a + b becomes LOAD, ADD and STORE in cells 0 to 2. The line d = c + c becomes LOAD, ADD and STORE in cells 3 to 5. The end of the program becomes HALT in cell 6. The second row is marked.](./compile-a-program-before-it-runs-picture-1.svg)
+
 ## Why it works
 
 This unit's compiler works on the program as a whole, so the machine code exists before the first instruction runs. [src:fg-process] The data is then given to that machine code program, which produces the result; the program is not translated again for each run. [src:fg-process]

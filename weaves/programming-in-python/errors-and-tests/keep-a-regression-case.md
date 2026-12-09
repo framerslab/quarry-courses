@@ -97,6 +97,8 @@ drawing:
   alt: A table of the three checks kept for share. share(12, 4) is the usual case and should be 3. [src:psf-numbers] share(12, 5) drops a remainder and should be 2. [src:psf-numbers] share(12, 0) is the input that once failed, and its check in this lesson's worked example expects 0, the value the fixed share returns when people is 0, because its if statement runs return 0 for that input. [src:psf-if-reference] [src:psf-return] The row for share(12, 0) is marked.
 ```
 
+![A table of the three checks kept for share. share(12, 4) is the usual case and should be 3. share(12, 5) drops a remainder and should be 2. share(12, 0) is the input that once failed, and its check in this lesson's worked example expects 0, the value the fixed share returns when people is 0, because its if statement runs return 0 for that input. The row for share(12, 0) is marked.](./keep-a-regression-case-picture-1.svg)
+
 ## Why it works
 
 In the worked example, the kept check is the call the earlier lesson reduced the failure to, `share(12, 0)`. Before the fix, the example decides what share should return when there are no people: nothing is shared out, so the answer is 0. Its check expects 0, the value that the fixed code below returns through its `if people == 0:` line: the condition is true, so the if statement runs `return 0` and the function gives back 0. [src:psf-if-reference] [src:psf-return]

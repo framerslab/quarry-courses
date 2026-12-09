@@ -48,6 +48,8 @@ params:
 caption: The graph of f(x) = [[x − 4|x² − 6x + 8]] has a wall at x = 2, where the curve runs off the page, and an open circle at (4, [[1|2]]), the one missing point, where the curve carries on at the same height.
 ```
 
+![The graph of y = 1/(x − 2) for x from −2 to 6, with the asymptotes marked.](./vertical-asymptotes-and-holes-picture-1.svg)
+
 ## Why it works
 
 Near a zero of the bottom that survives canceling, the top is close to some number that is not zero, while the bottom is close to zero. A fixed number divided by a tiny number is huge: 2 ÷ 0.1 = 20, 2 ÷ 0.01 = 200. So the outputs grow without limit. A factor that cancels with no copy of it left in the bottom acts differently. The fraction [[x − 3|x − 3]] equals exactly 1 for every x except 3, so removing it changes nothing anywhere else. Only at x = 3 does the original formula read 0 ÷ 0, which has no value. One point is missing.

@@ -64,6 +64,8 @@ drawing:
   alt: A table in two columns, nutrient and adult range in percent, with three rows.
 ```
 
+![A table in two columns, nutrient and adult range in percent, with three rows.](./read-the-macronutrient-ranges-picture-1.svg)
+
 ## Why it works
 
 The textbook says Table 12.1 gives ranges for three age groups, children 1 to 3, children and adolescents 4 to 18, and adults, because different subgroups in a population often have different requirements. [src:hawaii-dri]

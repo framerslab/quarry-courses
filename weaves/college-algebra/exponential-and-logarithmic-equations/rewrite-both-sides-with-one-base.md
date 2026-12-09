@@ -45,6 +45,8 @@ params:
 caption: y = 2^{x} meets y = 32 only at x = 5, so 2^{u} = 32 has the one solution u = 5; in 2^{x + 1} = 32 that means x + 1 = 5.
 ```
 
+![The graph of y = 2^x for x from −1 to 6.](./rewrite-both-sides-with-one-base-picture-1.svg)
+
 ## Why it works
 
 For a base b > 0 with b ≠ 1, the function b^{x} is one-to-one: it rises everywhere when b > 1 and falls everywhere when 0 < b < 1, so two equal powers of b must have equal exponents. That turns b^{u} = b^{v} into u = v, an equation without exponents.

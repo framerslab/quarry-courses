@@ -50,6 +50,8 @@ params:
 caption: 'The right half of y = x², starting at (0, 0): the horizontal line at height 4 meets it once, at (2, 4).'
 ```
 
+![The graph of y = x² for x from 0 to 3, with the domain and the range marked.](./restricting-a-domain-so-an-inverse-exists-picture-1.svg)
+
 ## Why it works
 
 An inverse must send each output back to one input. The function y = x² sends both −3 and 3 to 9, so undoing 9 would need two answers, and a function may give only one. Nothing repairs that while both inputs stay. So you remove one input from every such pair by keeping only x ≥ 0. On that half a bigger input always gives a bigger square, so no output repeats. Every output is still reached, since each one from a negative input also comes from its positive partner. Keeping the right half is a convention: the left half works as well.

@@ -28,9 +28,9 @@ quarry:
     title: 'Human Nutrition: 2020 Edition, Carbohydrates and Personal Diet Choices'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/4-carbohydrates-and-personal-diet-choices/
     accessed: "2026-12-07"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: How Many Carbohydrates Does a Person Need?; Dietary Sources of Carbohydrates; Understanding Carbohydrates from Product Information
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Find the whole grain on an ingredient list
@@ -61,6 +61,8 @@ drawing:
     focus: []
   alt: A table in two columns, kind of food and grams of whole grains, with two rows.
 ```
+
+![A table in two columns, kind of food and grams of whole grains, with two rows.](./find-the-whole-grain-on-an-ingredient-list-picture-1.svg)
 
 ## Why it works
 

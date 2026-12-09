@@ -81,6 +81,8 @@ drawing:
   alt: A table of four test weights. A weight of 2 passes the test weight <= 2 and costs 4. A weight of 3 first passes weight <= 10 and costs 9. A weight of 10 also first passes weight <= 10 and costs 9. A weight of 11 passes neither test and costs 15. The rows for the boundary values 2 and 10 are marked.
 ```
 
+![A table of four test weights. A weight of 2 passes the test weight <= 2 and costs 4. A weight of 3 first passes weight <= 10 and costs 9. A weight of 10 also first passes weight <= 10 and costs 9. A weight of 11 passes neither test and costs 15. The rows for the boundary values 2 and 10 are marked.](./handle-a-boundary-value-picture-1.svg)
+
 ## Why it works
 
 Because the first true condition wins, each later condition is asked only about values the earlier ones turned away. In the parcel program, `weight <= 10` is reached only when `weight <= 2` was false. So on that line it means "more than 2 and at most 10" without saying the first half. [src:psf-if-reference]

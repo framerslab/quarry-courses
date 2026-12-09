@@ -20,7 +20,7 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Chapter 5, Introduction (Lipids)'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/5-introduction/
-    accessed: "2026-12-02"
+    accessed: "2026-12-07"
     license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
     section: 'Introduction: the three main types of lipids'
     attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
@@ -28,10 +28,10 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, How Lipids Work'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/5-how-lipids-work/
-    accessed: "2026-12-02"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Triglycerides Structure and Functions; Fatty Acids; Degrees of Saturation; Cis or Trans Fatty Acids?
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Name the three kinds of lipids
@@ -66,6 +66,8 @@ drawing:
     focus: []
   alt: A table in two columns, type of lipid and its share of the lipids in the diet, with one row for each type.
 ```
+
+![A table in two columns, type of lipid and its share of the lipids in the diet, with one row for each type.](./name-the-three-kinds-of-lipids-picture-1.svg)
 
 ## Why it works
 

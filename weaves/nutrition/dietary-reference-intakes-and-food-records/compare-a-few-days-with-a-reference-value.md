@@ -66,6 +66,8 @@ drawing:
   alt: A table in two columns, day and carbohydrate share in percent of calories, with four rows.
 ```
 
+![A table in two columns, day and carbohydrate share in percent of calories, with four rows.](./compare-a-few-days-with-a-reference-value-picture-1.svg)
+
 ## Why it works
 
 The textbook says the EAR, and the RDA set from it, are worked out for a target group within a given life stage and for a particular sex. [src:hawaii-dri] Table 12.1 gives its macronutrient ranges by age group. [src:hawaii-dri]

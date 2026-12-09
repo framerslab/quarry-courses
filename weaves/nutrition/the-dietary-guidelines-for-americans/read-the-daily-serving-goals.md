@@ -65,6 +65,8 @@ drawing:
   alt: A table in two columns, food group and servings a day, with four rows.
 ```
 
+![A table in two columns, food group and servings a day, with four rows.](./read-the-daily-serving-goals-picture-1.svg)
+
 ## Why it works
 
 The table of daily servings gives goals for 12 calorie levels, from 1,000 to 3,200 calories a day. [src:dga-2025-servings] Its notes say smaller portions may suit people with lower calorie needs, such as young children or some older adults. [src:dga-2025-servings]

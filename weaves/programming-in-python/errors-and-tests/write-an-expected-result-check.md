@@ -97,6 +97,8 @@ drawing:
   alt: A table of three checks of tip. tip(200) is expected to be 30, since 200 times 15 is 3000 and 3000 floor divided by 100 is 30. tip(99) is expected to be 14, since 99 times 15 is 1485 and 1485 floor divided by 100 is 14. tip(0) is expected to be 0. All three pass. The row for tip(99) is marked. [src:psf-assert-statement]
 ```
 
+![A table of three checks of tip. tip(200) is expected to be 30, since 200 times 15 is 3000 and 3000 floor divided by 100 is 30. tip(99) is expected to be 14, since 99 times 15 is 1485 and 1485 floor divided by 100 is 14. tip(0) is expected to be 0. All three pass. The row for tip(99) is marked.](./write-an-expected-result-check-picture-1.svg)
+
 ## Why it works
 
 The expected value comes from working by hand, not from running the code, so the check can disagree with the code. A value copied from the code's own output for that input repeats whatever fault the code has there.

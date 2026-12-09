@@ -57,6 +57,8 @@ drawing:
   alt: The CLOSED sign gives false for A and true for NOT A. The OPEN sign gives true for A and false for NOT A.
 ```
 
+![The CLOSED sign gives false for A and true for NOT A. The OPEN sign gives true for A and false for NOT A.](./negate-a-condition-picture-1.svg)
+
 ## Why it works
 
 Each row shows one possible view of the sign at noon. Read both statements against the face in that row. The OPEN face fits “the sign shows OPEN,” and the CLOSED face fits “the sign does not show OPEN.” Exactly one statement fits the face in each row. [src:python-313-boolean-ops]

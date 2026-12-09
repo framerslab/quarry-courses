@@ -27,9 +27,9 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Pregnancy'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/13-pregnancy/
-    accessed: "2026-12-06"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
     section: Weight Gain during Pregnancy (Table 13.1); Energy and Macronutrients; Vitamins and Minerals (Table 13.2)
 ---
 
@@ -70,6 +70,8 @@ drawing:
     focus: []
   alt: A table in three columns, prepregnancy BMI, category and total gain in pounds, with four rows.
 ```
+
+![A table in three columns, prepregnancy BMI, category and total gain in pounds, with four rows.](./read-the-weight-gain-ranges-picture-1.svg)
 
 ## Why it works
 

@@ -82,6 +82,8 @@ drawing:
   alt: A table of the four input pairs of two bits A and B with the output of an AND gate. For 0 and 0, the output is 0. For 0 and 1, it is 0. For 1 and 0, it is 0. For 1 and 1, it is 1. The fourth row is marked. [src:wp-truth-table]
 ```
 
+![A table of the four input pairs of two bits A and B with the output of an AND gate. For 0 and 0, the output is 0. For 0 and 1, it is 0. For 1 and 0, it is 0. For 1 and 1, it is 1. The fourth row is marked.](./read-a-gates-truth-table-picture-1.svg)
+
 ## Why it works
 
 A truth table sets out the value of a logical expression for each combination of values of its variables. [src:wp-truth-table] Two inputs that are each 0 or 1 give four combinations, 00, 01, 10 and 11, so a gate with two inputs has a truth table of four rows, and a NOT gate, with one input, has two. [src:wp-truth-table]

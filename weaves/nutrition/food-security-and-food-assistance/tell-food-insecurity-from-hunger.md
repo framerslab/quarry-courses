@@ -61,6 +61,8 @@ drawing:
   alt: A table in two columns, old name and name since 2006, with two rows.
 ```
 
+![A table in two columns, old name and name since 2006, with two rows.](./tell-food-insecurity-from-hunger-picture-1.svg)
+
 ## Why it works
 
 The service says measuring hunger in the panel's sense would need more detailed information on the physical experiences of each household member than its annual household survey can collect. [src:ers-measure]

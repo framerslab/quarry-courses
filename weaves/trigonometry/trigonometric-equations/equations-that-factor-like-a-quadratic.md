@@ -52,6 +52,8 @@ params:
 caption: 'In the worked example, 2 sin² t − 7 sin t = 4, the quadratic gives sin t = 4 or sin t = −[[1|2]]. Each answer is a flat line: y = 4 never meets the graph of y = sin t, so it is thrown out, while y = −[[1|2]] crosses it twice on one turn, at [[7π|6]] and [[11π|6]].'
 ```
 
+![The graph of y = sin x for x from 0 to 2π.](./equations-that-factor-like-a-quadratic-picture-1.svg)
+
 ## Why it works
 
 The equation looks at t only through sin t. So if an angle t makes it true, the number sin t, put in for u, makes 2u² − 7u − 4 = 0 true: sin t must be one of the quadratic's answers, −[[1|2]] or 4. And any angle whose sine is one of those answers makes the equation true. So the solutions are exactly those angles. The throw-out step comes from the unit circle: its radius is 1, and sin t is the height of a point on it, so sin t is never below −1 or above 1. The algebra cannot know that; the circle does.

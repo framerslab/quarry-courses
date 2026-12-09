@@ -39,6 +39,8 @@ params:
 caption: 'θ = 35°: the hypotenuse 10, the opposite side about 5.74 and the adjacent side about 8.19.'
 ```
 
+![A right triangle with the angle θ, its opposite side 5.74, its adjacent side 8.19 and its hypotenuse 10, with the opposite side and adjacent side highlighted.](./a-side-from-an-angle-and-a-side-picture-1.svg)
+
 ## Why it works
 
 Similar triangles keep their side ratios, and every right triangle with acute angle θ is similar to every other. So [[opposite|hypotenuse]] has the same value, sin θ, in all of them, and the same holds for cosine and tangent. One known side and one of these ratios give an equation with one unknown side.

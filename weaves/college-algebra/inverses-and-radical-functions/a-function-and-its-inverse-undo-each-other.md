@@ -68,6 +68,10 @@ params:
 caption: 'Each labeled point on the solid curve f(x) = x² + 3, x ≥ 0, has a partner on the dashed inverse √{x − 3} with its two numbers swapped, across the line y = x. That line is not drawn here: it joins the lower-left and upper-right corners, since both axes run from 0 to 8.'
 ```
 
+![The graph of y = x² + 3 for x from 0 to 8, solid, beside y = √(x − 3), dashed.](./a-function-and-its-inverse-undo-each-other-picture-1.svg)
+
+![The graph of y = x² + 3 for x from 0 to 8, solid, beside y = √(x − 3), dashed.](./a-function-and-its-inverse-undo-each-other-picture-2.svg)
+
 ## Why it works
 
 The inverse function was built by swapping input and output. So if f sends a to b, the inverse must send b back to a. Run one after the other and a returns as a, which is the algebra test. On a graph, f owns the point (a, b) and the inverse owns (b, a). Swapping the two numbers of a point flips it across the line y = x, because that line holds exactly the points whose two numbers are equal, and those points stay put. Both orders are tested because one order can work while the other fails when a domain was never cut.

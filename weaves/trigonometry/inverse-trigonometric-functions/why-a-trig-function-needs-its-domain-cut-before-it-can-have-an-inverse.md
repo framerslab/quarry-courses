@@ -62,6 +62,8 @@ params:
 caption: 'In two laps alone, the dashed line at height [[1|2]] crosses the sine wave four times, at [[π|6]], [[5π|6]], [[13π|6]] and [[17π|6]]: sine fails the horizontal line test.'
 ```
 
+![The graph of y = sin x for x from 0 to 4π, solid, beside y = 0.5, dashed.](./why-a-trig-function-needs-its-domain-cut-before-it-can-have-an-inverse-picture-1.svg)
+
 ## Why it works
 
 An inverse sends each output back to the one input that made it. Sine breaks this: sin([[π|6]]) and sin([[5π|6]]) are both [[1|2]], and adding 2π to either angle gives [[1|2]] again. So [[1|2]] would have to go back to infinitely many angles, and a machine with many answers to one question is not a function. The mirror shows it: flip the sine graph over the line y = x and a vertical line hits it again and again. We cannot change what sine does, so we change where we look: keep one stretch where sine never repeats yet still reaches every height from −1 to 1.

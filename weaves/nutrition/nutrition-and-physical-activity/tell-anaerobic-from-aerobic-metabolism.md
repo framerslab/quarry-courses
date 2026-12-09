@@ -20,10 +20,10 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Fuel Sources'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/16-fuel-sources/
-    accessed: "2026-12-05"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Fuel Sources; Anaerobic and Aerobic Metabolism; Physical Activity Duration and Fuel Use; Physical Activity Intensity and Fuel Use; Hitting the Wall
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Tell anaerobic from aerobic metabolism
@@ -63,6 +63,8 @@ drawing:
     focus: []
   alt: A table in three columns, feature, anaerobic and aerobic, with four rows.
 ```
+
+![A table in three columns, feature, anaerobic and aerobic, with four rows.](./tell-anaerobic-from-aerobic-metabolism-picture-1.svg)
 
 ## Why it works
 

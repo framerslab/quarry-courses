@@ -59,6 +59,8 @@ drawing:
   alt: A wrapper lists 120 mg sodium for one 40 g piece. A plate holds one whole bar and half a bar. A brace groups them as 60 g of food and 180 mg sodium.
 ```
 
+![A wrapper lists 120 mg sodium for one 40 g piece. A plate holds one whole bar and half a bar. A brace groups them as 60 g of food and 180 mg sodium.](./scale-a-portion-picture-1.svg)
+
 ## Food labels
 
 ```quarry-labels

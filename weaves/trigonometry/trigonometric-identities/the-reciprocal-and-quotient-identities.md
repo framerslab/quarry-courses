@@ -33,6 +33,8 @@ params:
 caption: 'Whatever the angle (called θ in the picture), the point''s x leg is the cosine and its y leg is the sine: secant flips the x leg, cosecant flips the y leg, tangent is y over x, and cotangent is x over y.'
 ```
 
+![The unit circle with the point P at 40° and its legs labelled x = cos θ and y = sin θ.](./the-reciprocal-and-quotient-identities-picture-1.svg)
+
 ## Why it works
 
 On the unit circle all six trig functions are read from one point (x, y) at angle t: cos t = x, sin t = y, tan t = [[y|x]], csc t = [[1|y]], sec t = [[1|x]] and cot t = [[x|y]]. Write cos t in place of x and sin t in place of y, and the identities in the rule appear. Also [[x|y]] is [[y|x]] turned upside down, so cot t = [[1|tan t]]. Each new function is undefined where its bottom is 0, because dividing by 0 has no answer.

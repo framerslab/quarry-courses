@@ -65,6 +65,8 @@ drawing:
   alt: A table of four process states. A ready process waits to run on a processor. A running process runs on the processor now. A blocked process waits for an event, such as input. A terminated process has finished. The second row, running, is marked. [src:wp-process-state]
 ```
 
+![A table of four process states. A ready process waits to run on a processor. A running process runs on the processor now. A blocked process waits for an event, such as input. A terminated process has finished. The second row, running, is marked.](./follow-a-process-through-its-states-picture-1.svg)
+
 ## Why it works
 
 A processor runs at most one process at a time, so in a one-processor system every other process that could run is ready and waiting in a queue. [src:wp-process-state] A process that cannot go on until something happens outside it, such as a person typing or a printer becoming free, is blocked rather than ready, because giving it the processor would be of no use. [src:wp-process-state]

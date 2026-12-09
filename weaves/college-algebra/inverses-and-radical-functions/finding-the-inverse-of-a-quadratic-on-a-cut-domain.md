@@ -61,6 +61,12 @@ params:
 caption: The solid curve is 3 + √{x − 2} and the dashed curve is 3 − √{x − 2}; the restricted domain x ≥ 3 of f becomes the range of the inverse, so the inverse's outputs sit at or above the line y = 3, and only the solid curve stays there.
 ```
 
+![The graph of y = √(x − 2) + 3 for x from 0 to 12, solid, beside y = −√(x − 2) + 3, dashed.](./finding-the-inverse-of-a-quadratic-on-a-cut-domain-picture-1.svg)
+
+![The graph of y = √(x − 2) + 3 for x from 0 to 12, solid, beside y = −√(x − 2) + 3, dashed.](./finding-the-inverse-of-a-quadratic-on-a-cut-domain-picture-2.svg)
+
+![The graph of y = √(x − 2) + 3 for x from 0 to 12, solid, beside y = −√(x − 2) + 3, dashed.](./finding-the-inverse-of-a-quadratic-on-a-cut-domain-picture-3.svg)
+
 ## Why it works
 
 A function sends an input x to an output y. The inverse function runs the other way: its input is the old output and its output is the old input. Swapping the letters x and y in the equation writes exactly that trade, and solving for y puts the new output alone. The square root step gives two candidates because two numbers share each square above 0: 3² = 9 and (−3)² = 9. Only the square 0 comes from one number. Only one candidate lies in the restricted domain, so only one sign returns the input you started with. The other sign is the inverse of the half that was cut away.

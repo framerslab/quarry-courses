@@ -20,10 +20,10 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Regulation of Water Balance'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/3-regulation-of-water-balance/
-    accessed: "2026-12-04"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Regulation of Daily Water Input; Dietary Recommendations (Table 3.1); Thirst Mechanism; Regulation of Daily Water Output; The Kidneys Detect Blood Volume; The Hypothalamus Detects Blood Osmolality; The Adrenal Glands Detect Blood Osmolality
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Read the water in foods
@@ -58,6 +58,8 @@ drawing:
     focus: []
   alt: A table in two columns, food and percent water, with four rows.
 ```
+
+![A table in two columns, food and percent water, with four rows.](./read-the-water-in-foods-picture-1.svg)
 
 ## Why it works
 

@@ -47,6 +47,8 @@ params:
 caption: The solid wave sin² t = [[1 − cos 2t|2]] and the dashed wave cos² t = [[1 + cos 2t|2]] mirror each other across the midline y = [[1|2]], so at every t they add to 1.
 ```
 
+![The graph of y = −0.5 cos 2x + 0.5, solid, beside y = 0.5 cos 2x + 0.5, dashed, with the midline marked.](./the-power-reducing-formulas-picture-1.svg)
+
 ## Why it works
 
 These formulas are two forms of cos 2t read backward. Take the double-angle formula cos 2t = 1 − 2 sin² t and get sin² t alone: add 2 sin² t to both sides, subtract cos 2t, divide by 2. That leaves sin² t = [[1 − cos 2t|2]]. Take cos 2t = 2 cos² t − 1 instead: add 1, divide by 2, and cos² t = [[1 + cos 2t|2]]. The trade is worth making because a plain cosine wave shows its amplitude, midline and period at a glance, while sin² t hides them: written as [[1|2]] − [[1|2]] cos 2t, it shows amplitude [[1|2]], midline y = [[1|2]] and period π.

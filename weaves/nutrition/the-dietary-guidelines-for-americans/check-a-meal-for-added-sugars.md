@@ -65,6 +65,8 @@ drawing:
   alt: A table in two columns, item and whether it counts as added sugar, with four rows.
 ```
 
+![A table in two columns, item and whether it counts as added sugar, with four rows.](./check-a-meal-for-added-sugars-picture-1.svg)
+
 ## Why it works
 
 For snack foods the edition points to the FDA’s limits for its “Healthy” claim: a grain snack such as crackers should not exceed 5 grams of added sugar per ¾ ounce whole-grain equivalent, and a dairy snack such as yogurt should not exceed 2.5 grams per ⅔ cup equivalent. [src:dga-2025] The 2020–2025 edition limited added sugars to less than 10 percent of calories a day from age 2. [src:dga-2020]

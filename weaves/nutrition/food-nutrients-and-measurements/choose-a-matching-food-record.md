@@ -78,6 +78,8 @@ drawing:
 text: Three fictional carrot records give sodium in mg per 100 g. DEMO-A is FNDDS, raw and plain, at 60 mg. DEMO-B is Branded Foods, cooked, drained and salted, at 180 mg. DEMO-C is FNDDS, cooked, drained and without added salt, at 45 mg. DEMO-C matches the request.
 ```
 
+![Three fictional carrot records give sodium in mg per 100 g. DEMO-A is FNDDS, raw and plain, at 60 mg. DEMO-B is Branded Foods, cooked, drained and salted, at 180 mg. DEMO-C is FNDDS, cooked, drained and without added salt, at 45 mg. DEMO-C matches the request.](./choose-a-matching-food-record-picture-1.svg)
+
 ## Why it works
 
 USDA’s Foundation Foods documentation shows how a food description can distinguish raw and cooked foods. In that data type, a nutrient value given per 100 g refers to 100 g of the edible part of the food. [src:fdc-foundation]

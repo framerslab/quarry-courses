@@ -93,6 +93,8 @@ drawing:
   alt: A table of one instruction of the Pocket computer split in two. The first four bits, 0010, are the operation code, ADD. The last four bits, 1101, are the address 13. Together, 0010 1101 is the instruction ADD 13. The last row is marked. [src:wp-instruction-cycle]
 ```
 
+![A table of one instruction of the Pocket computer split in two. The first four bits, 0010, are the operation code, ADD. The last four bits, 1101, are the address 13. Together, 0010 1101 is the instruction ADD 13. The last row is marked.](./decode-an-invented-instruction-picture-1.svg)
+
 ## Why it works
 
 Splitting the 8 bits at a fixed place makes decoding mechanical: the code picks the operation, and for every operation but HALT the address bits pick the cell. Four address bits give 2 × 2 × 2 × 2 = 16 different addresses, as the unit Information in bits showed for any 4 bits, which is why the Pocket computer has 16 cells: in a memory, each combination of address bits selects its own cells, so 4 address bits can name 16 places. [src:wp-random-access-memory]

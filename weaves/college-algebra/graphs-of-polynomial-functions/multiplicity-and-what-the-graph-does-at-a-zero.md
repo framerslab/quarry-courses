@@ -67,6 +67,8 @@ params:
 caption: 'Both graphs have a zero at x = 2: the solid one, y = (x − 2)², touches the axis and turns back, and the dashed one, y = (x − 2)³, flattens and crosses.'
 ```
 
+![The graph of y = (x − 2)² for x from 0 to 4, solid, beside y = (x − 2)³, dashed.](./multiplicity-and-what-the-graph-does-at-a-zero-picture-1.svg)
+
 ## Why it works
 
 Close to a zero at x = c, every other factor keeps its sign, so only (x − c)^{m} can change the sign of the output. Left of c, x − c is negative. Right of c, it is positive. An odd power of a negative number is negative, so the output changes sign and the graph crosses. An even power of a negative number is positive, so the sign is the same on both sides and the graph touches and turns back. The flattening comes from small numbers: 0.1² = 0.01 and 0.1³ = 0.001, so a higher power pins the graph closer to the axis.

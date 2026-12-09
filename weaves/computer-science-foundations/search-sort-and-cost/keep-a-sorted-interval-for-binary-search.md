@@ -69,6 +69,8 @@ drawing:
   alt: A table of a binary search for 23 in the sorted row 2 5 8 12 16 23 38 41 56 72 81 85 90 94 99. Check 1 reads 41, the middle card of positions 1 to 15. Check 2 reads 12, the middle card of positions 1 to 7. Check 3 reads 23, the target, the middle card of positions 5 to 7. The last row is marked. [src:fg-searching]
 ```
 
+![A table of a binary search for 23 in the sorted row 2 5 8 12 16 23 38 41 56 72 81 85 90 94 99. Check 1 reads 41, the middle card of positions 1 to 15. Check 2 reads 12, the middle card of positions 1 to 7. Check 3 reads 23, the target, the middle card of positions 5 to 7. The last row is marked.](./keep-a-sorted-interval-for-binary-search-picture-1.svg)
+
 ## Why it works
 
 Sorting is what lets the search drop a half: the dropped positions cannot hold the target. In a row sorted smallest first, every card to the right of the middle is at least as large as the middle card. If the target is smaller than the middle card, it cannot be to the right, so high moves to middle - 1. If the target is larger, it cannot be to the left, so low moves to middle + 1. [src:fg-searching]

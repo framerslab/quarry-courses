@@ -48,6 +48,8 @@ drawing:
   alt: Six sleeves each contain six postcard marks. Two more marks sit outside the sleeves. The 36 packed cards and two loose cards account for all 38.
 ```
 
+![Six sleeves each contain six postcard marks. Two more marks sit outside the sleeves. The 36 packed cards and two loose cards account for all 38.](./keep-a-remainder-picture-1.svg)
+
 ## Why it works
 
 Six full sleeves use 36 cards. Adding the two loose cards gives the whole stack again. On paper, write `6 * 6 + 2 = 38`. Read `*` as “times,” `+` as “plus” and `=` as “equals.” [src:psf-numbers]

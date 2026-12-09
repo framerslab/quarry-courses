@@ -79,6 +79,8 @@ drawing:
   alt: A table of the three instructions of c = a + b and their bits on two machines. LOAD 14 is 0001 1110 on the Pocket computer and 1000 1110 on Pocket B. ADD 15 is 0010 1111 and 1001 1111. STORE 13 is 0100 1101 and 1011 1101. The address bits are the same; the operation codes differ. The first row is marked.
 ```
 
+![A table of the three instructions of c = a + b and their bits on two machines. LOAD 14 is 0001 1110 on the Pocket computer and 1000 1110 on Pocket B. ADD 15 is 0010 1111 and 1001 1111. STORE 13 is 0100 1101 and 1011 1101. The address bits are the same; the operation codes differ. The first row is marked.](./translate-one-line-for-two-machines-picture-1.svg)
+
 ## Why it works
 
 By this unit's rules, both machines read the first 4 bits of an instruction as its operation code, but they give the codes different meanings: 0001 is LOAD on the Pocket computer, while Pocket B has no instruction with that code. Machine code written for one machine does the wrong thing, or nothing, on the other.

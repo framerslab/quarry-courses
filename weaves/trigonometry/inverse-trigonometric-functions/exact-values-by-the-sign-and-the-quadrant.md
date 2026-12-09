@@ -32,6 +32,8 @@ params: {}
 caption: 'Sine is negative in Quadrants III and IV, cosine in II and III, tangent in II and IV. Each range keeps exactly one of its function''s negative quadrants: IV for sine and tangent, II for cosine.'
 ```
 
+![Sine is negative in Quadrants III and IV, cosine in II and III, tangent in II and IV. Each range keeps exactly one of its function's negative quadrants: IV for sine and tangent, II for cosine.](./exact-values-by-the-sign-and-the-quadrant-picture-1.svg)
+
 ## Why it works
 
 Each range is half of the circle, chosen earlier so each input has exactly one answer. The right half (arcsin, arctan) is Quadrant I above the x-axis and Quadrant IV below. Sine is the height, and tangent is the height divided by a positive left-right distance, so a negative input means below: Quadrant IV, or straight down when the inverse sine's input is −1. The top half (arccos) is Quadrant I on the right and Quadrant II on the left. Cosine is the left-right position, so a negative input means left: Quadrant II, or the left end, π, when the input is −1. Mirror images give the two answers: −r is r reflected across the x-axis, and π − r is r reflected across the y-axis.

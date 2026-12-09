@@ -118,6 +118,10 @@ A common error in England Boxing's handbook is the arm punch, where the hips do 
   caption: The straight rear hand from the side [src:england-boxing-handbook-rear-hand].
 ```
 
+![A boxer seen from the side throwing a cross in the orthodox stance: the right arm straight out at shoulder height, the rear heel turned up, the left fist back by the chin, and arrows for the line out and back.](./the-straight-rear-hand-picture-1.svg)
+
+![A boxer seen from the side throwing a cross in the southpaw stance: the left arm straight out at shoulder height, the rear heel turned up, the right fist back by the chin, and arrows for the line out and back.](./the-straight-rear-hand-picture-2.svg)
+
 ## Quick checks
 
 ```quarry-quick

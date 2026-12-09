@@ -42,6 +42,8 @@ params:
 caption: The graph of y = [[1|x − 3]] has no point above or below x = 3, so its shadow on the x-axis has a gap at 3.
 ```
 
+![The graph of y = 1/(x − 3) for x from −2 to 8, with the domain marked.](./the-domain-of-a-rational-function-picture-1.svg)
+
 ## Why it works
 
 Division is multiplication run backward. 12 ÷ 3 = 4 because 4 × 3 = 12. So 12 ÷ 0 asks: what number times 0 gives 12? No number does, since anything times 0 is 0. An input that makes the bottom 0 therefore has no output, so it cannot be in the domain. Nothing else can go wrong. A polynomial only adds, subtracts and multiplies, and those work for every real number. So the top never causes trouble, and the bottom causes trouble only where it equals 0. That is why you look at the bottom and nowhere else.

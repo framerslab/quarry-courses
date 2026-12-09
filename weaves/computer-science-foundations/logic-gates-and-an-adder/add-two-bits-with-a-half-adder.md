@@ -76,6 +76,8 @@ drawing:
   alt: A table of the four input pairs of A and B with the half adder's carry C and sum S. For 0 and 0, C is 0 and S is 0. For 0 and 1, C is 0 and S is 1. For 1 and 0, C is 0 and S is 1. For 1 and 1, C is 1 and S is 0, which reads 10, two. The fourth row is marked. [src:wp-adder]
 ```
 
+![A table of the four input pairs of A and B with the half adder's carry C and sum S. For 0 and 0, C is 0 and S is 0. For 0 and 1, C is 0 and S is 1. For 1 and 0, C is 0 and S is 1. For 1 and 1, C is 1 and S is 0, which reads 10, two. The fourth row is marked.](./add-two-bits-with-a-half-adder-picture-1.svg)
+
 ## Why it works
 
 S is the bit for this place, and C stands for an overflow into the next place, worth twice as much, so the pair is worth 2C + S. [src:wp-adder] For 1 + 1 the two outputs read C = 1 and S = 0, which is 10, two. [src:wp-adder]

@@ -81,6 +81,8 @@ drawing:
   alt: A table of three typed values. Two spaces, kale, two spaces becomes kale. A space, red kale, a space becomes red kale, with the space between the words kept. kale with no spaces stays kale. The first row is marked. [src:psf-str-strip]
 ```
 
+![A table of three typed values. Two spaces, kale, two spaces becomes kale. A space, red kale, a space becomes red kale, with the space between the words kept. kale with no spaces stays kale. The first row is marked.](./strip-surrounding-spaces-picture-1.svg)
+
 ## Why it works
 
 `input()` drops the line break at the end of what is typed but keeps its spaces. [src:psf-input] So `'  kale'` and `'kale'` are different strings, and `len()` counts the spaces as characters. [src:psf-len] `strip()` with no argument removes whitespace from the two ends and nowhere else. [src:psf-str-strip]

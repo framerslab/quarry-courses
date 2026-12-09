@@ -85,6 +85,8 @@ drawing:
   alt: A table of two calls. k.describe on a Seed object runs Seed's describe. b.describe on a Herb object runs Herb's describe, which overrides Seed's. The second row is marked. [src:psf-inheritance]
 ```
 
+![A table of two calls. k.describe on a Seed object runs Seed's describe. b.describe on a Herb object runs Herb's describe, which overrides Seed's. The second row is marked.](./override-a-method-picture-1.svg)
+
 ## Why it works
 
 When the object has no attribute of that name, a method call searches the object's class and goes to the base class only when the name is not found there, so the derived class's definition is the one used. [src:psf-random-remarks] [src:psf-inheritance]

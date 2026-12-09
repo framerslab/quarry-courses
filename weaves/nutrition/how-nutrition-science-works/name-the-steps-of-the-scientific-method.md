@@ -20,10 +20,10 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Research and the Scientific Method'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/1-research-and-the-scientific-method/
-    accessed: "2026-12-05"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Research and the Scientific Method (Figure 1.2 and the iodine record); Evidence-Based Approach to Nutrition
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Name the steps of the scientific method
@@ -58,6 +58,8 @@ drawing:
     focus: []
   alt: A table in two columns, step number and step, with four rows.
 ```
+
+![A table in two columns, step number and step, with four rows.](./name-the-steps-of-the-scientific-method-picture-1.svg)
 
 ## Why it works
 

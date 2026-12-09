@@ -37,6 +37,8 @@ params:
 caption: 'The doubled angle 2t is the angle t laid down twice in a row: here two 45° angles make 90°.'
 ```
 
+![An angle of 90° split into 45° and 45°.](./the-double-angle-formulas-from-the-sum-formulas-picture-1.svg)
+
 ## Why it works
 
 An angle of 2t is the angle t turned twice, one copy after the other: 2t = t + t. The sum formulas for sine and cosine hold for every pair of angles, including two equal angles; the tangent sum formula holds wherever tan a and tan b exist and 1 − tan a tan b ≠ 0. Put t in for both a and b. For sine, sin(t + t) = sin t cos t + cos t sin t: the same product twice, which is 2 sin t cos t. For cosine, cos(t + t) = cos² t − sin² t, since cos t cos t is cos² t and sin t sin t is sin² t.

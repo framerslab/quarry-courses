@@ -77,6 +77,8 @@ drawing:
   alt: A table of the three passes of a for loop over the string MAP. On pass 1 the name letter holds M and the body displays M. On pass 2 it holds A and the body displays A. On pass 3 it holds P and the body displays P. These are the passes of the first worked example. The first row is marked. [src:psf-for-reference]
 ```
 
+![A table of the three passes of a for loop over the string MAP. On pass 1 the name letter holds M and the body displays M. On pass 2 it holds A and the body displays A. On pass 3 it holds P and the body displays P. These are the passes of the first worked example. The first row is marked.](./read-a-for-loop-picture-1.svg)
+
 ## Why it works
 
 Python works out the sequence once, at the `for` line. It then gives the loop name the first item and runs the body. When the body reaches its end, the loop name gets the next item and the body runs again. When there is no next item, the loop ends and Python carries on with the first line after the body. [src:psf-for-reference]

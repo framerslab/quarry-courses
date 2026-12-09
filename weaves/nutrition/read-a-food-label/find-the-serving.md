@@ -66,6 +66,8 @@ drawing:
   alt: A cracker bag lists four servings per container. A green bracket marks Serving size and 12 crackers (30 g). Two loose crackers sit beside the bag.
 ```
 
+![A cracker bag lists four servings per container. A green bracket marks Serving size and 12 crackers (30 g). Two loose crackers sit beside the bag.](./find-the-serving-picture-1.svg)
+
 ## Food labels
 
 ```quarry-labels

@@ -78,6 +78,8 @@ drawing:
   alt: A table for the call label("pens", 3). The first position ties the parameter item to the argument "pens". The second position ties the parameter count to the argument 3. The first row is marked.
 ```
 
+![A table for the call label("pens", 3). The first position ties the parameter item to the argument "pens". The second position ties the parameter count to the argument 3. The first row is marked.](./pass-an-argument-picture-1.svg)
+
 ## Why it works
 
 One function can serve many values because the body is written with names, and each call says what the names hold this time. The line `greet("Ada")` runs the body with `name` holding `"Ada"`, and `greet("Sam")` runs the same body with `name` holding `"Sam"`. [src:psf-calls]

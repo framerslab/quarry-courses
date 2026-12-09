@@ -47,6 +47,8 @@ params:
 caption: f(x) = 3 · 2^{x} passes through both given points, (2, 12) and (5, 96).
 ```
 
+![The graph of y = 3·2^x for x from −1 to 6.](./find-the-equation-from-two-points-picture-1.svg)
+
 ## Why it works
 
 For f(x) = a · b^{x} and inputs x_{1} < x_{2}, the later output divided by the earlier one is [[a · b^{x_{2}}|a · b^{x_{1}}]] = b^{x_{2} − x_{1}}, because a cancels and dividing powers of the same base subtracts the exponents. So that ratio is b to the power of the distance between the inputs, and a root finds b. Then either point gives a.

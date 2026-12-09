@@ -61,6 +61,8 @@ drawing:
   alt: A table in two columns, group and number out of 100, with two rows.
 ```
 
+![A table in two columns, group and number out of 100, with two rows.](./name-the-nutrients-older-adults-fall-short-on-picture-1.svg)
+
 ## Why it works
 
 The Guidelines say average intakes of protein foods are lower for people ages 71 and older than for adults ages 60 through 70. [src:dga-2020] They name protein foods as a common source of vitamin B12, and foods fortified with vitamin B12, such as breakfast cereals, as another. [src:dga-2020]

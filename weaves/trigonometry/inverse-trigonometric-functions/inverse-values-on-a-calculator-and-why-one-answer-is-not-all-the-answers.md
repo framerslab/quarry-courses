@@ -49,6 +49,8 @@ params:
 caption: The dashed level line y = 0.6 crosses one turn of the sine wave twice; the calculator reports only the first crossing.
 ```
 
+![The graph of y = sin x for x from 0 to 6.3, solid, beside y = 0.6, dashed.](./inverse-values-on-a-calculator-and-why-one-answer-is-not-all-the-answers-picture-1.svg)
+
 ## Why it works
 
 A key must print one number, so sin⁻¹ is the inverse function of sine on its restricted domain [−[[π|2]], [[π|2]]]: the inverse sine, giving one principal value. The equation sin t = 0.6 asks for more: every angle in a full turn with sine 0.6. Sine is the height of a point on the unit circle, and a level line at height 0.6 cuts the circle twice, at mirror images across the vertical axis. The mirror of α stops α short of a half turn: π − α. The mode matters because one angle has two names, 36.87° and 0.6435 radians, and the calculator prints the name its mode asks for.

@@ -35,6 +35,8 @@ params:
 caption: The legs x = cos θ and y = sin θ and the radius 1 form a right triangle, so cos²θ + sin²θ = 1, where θ is the angle this lesson calls t.
 ```
 
+![The unit circle with the point P at 30° and its legs labelled x = cos θ and y = sin θ.](./the-pythagorean-identities-from-the-unit-circle-picture-1.svg)
+
 ## Why it works
 
 Every point on the unit circle is 1 unit from the center, so by the Pythagorean theorem every point (x, y) on it obeys x² + y² = 1. The point at angle t is (cos t, sin t). Put cos t for x and sin t for y: cos²t + sin²t = 1. Nothing about t was special, so this holds for every angle, which makes it an identity. Dividing both sides of a true equation by the same nonzero amount keeps it true, so dividing by cos²t or by sin²t gives the other two forms, each true wherever the amount you divided by is not 0.

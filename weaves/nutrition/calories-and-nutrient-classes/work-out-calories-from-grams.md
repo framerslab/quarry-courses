@@ -95,6 +95,8 @@ drawing:
   alt: 'A table for the FDA’s sample lasagna label, worked with the general numbers. Fat: 9 grams times 9 is 81 calories. Carbohydrate: 34 grams times 4 is 136 calories. Protein: 15 grams times 4 is 60 calories. The estimate is 81 plus 136 plus 60, which is 277 calories.'
 ```
 
+![A table for the FDA’s sample lasagna label, worked with the general numbers. Fat: 9 grams times 9 is 81 calories. Carbohydrate: 34 grams times 4 is 136 calories. Protein: 15 grams times 4 is 60 calories. The estimate is 81 plus 136 plus 60, which is 277 calories.](./work-out-calories-from-grams-picture-1.svg)
+
 ## Why it works
 
 The textbook Human Nutrition gives the same three numbers in kilocalories: nine per gram of lipids, four per gram of digestible carbohydrates and four per gram of proteins. [src:hawaii-nutrients]

@@ -79,6 +79,8 @@ drawing:
   alt: 'A table of three cases over time. Energy in the same as energy out: weight stays the same. More in than out: weight goes up. More out than in: weight goes down.'
 ```
 
+![A table of three cases over time. Energy in the same as energy out: weight stays the same. More in than out: weight goes up. More out than in: weight goes down.](./compare-energy-in-and-energy-out-picture-1.svg)
+
 ## Why it works
 
 The institute states three cases. The same amount of energy in and energy out over time means weight stays the same. [src:nhlbi-energy-balance] More in than out over time means weight gain. [src:nhlbi-energy-balance] More out than in over time means weight loss. [src:nhlbi-energy-balance]

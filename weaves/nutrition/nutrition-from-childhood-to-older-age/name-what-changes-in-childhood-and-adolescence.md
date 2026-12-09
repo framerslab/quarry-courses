@@ -65,6 +65,8 @@ drawing:
   alt: A table in two columns, stage and need, with four rows.
 ```
 
+![A table in two columns, stage and need, with four rows.](./name-what-changes-in-childhood-and-adolescence-picture-1.svg)
+
 ## Why it works
 
 The 2025–2030 Guidelines say adequate calcium and vitamin D are vital for peak bone mass in adolescence. [src:dga-2025] The 2020–2025 edition says dietary patterns established in childhood and adolescence tend to continue into adult years. [src:dga-2020]

@@ -55,6 +55,8 @@ drawing:
   alt: A table in two columns, value and needs met out of 100, with two rows.
 ```
 
+![A table in two columns, value and needs met out of 100, with two rows.](./tell-the-ear-from-the-rda-picture-1.svg)
+
 ## Why it works
 
 The textbook says a committee of nutrition experts sets each EAR from the scientific literature, choosing one bodily function as its criterion; for calcium the criterion is maximizing bone health. [src:hawaii-dri] The EAR is the foundation on which the RDA is set. [src:hawaii-dri]

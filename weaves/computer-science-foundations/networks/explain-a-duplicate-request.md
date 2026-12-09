@@ -69,6 +69,8 @@ drawing:
   alt: A table of piece 2 arriving twice. Piece 2 arrives and fills slot 2 with -AT-, and Kai sends ACK 2. ACK 2 is lost. Ana's time runs out and piece 2 arrives again; slot 2 keeps the -AT- it holds, and Kai sends ACK 2 again. The last row is marked. [src:fg-transport]
 ```
 
+![A table of piece 2 arriving twice. Piece 2 arrives and fills slot 2 with -AT-, and Kai sends ACK 2. ACK 2 is lost. Ana's time runs out and piece 2 arrives again; slot 2 keeps the -AT- it holds, and Kai sends ACK 2 again. The last row is marked.](./explain-a-duplicate-request-picture-1.svg)
+
 ## Why it works
 
 From the sender's side, a lost piece and a lost acknowledgment look the same: no answer. So the timeout sends the piece again in both cases, and some resends are duplicates. [src:fg-transport]

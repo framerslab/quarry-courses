@@ -177,6 +177,26 @@ A common fault is a stance that is too wide: the balance gets worse and moving g
   caption: The two big knuckles at the top of the fist are the part that lands [src:fightcamp-punch-numbers].
 ```
 
+![Orthodox stance seen from above, with the opponent at the top.](./stance-and-guard-picture-1.svg)
+
+![Southpaw stance seen from above, with the opponent at the top.](./stance-and-guard-picture-2.svg)
+
+![Orthodox stance seen from the side: the left foot flat in front, the rear heel lifted, both knees bent, both fists up by the chin and the elbows down by the ribs.](./stance-and-guard-picture-3.svg)
+
+![Southpaw stance seen from the side: the right foot flat in front, the rear heel lifted, both knees bent, both fists up by the chin and the elbows down by the ribs.](./stance-and-guard-picture-4.svg)
+
+![The guard seen from the front, with both hands up beside the chin and the elbows close to the ribs.](./stance-and-guard-picture-5.svg)
+
+![The guard seen from the front, with both hands up beside the chin and the elbows close to the ribs.](./stance-and-guard-picture-6.svg)
+
+![A boxer seen from the side in the orthodox stance, with four labels: the lead hand and the lead foot in front, the rear hand and the rear foot behind.](./stance-and-guard-picture-7.svg)
+
+![A boxer seen from the side in the southpaw stance, with four labels: the lead hand and the lead foot in front, the rear hand and the rear foot behind.](./stance-and-guard-picture-8.svg)
+
+![The palm side of a fist, with a cross: the fingers are closed over the thumb, whose end is hidden under them.](./stance-and-guard-picture-9.svg)
+
+![A fist seen from the front with two knuckles marked, the two nearest the thumb: these two land.](./stance-and-guard-picture-10.svg)
+
 ## Quick checks
 
 ```quarry-quick

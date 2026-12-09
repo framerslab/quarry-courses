@@ -73,6 +73,8 @@ drawing:
   alt: A table of three modes. r reads and keeps the file's lines. w writes and erases the lines that were there. a adds to the end and keeps them. The w row is marked. [src:psf-reading-writing-files]
 ```
 
+![A table of three modes. r reads and keeps the file's lines. w writes and erases the lines that were there. a adds to the end and keeps them. The w row is marked.](./open-and-close-a-text-file-picture-1.svg)
+
 ## Why it works
 
 A file object reads and writes strings in text mode. On a file newly opened to read, `f.read()` returns the whole file as one string, and a loop over the file gives one line at a time with its `\n` still at the end when the line has one, so `print(line, end="")` prints it without a second line break. [src:psf-file-methods] On a file opened with `"w"` or `"a"`, `f.write(s)` writes the string and returns the number of characters written. [src:psf-file-methods]

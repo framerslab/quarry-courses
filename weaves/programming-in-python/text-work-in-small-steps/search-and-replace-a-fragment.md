@@ -75,6 +75,8 @@ drawing:
   alt: 'A table of three questions about the string bed 3, bed 4. Whether bed is in it: True. Where bed first appears: index 0. Where pot appears: -1, because it does not. The pot row is marked. [src:psf-sequence-operations] [src:psf-str-find]'
 ```
 
+![A table of three questions about the string bed 3, bed 4. Whether bed is in it: True. Where bed first appears: index 0. Where pot appears: -1, because it does not. The pot row is marked.](./search-and-replace-a-fragment-picture-1.svg)
+
 ## Why it works
 
 find counts from 0, as indexing does, so 0 means the fragment starts the string and is a real match; only -1 means it is not there. [src:psf-str-find] The documentation advises `in` when the only question is whether the fragment is there. [src:psf-str-find]

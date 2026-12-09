@@ -79,6 +79,8 @@ params:
 caption: 'The dots are points on the graph of f(x) = x³ − 12x from x = −3 to x = 3, and the curve between them is not drawn: the hilltop touches the flat ceiling line at height 16, the valley touches the flat floor line at height −16, and the two end dots reach neither.'
 ```
 
+![The graph of y = 16 for x from −4 to 4.](./largest-and-smallest-values-on-an-interval-picture-1.svg)
+
 ## Why it works
 
 The graph of a polynomial is one unbroken curve. Drawing it from the left end of a closed interval to the right end, your pen never leaves the paper, so it must reach a highest height and a lowest height. Where can the highest point be? If it sits strictly inside the interval, the graph on both sides of it is no higher, so it is a hilltop: a local maximum. The only other places are the two ends. So you compare hilltops and end heights, and nothing else. Swap highest for lowest and the same argument gives valleys and ends.

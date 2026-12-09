@@ -44,6 +44,8 @@ params:
 caption: The line adds 2 at every step; the curve y = 2^{x} doubles at every step.
 ```
 
+![The graph of y = 2^x for x from −2 to 5, solid, beside y = 2x + 1, dashed.](./linear-growth-adds-exponential-growth-multiplies-picture-1.svg)
+
 ## Why it works
 
 Equal steps of adding give equal rises, which is what a straight line is: the slope stays the same. Equal steps of multiplying give equal ratios instead. After n steps of multiplying by b the starting amount has been multiplied by b, n times over, which is b^{n}. So the number of steps lands in the exponent, and the output changes by a bigger amount at each step when b is greater than 1.

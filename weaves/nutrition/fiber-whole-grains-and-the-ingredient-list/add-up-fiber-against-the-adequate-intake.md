@@ -21,9 +21,9 @@ quarry:
     title: 'Human Nutrition: 2020 Edition, Carbohydrates and Personal Diet Choices'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/4-carbohydrates-and-personal-diet-choices/
     accessed: "2026-12-07"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: How Many Carbohydrates Does a Person Need?; Dietary Sources of Carbohydrates; Understanding Carbohydrates from Product Information
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
   - id: hn-intro
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Chapter 4, Introduction (Carbohydrates)'
@@ -64,6 +64,8 @@ drawing:
     focus: []
   alt: A table in two columns, food and grams of fiber, with four rows.
 ```
+
+![A table in two columns, food and grams of fiber, with four rows.](./add-up-fiber-against-the-adequate-intake-picture-1.svg)
 
 ## Why it works
 

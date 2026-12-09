@@ -69,6 +69,8 @@ drawing:
   alt: A table of the message MEET-AT-NOON split into three pieces of 4 characters. Piece 1 of 3 holds MEET, piece 2 of 3 holds -AT- and piece 3 of 3 holds NOON. The row for piece 2 is marked. [src:ap-csp-ced]
 ```
 
+![A table of the message MEET-AT-NOON split into three pieces of 4 characters. Piece 1 of 3 holds MEET, piece 2 of 3 holds -AT- and piece 3 of 3 holds NOON. The row for piece 2 is marked.](./split-a-message-into-numbered-pieces-picture-1.svg)
+
 ## Why it works
 
 The number of pieces is the message length divided by 4, rounded up. `MEET-AT-NOON` has 12 characters, so it makes exactly 3 pieces; `MEET-AT-NOON.` has 13, so it makes 4, and the fourth holds only the period. [src:ap-csp-ced]

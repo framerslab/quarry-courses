@@ -68,6 +68,8 @@ drawing:
   alt: A table in three columns, body weight, low end and high end, with three rows.
 ```
 
+![A table in three columns, body weight, low end and high end, with three rows.](./work-out-a-protein-goal-picture-1.svg)
+
 ## Why it works
 
 The table of daily servings lists serving sizes for protein foods, among them 3 ounces of cooked meat, poultry or seafood, 1 egg, and ½ cup of beans, peas or lentils. [src:dga-2025-servings] The edition also asks for baked, broiled, roasted, stir-fried or grilled cooking in place of deep frying. [src:dga-2025]

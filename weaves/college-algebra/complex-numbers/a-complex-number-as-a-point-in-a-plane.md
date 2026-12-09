@@ -66,6 +66,8 @@ params:
 caption: The horizontal line through 0 is the real axis, and the dot for 3 + 2i sits 3 units to the right of 0 and 2 units up.
 ```
 
+![The graph of y = 0 for x from −5 to 5.](./a-complex-number-as-a-point-in-a-plane-picture-1.svg)
+
 ## Why it works
 
 The sum 3 + 2i cannot be squeezed into one real number. The piece 2i is not on the number line: its square is (2i)² = 4i² = −4, and no real number has a negative square. So 3 and 2i are unlike things, like 3 dollars and 2 hours, and you must keep both. Two separate amounts need two directions, which is a flat plane. Putting the real part on the horizontal line is a convention. It is chosen so the real numbers stay where they always were, on the old number line, while the new numbers fill the space above and below it.

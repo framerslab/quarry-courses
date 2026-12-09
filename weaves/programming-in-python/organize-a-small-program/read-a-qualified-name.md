@@ -97,6 +97,8 @@ drawing:
   alt: A table of three forms of import. import math binds math, and you write math.sqrt of 16. from math import sqrt binds sqrt, and you write sqrt of 16 with no module name. import math as m binds m, and you write m.sqrt of 16. The second row is marked. [src:psf-more-on-modules]
 ```
 
+![A table of three forms of import. import math binds math, and you write math.sqrt of 16. from math import sqrt binds sqrt, and you write sqrt of 16 with no module name. import math as m binds m, and you write m.sqrt of 16. The second row is marked.](./read-a-qualified-name-picture-1.svg)
+
 ## Why it works
 
 `from math import sqrt, pi` binds the listed names in your program and does not bind `math`, so in a file where no statement binds `math`, `math.pi` raises a NameError. [src:psf-more-on-modules] [src:psf-name-error] `import math as m` imports the module in the same way as `import math`; the only difference is the name it is bound to. [src:psf-more-on-modules]

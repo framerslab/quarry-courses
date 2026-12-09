@@ -72,6 +72,8 @@ drawing:
   alt: A table in two columns, detail and entry, with four rows.
 ```
 
+![A table in two columns, detail and entry, with four rows.](./read-a-food-record-picture-1.svg)
+
 ## Why it works
 
 The primer says the record is open-ended, so there is no limit to the number of items that can be reported. [src:nci-record] It says a record is traditionally kept on paper but can also be completed on the Internet or on electronic devices. [src:nci-record-capture]

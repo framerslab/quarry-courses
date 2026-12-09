@@ -43,6 +43,8 @@ params:
 caption: '$100 growing 10% a year: each balance is the one before it times 1.10.'
 ```
 
+![A table of the inputs year and the outputs balance ($): 0 gives 100, 1 gives 110, 2 gives 121 and 3 gives 133.10.](./growth-and-decay-by-a-percent-picture-1.svg)
+
 ## Why it works
 
 Adding 3% of an amount A to A gives A + 0.03A = A(1 + 0.03) = 1.03A, by the distributive property. So growing by a fixed percent is the same as multiplying by 1 + r, and doing it t times multiplies by (1 + r)^{t}. Losing 15% leaves A − 0.15A = 0.85A, the same reasoning with a minus sign.

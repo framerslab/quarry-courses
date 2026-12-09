@@ -35,6 +35,8 @@ params:
 caption: An angle of elevation of 38° from the level ground to the line of sight.
 ```
 
+![An angle of 38°, turned counterclockwise from the positive x axis.](./angles-of-elevation-and-depression-picture-1.svg)
+
 ## Why it works
 
 The horizontal line through the upper point and the horizontal line through the lower point are parallel, and the line of sight crosses both, so the angle of depression at the upper point equals the angle of elevation at the lower point (alternate interior angles). The vertical height and the horizontal distance meet at a right angle, so the ratios of the earlier lessons apply.

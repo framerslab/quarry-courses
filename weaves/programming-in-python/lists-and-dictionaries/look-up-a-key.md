@@ -65,6 +65,8 @@ drawing:
   alt: A table of the dictionary phone after the worked example runs. The key Ada holds 4100, the key Ben 4139 and the key Cy 4127. The row for Ada is marked, since its value was replaced. [src:psf-dictionaries]
 ```
 
+![A table of the dictionary phone after the worked example runs. The key Ada holds 4100, the key Ben 4139 and the key Cy 4127. The row for Ada is marked, since its value was replaced.](./look-up-a-key-picture-1.svg)
+
 ## Why it works
 
 A list is indexed by whole-number positions; a dictionary is indexed by its keys. Strings and numbers can be keys. [src:psf-dictionaries]

@@ -72,6 +72,8 @@ drawing:
   alt: A table in two columns, line and what it says, with four rows.
 ```
 
+![A table in two columns, line and what it says, with four rows.](./read-a-supplement-facts-panel-picture-1.svg)
+
 ## Why it works
 
 FDA says no law or regulation limits the serving size of a dietary supplement or the amount of a dietary ingredient in a serving; the manufacturer decides. [src:fda-supp] The NIH Office of Dietary Supplements says supplements come in forms such as tablets, capsules, gummies and powders, and that the manufacturer suggests the serving size. [src:ods]

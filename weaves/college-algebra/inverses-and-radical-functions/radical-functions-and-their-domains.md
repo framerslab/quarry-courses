@@ -56,6 +56,10 @@ params:
 caption: The graph of y = √{2x + 6} starts at (−3, 0) and runs right, so its shadow on the x-axis, the domain, is [−3, ∞).
 ```
 
+![The graph of y = √(2(x + 3)) for x from −6 to 8, with the domain and the range marked.](./radical-functions-and-their-domains-picture-1.svg)
+
+![The graph of y = √(2(x + 3)) for x from −6 to 8, with the domain and the range marked.](./radical-functions-and-their-domains-picture-2.svg)
+
 ## Why it works
 
 Squaring never gives a negative: 3² = 9, (−3)² = 9 and 0² = 0. So no real number squares to −9, and √{−9} is not a real number. That is the whole reason the inside of a square root must be 0 or more. Cubing is different because it keeps the sign: 2³ = 8 and (−2)³ = −8. So ∛(−8) = −2 is a real answer. Every real number, negative or not, is the cube of exactly one real number, which is why a cube root never turns an input away.

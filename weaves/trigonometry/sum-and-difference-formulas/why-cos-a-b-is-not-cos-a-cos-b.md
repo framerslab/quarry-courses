@@ -37,6 +37,8 @@ params:
 caption: 'Turn a = 45°, then b = 45° more from where you stopped: together they make one 90° turn, and cos(a + b) is the cosine of that whole turn.'
 ```
 
+![An angle of 90° split into 45° and 45°.](./why-cos-a-b-is-not-cos-a-cos-b-picture-1.svg)
+
 ## Why it works
 
 Every cosine is an x coordinate on the unit circle, so no cosine is bigger than 1. Yet cos a + cos b reaches 1 + 1 = 2 when a = b = 0, so the two sides cannot always agree. Sharper still, keep any a and put b = 0. Turning by 0 changes nothing, so the left side is cos a, while the right side is cos a + cos 0 = cos a + 1. No number equals itself plus 1. One failing case, called a counterexample, is enough to throw a rule out.

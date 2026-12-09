@@ -85,6 +85,8 @@ drawing:
   alt: A table of two places. In the file you run, __name__ is the string __main__. In the imported math module, __name__ is math. The first row is marked. [src:psf-main] [src:psf-modules]
 ```
 
+![A table of two places. In the file you run, __name__ is the string __main__. In the imported math module, __name__ is math. The first row is marked.](./trace-the-programs-entry-point-picture-1.svg)
+
 ## Why it works
 
 A `def` line defines a function and does not run its body; Python runs the file from top to bottom, so a file made only of definitions does nothing visible. [src:psf-defining-functions] When the comparison at the bottom is True, the indented `main()` line calls main, after every function it uses has been defined above. [src:psf-main]

@@ -20,10 +20,10 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, The Atom'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/8-the-atom/
-    accessed: "2026-12-05"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: 'Metabolism Overview; Table 8.1 Metabolic Pathways; Catabolism: The Breakdown; Anabolism: The Building; Energy Storage'
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Say how the body stores extra energy
@@ -57,6 +57,8 @@ drawing:
     focus: []
   alt: A table in three columns, store, where and built by, with two rows.
 ```
+
+![A table in three columns, store, where and built by, with two rows.](./say-how-the-body-stores-extra-energy-picture-1.svg)
 
 ## Why it works
 

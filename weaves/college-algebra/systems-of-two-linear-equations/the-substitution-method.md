@@ -48,6 +48,8 @@ params:
 caption: y = 2x + 1 and y = −1.5x + 8 meet at (2, 5).
 ```
 
+![The graph of y = 2x + 1 for x from −1 to 5, solid, beside y = −1.5x + 8, dashed.](./the-substitution-method-picture-1.svg)
+
 ## Why it works
 
 Every solution of the system makes y equal to 2x + 1, so in a solution the two are the same number and either can be written in the other equation. That gives one equation in x alone, whose solutions are the x values of the system's solutions, and the first equation then gives each y. When that equation has one solution, so does the system; when x cancels, a false statement means no solution and a true one means every x works with y = 2x + 1.

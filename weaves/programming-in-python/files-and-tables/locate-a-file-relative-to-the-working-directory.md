@@ -101,6 +101,8 @@ drawing:
   alt: A table of the parts of the path data/seeds.txt. Its name is seeds.txt, its suffix is .txt and its parent is data. The whole path is marked. [src:psf-pathlib-properties]
 ```
 
+![A table of the parts of the path data/seeds.txt. Its name is seeds.txt, its suffix is .txt and its parent is data. The whole path is marked.](./locate-a-file-relative-to-the-working-directory-picture-1.svg)
+
 ## Why it works
 
 `open()` takes a path that is absolute or relative to the current working directory. [src:psf-open] So the same program can find `data/seeds.txt` when it runs from one folder and fail from another, with no change to its code. [src:psf-open] [src:psf-file-not-found-error]

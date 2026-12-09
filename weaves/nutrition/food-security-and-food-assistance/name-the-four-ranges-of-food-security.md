@@ -65,6 +65,8 @@ drawing:
   alt: A table in two columns, range and group, with four rows.
 ```
 
+![A table in two columns, range and group, with four rows.](./name-the-four-ranges-of-food-security-picture-1.svg)
+
 ## Why it works
 
 USDA introduced these labels in 2006 after a review by the Committee on National Statistics of the National Academies, and the methods stayed the same, so statistics for 2005 to 2024 compare directly with those for earlier years. [src:ers-def]

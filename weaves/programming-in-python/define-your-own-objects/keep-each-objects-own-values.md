@@ -76,6 +76,8 @@ drawing:
   alt: A table of two names of the Seed class. kind is kept on the class and shared by every object. name is kept on each object and not shared. The second row is marked. [src:psf-class-and-instance-variables]
 ```
 
+![A table of two names of the Seed class. kind is kept on the class and shared by every object. name is kept on each object and not shared. The second row is marked.](./keep-each-objects-own-values-picture-1.svg)
+
 ## Why it works
 
 There is one class, so a value assigned in its body exists once, and every instance with no attribute of that name of its own reads the same one. [src:psf-class-and-instance-variables] [src:psf-random-remarks] `__init__` runs once per new object, so `self.name = name` gives each object a value of its own. [src:psf-class-objects]

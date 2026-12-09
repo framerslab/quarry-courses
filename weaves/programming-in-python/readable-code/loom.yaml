@@ -1,0 +1,10 @@
+slug: readable-code
+title: Readable code
+kind: unit
+summary: Write comments Python skips, choose names Python accepts, keep clear of the keywords, name things the way the style guide does, and space a line the way the style guide does.
+ordering: manual
+relationships:
+- targetSlug: functions
+  type: extends
+- targetSlug: organize-a-small-program
+  type: extends

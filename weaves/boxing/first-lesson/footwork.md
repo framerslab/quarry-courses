@@ -127,6 +127,22 @@ Rocking onto the heel of your lead foot is a common fault as you move back. To f
   caption: 'A step toward your rear side: the rear foot first [src:expertboxing-beginners-guide].'
 ```
 
+![Orthodox feet seen from above with an arrow forward from each: the left, lead foot is numbered 1 and the rear foot 2.](./footwork-picture-1.svg)
+
+![Southpaw feet seen from above with an arrow forward from each: the right, lead foot is numbered 1 and the rear foot 2.](./footwork-picture-2.svg)
+
+![Orthodox feet seen from above with an arrow back from each: the right, rear foot is numbered 1 and the lead foot 2.](./footwork-picture-3.svg)
+
+![Southpaw feet seen from above with an arrow back from each: the left, rear foot is numbered 1 and the lead foot 2.](./footwork-picture-4.svg)
+
+![Orthodox feet seen from above with an arrow to the left from each: the left, lead foot is numbered 1 and the rear foot 2.](./footwork-picture-5.svg)
+
+![Southpaw feet seen from above with an arrow to the right from each: the right, lead foot is numbered 1 and the rear foot 2.](./footwork-picture-6.svg)
+
+![Orthodox feet seen from above with an arrow to the right from each: the right, rear foot is numbered 1 and the lead foot 2.](./footwork-picture-7.svg)
+
+![Southpaw feet seen from above with an arrow to the left from each: the left, rear foot is numbered 1 and the lead foot 2.](./footwork-picture-8.svg)
+
 ## Quick checks
 
 ```quarry-quick

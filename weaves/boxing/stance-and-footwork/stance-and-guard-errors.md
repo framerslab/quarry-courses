@@ -130,6 +130,18 @@ England Boxing's handbook names a flat back heel and a stance too square on to t
   caption: The guard from the front.
 ```
 
+![Orthodox stance seen from above, with the opponent at the top.](./stance-and-guard-errors-picture-1.svg)
+
+![Southpaw stance seen from above, with the opponent at the top.](./stance-and-guard-errors-picture-2.svg)
+
+![Orthodox stance seen from the side: the left foot flat in front, the rear heel lifted, both knees bent, both fists up by the chin and the elbows down by the ribs.](./stance-and-guard-errors-picture-3.svg)
+
+![Southpaw stance seen from the side: the right foot flat in front, the rear heel lifted, both knees bent, both fists up by the chin and the elbows down by the ribs.](./stance-and-guard-errors-picture-4.svg)
+
+![The guard seen from the front, with both hands up beside the chin and the elbows close to the ribs.](./stance-and-guard-errors-picture-5.svg)
+
+![The guard seen from the front, with both hands up beside the chin and the elbows close to the ribs.](./stance-and-guard-errors-picture-6.svg)
+
 ## Quick checks
 
 ```quarry-quick

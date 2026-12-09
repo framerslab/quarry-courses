@@ -60,6 +60,8 @@ params:
 caption: 'The solid line is f and the dashed line is f^{−1}: each labeled point on one line is a labeled point on the other with its two numbers traded, and (−1, −1) stays where it is.'
 ```
 
+![The graph of y = 2x + 1 for x from −3 to 6, solid, beside y = 0.5x − 0.5, dashed.](./reading-an-inverse-from-a-table-and-from-a-graph-picture-1.svg)
+
 ## Why it works
 
 Earlier in this unit you saw that f(a) = b means f^{−1}(b) = a. A table column with a on top and b underneath says f(a) = b, so the same column turned upside down says f^{−1}(b) = a. A point (a, b) on a graph says the same thing a column does, so the inverse function owns the point (b, a). Why a mirror? Fold the page along the line y = x. The fold lays the x-axis onto the y-axis, so 'a across and b up' becomes 'b across and a up'. That is the point (b, a).

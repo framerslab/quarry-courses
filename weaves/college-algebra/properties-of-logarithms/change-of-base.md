@@ -45,6 +45,8 @@ params:
 caption: log_{b} 50 for several bases b, each found as [[ln 50|ln b]].
 ```
 
+![A table of the inputs b and the outputs log_b 50: 2 gives 5.6439, 3 gives 3.5609, 5 gives 2.4307, 6 gives 2.1833 and 10 gives 1.699.](./change-of-base-picture-1.svg)
+
 ## Why it works
 
 Taking a logarithm of both sides of b^{y} = x and bringing y down with the power rule leaves y times a fixed number, log b, equal to log x. Dividing by that fixed number gives log_{b} x. The division is allowed because b ≠ 1 makes log b nonzero.

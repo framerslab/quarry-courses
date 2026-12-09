@@ -59,6 +59,8 @@ drawing:
   alt: A table in two columns, value and what it marks, with four rows.
 ```
 
+![A table in two columns, value and what it marks, with four rows.](./name-the-four-reference-values-picture-1.svg)
+
 ## Why it works
 
 The textbook says each DRI value is derived in a different way. [src:hawaii-dri] It says the DRIs are also used by health-care professionals and policy makers to set nutritional recommendations for special groups of people. [src:hawaii-dri]

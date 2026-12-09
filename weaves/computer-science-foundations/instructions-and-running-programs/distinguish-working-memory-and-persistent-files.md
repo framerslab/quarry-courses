@@ -66,6 +66,8 @@ drawing:
   alt: A table of two places a computer holds data. RAM is fast, and a hard disk is slower. What RAM holds is lost when the power goes; a hard disk keeps it. The hard disk row is marked. [src:wp-computer-data-storage]
 ```
 
+![A table of two places a computer holds data. RAM is fast, and a hard disk is slower. What RAM holds is lost when the power goes; a hard disk keeps it. The hard disk row is marked.](./distinguish-working-memory-and-persistent-files-picture-1.svg)
+
 ## Why it works
 
 Registers are the fastest storage of all, and RAM is much faster than a disk, so a program runs from memory and keeps its files on storage. [src:wp-computer-data-storage]

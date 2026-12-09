@@ -62,6 +62,8 @@ params:
 caption: 'Notice the split at 0: the zeros 2 and 3 of x³ − 4x² + x + 6 sit on the positive side, where f(x) allowed 2 or 0, and −1 sits on the negative side, where f(−x) allowed exactly 1.'
 ```
 
+![A number line with the intervals (−∞, 0) and (0, ∞) marked, and a tick at −1, 2 and 3.](./descartes-rule-of-signs-picture-1.svg)
+
 ## Why it works
 
 When x is positive, every power of x is positive, so each term carries the sign of its coefficient. If all the signs match, the terms pile up in one direction and can never cancel to 0, so there is no positive zero. Canceling needs a switch between plus and minus, and each positive zero uses up at least one switch. The count can fall short only by 2, 4, and so on, because the sign changes and the positive zeros are always both odd or both even. Swapping x for −x flips the graph left to right, so the negative zeros of f(x) become the positive zeros of f(−x).

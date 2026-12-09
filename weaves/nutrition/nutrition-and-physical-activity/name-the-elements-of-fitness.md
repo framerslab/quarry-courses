@@ -20,10 +20,10 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, The Essential Elements of Physical Fitness'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/16-essential-elements-of-physical-fitness/
-    accessed: "2026-12-05"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Cardiorespiratory Endurance; Muscle Strength; Flexibility; Body Composition; Metabolic Fitness; Physical Activity Recommendations
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Name the elements of fitness
@@ -58,6 +58,8 @@ drawing:
     focus: []
   alt: A table in two columns, kind and feature, with four rows.
 ```
+
+![A table in two columns, kind and feature, with four rows.](./name-the-elements-of-fitness-picture-1.svg)
 
 ## Why it works
 

@@ -63,6 +63,8 @@ params:
 caption: On one turn the dashed y = sin t meets the line y = [[1|2]] twice, while the solid y = sin 2t fits two waves into the same stretch and meets it four times, at the four answers.
 ```
 
+![The graph of y = sin 2x for x from 0 to 2π, solid, beside y = sin x, dashed.](./equations-with-a-multiple-of-the-angle-picture-1.svg)
+
 ## Why it works
 
 Take one turn, 0 <= t < 2π, and multiply every part by 2. Multiplying by a positive number keeps the inequality signs, so 0 <= 2t < 4π: the angle inside the sine covers two full turns. Sine repeats every full turn, so each solution on the first turn has a partner on the second, 2π later. Two turns, twice as many solutions; with 3t, three turns and three times as many. If you searched 2t only from 0 to 2π, dividing by 2 would give only values of t from 0 to π, losing every answer in the second half of the turn.

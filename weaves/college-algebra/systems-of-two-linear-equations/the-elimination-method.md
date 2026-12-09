@@ -49,6 +49,8 @@ params:
 caption: y = −1.5x + 6 and y = 2.5x − 2 meet at (2, 3).
 ```
 
+![The graph of y = −1.5x + 6 for x from −1 to 5, solid, beside y = 2.5x − 2, dashed.](./the-elimination-method-picture-1.svg)
+
 ## Why it works
 
 If two equations are true for the same pair, then adding their left sides and their right sides gives another true equation for that pair, and so does multiplying an equation by a number other than 0. Choosing the multipliers so one unknown's coefficients are opposite makes that unknown cancel, which leaves one equation in the other unknown, or, when that one cancels too, a statement with no unknown such as 0 = 0 or 0 = 2. Multiplying by 0 is not allowed, because it would turn the equation into 0 = 0 and lose it. No solution is gained either: keeping one original equation beside the sum, subtracting the right multiple of it gives back the other equation's multiple, and dividing by that nonzero multiplier gives back the other equation, so the new pair of equations has the same solutions as the old.

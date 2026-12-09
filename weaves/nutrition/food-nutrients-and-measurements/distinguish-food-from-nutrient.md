@@ -61,6 +61,8 @@ drawing:
 text: The front of a fictional Cinnamon Oat Cup sits beside a label excerpt. Its serving is 50 g, with 5 g of protein and 2 mg of iron per serving.
 ```
 
+![The front of a fictional Cinnamon Oat Cup sits beside a label excerpt. Its serving is 50 g, with 5 g of protein and 2 mg of iron per serving.](./distinguish-food-from-nutrient-picture-1.svg)
+
 ## Food labels
 
 ```quarry-labels

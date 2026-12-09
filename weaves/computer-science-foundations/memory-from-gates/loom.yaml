@@ -1,0 +1,8 @@
+slug: memory-from-gates
+title: Memory from gates
+kind: unit
+summary: Hold a bit with a latch of two NOR gates, store a bit when the clock rises with a D flip-flop, group flip-flops into a register, and find a value in memory by its address.
+ordering: manual
+relationships:
+- targetSlug: logic-gates-and-an-adder
+  type: extends

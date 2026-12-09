@@ -81,6 +81,8 @@ drawing:
   alt: A table of the list scores after each line. At the start it holds 7, 4 and 9, three items. After scores[1] = 6 it holds 7, 6 and 9, still three. After scores.append(10) it holds 7, 6, 9 and 10, four items. The row for scores[1] = 6 is marked. [src:psf-lists]
 ```
 
+![A table of the list scores after each line. At the start it holds 7, 4 and 9, three items. After scores\[1\] = 6 it holds 7, 6 and 9, still three. After scores.append(10) it holds 7, 6, 9 and 10, four items. The row for scores\[1\] = 6 is marked.](./update-an-item-by-index-picture-1.svg)
+
 ## Why it works
 
 In `scores[1] = 6` the left side names one place in the list. Python puts the new value there and the old value, 4, is gone. The other items and the length do not change. [src:psf-lists]

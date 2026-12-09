@@ -34,6 +34,10 @@ params:
 caption: At [[π|4]] the height and the across are both [[√{2}|2]], so tan [[π|4]] = 1 and arctan 1 = [[π|4]]; every arctan answer ends on the right half of the circle, never at its very top or bottom.
 ```
 
+![The unit circle with the point π/4 at 45° and its legs labelled x = cos θ and y = sin θ.](./the-inverse-tangent-picture-1.svg)
+
+![The unit circle with the point π/4 at 45° and its legs labelled x = cos θ and y = sin θ.](./the-inverse-tangent-picture-2.svg)
+
 ## Why it works
 
 Tangent repeats every half turn, so one number is the tangent of many angles: tan [[π|4]] = tan [[5π|4]] = 1. To get one answer we keep one piece of the tangent graph that rises through every number exactly once. Choosing the piece from −[[π|2]] to [[π|2]] is a convention: it is unbroken, holds 0, and is the right half of the circle that arcsin uses. Without one agreed piece, arctan(−1) could be −[[π|4]] to one person and [[3π|4]] to another. The ends are left out because cos θ = 0 there, and tangent, sine ÷ cosine, would divide by zero.

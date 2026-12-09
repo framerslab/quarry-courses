@@ -66,6 +66,8 @@ drawing:
   alt: A table of two names that are both spelled count. The local count holds 0 inside the function reset and is gone after the call. The global count is not changed inside reset and holds 5 after the call. The row for the global name is marked.
 ```
 
+![A table of two names that are both spelled count. The local count holds 0 inside the function reset and is gone after the call. The global count is not changed inside reset and holds 5 after the call. The row for the global name is marked.](./trace-a-local-name-picture-1.svg)
+
 ## Why it works
 
 Python decides which names are local to a function from its definition, before any call runs: the parameters named in the `def` line and every name the body assigns. At the start of each call the parameters get their values, and each other local name has no value until its assignment line runs. [src:psf-naming] When the body uses a parameter or a name that it assigns anywhere in the body, even on a line above the assignment, Python uses the local name. [src:psf-naming] For any other name it looks among the global names, and after those among Python's built-in names, which is where `print` is found. [src:psf-defining-functions]

@@ -60,6 +60,8 @@ params:
 caption: Plot the height sin t against the angle t and you get this wave. On each turn of length 2π it meets the line y = [[1|2]] twice, and the same pair comes back one turn later.
 ```
 
+![The graph of y = sin x for x from 0 to 4π, with the period marked.](./what-it-means-to-solve-a-trigonometric-equation-picture-1.svg)
+
 ## Why it works
 
 On the unit circle, sin t is the height of the point at angle t. A level (horizontal) line at height [[1|2]] cuts the circle at exactly two points, so the equation holds at their angles and fails everywhere else. The circle is the same on both sides of the vertical axis, so the two points are mirror images with equal heights. Both are above the horizontal axis, in quadrants I and II, the two quadrants that share sine's plus sign. A full extra turn, 2π, puts every point back where it was, so each solution comes back on every turn.

@@ -73,6 +73,8 @@ params:
 caption: 'Both curves have zeros at −1 and 3, but the solid one is y = 2(x + 1)(x − 3) and the dashed one is y = (x + 1)(x − 3): the zeros alone cannot tell them apart, and any point off the x-axis, such as the one on the y-axis, can.'
 ```
 
+![The graph of y = 2(x − 1)² − 8 for x from −3 to 5, solid, beside y = (x − 1)² − 4, dashed.](./writing-a-formula-from-a-graph-picture-1.svg)
+
 ## Why it works
 
 A factor x − c is zero at x = c, so a zero at c comes from a factor x − c. Multiplying the product by a nonzero number a keeps every zero but changes every other height. So a point off the x-axis gives one equation for a. A touch tells you the power is even, not which even power. Start with the lowest power that fits; every given point and the stated degree must agree.

@@ -49,6 +49,8 @@ params:
 caption: 'In a word problem the vertex carries two answers: its input says where the peak is, and its output says how big the peak is.'
 ```
 
+![The graph of y = −2(x − 12)² + 288 for x from 0 to 24, with the vertex marked.](./largest-and-smallest-values-in-a-word-problem-picture-1.svg)
+
 ## Why it works
 
 Write the quadratic function in vertex form, f(x) = a(x − h)² + k. The squared piece (x − h)² is never negative, and it is 0 only when x = h. If a is negative, a(x − h)² is 0 or below, so it can only take away from k. The most f can be is k, reached at x = h. If a is positive, the piece can only add, so the least f can be is k. A quadratic shows up in these stories because each measurement is a number times the same letter plus a number, with the number on the letter not 0, as in x and 44 − 2x. Multiplying two such pieces makes a squared term that does not cancel.

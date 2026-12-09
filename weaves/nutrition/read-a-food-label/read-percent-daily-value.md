@@ -78,6 +78,8 @@ drawing:
   alt: Two sodium rows share a 30 g serving size. A shows 90 mg and 4% DV with a short fill. B shows 510 mg and 22% DV with a fill just under a quarter of the same track.
 ```
 
+![Two sodium rows share a 30 g serving size. A shows 90 mg and 4% DV with a short fill. B shows 510 mg and 22% DV with a fill just under a quarter of the same track.](./read-percent-daily-value-picture-1.svg)
+
 ## Food labels
 
 ```quarry-labels

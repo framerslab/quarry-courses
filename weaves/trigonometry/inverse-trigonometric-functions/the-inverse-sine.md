@@ -35,6 +35,8 @@ params:
 caption: 'arcsin([[1|2]]) = [[π|6]]: on the right half of the circle, the point at height [[1|2]] sits at the angle [[π|6]].'
 ```
 
+![The unit circle with the point π/6 at 30° and its legs labelled x = cos θ and y = sin θ.](./the-inverse-sine-picture-1.svg)
+
 ## Why it works
 
 An inverse must give one answer, and sine repeats, so we use sine only on its restricted domain [−[[π|2]], [[π|2]]]. There sine climbs from −1 to 1 and passes the horizontal line test: each height comes from exactly one angle, so the reverse is a function. This piece is a convention, chosen because it holds the first-quadrant angles and is centered at 0, so the answer for −[[1|2]] is the answer for [[1|2]] with a minus sign. If everyone picked a different piece, answers would disagree. The domain is [−1, 1] because no point on the unit circle sits above 1 or below −1.

@@ -38,6 +38,8 @@ params:
 caption: 'Hypotenuse 13 and opposite side 5: sin θ = [[5|13]], so θ ≈ 22.6°.'
 ```
 
+![A right triangle with the angle θ, its opposite side 5, its adjacent side 12 and its hypotenuse 13, with the opposite side and hypotenuse highlighted.](./an-angle-from-two-sides-picture-1.svg)
+
 ## Why it works
 
 Each of sine, cosine and tangent takes each acute angle to one value, and different acute angles give different values, so the ratio of two sides names exactly one acute angle. The inverse keys find that angle: for a ratio between 0 and 1, sin^{−1} and cos^{−1} return an angle between 0° and 90°, and tan^{−1} does so for any positive ratio.

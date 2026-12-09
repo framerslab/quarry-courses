@@ -44,6 +44,8 @@ params:
 caption: 'Parallel lines y = −0.5x + 2 and y = −0.5x + 1.5: no solution.'
 ```
 
+![The graph of y = −0.5x + 2 for x from −2 to 6, solid, beside y = −0.5x + 1.5, dashed.](./no-solution-or-infinitely-many-picture-1.svg)
+
 ## Why it works
 
 Adding multiples of true equations gives true equations, so if a solution existed, 0 = 2 would be true, which it is not; there is no solution. When the sum is 0 = 0, one equation is a nonzero multiple of the other, so the two describe the same line, and every point of that line, infinitely many pairs, solves the system.

@@ -20,10 +20,10 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Types of Scientific Studies'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/1-types-of-scientific-studies/
-    accessed: "2026-12-05"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Types of Scientific Studies (Table 1.4); Evolving Science; Nutrition and the Media; Using Eyes of Discernment
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Tell an observation from a cause
@@ -56,6 +56,8 @@ drawing:
     focus: []
   alt: A table in two columns, type of study and whether it shows cause and effect, with three rows.
 ```
+
+![A table in two columns, type of study and whether it shows cause and effect, with three rows.](./tell-an-observation-from-a-cause-picture-1.svg)
 
 ## Why it works
 

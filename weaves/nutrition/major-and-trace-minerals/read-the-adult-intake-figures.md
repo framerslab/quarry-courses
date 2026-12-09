@@ -20,18 +20,18 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Summary of Major Minerals'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/10-summary-of-major-minerals/
-    accessed: "2026-12-05"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Table 10.8 A Summary of the Major Minerals
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
   - id: hawaii-trace
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Summary of Trace Minerals'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/11-summary-of-trace-minerals/
-    accessed: "2026-12-05"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Table 11.12 Summary of the Trace Minerals
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Read the adult intake figures
@@ -66,6 +66,8 @@ drawing:
     focus: []
   alt: A table in two columns, mineral and figure a day, with four rows.
 ```
+
+![A table in two columns, mineral and figure a day, with four rows.](./read-the-adult-intake-figures-picture-1.svg)
 
 ## Why it works
 

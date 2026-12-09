@@ -65,6 +65,8 @@ drawing:
   alt: A table in two columns, sign and what it may mean, with four rows.
 ```
 
+![A table in two columns, sign and what it may mean, with four rows.](./read-signs-of-readiness-hunger-and-fullness-picture-1.svg)
+
 ## Why it works
 
 The 2020–2025 Guidelines give a dietary pattern for toddlers ages 12 through 23 months who no longer drink breast milk or infant formula, at calorie levels from 700 to 1,000 a day. [src:dga-2020] The 2025–2030 edition says it may take 8 to 10 exposures before a young child is willing to try a new food. [src:dga-2025]

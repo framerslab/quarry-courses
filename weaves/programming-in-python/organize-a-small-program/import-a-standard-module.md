@@ -111,6 +111,8 @@ drawing:
   alt: A table of three calls after import math. math.sqrt of 49 gives 7.0. math.floor of 7.8 gives 7. math.ceil of 7.2 gives 8. The first row is marked. [src:psf-math-sqrt] [src:psf-math-floor] [src:psf-math-ceil]
 ```
 
+![A table of three calls after import math. math.sqrt of 49 gives 7.0. math.floor of 7.8 gives 7. math.ceil of 7.2 gives 8. The first row is marked.](./import-a-standard-module-picture-1.svg)
+
 ## Why it works
 
 `import math` finds the module, loads it the first time it is imported, and binds the name `math` in your program; the names defined inside it, such as `sqrt`, are not added on their own, so they are reached through `math.`. [src:psf-import-statement] [src:psf-modules] It is customary to put the import lines at the top of the file. [src:psf-more-on-modules]

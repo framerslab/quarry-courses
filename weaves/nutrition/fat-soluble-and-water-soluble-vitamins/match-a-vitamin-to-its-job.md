@@ -20,18 +20,18 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Fat-Soluble Vitamins'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/9-fat-soluble-vitamins/
-    accessed: "2026-12-02"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Vitamin A Functions and Health Benefits; Vitamin D’s Functional Role; Summary of Fat-soluble Vitamins (Table 9.10)
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
   - id: hawaii-water-soluble
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Water-Soluble Vitamins'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/10-water-soluble-vitamins/
-    accessed: "2026-12-02"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Vitamin C; Thiamin (B1); Niacin (B3); Summary of Water-Soluble Vitamins (Table 9.31)
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Match a vitamin to its job
@@ -66,6 +66,8 @@ drawing:
     focus: []
   alt: A table in two columns, vitamin and job, with one row for each of four vitamins.
 ```
+
+![A table in two columns, vitamin and job, with one row for each of four vitamins.](./match-a-vitamin-to-its-job-picture-1.svg)
 
 ## Why it works
 

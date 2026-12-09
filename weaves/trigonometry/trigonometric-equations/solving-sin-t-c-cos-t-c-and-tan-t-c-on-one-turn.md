@@ -32,6 +32,8 @@ params: {}
 caption: 'When the equation has answers and none sits on an axis, find the sign of c for your function: exactly two quadrants show it, and one answer lives in each.'
 ```
 
+![When the equation has answers and none sits on an axis, find the sign of c for your function: exactly two quadrants show it, and one answer lives in each.](./solving-sin-t-c-cos-t-c-and-tan-t-c-on-one-turn-picture-1.svg)
+
 ## Why it works
 
 On the unit circle, the points with reference angle α form a family of four, one in each quadrant. Each is a mirror image of the Quadrant I point: flipped across the y-axis, across the x-axis, or across both. A mirror never changes a distance, so all four points have coordinates of the same sizes, and so the same size of sine, cosine and tangent. Only the signs differ. That is why the size of c fixes α and the sign of c picks the quadrants. Each sign shows up in exactly two quadrants, so most values of c give exactly two answers.

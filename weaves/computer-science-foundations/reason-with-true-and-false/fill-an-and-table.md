@@ -68,6 +68,8 @@ drawing:
   alt: Receipt and Name list the pairs false/false, false/true, true/false and true/true. AND gives false, false, false and true, in that order. The last row is marked.
 ```
 
+![Receipt and Name list the pairs false/false, false/true, true/false and true/true. AND gives false, false, false and true, in that order. The last row is marked.](./fill-an-and-table-picture-1.svg)
+
 ## Why it works
 
 With A `false`, B can be `false` or `true`. With A `true`, B has the same two choices. Listing both choices for each value of A gives four rows and covers every pair. [src:psf-python-313-bool-type]

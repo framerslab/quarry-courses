@@ -66,6 +66,8 @@ params:
 caption: The line y = [[1|2]] meets the sine wave twice in each full turn, a stretch of 2π that counts its start and not its end. The crossings form two rows, [[π|6]] + 2kπ and [[5π|6]] + 2kπ, each spaced one full turn apart.
 ```
 
+![The graph of y = sin x for x from −6.5 to 9.6, with the period marked.](./writing-every-solution-with-the-period-picture-1.svg)
+
 ## Why it works
 
 A full turn, 2π, brings the point back to the same spot, so x and y do not change: sine and cosine repeat. That is why each solution on one turn brings a whole family, a + 2kπ: the angle moved by any whole number of turns, either way. Half a turn, π, sends the point (x, y) through the center to the opposite point (−x, −y). Sine and cosine flip sign there, so they need the full turn. Tangent is [[y|x]], and [[−y|−x]] = [[y|x]] because the two minus signs cancel. So tangent's period, its shortest repeat, is π, and its family is a + kπ.

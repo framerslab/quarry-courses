@@ -45,6 +45,8 @@ params:
 caption: 'Common logarithms of powers of 10: each value is the exponent.'
 ```
 
+![A table of the inputs x and the outputs log x: 0.01 gives −2, 0.1 gives −1, 1 gives 0, 10 gives 1 and 100 gives 2.](./common-and-natural-logarithms-picture-1.svg)
+
 ## Why it works
 
 Common and natural logarithms are the logarithms of the last two lessons with the base 10 or e filled in, so every fact holds for them: log 1 = ln 1 = 0, log 10 = 1, ln e = 1, log 10^{x} = x and ln e^{x} = x. The calculator keys exist because these two bases are the ones science, finance and engineering use most.

@@ -27,10 +27,10 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, The Digestive System'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/2-the-digestive-system/
-    accessed: "2026-12-02"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: From the Stomach to the Small Intestine; Nutrients Are Essential for Cell and Organ Function
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Name what each nutrient is broken into
@@ -63,6 +63,8 @@ drawing:
     focus: []
   alt: A table in two columns, nutrient and what it is broken into, with four rows.
 ```
+
+![A table in two columns, nutrient and what it is broken into, with four rows.](./name-what-each-nutrient-is-broken-into-picture-1.svg)
 
 ## Why it works
 

@@ -117,6 +117,10 @@ A common error in England Boxing's handbook is pushing or flicking the jab with 
   caption: The jab from the side [src:england-boxing-handbook-lead-hand].
 ```
 
+![A boxer seen from the side throwing a jab in the orthodox stance: the left arm straight out at shoulder height, the right fist still by the chin, and arrows for the line out and back.](./the-jab-points-and-errors-picture-1.svg)
+
+![A boxer seen from the side throwing a jab in the southpaw stance: the right arm straight out at shoulder height, the left fist still by the chin, and arrows for the line out and back.](./the-jab-points-and-errors-picture-2.svg)
+
 ## Quick checks
 
 ```quarry-quick

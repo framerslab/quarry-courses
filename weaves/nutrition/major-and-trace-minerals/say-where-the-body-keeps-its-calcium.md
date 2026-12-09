@@ -20,10 +20,10 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Calcium'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/10-major-minerals/
-    accessed: "2026-12-05"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Calcium’s Functional Roles; Maintaining Calcium Levels
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Say where the body keeps its calcium
@@ -54,6 +54,8 @@ drawing:
     focus: []
   alt: A table in two columns, place and share of the body’s calcium, with two rows.
 ```
+
+![A table in two columns, place and share of the body’s calcium, with two rows.](./say-where-the-body-keeps-its-calcium-picture-1.svg)
 
 ## Why it works
 

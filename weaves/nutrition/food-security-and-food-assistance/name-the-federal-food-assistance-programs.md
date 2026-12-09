@@ -63,6 +63,8 @@ drawing:
   alt: A table in two columns, program and group, with three rows.
 ```
 
+![A table in two columns, program and group, with three rows.](./name-the-federal-food-assistance-programs-picture-1.svg)
+
 ## Why it works
 
 The service names participating in federal food assistance programs, with getting food from community food pantries, among the ways households with low food security obtain enough food. [src:ers-stats]

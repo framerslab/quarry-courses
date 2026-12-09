@@ -53,6 +53,8 @@ params:
 caption: 'Start at the point 3 + 2i, go 5 to the right to the corner 8 + 2i, then 4 up, and you land on 8 + 6i: the real part grew by 5 and the imaginary part grew by 4. The straight line joins the start to the end.'
 ```
 
+![The graph of y = 0.8x − 0.4 for x from −1 to 10.](./adding-and-subtracting-complex-numbers-picture-1.svg)
+
 ## Why it works
 
 The imaginary unit i is one fixed number, and it follows the ordinary rules of arithmetic. So 2i + 4i means 2 of something plus 4 of the same thing, which is 6 of it: 2i + 4i = (2 + 4)i = 6i. This is the same move as 2x + 4x = 6x. A real number and an i term cannot merge into one term, the same way 3 + 2x cannot. And since addition works in any order, you may group the real numbers together and the i terms together before combining.

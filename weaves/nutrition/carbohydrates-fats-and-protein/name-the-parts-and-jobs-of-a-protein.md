@@ -20,26 +20,26 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Defining Protein'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/6-defining-protein/
-    accessed: "2026-12-02"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: What Is Protein?; Essential and Nonessential Amino Acids; The Many Different Types of Proteins
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
   - id: hawaii-protein-jobs
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Protein’s Functions in the Body'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/6-proteins-functions-in-the-body/
-    accessed: "2026-12-02"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Structure and Motion; Enzymes; Hormones; Transport; Protection
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
   - id: hawaii-denaturation
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, The Role of Proteins in Foods: Cooking and Denaturation'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/6-the-role-of-proteins-in-foods-cooking-and-denaturation/
-    accessed: "2026-12-02"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: 'Protein Denaturation: Unraveling the Fold'
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Name the parts and jobs of a protein
@@ -74,6 +74,8 @@ drawing:
     focus: []
   alt: A table in two columns, job and example protein, with one row for each of four jobs.
 ```
+
+![A table in two columns, job and example protein, with one row for each of four jobs.](./name-the-parts-and-jobs-of-a-protein-picture-1.svg)
 
 ## Why it works
 

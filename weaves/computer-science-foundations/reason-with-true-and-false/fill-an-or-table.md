@@ -64,6 +64,8 @@ drawing:
   alt: The Phoned and Emailed columns show false/false, false/true, true/false and true/true. The Reported column is blank. The last row, with both inputs true, is marked.
 ```
 
+![The Phoned and Emailed columns show false/false, false/true, true/false and true/true. The Reported column is blank. The last row, with both inputs true, is marked.](./fill-an-or-table-picture-1.svg)
+
 ## Why it works
 
 If the resident phoned, you already have a report, whatever B says. If the resident didn't phone, the answer depends on whether they emailed. In that case, B already gives you the value to write in Reported. [src:psf-python-313-or]

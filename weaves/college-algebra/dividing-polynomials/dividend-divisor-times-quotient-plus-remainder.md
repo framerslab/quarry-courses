@@ -48,6 +48,8 @@ params:
 caption: The scale balances only when the remainder sits on the right pan beside the product.
 ```
 
+![The scale balances only when the remainder sits on the right pan beside the product.](./dividend-divisor-times-quotient-plus-remainder-picture-1.svg)
+
 ## Why it works
 
 Every long-division round removes a multiple of the divisor. The quotient records those multiples; the remainder records what is left. Adding them rebuilds the dividend. The remainder must be zero or have lower degree than the divisor. Otherwise another polynomial share can be removed.

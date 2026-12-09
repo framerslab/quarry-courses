@@ -51,6 +51,8 @@ params:
 caption: 'Notice the crossing at x = 2, the wall at x = −1 and the point (0, −6): they give the top factor, the bottom factor and a = 3 in f(x) = [[3(x − 2)|x + 1]].'
 ```
 
+![The graph of y = −9/(x + 1) + 3 for x from −10 to 8, with the asymptotes marked.](./writing-a-rational-function-from-its-graph-picture-1.svg)
+
 ## Why it works
 
 Every earlier fact works in both directions. A zero of the simplified top where the original bottom is not 0 is an x-intercept, so an x-intercept at x = 1 means the top holds the factor (x − 1), the piece that equals 0 when x is 1. A zero of the bottom that survives is a vertical asymptote, so a wall at x = −2 means the bottom holds (x + 2). Multiplying the whole fraction by a number a ≠ 0 moves no crossing and no wall, because a times 0 is still 0. So the crossings and walls cannot tell you a. Once the factors are chosen, one point off the x-axis can, and so can the height of a horizontal asymptote other than 0.

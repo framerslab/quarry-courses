@@ -69,6 +69,8 @@ drawing:
   alt: A table of the three parts of the line c = a + b and the instruction each becomes. Take a becomes LOAD 14. Add b becomes ADD 15. Put the result in c becomes STORE 13. The second row is marked.
 ```
 
+![A table of the three parts of the line c = a + b and the instruction each becomes. Take a becomes LOAD 14. Add b becomes ADD 15. Put the result in c becomes STORE 13. The second row is marked.](./translate-one-line-into-instructions-picture-1.svg)
+
 ## Why it works
 
 Machine code works through registers: it puts values into registers and does arithmetic with them. [src:fg-machine-code] By the previous unit's rules, the Pocket computer adds only into its register A, and it has no instruction that adds two cells and puts the sum in a third. So the line is split into the steps the machine has, using the name table to turn each name into a cell number. The Field Guide describes two ways to carry out a high-level program on such a machine: compiling, which replaces its instructions with machine code that can then be run, and interpreting, where each instruction is converted and followed in turn. [src:fg-big-picture]

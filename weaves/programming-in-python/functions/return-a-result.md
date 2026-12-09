@@ -92,6 +92,8 @@ drawing:
   alt: A table of two calls. The call show_double(5) displays 10 and gives back None. The call give_double(5) displays nothing and gives back 10. The row for give_double is marked.
 ```
 
+![A table of two calls. The call show_double(5) displays 10 and gives back None. The call give_double(5) displays nothing and gives back 10. The row for give_double is marked.](./return-a-result-picture-1.svg)
+
 ## Why it works
 
 When Python reaches a `return` line it works out the expression after the word `return`, leaves the function at once and puts that value where the call was. A `return` with nothing after it gives back `None`. In `bill = total_price(4, 3)` the call becomes `12`, and the name `bill` is tied to `12`. [src:psf-return]

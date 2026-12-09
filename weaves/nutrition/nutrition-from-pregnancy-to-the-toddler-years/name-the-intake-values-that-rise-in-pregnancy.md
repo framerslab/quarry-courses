@@ -34,9 +34,9 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Pregnancy'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/13-pregnancy/
-    accessed: "2026-12-06"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
     section: Weight Gain during Pregnancy (Table 13.1); Energy and Macronutrients; Vitamins and Minerals (Table 13.2)
 ---
 
@@ -79,6 +79,8 @@ drawing:
     - 2
   alt: A table in three columns, nutrient, nonpregnant and pregnant, with four rows.
 ```
+
+![A table in three columns, nutrient, nonpregnant and pregnant, with four rows.](./name-the-intake-values-that-rise-in-pregnancy-picture-1.svg)
 
 ## Why it works
 

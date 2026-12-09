@@ -72,6 +72,8 @@ drawing:
   alt: A table of the four fields of one card. To is Kai, who receives it. From is Ana, who sent it. Piece is 2 of 3, its place in the message. Data is -AT-, the content. The Piece row is marked. [src:fg-transport]
 ```
 
+![A table of the four fields of one card. To is Kai, who receives it. From is Ana, who sent it. Piece is 2 of 3, its place in the message. Data is -AT-, the content. The Piece row is marked.](./agree-on-a-message-format-picture-1.svg)
+
 ## Why it works
 
 A receiver can act only on what the format promises. The To field lets a card be passed on toward the right person; the Piece field lets the pieces be put back in order and tells the receiver how many to expect. The AP course description says the same of internet packets: they carry data used for routing them and for putting the data back together. [src:ap-csp-ced]

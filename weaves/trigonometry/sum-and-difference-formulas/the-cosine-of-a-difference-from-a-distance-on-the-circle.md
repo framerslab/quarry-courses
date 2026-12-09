@@ -35,6 +35,8 @@ params:
 caption: The gap from the point at angle b to the point at angle a is a − b, and the chord between the two points depends on that gap alone.
 ```
 
+![An angle of 60°, turned counterclockwise from a side at 30°.](./the-cosine-of-a-difference-from-a-distance-on-the-circle-picture-1.svg)
+
 ## Why it works
 
 Take the chord between the points at angles a and b, (cos a, sin a) and (cos b, sin b). The distance formula, after expanding and using cos²t + sin²t = 1 twice, gives its squared length as 2 − 2(cos a cos b + sin a sin b). Turn the circle back by b: the point at b lands on (1, 0), the point at a lands at angle a − b, and the squared length reads 2 − 2 cos(a − b). Turning cannot stretch a chord, so the results are equal, which forces cos(a − b) = cos a cos b + sin a sin b.

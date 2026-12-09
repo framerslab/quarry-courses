@@ -46,6 +46,8 @@ params:
 caption: y = 1,000e^{0.05t} doubles to 2,000 at t ≈ 13.86 years.
 ```
 
+![The graph of y = 1000·e^(0.05x) for x from 0 to 25.](./doubling-time-and-growth-equations-picture-1.svg)
+
 ## Why it works
 
 Doubling means the amount becomes twice its start, so the start cancels: a · e^{rt} = 2a gives e^{rt} = 2, whatever a is (a > 0). Taking ln of both sides gives rt = ln 2, so t = [[ln 2|r]] for r > 0. With growth credited once a year the balance at whole years is a(1 + r)^{n}; solving (1 + r)^{t} = 2 the same way gives the crossing t = [[ln 2|ln(1 + r)]], and the first whole year at or past it is when the balance first reaches or passes 2a.

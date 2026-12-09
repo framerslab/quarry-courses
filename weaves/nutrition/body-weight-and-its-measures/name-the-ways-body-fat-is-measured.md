@@ -20,10 +20,10 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Indicators of Health: Body Mass Index, Body Fat Content, and Fat Distribution'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/2-indicators-of-health-body-mass-index-body-fat-content-and-fat-distribution/
-    accessed: "2026-12-05"
-    license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
+    accessed: "2026-12-07"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: 'Body Mass Index: How to Measure It and Its Limitations; Calculating BMI; Table 2.3 BMI Categories; BMI Limitations; Measuring Body Fat Content; Measuring Fat Distribution'
-    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Name the ways body fat is measured
@@ -58,6 +58,8 @@ drawing:
     focus: []
   alt: A table in two columns, method and uses, with four rows.
 ```
+
+![A table in two columns, method and uses, with four rows.](./name-the-ways-body-fat-is-measured-picture-1.svg)
 
 ## Why it works
 

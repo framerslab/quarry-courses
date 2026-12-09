@@ -120,6 +120,14 @@ A common slip is to swap the hands for a southpaw but keep the orthodox footwork
   caption: The feet from above.
 ```
 
+![A boxer seen from the side in the orthodox stance, with four labels: the lead hand and the lead foot in front, the rear hand and the rear foot behind.](./orthodox-and-southpaw-picture-1.svg)
+
+![A boxer seen from the side in the southpaw stance, with four labels: the lead hand and the lead foot in front, the rear hand and the rear foot behind.](./orthodox-and-southpaw-picture-2.svg)
+
+![Orthodox stance seen from above, with the opponent at the top.](./orthodox-and-southpaw-picture-3.svg)
+
+![Southpaw stance seen from above, with the opponent at the top.](./orthodox-and-southpaw-picture-4.svg)
+
 ## Quick checks
 
 ```quarry-quick

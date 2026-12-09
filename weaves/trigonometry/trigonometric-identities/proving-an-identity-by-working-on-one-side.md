@@ -35,6 +35,8 @@ params:
 caption: The messy side goes in, only facts you can name act on it, and the other side comes out; nothing is ever moved across the equals sign.
 ```
 
+![A function machine: (csc t − sin t)·tan t goes in, the rule is only identities you already know and fraction rules, one step at a time, and cos t comes out.](./proving-an-identity-by-working-on-one-side-picture-1.svg)
+
 ## Why it works
 
 An identity claims two expressions are equal at every angle where both are defined. A chain of steps, each one a fact you already know, carries the value along unchanged: if A = B and B = C, then A = C. That chain is the proof. Moving a term across the equals sign of the claim is different: it starts from the claim itself and shows only where the claim leads. That is a proof only when every step can be run backwards, and one step that cannot, such as squaring both sides, lets a false claim reach a true line. Start on the more complicated side because its pieces tell you what to do next; a one-term side gives no hint of what to build.
