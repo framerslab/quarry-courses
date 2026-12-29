@@ -91,7 +91,7 @@ drawing:
   alt: A table of the same sum written two ways. Written as a=3+4*2 with no spaces, it gives 11. Written as b = 3 + 4*2, with spaces around the equals sign and the plus sign, it also gives 11. The second row is marked. [src:pep8] [src:psf-operator-precedence]
 ```
 
-![A table of the same sum written two ways. Written as a=3+4*2 with no spaces, it gives 11. Written as b = 3 + 4*2, with spaces around the equals sign and the plus sign, it also gives 11. The second row is marked.](./space-a-line-for-a-reader-picture-1.svg)
+![A table of the same sum written two ways. Written as a=3+4*2 with no spaces, it gives 11. Written as b = 3 + 4*2, with spaces around the equals sign and the plus sign, it also gives 11. The second row is marked.](./assets/diagrams/space-a-line-for-a-reader-picture-1.svg)
 
 ## Why it works
 

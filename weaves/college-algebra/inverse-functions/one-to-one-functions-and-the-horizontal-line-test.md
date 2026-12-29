@@ -52,7 +52,7 @@ params:
 caption: The flat line at height 4 meets y = x² twice, so the inputs −2 and 2 share the output 4 and squaring cannot be undone.
 ```
 
-![The graph of y = x² for x from −3 to 3.](./one-to-one-functions-and-the-horizontal-line-test-picture-1.svg)
+![The graph of y = x² for x from −3 to 3.](./assets/diagrams/one-to-one-functions-and-the-horizontal-line-test-picture-1.svg)
 
 ## Why it works
 

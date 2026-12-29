@@ -75,7 +75,7 @@ drawing:
   alt: A table of the parts of a longer docstring. The first line holds the summary. The second line is blank. The lines after it hold more detail, such as how to call the function. The first row is marked. [src:psf-documentation-strings]
 ```
 
-![A table of the parts of a longer docstring. The first line holds the summary. The second line is blank. The lines after it hold more detail, such as how to call the function. The first row is marked.](./document-a-function-with-a-docstring-picture-1.svg)
+![A table of the parts of a longer docstring. The first line holds the summary. The second line is blank. The lines after it hold more detail, such as how to call the function. The first row is marked.](./assets/diagrams/document-a-function-with-a-docstring-picture-1.svg)
 
 ## Why it works
 

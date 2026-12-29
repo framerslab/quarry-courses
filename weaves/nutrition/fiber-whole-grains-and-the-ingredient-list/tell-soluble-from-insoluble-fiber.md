@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, fiber and kind, with four rows.
 ```
 
-![A table in two columns, fiber and kind, with four rows.](./tell-soluble-from-insoluble-fiber-picture-1.svg)
+![A table in two columns, fiber and kind, with four rows.](./assets/diagrams/tell-soluble-from-insoluble-fiber-picture-1.svg)
 
 ## Why it works
 

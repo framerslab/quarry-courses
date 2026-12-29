@@ -49,7 +49,7 @@ params:
 caption: y = −1.5x + 6 and y = 2.5x − 2 meet at (2, 3).
 ```
 
-![The graph of y = −1.5x + 6 for x from −1 to 5, solid, beside y = 2.5x − 2, dashed.](./the-elimination-method-picture-1.svg)
+![The graph of y = −1.5x + 6 for x from −1 to 5, solid, beside y = 2.5x − 2, dashed.](./assets/diagrams/the-elimination-method-picture-1.svg)
 
 ## Why it works
 

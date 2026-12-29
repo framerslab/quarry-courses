@@ -108,7 +108,7 @@ drawing:
   alt: A table of the four passes of the step-count program. The total starts at 0. After the first pass it is 4000, after the second 10500, after the third 16000 and after the fourth 20000. The values are the input of the first worked example. The last row is marked. [src:psf-for-reference]
 ```
 
-![A table of the four passes of the step-count program. The total starts at 0. After the first pass it is 4000, after the second 10500, after the third 16000 and after the fourth 20000. The values are the input of the first worked example. The last row is marked.](./keep-a-running-total-picture-1.svg)
+![A table of the four passes of the step-count program. The total starts at 0. After the first pass it is 4000, after the second 10500, after the third 16000 and after the fourth 20000. The values are the input of the first worked example. The last row is marked.](./assets/diagrams/keep-a-running-total-picture-1.svg)
 
 ## Why it works
 

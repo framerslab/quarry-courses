@@ -63,7 +63,7 @@ drawing:
   alt: A table in two columns, program and group, with three rows.
 ```
 
-![A table in two columns, program and group, with three rows.](./name-the-federal-food-assistance-programs-picture-1.svg)
+![A table in two columns, program and group, with three rows.](./assets/diagrams/name-the-federal-food-assistance-programs-picture-1.svg)
 
 ## Why it works
 

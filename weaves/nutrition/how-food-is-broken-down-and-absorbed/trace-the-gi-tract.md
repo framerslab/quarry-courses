@@ -56,7 +56,7 @@ drawing:
   alt: A table in two columns, organs one to three and organs four to six, with three rows.
 ```
 
-![A table in two columns, organs one to three and organs four to six, with three rows.](./trace-the-gi-tract-picture-1.svg)
+![A table in two columns, organs one to three and organs four to six, with three rows.](./assets/diagrams/trace-the-gi-tract-picture-1.svg)
 
 ## Why it works
 

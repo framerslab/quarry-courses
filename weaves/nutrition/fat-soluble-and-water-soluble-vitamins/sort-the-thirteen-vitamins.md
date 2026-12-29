@@ -67,7 +67,7 @@ drawing:
   alt: A table in three columns, group, vitamins and count, with one row for each of the two groups.
 ```
 
-![A table in three columns, group, vitamins and count, with one row for each of the two groups.](./sort-the-thirteen-vitamins-picture-1.svg)
+![A table in three columns, group, vitamins and count, with one row for each of the two groups.](./assets/diagrams/sort-the-thirteen-vitamins-picture-1.svg)
 
 ## Why it works
 

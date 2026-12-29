@@ -75,7 +75,7 @@ drawing:
   alt: A table in two columns, job and example protein, with one row for each of four jobs.
 ```
 
-![A table in two columns, job and example protein, with one row for each of four jobs.](./name-the-parts-and-jobs-of-a-protein-picture-1.svg)
+![A table in two columns, job and example protein, with one row for each of four jobs.](./assets/diagrams/name-the-parts-and-jobs-of-a-protein-picture-1.svg)
 
 ## Why it works
 

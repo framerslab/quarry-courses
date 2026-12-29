@@ -50,7 +50,7 @@ params:
 caption: 'The right half of y = x², starting at (0, 0): the horizontal line at height 4 meets it once, at (2, 4).'
 ```
 
-![The graph of y = x² for x from 0 to 3, with the domain and the range marked.](./restricting-a-domain-so-an-inverse-exists-picture-1.svg)
+![The graph of y = x² for x from 0 to 3, with the domain and the range marked.](./assets/diagrams/restricting-a-domain-so-an-inverse-exists-picture-1.svg)
 
 ## Why it works
 

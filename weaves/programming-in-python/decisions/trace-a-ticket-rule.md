@@ -84,7 +84,7 @@ drawing:
   alt: 'A table of four test cases. Age 3, a member, pays 0. Age 15, not a member, pays 6. Age 16, not a member, pays 10. Age 16, a member, pays 8. The last row is marked: it is the case traced in this lesson.'
 ```
 
-![A table of four test cases. Age 3, a member, pays 0. Age 15, not a member, pays 6. Age 16, not a member, pays 10. Age 16, a member, pays 8. The last row is marked: it is the case traced in this lesson.](./trace-a-ticket-rule-picture-1.svg)
+![A table of four test cases. Age 3, a member, pays 0. Age 15, not a member, pays 6. Age 16, not a member, pays 10. Age 16, a member, pays 8. The last row is marked: it is the case traced in this lesson.](./assets/diagrams/trace-a-ticket-rule-picture-1.svg)
 
 ## Why it works
 

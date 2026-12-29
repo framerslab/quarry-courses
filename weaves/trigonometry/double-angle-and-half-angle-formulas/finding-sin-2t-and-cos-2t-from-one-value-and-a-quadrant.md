@@ -33,7 +33,7 @@ params:
 caption: The point (−12, 5) on the terminal side of t sits 5 up and 12 to the left, at r = 13 from the center, so sin t = [[5|13]] and cos t = −[[12|13]].
 ```
 
-![The point P(−12, 5), the ray from the origin through it and the right triangle it makes with the x axis.](./finding-sin-2t-and-cos-2t-from-one-value-and-a-quadrant-picture-1.svg)
+![The point P(−12, 5), the ray from the origin through it and the right triangle it makes with the x axis.](./assets/diagrams/finding-sin-2t-and-cos-2t-from-one-value-and-a-quadrant-picture-1.svg)
 
 ## Why it works
 

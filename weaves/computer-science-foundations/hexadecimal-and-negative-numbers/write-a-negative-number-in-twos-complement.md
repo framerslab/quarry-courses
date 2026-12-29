@@ -65,7 +65,7 @@ drawing:
   alt: A table of four numbers written in 4-bit two's complement. 6 is 0110. 1 is 0001. Minus 1 is 1111. Minus 6 is 1010. The last row is marked. [src:wp-twos-complement]
 ```
 
-![A table of four numbers written in 4-bit two's complement. 6 is 0110. 1 is 0001. Minus 1 is 1111. Minus 6 is 1010. The last row is marked.](./write-a-negative-number-in-twos-complement-picture-1.svg)
+![A table of four numbers written in 4-bit two's complement. 6 is 0110. 1 is 0001. Minus 1 is 1111. Minus 6 is 1010. The last row is marked.](./assets/diagrams/write-a-negative-number-in-twos-complement-picture-1.svg)
 
 ## Why it works
 

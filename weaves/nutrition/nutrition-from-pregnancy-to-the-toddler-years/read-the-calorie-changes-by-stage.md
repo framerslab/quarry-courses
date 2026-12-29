@@ -63,7 +63,7 @@ drawing:
   alt: A table in three columns, stage, period and change in calories a day, with four rows.
 ```
 
-![A table in three columns, stage, period and change in calories a day, with four rows.](./read-the-calorie-changes-by-stage-picture-1.svg)
+![A table in three columns, stage, period and change in calories a day, with four rows.](./assets/diagrams/read-the-calorie-changes-by-stage-picture-1.svg)
 
 ## Why it works
 

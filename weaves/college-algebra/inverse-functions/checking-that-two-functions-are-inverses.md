@@ -36,7 +36,7 @@ params:
 caption: If f and g are inverses, whatever goes into the first machine comes out of the second unchanged, and the same must hold with the machines in the other order.
 ```
 
-![Two machines in a row: x goes into g, g(x) comes out and goes into f, and x comes out.](./checking-that-two-functions-are-inverses-picture-1.svg)
+![Two machines in a row: x goes into g, g(x) comes out and goes into f, and x comes out.](./assets/diagrams/checking-that-two-functions-are-inverses-picture-1.svg)
 
 ## Why it works
 

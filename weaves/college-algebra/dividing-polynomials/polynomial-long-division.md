@@ -45,7 +45,7 @@ params:
 caption: Dividing the area x² + 5x + 6 by the side x + 2 gives the other side x + 3.
 ```
 
-![Dividing the area x² + 5x + 6 by the side x + 2 gives the other side x + 3.](./polynomial-long-division-picture-1.svg)
+![Dividing the area x² + 5x + 6 by the side x + 2 gives the other side x + 3.](./assets/diagrams/polynomial-long-division-picture-1.svg)
 
 ## Why it works
 

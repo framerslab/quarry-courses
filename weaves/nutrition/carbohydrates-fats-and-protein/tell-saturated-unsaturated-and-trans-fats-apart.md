@@ -66,7 +66,7 @@ drawing:
   alt: A table in two columns, fatty acid and double bonds, with one row for each of three kinds of fatty acid.
 ```
 
-![A table in two columns, fatty acid and double bonds, with one row for each of three kinds of fatty acid.](./tell-saturated-unsaturated-and-trans-fats-apart-picture-1.svg)
+![A table in two columns, fatty acid and double bonds, with one row for each of three kinds of fatty acid.](./assets/diagrams/tell-saturated-unsaturated-and-trans-fats-apart-picture-1.svg)
 
 ## Why it works
 

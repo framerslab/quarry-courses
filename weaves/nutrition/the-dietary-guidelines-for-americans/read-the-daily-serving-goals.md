@@ -65,7 +65,7 @@ drawing:
   alt: A table in two columns, food group and servings a day, with four rows.
 ```
 
-![A table in two columns, food group and servings a day, with four rows.](./read-the-daily-serving-goals-picture-1.svg)
+![A table in two columns, food group and servings a day, with four rows.](./assets/diagrams/read-the-daily-serving-goals-picture-1.svg)
 
 ## Why it works
 

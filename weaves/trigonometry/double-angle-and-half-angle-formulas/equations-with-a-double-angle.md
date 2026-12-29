@@ -61,7 +61,7 @@ params:
 caption: The solid y = sin 2t and the dashed y = sin t cross four times for 0 ≤ t < 2π, at 0, [[π|3]], π and [[5π|3]] (the crossing drawn at the right edge, 2π, is left out by the < sign), and dividing by sin t would lose the two crossings on the axis.
 ```
 
-![The graph of y = sin 2x for x from 0 to 2π, solid, beside y = sin x, dashed.](./equations-with-a-double-angle-picture-1.svg)
+![The graph of y = sin 2x for x from 0 to 2π, solid, beside y = sin x, dashed.](./assets/diagrams/equations-with-a-double-angle-picture-1.svg)
 
 ## Why it works
 

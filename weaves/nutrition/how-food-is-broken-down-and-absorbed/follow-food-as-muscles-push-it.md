@@ -66,7 +66,7 @@ drawing:
   alt: A table in two columns, organ and how food moves through it, with four rows.
 ```
 
-![A table in two columns, organ and how food moves through it, with four rows.](./follow-food-as-muscles-push-it-picture-1.svg)
+![A table in two columns, organ and how food moves through it, with four rows.](./assets/diagrams/follow-food-as-muscles-push-it-picture-1.svg)
 
 ## Why it works
 

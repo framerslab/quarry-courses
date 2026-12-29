@@ -71,7 +71,7 @@ drawing:
   alt: For false/false, both rules give true. For false/true and true/false, Rule 1 gives false and Rule 2 gives true. Those two rows are marked. For true/true, both rules give false.
 ```
 
-![For false/false, both rules give true. For false/true and true/false, Rule 1 gives false and Rule 2 gives true. Those two rows are marked. For true/true, both rules give false.](./check-two-rules-picture-1.svg)
+![For false/false, both rules give true. For false/true and true/false, Rule 1 gives false and Rule 2 gives true. Those two rows are marked. For true/true, both rules give false.](./assets/diagrams/check-two-rules-picture-1.svg)
 
 ## Why it works
 

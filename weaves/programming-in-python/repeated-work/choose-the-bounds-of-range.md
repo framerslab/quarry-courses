@@ -77,7 +77,7 @@ drawing:
   alt: A table of three calls of range. range(5) gives 0 1 2 3 4. range(1, 6) gives 1 2 3 4 5. range(5, 0, -1) gives 5 4 3 2 1. Each list starts at the start and moves by the step up to, but not including, the stop, as the rule of this lesson says. The row for range(1, 6) is marked. [src:psf-ranges]
 ```
 
-![A table of three calls of range. range(5) gives 0 1 2 3 4. range(1, 6) gives 1 2 3 4 5. range(5, 0, -1) gives 5 4 3 2 1. Each list starts at the start and moves by the step up to, but not including, the stop, as the rule of this lesson says. The row for range(1, 6) is marked.](./choose-the-bounds-of-range-picture-1.svg)
+![A table of three calls of range. range(5) gives 0 1 2 3 4. range(1, 6) gives 1 2 3 4 5. range(5, 0, -1) gives 5 4 3 2 1. Each list starts at the start and moves by the step up to, but not including, the stop, as the rule of this lesson says. The row for range(1, 6) is marked.](./assets/diagrams/choose-the-bounds-of-range-picture-1.svg)
 
 ## Why it works
 

@@ -63,7 +63,7 @@ params:
 caption: 'Solid is y = x³ − 6x² + 12x − 5, which is (x − 2)³ + 3 multiplied out, and dashed is its leading term y = x³: from this far away the two curves are hard to tell apart and both arms point the same way.'
 ```
 
-![The graph of y = (x − 2)³ + 3 for x from −30 to 30, solid, beside y = x³, dashed.](./end-behavior-of-a-polynomial-comes-from-its-leading-term-picture-1.svg)
+![The graph of y = (x − 2)³ + 3 for x from −30 to 30, solid, beside y = x³, dashed.](./assets/diagrams/end-behavior-of-a-polynomial-comes-from-its-leading-term-picture-1.svg)
 
 ## Why it works
 

@@ -48,7 +48,7 @@ params:
 caption: 'Each branch runs alongside both axes without touching them: steep beside the y-axis, flat beside the x-axis.'
 ```
 
-![The graph of y = 1/x for x from −5 to 5, with the asymptotes marked.](./the-reciprocal-function-and-arrow-notation-picture-1.svg)
+![The graph of y = 1/x for x from −5 to 5, with the asymptotes marked.](./assets/diagrams/the-reciprocal-function-and-arrow-notation-picture-1.svg)
 
 ## Why it works
 

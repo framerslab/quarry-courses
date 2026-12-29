@@ -102,7 +102,7 @@ drawing:
   alt: A table of four comparisons and their answers. 7 > 5 gives True. 7 < 5 gives False. 7 == 7 gives True. 7 != 7 gives False. The two rows that give True are marked.
 ```
 
-![A table of four comparisons and their answers. 7 > 5 gives True. 7 < 5 gives False. 7 == 7 gives True. 7 != 7 gives False. The two rows that give True are marked.](./ask-a-true-or-false-question-picture-1.svg)
+![A table of four comparisons and their answers. 7 > 5 gives True. 7 < 5 gives False. 7 == 7 gives True. 7 != 7 gives False. The two rows that give True are marked.](./assets/diagrams/ask-a-true-or-false-question-picture-1.svg)
 
 ## Why it works
 

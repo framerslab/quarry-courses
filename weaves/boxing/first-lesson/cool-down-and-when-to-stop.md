@@ -76,9 +76,9 @@ End each session with a cool-down of 5 to 10 minutes: ease the work off a little
 2. End the session with the cool-down: ease the work off a little at a time, then stretch, mostly the muscles you used the most.
 3. Keep the cool-down to 5 to 10 minutes [src:boxing-canada-manual-session].
 4. If your fingers turn white, or your hands hurt after half an hour, stop and take the wrap off: one coach's guide reads those as signs that a wrap is probably too tight [src:expertboxing-wraps].
-5. After a hit to a hand, read the part titled **Signs of a broken finger or thumb**, further down this page [src:nhs-broken-finger].
+5. After a hit to a hand, read the parts titled **When the NHS says to go to A&E with a finger or thumb** and **Signs of a broken finger or thumb**, further down this page [src:nhs-broken-finger].
 6. After a hit to the head, read the part titled **When to call 999 after a head injury**, further down this page [src:nhs-head-injury].
-7. Where you live, call your local emergency number (999 in the UK, 911 in the US).
+7. If any sign on that list is there, call your local emergency number (999 in the UK, 911 in the US) at once.
 
 ## Worked example
 
@@ -106,7 +106,12 @@ The mistake is to keep a wrap on through white fingers or hands that hurt [src:e
 
 ```quarry-parts
 - title: Signs of a broken finger or thumb
-  plain: '"Get medical advice as soon as possible if you think you have broken a finger or thumb." Information from the NHS website, as at 181126. [src:nhs-broken-finger]'
+  plain: '"Get medical advice as soon as possible if you think you have broken a finger or thumb." Information from the NHS website, as at 251226. [src:nhs-broken-finger] Below its list of signs the page adds: "It may also change colour or feel numb." Information from the NHS website, as at 251226. [src:nhs-broken-finger] The list of signs: "If you have broken a finger or thumb it''s likely to be:" Information from the NHS website, as at 251226. [src:nhs-broken-finger]'
+  facts:
+  - '"painful"'
+  - '"swollen"'
+  - '"bruised"'
+  - '"difficult to move"'
   id: signs-of-a-broken-finger-or-thumb
 - title: When the NHS says to go to A&E with a finger or thumb
   plain: The NHS's list of when to go to A&E, from its page on a broken finger or thumb. Information from the NHS website, as at 181126. [src:nhs-broken-finger]
@@ -117,18 +122,21 @@ The mistake is to keep a wrap on through white fingers or hands that hurt [src:e
   - '"is cut and there''s bone poking out of it"'
   id: when-the-nhs-says-to-go-to-a-e
 - title: When to call 999 after a head injury
-  plain: The NHS's list of when to call 999 after someone has hit their head, from its page on head injury and concussion. Information from the NHS website, as at 181126. [src:nhs-head-injury]
+  plain: The NHS's list of when to call 999 after someone has hit their head, from its page on head injury and concussion. Information from the NHS website, as at 251226. [src:nhs-head-injury]
   facts:
   - '"has been knocked out and has not woken up"'
   - '"cannot stay awake or keep their eyes open"'
   - '"has a fit (seizure)"'
+  - '"has fallen from a height of more than 1 metre or 5 stairs"'
   - '"has problems with their vision or hearing"'
   - '"has a black eye, but did not hit their eye"'
   - '"has clear fluid coming from their ears or nose"'
   - '"is bleeding from their ears or has bruising behind their ears"'
   - '"has new numbness or weakness in any part of their body"'
   - '"has problems with walking, balance, understanding, speaking or writing"'
+  - '"hit their head at high speed, such as in a road accident"'
   - '"has a head wound with something inside it or has a dent in their head"'
+  - '"has a bruise, swelling or large cut on their head and they are under 1 year old"'
   - '"their behaviour has changed, like being more irritable or distracted, or losing interest in things around them"'
   id: when-to-call-999-after-a-head-injury
 - title: Contact sports after a minor head injury
@@ -156,9 +164,9 @@ The mistake is to keep a wrap on through white fingers or hands that hurt [src:e
   why: The manual's cool-down stretches mostly the muscles used the most in the session [src:boxing-canada-manual-session].
   cite: boxing-canada-manual-session
   id: boxing/first-lesson/quick/which-muscles-does-the-cool-down-stretch
-- q: What do white fingers under a wrap mean, in one coach's guide?
-  a: The wrap is probably too tight [src:expertboxing-wraps].
-  why: The guide reads white fingers as a sign that a wrap is probably too tight [src:expertboxing-wraps].
-  cite: expertboxing-wraps
+- q: What does the American Academy of Orthopaedic Surgeons name as the most common cause of a boxer's fracture?
+  a: A closed fist hitting something hard [src:orthoinfo-hand-fractures].
+  why: The academy says a boxer's fracture, a break of the bone below the little finger, comes most often from a closed fist striking something hard [src:orthoinfo-hand-fractures].
+  cite: orthoinfo-hand-fractures
   id: boxing/first-lesson/quick/what-do-white-fingers-under-a
 ```

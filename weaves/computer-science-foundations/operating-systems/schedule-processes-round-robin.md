@@ -67,7 +67,7 @@ drawing:
   alt: A table of three processes that all arrive at time 0, scheduled round robin with slices of 100 milliseconds in the order P1, P2, P3. P1 needs 250 milliseconds of processor time and finishes at 500. P2 needs 100 and finishes at 200. P3 needs 150 and finishes at 450. The first row is marked. [src:wp-round-robin]
 ```
 
-![A table of three processes that all arrive at time 0, scheduled round robin with slices of 100 milliseconds in the order P1, P2, P3. P1 needs 250 milliseconds of processor time and finishes at 500. P2 needs 100 and finishes at 200. P3 needs 150 and finishes at 450. The first row is marked.](./schedule-processes-round-robin-picture-1.svg)
+![A table of three processes that all arrive at time 0, scheduled round robin with slices of 100 milliseconds in the order P1, P2, P3. P1 needs 250 milliseconds of processor time and finishes at 500. P2 needs 100 and finishes at 200. P3 needs 150 and finishes at 450. The first row is marked.](./assets/diagrams/schedule-processes-round-robin-picture-1.svg)
 
 ## Why it works
 

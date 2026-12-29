@@ -66,7 +66,7 @@ drawing:
   alt: A table of Ana sending three pieces to Kai. Ana sends pieces 1, 2 and 3, and her list of pieces not yet acknowledged holds all three. Piece 2 is lost; ACK 1 and ACK 3 come back, leaving 2 on her list while Kai holds 1 and 3. Her time runs out and she sends piece 2 again. ACK 2 comes back, her list is empty and Kai holds all three. The timeout row is marked. [src:fg-transport]
 ```
 
-![A table of Ana sending three pieces to Kai. Ana sends pieces 1, 2 and 3, and her list of pieces not yet acknowledged holds all three. Piece 2 is lost; ACK 1 and ACK 3 come back, leaving 2 on her list while Kai holds 1 and 3. Her time runs out and she sends piece 2 again. ACK 2 comes back, her list is empty and Kai holds all three. The timeout row is marked.](./use-acknowledgments-in-a-paper-protocol-picture-1.svg)
+![A table of Ana sending three pieces to Kai. Ana sends pieces 1, 2 and 3, and her list of pieces not yet acknowledged holds all three. Piece 2 is lost; ACK 1 and ACK 3 come back, leaving 2 on her list while Kai holds 1 and 3. Her time runs out and she sends piece 2 again. ACK 2 comes back, her list is empty and Kai holds all three. The timeout row is marked.](./assets/diagrams/use-acknowledgments-in-a-paper-protocol-picture-1.svg)
 
 ## Why it works
 

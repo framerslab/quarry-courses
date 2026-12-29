@@ -50,7 +50,7 @@ drawing:
   alt: Six tiles read R, A, C, K, 2, 7. Their indexes are 0 through 5. The shaded slice covers C, K and 2. A stop line sits before the 7, at index 5.
 ```
 
-![Six tiles read R, A, C, K, 2, 7. Their indexes are 0 through 5. The shaded slice covers C, K and 2. A stop line sits before the 7, at index 5.](./index-and-slice-a-label-picture-1.svg)
+![Six tiles read R, A, C, K, 2, 7. Their indexes are 0 through 5. The shaded slice covers C, K and 2. A stop line sits before the 7, at index 5.](./assets/diagrams/index-and-slice-a-label-picture-1.svg)
 
 ## Why it works
 

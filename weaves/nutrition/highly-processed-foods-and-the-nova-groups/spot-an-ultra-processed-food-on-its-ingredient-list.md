@@ -55,7 +55,7 @@ drawing:
   alt: A table in two columns, kind of item and an example, with two rows.
 ```
 
-![A table in two columns, kind of item and an example, with two rows.](./spot-an-ultra-processed-food-on-its-ingredient-list-picture-1.svg)
+![A table in two columns, kind of item and an example, with two rows.](./assets/diagrams/spot-an-ultra-processed-food-on-its-ingredient-list-picture-1.svg)
 
 ## Why it works
 

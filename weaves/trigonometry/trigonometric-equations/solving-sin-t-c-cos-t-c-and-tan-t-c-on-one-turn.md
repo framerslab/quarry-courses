@@ -32,7 +32,7 @@ params: {}
 caption: 'When the equation has answers and none sits on an axis, find the sign of c for your function: exactly two quadrants show it, and one answer lives in each.'
 ```
 
-![When the equation has answers and none sits on an axis, find the sign of c for your function: exactly two quadrants show it, and one answer lives in each.](./solving-sin-t-c-cos-t-c-and-tan-t-c-on-one-turn-picture-1.svg)
+![When the equation has answers and none sits on an axis, find the sign of c for your function: exactly two quadrants show it, and one answer lives in each.](./assets/diagrams/solving-sin-t-c-cos-t-c-and-tan-t-c-on-one-turn-picture-1.svg)
 
 ## Why it works
 

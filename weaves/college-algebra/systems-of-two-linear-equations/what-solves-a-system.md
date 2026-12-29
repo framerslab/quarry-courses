@@ -49,7 +49,7 @@ params:
 caption: y = −x + 5 and y = 2x − 1 meet at (2, 3).
 ```
 
-![The graph of y = −x + 5 for x from −2 to 6, solid, beside y = 2x − 1, dashed.](./what-solves-a-system-picture-1.svg)
+![The graph of y = −x + 5 for x from −2 to 6, solid, beside y = 2x − 1, dashed.](./assets/diagrams/what-solves-a-system-picture-1.svg)
 
 ## Why it works
 

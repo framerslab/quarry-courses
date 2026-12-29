@@ -89,7 +89,7 @@ drawing:
   alt: 'A table of the six classes of nutrients in two columns. Under Supply calories: carbohydrates, lipids (fats) and proteins. Under No calories: water, vitamins and minerals.'
 ```
 
-![A table of the six classes of nutrients in two columns. Under Supply calories: carbohydrates, lipids (fats) and proteins. Under No calories: water, vitamins and minerals.](./name-the-six-classes-of-nutrients-picture-1.svg)
+![A table of the six classes of nutrients in two columns. Under Supply calories: carbohydrates, lipids (fats) and proteins. Under No calories: water, vitamins and minerals.](./assets/diagrams/name-the-six-classes-of-nutrients-picture-1.svg)
 
 ## Why it works
 

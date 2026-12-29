@@ -46,7 +46,7 @@ params:
 caption: y = e^{x} crosses the y-axis at (0, 1) and passes (1, e) ≈ (1, 2.718).
 ```
 
-![The graph of y = e^x for x from −3 to 3.](./the-number-e-and-continuous-growth-picture-1.svg)
+![The graph of y = e^x for x from −3 to 3.](./assets/diagrams/the-number-e-and-continuous-growth-picture-1.svg)
 
 ## Why it works
 

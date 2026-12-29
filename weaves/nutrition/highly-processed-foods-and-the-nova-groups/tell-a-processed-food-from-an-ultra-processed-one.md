@@ -57,7 +57,7 @@ drawing:
   alt: A table in two columns, version of oats and its NOVA group, with three rows.
 ```
 
-![A table in two columns, version of oats and its NOVA group, with three rows.](./tell-a-processed-food-from-an-ultra-processed-one-picture-1.svg)
+![A table in two columns, version of oats and its NOVA group, with three rows.](./assets/diagrams/tell-a-processed-food-from-an-ultra-processed-one-picture-1.svg)
 
 ## Why it works
 

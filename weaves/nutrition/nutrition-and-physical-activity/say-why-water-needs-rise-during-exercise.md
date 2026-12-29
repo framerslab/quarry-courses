@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, job and what, with four rows.
 ```
 
-![A table in two columns, job and what, with four rows.](./say-why-water-needs-rise-during-exercise-picture-1.svg)
+![A table in two columns, job and what, with four rows.](./assets/diagrams/say-why-water-needs-rise-during-exercise-picture-1.svg)
 
 ## Why it works
 

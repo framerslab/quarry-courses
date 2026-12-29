@@ -77,7 +77,7 @@ drawing:
   alt: A table of the calls the loop makes. share(12, 4) gives 3. share(12, 2) gives 6. share(12, 0) stops the program with a ZeroDivisionError, a division by zero. share(12, 3) never runs. The row for share(12, 0) is marked. [src:psf-zero-division-error]
 ```
 
-![A table of the calls the loop makes. share(12, 4) gives 3. share(12, 2) gives 6. share(12, 0) stops the program with a ZeroDivisionError, a division by zero. share(12, 3) never runs. The row for share(12, 0) is marked.](./reduce-it-to-one-input-picture-1.svg)
+![A table of the calls the loop makes. share(12, 4) gives 3. share(12, 2) gives 6. share(12, 0) stops the program with a ZeroDivisionError, a division by zero. share(12, 3) never runs. The row for share(12, 0) is marked.](./assets/diagrams/reduce-it-to-one-input-picture-1.svg)
 
 ## Why it works
 

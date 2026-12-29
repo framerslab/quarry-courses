@@ -103,7 +103,7 @@ The mistake is to read the US Army's combatives manual as a club's rule book, an
 ```quarry-quick
 - q: What does the US Army's combatives manual say about training without supervision?
   a: The US Army's combatives manual strongly advises against it, and says a trainer certified at the right level should supervise training [src:tc-supervision].
-  why: The manual strongly discourages combatives practice without supervision [src:tc-supervision].
+  why: The manual has the instructor watch practical work closely the whole time and leave no group alone [src:tc-supervision].
   cite: tc-supervision
   id: mma/first-class/quick/what-does-the-us-army-s-combatives-2
 - q: What does the US Army's combatives manual say about the surface for combatives training?
@@ -113,7 +113,7 @@ The mistake is to read the US Army's combatives manual as a club's rule book, an
   id: mma/first-class/quick/what-does-the-us-army-s-combatives-3
 - q: What do the Association of Boxing Commissions' unified rules for professional MMA say about a fighter's mouthpiece?
   a: The Association's unified rules for professional MMA, as amended in August 2026, require every fighter to wear one and do not let a round start without it [src:abc-pro-rounds].
-  why: The unified rules, as amended in August 2026, say the round cannot begin without the mouthpiece [src:abc-pro-rounds].
+  why: 'The rule holds during a round too: if a mouthpiece comes out, the referee calls time and has it put back at the first suitable moment [src:abc-pro-rounds].'
   cite: abc-pro-rounds
   id: mma/first-class/quick/what-do-the-association-of-boxing-2
 ```

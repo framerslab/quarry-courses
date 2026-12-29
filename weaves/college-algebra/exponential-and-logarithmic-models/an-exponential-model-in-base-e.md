@@ -45,7 +45,7 @@ params:
 caption: 'b^{t} = e^{kt}: each factor b and its continuous rate k = ln b.'
 ```
 
-![A table of the inputs b and the outputs k = ln b: 0.5 gives −0.6931, 0.85 gives −0.1625, 1.08 gives 0.077, 2 gives 0.6931 and 3 gives 1.0986.](./an-exponential-model-in-base-e-picture-1.svg)
+![A table of the inputs b and the outputs k = ln b: 0.5 gives −0.6931, 0.85 gives −0.1625, 1.08 gives 0.077, 2 gives 0.6931 and 3 gives 1.0986.](./assets/diagrams/an-exponential-model-in-base-e-picture-1.svg)
 
 ## Why it works
 

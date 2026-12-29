@@ -72,7 +72,7 @@ drawing:
   alt: A table of the four fields of one card. To is Kai, who receives it. From is Ana, who sent it. Piece is 2 of 3, its place in the message. Data is -AT-, the content. The Piece row is marked. [src:fg-transport]
 ```
 
-![A table of the four fields of one card. To is Kai, who receives it. From is Ana, who sent it. Piece is 2 of 3, its place in the message. Data is -AT-, the content. The Piece row is marked.](./agree-on-a-message-format-picture-1.svg)
+![A table of the four fields of one card. To is Kai, who receives it. From is Ana, who sent it. Piece is 2 of 3, its place in the message. Data is -AT-, the content. The Piece row is marked.](./assets/diagrams/agree-on-a-message-format-picture-1.svg)
 
 ## Why it works
 

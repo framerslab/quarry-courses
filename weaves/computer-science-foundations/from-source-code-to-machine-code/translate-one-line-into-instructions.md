@@ -69,7 +69,7 @@ drawing:
   alt: A table of the three parts of the line c = a + b and the instruction each becomes. Take a becomes LOAD 14. Add b becomes ADD 15. Put the result in c becomes STORE 13. The second row is marked.
 ```
 
-![A table of the three parts of the line c = a + b and the instruction each becomes. Take a becomes LOAD 14. Add b becomes ADD 15. Put the result in c becomes STORE 13. The second row is marked.](./translate-one-line-into-instructions-picture-1.svg)
+![A table of the three parts of the line c = a + b and the instruction each becomes. Take a becomes LOAD 14. Add b becomes ADD 15. Put the result in c becomes STORE 13. The second row is marked.](./assets/diagrams/translate-one-line-into-instructions-picture-1.svg)
 
 ## Why it works
 

@@ -57,7 +57,7 @@ drawing:
   alt: A table in two columns, kind of amino acid and how many, with three rows.
 ```
 
-![A table in two columns, kind of amino acid and how many, with three rows.](./name-the-essential-amino-acids-picture-1.svg)
+![A table in two columns, kind of amino acid and how many, with three rows.](./assets/diagrams/name-the-essential-amino-acids-picture-1.svg)
 
 ## Why it works
 

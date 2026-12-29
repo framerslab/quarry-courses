@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, stage and pathway, with four rows.
 ```
 
-![A table in two columns, stage and pathway, with four rows.](./name-the-three-stages-of-breakdown-picture-1.svg)
+![A table in two columns, stage and pathway, with four rows.](./assets/diagrams/name-the-three-stages-of-breakdown-picture-1.svg)
 
 ## Why it works
 

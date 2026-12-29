@@ -79,7 +79,7 @@ drawing:
   alt: A table comparing symmetric and public key encryption. Symmetric encryption encrypts and decrypts with one shared key, which both sides keep secret. Public key encryption encrypts with the receiver's public key and decrypts with the receiver's private key, and only the private key is kept secret, by the receiver. The last row, what is kept secret, is marked. [src:wp-key-cryptography]
 ```
 
-![A table comparing symmetric and public key encryption. Symmetric encryption encrypts and decrypts with one shared key, which both sides keep secret. Public key encryption encrypts with the receiver's public key and decrypts with the receiver's private key, and only the private key is kept secret, by the receiver. The last row, what is kept secret, is marked.](./share-a-key-or-publish-one-picture-1.svg)
+![A table comparing symmetric and public key encryption. Symmetric encryption encrypts and decrypts with one shared key, which both sides keep secret. Public key encryption encrypts with the receiver's public key and decrypts with the receiver's private key, and only the private key is kept secret, by the receiver. The last row, what is kept secret, is marked.](./assets/diagrams/share-a-key-or-publish-one-picture-1.svg)
 
 ## Why it works
 

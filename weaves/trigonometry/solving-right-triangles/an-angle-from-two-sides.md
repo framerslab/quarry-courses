@@ -38,7 +38,7 @@ params:
 caption: 'Hypotenuse 13 and opposite side 5: sin θ = [[5|13]], so θ ≈ 22.6°.'
 ```
 
-![A right triangle with the angle θ, its opposite side 5, its adjacent side 12 and its hypotenuse 13, with the opposite side and hypotenuse highlighted.](./an-angle-from-two-sides-picture-1.svg)
+![A right triangle with the angle θ, its opposite side 5, its adjacent side 12 and its hypotenuse 13, with the opposite side and hypotenuse highlighted.](./assets/diagrams/an-angle-from-two-sides-picture-1.svg)
 
 ## Why it works
 

@@ -73,7 +73,7 @@ params:
 caption: 'Each remainder from dividing f(x) = x³ − 3x² + 3x + 1 by x − c is the height of its graph at x = c: dividing by x − 2 leaves 3, and the curve passes through (2, 3).'
 ```
 
-![The graph of y = (x − 1)³ + 2 for x from −1.5 to 3.5.](./the-remainder-theorem-picture-1.svg)
+![The graph of y = (x − 1)³ + 2 for x from −1.5 to 3.5.](./assets/diagrams/the-remainder-theorem-picture-1.svg)
 
 ## Why it works
 

@@ -35,7 +35,7 @@ params:
 caption: 'arcsin([[1|2]]) = [[π|6]]: on the right half of the circle, the point at height [[1|2]] sits at the angle [[π|6]].'
 ```
 
-![The unit circle with the point π/6 at 30° and its legs labelled x = cos θ and y = sin θ.](./the-inverse-sine-picture-1.svg)
+![The unit circle with the point π/6 at 30° and its legs labelled x = cos θ and y = sin θ.](./assets/diagrams/the-inverse-sine-picture-1.svg)
 
 ## Why it works
 

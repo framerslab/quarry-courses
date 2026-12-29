@@ -69,7 +69,7 @@ drawing:
   alt: A table of four inputs to the late-fee procedure. For 0 days late the condition in step 2 is true and the fee is 0. For 3 days late the condition in step 3 is the first true one and the fee is 1. For 7 days late the condition in step 3 is again the first true one and the fee is 1. For 8 days late neither condition is true and the fee is 3. The rows for 7 and 8 are marked.
 ```
 
-![A table of four inputs to the late-fee procedure. For 0 days late the condition in step 2 is true and the fee is 0. For 3 days late the condition in step 3 is the first true one and the fee is 1. For 7 days late the condition in step 3 is again the first true one and the fee is 1. For 8 days late neither condition is true and the fee is 3. The rows for 7 and 8 are marked.](./trace-a-decision-picture-1.svg)
+![A table of four inputs to the late-fee procedure. For 0 days late the condition in step 2 is true and the fee is 0. For 3 days late the condition in step 3 is the first true one and the fee is 1. For 7 days late the condition in step 3 is again the first true one and the fee is 1. For 8 days late neither condition is true and the fee is 3. The rows for 7 and 8 are marked.](./assets/diagrams/trace-a-decision-picture-1.svg)
 
 ## Why it works
 

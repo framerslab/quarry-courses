@@ -35,7 +35,7 @@ params:
 caption: The messy side goes in, only facts you can name act on it, and the other side comes out; nothing is ever moved across the equals sign.
 ```
 
-![A function machine: (csc t − sin t)·tan t goes in, the rule is only identities you already know and fraction rules, one step at a time, and cos t comes out.](./proving-an-identity-by-working-on-one-side-picture-1.svg)
+![A function machine: (csc t − sin t)·tan t goes in, the rule is only identities you already know and fraction rules, one step at a time, and cos t comes out.](./assets/diagrams/proving-an-identity-by-working-on-one-side-picture-1.svg)
 
 ## Why it works
 

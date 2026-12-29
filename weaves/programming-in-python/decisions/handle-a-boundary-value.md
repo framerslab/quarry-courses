@@ -81,7 +81,7 @@ drawing:
   alt: A table of four test weights. A weight of 2 passes the test weight <= 2 and costs 4. A weight of 3 first passes weight <= 10 and costs 9. A weight of 10 also first passes weight <= 10 and costs 9. A weight of 11 passes neither test and costs 15. The rows for the boundary values 2 and 10 are marked.
 ```
 
-![A table of four test weights. A weight of 2 passes the test weight <= 2 and costs 4. A weight of 3 first passes weight <= 10 and costs 9. A weight of 10 also first passes weight <= 10 and costs 9. A weight of 11 passes neither test and costs 15. The rows for the boundary values 2 and 10 are marked.](./handle-a-boundary-value-picture-1.svg)
+![A table of four test weights. A weight of 2 passes the test weight <= 2 and costs 4. A weight of 3 first passes weight <= 10 and costs 9. A weight of 10 also first passes weight <= 10 and costs 9. A weight of 11 passes neither test and costs 15. The rows for the boundary values 2 and 10 are marked.](./assets/diagrams/handle-a-boundary-value-picture-1.svg)
 
 ## Why it works
 

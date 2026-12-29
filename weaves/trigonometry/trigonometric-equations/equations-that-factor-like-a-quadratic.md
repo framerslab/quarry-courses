@@ -52,7 +52,7 @@ params:
 caption: 'In the worked example, 2 sin² t − 7 sin t = 4, the quadratic gives sin t = 4 or sin t = −[[1|2]]. Each answer is a flat line: y = 4 never meets the graph of y = sin t, so it is thrown out, while y = −[[1|2]] crosses it twice on one turn, at [[7π|6]] and [[11π|6]].'
 ```
 
-![The graph of y = sin x for x from 0 to 2π.](./equations-that-factor-like-a-quadratic-picture-1.svg)
+![The graph of y = sin x for x from 0 to 2π.](./assets/diagrams/equations-that-factor-like-a-quadratic-picture-1.svg)
 
 ## Why it works
 

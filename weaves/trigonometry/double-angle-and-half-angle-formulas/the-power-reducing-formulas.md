@@ -47,7 +47,7 @@ params:
 caption: The solid wave sin² t = [[1 − cos 2t|2]] and the dashed wave cos² t = [[1 + cos 2t|2]] mirror each other across the midline y = [[1|2]], so at every t they add to 1.
 ```
 
-![The graph of y = −0.5 cos 2x + 0.5, solid, beside y = 0.5 cos 2x + 0.5, dashed, with the midline marked.](./the-power-reducing-formulas-picture-1.svg)
+![The graph of y = −0.5 cos 2x + 0.5, solid, beside y = 0.5 cos 2x + 0.5, dashed, with the midline marked.](./assets/diagrams/the-power-reducing-formulas-picture-1.svg)
 
 ## Why it works
 

@@ -75,7 +75,7 @@ drawing:
   alt: A table of three ways to read the tuple kale, 3. seed index 0 gives the string kale. seed index 1 gives 3. Unpacking seed into n and p gives n the string kale and p the number 3. The third row is marked. [src:psf-tuples]
 ```
 
-![A table of three ways to read the tuple kale, 3. seed index 0 gives the string kale. seed index 1 gives 3. Unpacking seed into n and p gives n the string kale and p the number 3. The third row is marked.](./unpack-a-pair-picture-1.svg)
+![A table of three ways to read the tuple kale, 3. seed index 0 gives the string kale. seed index 1 gives 3. Unpacking seed into n and p gives n the string kale and p the number 3. The third row is marked.](./assets/diagrams/unpack-a-pair-picture-1.svg)
 
 ## Why it works
 

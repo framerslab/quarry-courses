@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, food and kind of source, with four rows.
 ```
 
-![A table in two columns, food and kind of source, with four rows.](./tell-complete-from-incomplete-protein-sources-picture-1.svg)
+![A table in two columns, food and kind of source, with four rows.](./assets/diagrams/tell-complete-from-incomplete-protein-sources-picture-1.svg)
 
 ## Why it works
 

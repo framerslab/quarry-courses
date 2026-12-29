@@ -62,7 +62,7 @@ drawing:
   alt: A table in three columns, the way out, the kind of loss and liters, with four rows.
 ```
 
-![A table in three columns, the way out, the kind of loss and liters, with four rows.](./sort-the-water-out-picture-1.svg)
+![A table in three columns, the way out, the kind of loss and liters, with four rows.](./assets/diagrams/sort-the-water-out-picture-1.svg)
 
 ## Why it works
 

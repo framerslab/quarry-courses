@@ -67,7 +67,7 @@ drawing:
   alt: A table in two columns, type of lipid and its share of the lipids in the diet, with one row for each type.
 ```
 
-![A table in two columns, type of lipid and its share of the lipids in the diet, with one row for each type.](./name-the-three-kinds-of-lipids-picture-1.svg)
+![A table in two columns, type of lipid and its share of the lipids in the diet, with one row for each type.](./assets/diagrams/name-the-three-kinds-of-lipids-picture-1.svg)
 
 ## Why it works
 

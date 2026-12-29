@@ -48,7 +48,7 @@ params:
 caption: The scale balances only when the remainder sits on the right pan beside the product.
 ```
 
-![The scale balances only when the remainder sits on the right pan beside the product.](./dividend-divisor-times-quotient-plus-remainder-picture-1.svg)
+![The scale balances only when the remainder sits on the right pan beside the product.](./assets/diagrams/dividend-divisor-times-quotient-plus-remainder-picture-1.svg)
 
 ## Why it works
 

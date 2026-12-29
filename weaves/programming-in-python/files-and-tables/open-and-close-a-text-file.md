@@ -73,7 +73,7 @@ drawing:
   alt: A table of three modes. r reads and keeps the file's lines. w writes and erases the lines that were there. a adds to the end and keeps them. The w row is marked. [src:psf-reading-writing-files]
 ```
 
-![A table of three modes. r reads and keeps the file's lines. w writes and erases the lines that were there. a adds to the end and keeps them. The w row is marked.](./open-and-close-a-text-file-picture-1.svg)
+![A table of three modes. r reads and keeps the file's lines. w writes and erases the lines that were there. a adds to the end and keeps them. The w row is marked.](./assets/diagrams/open-and-close-a-text-file-picture-1.svg)
 
 ## Why it works
 

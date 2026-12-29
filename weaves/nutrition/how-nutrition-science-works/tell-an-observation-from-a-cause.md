@@ -57,7 +57,7 @@ drawing:
   alt: A table in two columns, type of study and whether it shows cause and effect, with three rows.
 ```
 
-![A table in two columns, type of study and whether it shows cause and effect, with three rows.](./tell-an-observation-from-a-cause-picture-1.svg)
+![A table in two columns, type of study and whether it shows cause and effect, with three rows.](./assets/diagrams/tell-an-observation-from-a-cause-picture-1.svg)
 
 ## Why it works
 

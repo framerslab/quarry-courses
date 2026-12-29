@@ -49,7 +49,7 @@ params:
 caption: 'In a word problem the vertex carries two answers: its input says where the peak is, and its output says how big the peak is.'
 ```
 
-![The graph of y = −2(x − 12)² + 288 for x from 0 to 24, with the vertex marked.](./largest-and-smallest-values-in-a-word-problem-picture-1.svg)
+![The graph of y = −2(x − 12)² + 288 for x from 0 to 24, with the vertex marked.](./assets/diagrams/largest-and-smallest-values-in-a-word-problem-picture-1.svg)
 
 ## Why it works
 

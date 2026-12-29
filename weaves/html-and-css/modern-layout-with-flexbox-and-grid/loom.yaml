@@ -1,0 +1,8 @@
+slug: modern-layout-with-flexbox-and-grid
+title: Modern layout with Flexbox and Grid
+kind: unit
+summary: Arrange components and pages with CSS Flexbox and Grid.
+ordering: manual
+relationships:
+- targetSlug: cascade-box-model-and-typography
+  type: extends

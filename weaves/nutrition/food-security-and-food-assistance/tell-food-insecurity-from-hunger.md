@@ -61,7 +61,7 @@ drawing:
   alt: A table in two columns, old name and name since 2006, with two rows.
 ```
 
-![A table in two columns, old name and name since 2006, with two rows.](./tell-food-insecurity-from-hunger-picture-1.svg)
+![A table in two columns, old name and name since 2006, with two rows.](./assets/diagrams/tell-food-insecurity-from-hunger-picture-1.svg)
 
 ## Why it works
 

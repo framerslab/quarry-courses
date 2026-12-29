@@ -43,7 +43,7 @@ params:
 caption: '$100 growing 10% a year: each balance is the one before it times 1.10.'
 ```
 
-![A table of the inputs year and the outputs balance ($): 0 gives 100, 1 gives 110, 2 gives 121 and 3 gives 133.10.](./growth-and-decay-by-a-percent-picture-1.svg)
+![A table of the inputs year and the outputs balance ($): 0 gives 100, 1 gives 110, 2 gives 121 and 3 gives 133.10.](./assets/diagrams/growth-and-decay-by-a-percent-picture-1.svg)
 
 ## Why it works
 

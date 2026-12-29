@@ -63,7 +63,7 @@ params:
 caption: On one turn the dashed y = sin t meets the line y = [[1|2]] twice, while the solid y = sin 2t fits two waves into the same stretch and meets it four times, at the four answers.
 ```
 
-![The graph of y = sin 2x for x from 0 to 2π, solid, beside y = sin x, dashed.](./equations-with-a-multiple-of-the-angle-picture-1.svg)
+![The graph of y = sin 2x for x from 0 to 2π, solid, beside y = sin x, dashed.](./assets/diagrams/equations-with-a-multiple-of-the-angle-picture-1.svg)
 
 ## Why it works
 

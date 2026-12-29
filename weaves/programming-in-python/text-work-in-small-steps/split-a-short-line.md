@@ -81,7 +81,7 @@ drawing:
   alt: A table of three lines split at commas. kale,3 gives the list of kale and 3. pea, with no comma, gives a list of one item, pea. A line that starts with a comma, then 3, gives an empty string and 3. That row is marked. [src:psf-str-split]
 ```
 
-![A table of three lines split at commas. kale,3 gives the list of kale and 3. pea, with no comma, gives a list of one item, pea. A line that starts with a comma, then 3, gives an empty string and 3. That row is marked.](./split-a-short-line-picture-1.svg)
+![A table of three lines split at commas. kale,3 gives the list of kale and 3. pea, with no comma, gives a list of one item, pea. A line that starts with a comma, then 3, gives an empty string and 3. That row is marked.](./assets/diagrams/split-a-short-line-picture-1.svg)
 
 ## Why it works
 

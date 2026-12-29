@@ -44,7 +44,7 @@ params:
 caption: 'Parallel lines y = −0.5x + 2 and y = −0.5x + 1.5: no solution.'
 ```
 
-![The graph of y = −0.5x + 2 for x from −2 to 6, solid, beside y = −0.5x + 1.5, dashed.](./no-solution-or-infinitely-many-picture-1.svg)
+![The graph of y = −0.5x + 2 for x from −2 to 6, solid, beside y = −0.5x + 1.5, dashed.](./assets/diagrams/no-solution-or-infinitely-many-picture-1.svg)
 
 ## Why it works
 

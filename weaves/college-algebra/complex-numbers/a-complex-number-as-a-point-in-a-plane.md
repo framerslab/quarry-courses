@@ -66,7 +66,7 @@ params:
 caption: The horizontal line through 0 is the real axis, and the dot for 3 + 2i sits 3 units to the right of 0 and 2 units up.
 ```
 
-![The graph of y = 0 for x from −5 to 5.](./a-complex-number-as-a-point-in-a-plane-picture-1.svg)
+![The graph of y = 0 for x from −5 to 5.](./assets/diagrams/a-complex-number-as-a-point-in-a-plane-picture-1.svg)
 
 ## Why it works
 

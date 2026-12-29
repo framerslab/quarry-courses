@@ -65,7 +65,7 @@ drawing:
   alt: A table in two columns, criterion and amount per RACC, with four rows.
 ```
 
-![A table in two columns, criterion and amount per RACC, with four rows.](./check-a-food-against-the-healthy-claim-picture-1.svg)
+![A table in two columns, criterion and amount per RACC, with four rows.](./assets/diagrams/check-a-food-against-the-healthy-claim-picture-1.svg)
 
 ## Why it works
 

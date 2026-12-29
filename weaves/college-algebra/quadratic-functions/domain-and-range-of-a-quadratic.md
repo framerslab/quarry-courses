@@ -47,7 +47,7 @@ params:
 caption: The shadow of the graph on the x-axis covers the whole axis, and its shadow on the y-axis starts at −3, the vertex's y-value, and goes up.
 ```
 
-![The graph of y = (x − 2)² − 3 for x from −3 to 7, with the vertex, the domain and the range marked.](./domain-and-range-of-a-quadratic-picture-1.svg)
+![The graph of y = (x − 2)² − 3 for x from −3 to 7, with the vertex, the domain and the range marked.](./assets/diagrams/domain-and-range-of-a-quadratic-picture-1.svg)
 
 ## Why it works
 

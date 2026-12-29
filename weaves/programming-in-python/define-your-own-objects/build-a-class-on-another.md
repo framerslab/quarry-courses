@@ -93,7 +93,7 @@ drawing:
   alt: A table of three names looked up on the Herb object basil. basil.name is found on the object. basil.add is found in Seed, the base class. basil.cuttings is found in Herb. The second row is marked. [src:psf-instance-objects] [src:psf-inheritance]
 ```
 
-![A table of three names looked up on the Herb object basil. basil.name is found on the object. basil.add is found in Seed, the base class. basil.cuttings is found in Herb. The second row is marked.](./build-a-class-on-another-picture-1.svg)
+![A table of three names looked up on the Herb object basil. basil.name is found on the object. basil.add is found in Seed, the base class. basil.cuttings is found in Herb. The second row is marked.](./assets/diagrams/build-a-class-on-another-picture-1.svg)
 
 ## Why it works
 

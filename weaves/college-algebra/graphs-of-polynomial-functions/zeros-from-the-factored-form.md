@@ -52,7 +52,7 @@ params:
 caption: The graph of f(x) = (x − 3)(x + 2) meets the x-axis at x = −2 and x = 3, the two inputs that make a factor 0.
 ```
 
-![The graph of y = (x − 0.5)² − 6.25 for x from −4 to 5.](./zeros-from-the-factored-form-picture-1.svg)
+![The graph of y = (x − 0.5)² − 6.25 for x from −4 to 5.](./assets/diagrams/zeros-from-the-factored-form-picture-1.svg)
 
 ## Why it works
 

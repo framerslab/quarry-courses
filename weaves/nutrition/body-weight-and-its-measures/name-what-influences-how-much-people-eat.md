@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, influence and example, with four rows.
 ```
 
-![A table in two columns, influence and example, with four rows.](./name-what-influences-how-much-people-eat-picture-1.svg)
+![A table in two columns, influence and example, with four rows.](./assets/diagrams/name-what-influences-how-much-people-eat-picture-1.svg)
 
 ## Why it works
 

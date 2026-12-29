@@ -101,7 +101,7 @@ drawing:
   alt: 'A table of four words. class is a keyword. Class, with a capital C, is not. match is a soft keyword. print is not a keyword: it is the name of a built-in function. The fourth row is marked. [src:psf-keywords] [src:psf-soft-keywords] [src:psf-print]'
 ```
 
-![A table of four words. class is a keyword. Class, with a capital C, is not. match is a soft keyword. print is not a keyword: it is the name of a built-in function. The fourth row is marked.](./keep-clear-of-the-keywords-picture-1.svg)
+![A table of four words. class is a keyword. Class, with a capital C, is not. match is a soft keyword. print is not a keyword: it is the name of a built-in function. The fourth row is marked.](./assets/diagrams/keep-clear-of-the-keywords-picture-1.svg)
 
 ## Why it works
 

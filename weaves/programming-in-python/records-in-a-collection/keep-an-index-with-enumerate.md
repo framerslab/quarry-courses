@@ -73,7 +73,7 @@ drawing:
   alt: A table of the three passes of a loop over enumerate of kale, pea and leek. Pass 1 gives i 0 and name kale. Pass 2 gives i 1 and name pea. Pass 3 gives i 2 and name leek. The first row is marked. [src:psf-enumerate]
 ```
 
-![A table of the three passes of a loop over enumerate of kale, pea and leek. Pass 1 gives i 0 and name kale. Pass 2 gives i 1 and name pea. Pass 3 gives i 2 and name leek. The first row is marked.](./keep-an-index-with-enumerate-picture-1.svg)
+![A table of the three passes of a loop over enumerate of kale, pea and leek. Pass 1 gives i 0 and name kale. Pass 2 gives i 1 and name pea. Pass 3 gives i 2 and name leek. The first row is marked.](./assets/diagrams/keep-an-index-with-enumerate-picture-1.svg)
 
 ## Why it works
 

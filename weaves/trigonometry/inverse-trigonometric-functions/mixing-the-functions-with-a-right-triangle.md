@@ -38,7 +38,7 @@ params:
 caption: The inside, arcsin([[3|5]]), gives opposite 3 and hypotenuse 5; the Pythagorean theorem fills in the ? as 4, and the outside, cos, reads adjacent over hypotenuse, [[4|5]].
 ```
 
-![A right triangle with the angle θ, its opposite side 3, its adjacent side ? and its hypotenuse 5, with the opposite side and hypotenuse highlighted.](./mixing-the-functions-with-a-right-triangle-picture-1.svg)
+![A right triangle with the angle θ, its opposite side 3, its adjacent side ? and its hypotenuse 5, with the opposite side and hypotenuse highlighted.](./assets/diagrams/mixing-the-functions-with-a-right-triangle-picture-1.svg)
 
 ## Why it works
 

@@ -1,0 +1,5 @@
+slug: orthogonality-and-least-squares
+title: Orthogonality and least squares
+kind: unit
+summary: Real measurements are noisy, so overdetermined systems Ax = b rarely have an exact solution.
+ordering: manual

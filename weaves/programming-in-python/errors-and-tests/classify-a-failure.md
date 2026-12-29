@@ -103,7 +103,7 @@ drawing:
   alt: A table of three kinds of failure. A syntax error shows before the first line runs, and its clue is SyntaxError or a kind of it, such as IndentationError. A runtime error that nothing handles shows at one line while the program runs, and after the traceback the message gives its type. A wrong result shows in the output, with no message. The exception row is marked. [src:psf-syntax-errors] [src:psf-indentation-error] [src:psf-exceptions-tutorial]
 ```
 
-![A table of three kinds of failure. A syntax error shows before the first line runs, and its clue is SyntaxError or a kind of it, such as IndentationError. A runtime error that nothing handles shows at one line while the program runs, and after the traceback the message gives its type. A wrong result shows in the output, with no message. The exception row is marked.](./classify-a-failure-picture-1.svg)
+![A table of three kinds of failure. A syntax error shows before the first line runs, and its clue is SyntaxError or a kind of it, such as IndentationError. A runtime error that nothing handles shows at one line while the program runs, and after the traceback the message gives its type. A wrong result shows in the output, with no message. The exception row is marked.](./assets/diagrams/classify-a-failure-picture-1.svg)
 
 ## Why it works
 

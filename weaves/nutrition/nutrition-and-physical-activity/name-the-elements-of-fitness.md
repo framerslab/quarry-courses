@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, kind and feature, with four rows.
 ```
 
-![A table in two columns, kind and feature, with four rows.](./name-the-elements-of-fitness-picture-1.svg)
+![A table in two columns, kind and feature, with four rows.](./assets/diagrams/name-the-elements-of-fitness-picture-1.svg)
 
 ## Why it works
 

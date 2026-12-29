@@ -58,7 +58,7 @@ drawing:
   alt: A table in three columns, store, where and built by, with two rows.
 ```
 
-![A table in three columns, store, where and built by, with two rows.](./say-how-the-body-stores-extra-energy-picture-1.svg)
+![A table in three columns, store, where and built by, with two rows.](./assets/diagrams/say-how-the-body-stores-extra-energy-picture-1.svg)
 
 ## Why it works
 

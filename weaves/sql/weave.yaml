@@ -1,0 +1,7 @@
+slug: sql
+title: SQL and Relational Databases
+kind: course
+description: Query, join, aggregate, and model relational tables in SQL, then inspect indexes, transactions, and parameterized queries.
+license: CC-BY-4.0
+tags:
+- Computing

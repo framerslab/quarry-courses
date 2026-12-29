@@ -37,7 +37,7 @@ params:
 caption: 'The doubled angle 2t is the angle t laid down twice in a row: here two 45° angles make 90°.'
 ```
 
-![An angle of 90° split into 45° and 45°.](./the-double-angle-formulas-from-the-sum-formulas-picture-1.svg)
+![An angle of 90° split into 45° and 45°.](./assets/diagrams/the-double-angle-formulas-from-the-sum-formulas-picture-1.svg)
 
 ## Why it works
 

@@ -97,7 +97,7 @@ drawing:
   alt: A table of three forms of import. import math binds math, and you write math.sqrt of 16. from math import sqrt binds sqrt, and you write sqrt of 16 with no module name. import math as m binds m, and you write m.sqrt of 16. The second row is marked. [src:psf-more-on-modules]
 ```
 
-![A table of three forms of import. import math binds math, and you write math.sqrt of 16. from math import sqrt binds sqrt, and you write sqrt of 16 with no module name. import math as m binds m, and you write m.sqrt of 16. The second row is marked.](./read-a-qualified-name-picture-1.svg)
+![A table of three forms of import. import math binds math, and you write math.sqrt of 16. from math import sqrt binds sqrt, and you write sqrt of 16 with no module name. import math as m binds m, and you write m.sqrt of 16. The second row is marked.](./assets/diagrams/read-a-qualified-name-picture-1.svg)
 
 ## Why it works
 

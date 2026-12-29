@@ -76,7 +76,7 @@ drawing:
   alt: A table of the inputs S and R of an SR latch with its output Q after them. S = 1 and R = 0 make Q 1. S = 0 and R = 0 leave Q as it was. S = 0 and R = 1 make Q 0. S = 1 and R = 1 is not allowed. The second row, where the latch holds its bit, is marked. [src:wp-flip-flop]
 ```
 
-![A table of the inputs S and R of an SR latch with its output Q after them. S = 1 and R = 0 make Q 1. S = 0 and R = 0 leave Q as it was. S = 0 and R = 1 make Q 0. S = 1 and R = 1 is not allowed. The second row, where the latch holds its bit, is marked.](./hold-a-bit-with-a-latch-picture-1.svg)
+![A table of the inputs S and R of an SR latch with its output Q after them. S = 1 and R = 0 make Q 1. S = 0 and R = 0 leave Q as it was. S = 0 and R = 1 make Q 0. S = 1 and R = 1 is not allowed. The second row, where the latch holds its bit, is marked.](./assets/diagrams/hold-a-bit-with-a-latch-picture-1.svg)
 
 ## Why it works
 

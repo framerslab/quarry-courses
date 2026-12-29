@@ -68,7 +68,7 @@ caption: What to watch on the hooks and the uppercuts.
 
 ## Why it works
 
-Boxing Canada's manual for apprentice coaches lists its basic boxing skills, and neither the hook nor the uppercut is among them [src:boxing-canada-manual]. One guide says most coaches and boxers go by a number system [src:fightcamp-punch-numbers]. The same guide has you turn on your lead foot for the lead hook [src:fightcamp-punch-numbers]. The round timer of this lesson opens on one minute of work and 30 seconds of rest, three rounds, a round time England Boxing's coaching handbook gives for interval work on hitting equipment, and it calls one of the punches 3 to 6 every six seconds [src:england-boxing-handbook-rounds].
+Boxing Canada's manual for apprentice coaches lists its basic boxing skills, and neither the hook nor the uppercut is among them [src:boxing-canada-manual]. One guide has you turn on your lead foot for the lead hook [src:fightcamp-punch-numbers]. The round timer of this lesson opens on one minute of work and 30 seconds of rest, three rounds, a round time England Boxing's coaching handbook gives for interval work on hitting equipment, and it calls one of the punches 3 to 6 every six seconds [src:england-boxing-handbook-rounds].
 
 ## The rule
 
@@ -96,7 +96,7 @@ rows:
 - - "1"
   - Jab [src:fightcamp-six-punches]
   - Lead
-  - Lead fist straight out, the body still, palm down as it lands [src:expertboxing-beginners-guide]
+  - Lead fist straight out, palm down as it lands [src:expertboxing-beginners-guide]
 - - "2"
   - Cross [src:fightcamp-six-punches]
   - Rear
@@ -139,7 +139,7 @@ id: boxing/first-lesson/hooks-and-uppercuts/example
 
 ## The trap
 
-A mistake to avoid: hearing a number and taking for granted that it names the punch in this lesson's chart [src:fightcamp-punch-numbers]. In the chart, which follows one guide, the 4 is a rear hook [src:fightcamp-six-punches]. One coach's guide gives the 4 to an overhand punch with the rear hand instead [src:expertboxing-beginners-guide]. The fix is to ask your coach which numbers they call, since a second guide says most coaches and boxers go by a number system, and most is not all [src:fightcamp-punch-numbers].
+A mistake to avoid: hearing a number and taking for granted that it names the punch in this lesson's chart [src:fightcamp-punch-numbers]. In the chart, which follows one guide, the 4 is a rear hook [src:fightcamp-six-punches]. One coach's guide gives the 4 to an overhand punch with the rear hand instead [src:expertboxing-beginners-guide]. The fix is to ask your coach which numbers they call, and which punch goes with each one.
 
 ## Flash cards
 
@@ -147,8 +147,8 @@ A mistake to avoid: hearing a number and taking for granted that it names the pu
 - q: Which punches do the numbers 3, 4, 5 and 6 call for?
   a: The 3 and the 4 are hooks, and the 5 and the 6 are uppercuts [src:fightcamp-six-punches]. The lead hand throws the 3 and the 5, and the rear hand throws the 4 and the 6 [src:fightcamp-six-punches].
   id: boxing/first-lesson/hooks-and-uppercuts/flash/which-punches-do-the-numbers-3
-- q: Which hand throws the 5?
-  a: 'The lead hand: the 5 is the lead uppercut [src:fightcamp-six-punches].'
+- q: On an uppercut, what does the fist do before it swings up?
+  a: It dips a little, with the elbow pointing down [src:expertboxing-beginners-guide].
   id: boxing/first-lesson/hooks-and-uppercuts/flash/in-one-coach-s-guide-what-does
 ```
 

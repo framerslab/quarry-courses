@@ -65,7 +65,7 @@ drawing:
   alt: A table in two columns, food and grams of fiber, with four rows.
 ```
 
-![A table in two columns, food and grams of fiber, with four rows.](./add-up-fiber-against-the-adequate-intake-picture-1.svg)
+![A table in two columns, food and grams of fiber, with four rows.](./assets/diagrams/add-up-fiber-against-the-adequate-intake-picture-1.svg)
 
 ## Why it works
 

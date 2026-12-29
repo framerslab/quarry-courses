@@ -60,7 +60,7 @@ drawing:
   alt: 'A table in two columns, source and liters, with four rows: three sources and their total.'
 ```
 
-![A table in two columns, source and liters, with four rows: three sources and their total.](./add-up-the-water-in-picture-1.svg)
+![A table in two columns, source and liters, with four rows: three sources and their total.](./assets/diagrams/add-up-the-water-in-picture-1.svg)
 
 ## Why it works
 

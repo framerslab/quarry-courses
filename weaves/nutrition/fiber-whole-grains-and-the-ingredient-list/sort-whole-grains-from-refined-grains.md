@@ -66,7 +66,7 @@ drawing:
   alt: A table in two columns, food and subgroup, with four rows.
 ```
 
-![A table in two columns, food and subgroup, with four rows.](./sort-whole-grains-from-refined-grains-picture-1.svg)
+![A table in two columns, food and subgroup, with four rows.](./assets/diagrams/sort-whole-grains-from-refined-grains-picture-1.svg)
 
 ## Why it works
 

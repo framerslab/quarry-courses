@@ -61,11 +61,11 @@ params:
 caption: The solid curve is 3 + √{x − 2} and the dashed curve is 3 − √{x − 2}; the restricted domain x ≥ 3 of f becomes the range of the inverse, so the inverse's outputs sit at or above the line y = 3, and only the solid curve stays there.
 ```
 
-![The graph of y = √(x − 2) + 3 for x from 0 to 12, solid, beside y = −√(x − 2) + 3, dashed.](./finding-the-inverse-of-a-quadratic-on-a-cut-domain-picture-1.svg)
+![The graph of y = √(x − 2) + 3 for x from 0 to 12, solid, beside y = −√(x − 2) + 3, dashed.](./assets/diagrams/finding-the-inverse-of-a-quadratic-on-a-cut-domain-picture-1.svg)
 
-![The graph of y = √(x − 2) + 3 for x from 0 to 12, solid, beside y = −√(x − 2) + 3, dashed.](./finding-the-inverse-of-a-quadratic-on-a-cut-domain-picture-2.svg)
+![The graph of y = √(x − 2) + 3 for x from 0 to 12, solid, beside y = −√(x − 2) + 3, dashed.](./assets/diagrams/finding-the-inverse-of-a-quadratic-on-a-cut-domain-picture-2.svg)
 
-![The graph of y = √(x − 2) + 3 for x from 0 to 12, solid, beside y = −√(x − 2) + 3, dashed.](./finding-the-inverse-of-a-quadratic-on-a-cut-domain-picture-3.svg)
+![The graph of y = √(x − 2) + 3 for x from 0 to 12, solid, beside y = −√(x − 2) + 3, dashed.](./assets/diagrams/finding-the-inverse-of-a-quadratic-on-a-cut-domain-picture-3.svg)
 
 ## Why it works
 

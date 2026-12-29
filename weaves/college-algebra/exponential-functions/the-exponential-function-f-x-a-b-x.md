@@ -54,7 +54,7 @@ params:
 caption: f(x) = 3 · 2^{x} starts at 3 on the y-axis and doubles at every step of 1.
 ```
 
-![The graph of y = 3·2^x for x from −3 to 4.](./the-exponential-function-f-x-a-b-x-picture-1.svg)
+![The graph of y = 3·2^x for x from −3 to 4.](./assets/diagrams/the-exponential-function-f-x-a-b-x-picture-1.svg)
 
 ## Why it works
 

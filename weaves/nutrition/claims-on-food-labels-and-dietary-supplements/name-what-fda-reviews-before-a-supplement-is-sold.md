@@ -75,7 +75,7 @@ drawing:
   alt: A table in two columns, notice to FDA and when it is due, with two rows.
 ```
 
-![A table in two columns, notice to FDA and when it is due, with two rows.](./name-what-fda-reviews-before-a-supplement-is-sold-picture-1.svg)
+![A table in two columns, notice to FDA and when it is due, with two rows.](./assets/diagrams/name-what-fda-reviews-before-a-supplement-is-sold-picture-1.svg)
 
 ## Why it works
 

@@ -67,7 +67,7 @@ params:
 caption: 'Both graphs have a zero at x = 2: the solid one, y = (x − 2)², touches the axis and turns back, and the dashed one, y = (x − 2)³, flattens and crosses.'
 ```
 
-![The graph of y = (x − 2)² for x from 0 to 4, solid, beside y = (x − 2)³, dashed.](./multiplicity-and-what-the-graph-does-at-a-zero-picture-1.svg)
+![The graph of y = (x − 2)² for x from 0 to 4, solid, beside y = (x − 2)³, dashed.](./assets/diagrams/multiplicity-and-what-the-graph-does-at-a-zero-picture-1.svg)
 
 ## Why it works
 

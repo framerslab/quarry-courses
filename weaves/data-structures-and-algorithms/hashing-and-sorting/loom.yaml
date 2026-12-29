@@ -1,0 +1,8 @@
+slug: hashing-and-sorting
+title: Hashing and sorting
+kind: unit
+summary: Map keys to buckets in O(1) expected time, keep binary search invariants tight, compare O(n log n) comparison sorts against their decision-tree lower bound, and break that bound with radix sort and Quickselect.
+ordering: manual
+relationships:
+- targetSlug: complexity-and-linear-structures
+  type: extends

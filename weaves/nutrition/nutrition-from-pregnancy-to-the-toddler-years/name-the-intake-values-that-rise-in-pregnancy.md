@@ -80,7 +80,7 @@ drawing:
   alt: A table in three columns, nutrient, nonpregnant and pregnant, with four rows.
 ```
 
-![A table in three columns, nutrient, nonpregnant and pregnant, with four rows.](./name-the-intake-values-that-rise-in-pregnancy-picture-1.svg)
+![A table in three columns, nutrient, nonpregnant and pregnant, with four rows.](./assets/diagrams/name-the-intake-values-that-rise-in-pregnancy-picture-1.svg)
 
 ## Why it works
 

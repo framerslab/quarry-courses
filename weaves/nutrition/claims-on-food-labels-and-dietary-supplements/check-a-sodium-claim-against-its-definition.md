@@ -72,7 +72,7 @@ drawing:
   alt: A table in two columns, claim and sodium per RACC, with four rows.
 ```
 
-![A table in two columns, claim and sodium per RACC, with four rows.](./check-a-sodium-claim-against-its-definition-picture-1.svg)
+![A table in two columns, claim and sodium per RACC, with four rows.](./assets/diagrams/check-a-sodium-claim-against-its-definition-picture-1.svg)
 
 ## Why it works
 

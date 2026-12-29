@@ -1,0 +1,8 @@
+slug: processes-services-and-packages
+title: Processes, services, and packages
+kind: unit
+summary: Track the Linux process lifecycle, signals, and virtual memory, manage boot sequences, systemd services, cron jobs, timers, and journalctl logs, and manage software packages while distinguishing shared libraries, containers, and virtual machines.
+ordering: manual
+relationships:
+- targetSlug: storage-mounts-and-backups
+  type: extends

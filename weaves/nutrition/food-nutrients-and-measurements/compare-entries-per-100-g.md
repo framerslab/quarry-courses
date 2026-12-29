@@ -59,7 +59,7 @@ drawing:
 text: Both fictional bowls have 100 g of cooked, drained beans. Bowl A lists 4.2 g of protein and bowl B lists 3.4 g, on the same 100 g basis.
 ```
 
-![Both fictional bowls have 100 g of cooked, drained beans. Bowl A lists 4.2 g of protein and bowl B lists 3.4 g, on the same 100 g basis.](./compare-entries-per-100-g-picture-1.svg)
+![Both fictional bowls have 100 g of cooked, drained beans. Bowl A lists 4.2 g of protein and bowl B lists 3.4 g, on the same 100 g basis.](./assets/diagrams/compare-entries-per-100-g-picture-1.svg)
 
 ## Food labels
 

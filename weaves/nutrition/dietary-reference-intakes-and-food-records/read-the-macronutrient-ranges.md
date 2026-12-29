@@ -64,7 +64,7 @@ drawing:
   alt: A table in two columns, nutrient and adult range in percent, with three rows.
 ```
 
-![A table in two columns, nutrient and adult range in percent, with three rows.](./read-the-macronutrient-ranges-picture-1.svg)
+![A table in two columns, nutrient and adult range in percent, with three rows.](./assets/diagrams/read-the-macronutrient-ranges-picture-1.svg)
 
 ## Why it works
 

@@ -65,7 +65,7 @@ drawing:
   alt: A table in two columns, stage and need, with four rows.
 ```
 
-![A table in two columns, stage and need, with four rows.](./name-what-changes-in-childhood-and-adolescence-picture-1.svg)
+![A table in two columns, stage and need, with four rows.](./assets/diagrams/name-what-changes-in-childhood-and-adolescence-picture-1.svg)
 
 ## Why it works
 

@@ -1,0 +1,5 @@
+slug: limits-and-continuity
+title: Limits and continuity
+kind: unit
+summary: Calculus begins by asking what a function approaches as its input gets close to a target, even when the output at that exact target is missing.
+ordering: manual

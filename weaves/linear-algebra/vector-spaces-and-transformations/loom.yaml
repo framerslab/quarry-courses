@@ -1,0 +1,5 @@
+slug: vector-spaces-and-transformations
+title: Vector spaces and transformations
+kind: unit
+summary: 'Vectors need not be arrows in ℝ² or ℝ³: polynomials, matrices, and signals obey the exact same addition and scaling rules.'
+ordering: manual

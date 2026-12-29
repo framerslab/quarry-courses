@@ -36,7 +36,7 @@ params:
 caption: A 75° angle is a 45° wedge and a 30° wedge side by side, so sin 75° is sin(45° + 30°).
 ```
 
-![An angle of 75° split into 45° and 30°.](./exact-values-of-angles-such-as-15-degrees-and-75-degrees-picture-1.svg)
+![An angle of 75° split into 45° and 30°.](./assets/diagrams/exact-values-of-angles-such-as-15-degrees-and-75-degrees-picture-1.svg)
 
 ## Why it works
 

@@ -1,0 +1,7 @@
+slug: transformers-and-llms
+title: Large Language Models & Transformers
+kind: course
+description: 'Derive, trace, and inspect transformer language models in Python: tokenization, causal attention, RoPE, RMSNorm, GQA, MoE, scaling laws, post-training, and KV-cache inference.'
+license: CC-BY-4.0
+tags:
+- Computing

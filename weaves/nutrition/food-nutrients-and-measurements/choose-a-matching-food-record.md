@@ -78,7 +78,7 @@ drawing:
 text: Three fictional carrot records give sodium in mg per 100 g. DEMO-A is FNDDS, raw and plain, at 60 mg. DEMO-B is Branded Foods, cooked, drained and salted, at 180 mg. DEMO-C is FNDDS, cooked, drained and without added salt, at 45 mg. DEMO-C matches the request.
 ```
 
-![Three fictional carrot records give sodium in mg per 100 g. DEMO-A is FNDDS, raw and plain, at 60 mg. DEMO-B is Branded Foods, cooked, drained and salted, at 180 mg. DEMO-C is FNDDS, cooked, drained and without added salt, at 45 mg. DEMO-C matches the request.](./choose-a-matching-food-record-picture-1.svg)
+![Three fictional carrot records give sodium in mg per 100 g. DEMO-A is FNDDS, raw and plain, at 60 mg. DEMO-B is Branded Foods, cooked, drained and salted, at 180 mg. DEMO-C is FNDDS, cooked, drained and without added salt, at 45 mg. DEMO-C matches the request.](./assets/diagrams/choose-a-matching-food-record-picture-1.svg)
 
 ## Why it works
 

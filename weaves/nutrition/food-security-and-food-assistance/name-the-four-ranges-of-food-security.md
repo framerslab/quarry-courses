@@ -65,7 +65,7 @@ drawing:
   alt: A table in two columns, range and group, with four rows.
 ```
 
-![A table in two columns, range and group, with four rows.](./name-the-four-ranges-of-food-security-picture-1.svg)
+![A table in two columns, range and group, with four rows.](./assets/diagrams/name-the-four-ranges-of-food-security-picture-1.svg)
 
 ## Why it works
 

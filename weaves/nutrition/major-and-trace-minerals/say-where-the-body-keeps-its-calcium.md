@@ -55,7 +55,7 @@ drawing:
   alt: A table in two columns, place and share of the body’s calcium, with two rows.
 ```
 
-![A table in two columns, place and share of the body’s calcium, with two rows.](./say-where-the-body-keeps-its-calcium-picture-1.svg)
+![A table in two columns, place and share of the body’s calcium, with two rows.](./assets/diagrams/say-where-the-body-keeps-its-calcium-picture-1.svg)
 
 ## Why it works
 

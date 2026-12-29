@@ -66,7 +66,7 @@ drawing:
   alt: A table of two names that are both spelled count. The local count holds 0 inside the function reset and is gone after the call. The global count is not changed inside reset and holds 5 after the call. The row for the global name is marked.
 ```
 
-![A table of two names that are both spelled count. The local count holds 0 inside the function reset and is gone after the call. The global count is not changed inside reset and holds 5 after the call. The row for the global name is marked.](./trace-a-local-name-picture-1.svg)
+![A table of two names that are both spelled count. The local count holds 0 inside the function reset and is gone after the call. The global count is not changed inside reset and holds 5 after the call. The row for the global name is marked.](./assets/diagrams/trace-a-local-name-picture-1.svg)
 
 ## Why it works
 

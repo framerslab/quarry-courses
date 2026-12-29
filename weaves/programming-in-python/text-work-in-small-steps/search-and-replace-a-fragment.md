@@ -75,7 +75,7 @@ drawing:
   alt: 'A table of three questions about the string bed 3, bed 4. Whether bed is in it: True. Where bed first appears: index 0. Where pot appears: -1, because it does not. The pot row is marked. [src:psf-sequence-operations] [src:psf-str-find]'
 ```
 
-![A table of three questions about the string bed 3, bed 4. Whether bed is in it: True. Where bed first appears: index 0. Where pot appears: -1, because it does not. The pot row is marked.](./search-and-replace-a-fragment-picture-1.svg)
+![A table of three questions about the string bed 3, bed 4. Whether bed is in it: True. Where bed first appears: index 0. Where pot appears: -1, because it does not. The pot row is marked.](./assets/diagrams/search-and-replace-a-fragment-picture-1.svg)
 
 ## Why it works
 

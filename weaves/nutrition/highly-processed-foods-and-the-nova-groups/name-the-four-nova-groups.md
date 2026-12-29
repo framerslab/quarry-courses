@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, NOVA group and a short label, with four rows.
 ```
 
-![A table in two columns, NOVA group and a short label, with four rows.](./name-the-four-nova-groups-picture-1.svg)
+![A table in two columns, NOVA group and a short label, with four rows.](./assets/diagrams/name-the-four-nova-groups-picture-1.svg)
 
 ## Why it works
 

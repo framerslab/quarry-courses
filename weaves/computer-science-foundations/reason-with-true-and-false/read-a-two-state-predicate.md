@@ -56,7 +56,7 @@ drawing:
   alt: The four cart slots are labeled A through D. A, B and C hold books. D is empty and labeled Free. An arrow points to the question Is any slot free? and the result true.
 ```
 
-![The four cart slots are labeled A through D. A, B and C hold books. D is empty and labeled Free. An arrow points to the question Is any slot free? and the result true.](./read-a-two-state-predicate-picture-1.svg)
+![The four cart slots are labeled A through D. A, B and C hold books. D is empty and labeled Free. An arrow points to the question Is any slot free? and the result true.](./assets/diagrams/read-a-two-state-predicate-picture-1.svg)
 
 ## Why it works
 

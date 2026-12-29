@@ -1,0 +1,5 @@
+slug: proof-techniques-and-induction
+title: Proof techniques and induction
+kind: unit
+summary: Checking ten examples can spot a pattern, yet only a proof establishes truth for infinitely many cases.
+ordering: manual

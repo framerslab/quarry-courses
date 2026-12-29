@@ -70,7 +70,7 @@ drawing:
   alt: A table in three columns, age, breastfed and formula-fed, with four rows.
 ```
 
-![A table in three columns, age, breastfed and formula-fed, with four rows.](./read-the-steps-for-feeding-in-the-first-year-picture-1.svg)
+![A table in three columns, age, breastfed and formula-fed, with four rows.](./assets/diagrams/read-the-steps-for-feeding-in-the-first-year-picture-1.svg)
 
 ## Why it works
 

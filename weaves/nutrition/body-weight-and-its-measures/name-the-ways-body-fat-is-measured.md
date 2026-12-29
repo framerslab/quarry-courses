@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, method and uses, with four rows.
 ```
 
-![A table in two columns, method and uses, with four rows.](./name-the-ways-body-fat-is-measured-picture-1.svg)
+![A table in two columns, method and uses, with four rows.](./assets/diagrams/name-the-ways-body-fat-is-measured-picture-1.svg)
 
 ## Why it works
 

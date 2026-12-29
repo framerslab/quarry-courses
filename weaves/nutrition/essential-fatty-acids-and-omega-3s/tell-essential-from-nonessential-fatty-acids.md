@@ -62,7 +62,7 @@ drawing:
   alt: A table in two columns, kind of fatty acid and where it comes from, with two rows.
 ```
 
-![A table in two columns, kind of fatty acid and where it comes from, with two rows.](./tell-essential-from-nonessential-fatty-acids-picture-1.svg)
+![A table in two columns, kind of fatty acid and where it comes from, with two rows.](./assets/diagrams/tell-essential-from-nonessential-fatty-acids-picture-1.svg)
 
 ## Why it works
 

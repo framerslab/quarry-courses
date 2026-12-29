@@ -88,7 +88,7 @@ drawing:
   alt: 'A table of two replies. For 21, int(reply) gives 21, and the program prints 42, then Done. For ten, int(reply) raises a ValueError, and the program prints the message Not a whole number: ten, then Done once the except clause finishes normally. The row for ten is marked. [src:psf-handling-exceptions]'
 ```
 
-![A table of two replies. For 21, int(reply) gives 21, and the program prints 42, then Done. For ten, int(reply) raises a ValueError, and the program prints the message Not a whole number: ten, then Done once the except clause finishes normally. The row for ten is marked.](./catch-a-specific-exception-picture-1.svg)
+![A table of two replies. For 21, int(reply) gives 21, and the program prints 42, then Done. For ten, int(reply) raises a ValueError, and the program prints the message Not a whole number: ten, then Done once the except clause finishes normally. The row for ten is marked.](./assets/diagrams/catch-a-specific-exception-picture-1.svg)
 
 ## Why it works
 

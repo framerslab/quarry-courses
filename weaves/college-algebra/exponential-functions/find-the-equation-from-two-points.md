@@ -47,7 +47,7 @@ params:
 caption: f(x) = 3 · 2^{x} passes through both given points, (2, 12) and (5, 96).
 ```
 
-![The graph of y = 3·2^x for x from −1 to 6.](./find-the-equation-from-two-points-picture-1.svg)
+![The graph of y = 3·2^x for x from −1 to 6.](./assets/diagrams/find-the-equation-from-two-points-picture-1.svg)
 
 ## Why it works
 

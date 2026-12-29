@@ -51,7 +51,7 @@ params:
 caption: The graph of f(x) = [[x − 2|x + 1]] crosses the y-axis at (0, −2), where x is 0, and the x-axis at (2, 0), where the top is 0.
 ```
 
-![The graph of y = −3/(x + 1) + 1 for x from −7 to 7, with the asymptotes marked.](./intercepts-of-a-rational-function-picture-1.svg)
+![The graph of y = −3/(x + 1) + 1 for x from −7 to 7, with the asymptotes marked.](./assets/diagrams/intercepts-of-a-rational-function-picture-1.svg)
 
 ## Why it works
 

@@ -59,7 +59,7 @@ drawing:
   alt: A table of three comparisons that insert 12 into the sorted row 3 8 11 15 20. The 20 is larger than 12, and so is the 15. The 11 is not larger, so the comparisons stop there and 12 goes directly to the right of 11. The last row is marked. [src:fg-sorting]
 ```
 
-![A table of three comparisons that insert 12 into the sorted row 3 8 11 15 20. The 20 is larger than 12, and so is the 15. The 11 is not larger, so the comparisons stop there and 12 goes directly to the right of 11. The last row is marked.](./insert-one-card-into-sorted-order-picture-1.svg)
+![A table of three comparisons that insert 12 into the sorted row 3 8 11 15 20. The 20 is larger than 12, and so is the 15. The 11 is not larger, so the comparisons stop there and 12 goes directly to the right of 11. The last row is marked.](./assets/diagrams/insert-one-card-into-sorted-order-picture-1.svg)
 
 ## Why it works
 

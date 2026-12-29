@@ -65,7 +65,7 @@ drawing:
   alt: A table in two columns, place and ingredient, with three rows.
 ```
 
-![A table in two columns, place and ingredient, with three rows.](./read-the-order-of-an-ingredient-list-picture-1.svg)
+![A table in two columns, place and ingredient, with three rows.](./assets/diagrams/read-the-order-of-an-ingredient-list-picture-1.svg)
 
 ## Why it works
 

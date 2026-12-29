@@ -55,7 +55,7 @@ drawing:
   alt: A table in two columns, value and needs met out of 100, with two rows.
 ```
 
-![A table in two columns, value and needs met out of 100, with two rows.](./tell-the-ear-from-the-rda-picture-1.svg)
+![A table in two columns, value and needs met out of 100, with two rows.](./assets/diagrams/tell-the-ear-from-the-rda-picture-1.svg)
 
 ## Why it works
 

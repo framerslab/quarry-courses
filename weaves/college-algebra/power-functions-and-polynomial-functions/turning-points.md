@@ -56,7 +56,7 @@ params:
 caption: 'The graph of y = x² falls, bottoms out at (0, 0) and rises: one turning point, which is all that degree 2 allows.'
 ```
 
-![The graph of y = x² for x from −3 to 3.](./turning-points-picture-1.svg)
+![The graph of y = x² for x from −3 to 3.](./assets/diagrams/turning-points-picture-1.svg)
 
 ## Why it works
 

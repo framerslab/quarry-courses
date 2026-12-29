@@ -37,7 +37,7 @@ params:
 caption: '[[5π|6]] goes in, sine turns it into [[1|2]], and arcsin turns [[1|2]] into [[π|6]], not back into [[5π|6]]: this round trip does not return the starting angle.'
 ```
 
-![Two machines in a row: 5π/6 goes into sin, 1/2 comes out and goes into arcsin, and π/6 comes out.](./a-function-and-its-inverse-undo-each-other-with-conditions-picture-1.svg)
+![Two machines in a row: 5π/6 goes into sin, 1/2 comes out and goes into arcsin, and π/6 comes out.](./assets/diagrams/a-function-and-its-inverse-undo-each-other-with-conditions-picture-1.svg)
 
 ## Why it works
 

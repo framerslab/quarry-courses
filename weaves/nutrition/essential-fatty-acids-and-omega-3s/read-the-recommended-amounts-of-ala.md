@@ -58,7 +58,7 @@ drawing:
   alt: A table in two columns, life stage and the amount of ALA a day, with four rows.
 ```
 
-![A table in two columns, life stage and the amount of ALA a day, with four rows.](./read-the-recommended-amounts-of-ala-picture-1.svg)
+![A table in two columns, life stage and the amount of ALA a day, with four rows.](./assets/diagrams/read-the-recommended-amounts-of-ala-picture-1.svg)
 
 ## Why it works
 

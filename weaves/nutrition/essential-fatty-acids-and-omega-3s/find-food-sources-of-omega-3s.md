@@ -66,7 +66,7 @@ drawing:
   alt: A table in two columns, kind of food and examples, with four rows.
 ```
 
-![A table in two columns, kind of food and examples, with four rows.](./find-food-sources-of-omega-3s-picture-1.svg)
+![A table in two columns, kind of food and examples, with four rows.](./assets/diagrams/find-food-sources-of-omega-3s-picture-1.svg)
 
 ## Why it works
 

@@ -58,7 +58,7 @@ drawing:
   alt: A table in two columns, pathway and place on the scale, with four rows.
 ```
 
-![A table in two columns, pathway and place on the scale, with four rows.](./rank-the-ways-to-manage-wasted-food-picture-1.svg)
+![A table in two columns, pathway and place on the scale, with four rows.](./assets/diagrams/rank-the-ways-to-manage-wasted-food-picture-1.svg)
 
 ## Why it works
 

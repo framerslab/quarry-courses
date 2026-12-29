@@ -123,7 +123,7 @@ id: boxing/looking-after-yourself/knocks-to-the-head/example
 
 ## The trap
 
-A common mistake is to carry on because the person was not knocked out, yet the guideline's key points say most concussions happen without a loss of consciousness [src:uk-concussion-guideline-key-points]. Put it right with the guideline's first marker: a person suspected of a concussion is removed from play at once [src:uk-concussion-guideline-key-points]. "If in doubt, sit them out" is the guideline's strapline, the UK government's announcement of it says [src:govuk-concussion-guidance].
+A common mistake is to carry on because the person was not knocked out, yet the guideline's key points say most concussions happen without a loss of consciousness [src:uk-concussion-guideline-key-points]. Put it right with the guideline's first marker: a person suspected of a concussion is removed from play at once [src:uk-concussion-guideline-key-points]. Not being sure is no reason to carry on: the strapline in the rule on this page settles a doubt by sitting the person out [src:govuk-concussion-guidance].
 
 ## Going further
 

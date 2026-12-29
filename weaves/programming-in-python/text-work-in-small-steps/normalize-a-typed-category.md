@@ -81,7 +81,7 @@ drawing:
   alt: 'A table of three typings of kale: with a space before and a capital K, in capitals with a space after, and already plain. Each becomes kale in lower case with no spaces. The capitals row is marked. [src:psf-str-strip] [src:psf-str-lower]'
 ```
 
-![A table of three typings of kale: with a space before and a capital K, in capitals with a space after, and already plain. Each becomes kale in lower case with no spaces. The capitals row is marked.](./normalize-a-typed-category-picture-1.svg)
+![A table of three typings of kale: with a space before and a capital K, in capitals with a space after, and already plain. Each becomes kale in lower case with no spaces. The capitals row is marked.](./assets/diagrams/normalize-a-typed-category-picture-1.svg)
 
 ## Why it works
 

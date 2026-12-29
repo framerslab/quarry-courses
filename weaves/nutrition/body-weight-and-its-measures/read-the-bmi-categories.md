@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, category and BMI, with four rows.
 ```
 
-![A table in two columns, category and BMI, with four rows.](./read-the-bmi-categories-picture-1.svg)
+![A table in two columns, category and BMI, with four rows.](./assets/diagrams/read-the-bmi-categories-picture-1.svg)
 
 ## Why it works
 

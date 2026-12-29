@@ -45,7 +45,7 @@ params:
 caption: y = 2^{x} meets y = 32 only at x = 5, so 2^{u} = 32 has the one solution u = 5; in 2^{x + 1} = 32 that means x + 1 = 5.
 ```
 
-![The graph of y = 2^x for x from −1 to 6.](./rewrite-both-sides-with-one-base-picture-1.svg)
+![The graph of y = 2^x for x from −1 to 6.](./assets/diagrams/rewrite-both-sides-with-one-base-picture-1.svg)
 
 ## Why it works
 

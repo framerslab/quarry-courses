@@ -93,7 +93,7 @@ drawing:
   alt: A table of one instruction of the Pocket computer split in two. The first four bits, 0010, are the operation code, ADD. The last four bits, 1101, are the address 13. Together, 0010 1101 is the instruction ADD 13. The last row is marked. [src:wp-instruction-cycle]
 ```
 
-![A table of one instruction of the Pocket computer split in two. The first four bits, 0010, are the operation code, ADD. The last four bits, 1101, are the address 13. Together, 0010 1101 is the instruction ADD 13. The last row is marked.](./decode-an-invented-instruction-picture-1.svg)
+![A table of one instruction of the Pocket computer split in two. The first four bits, 0010, are the operation code, ADD. The last four bits, 1101, are the address 13. Together, 0010 1101 is the instruction ADD 13. The last row is marked.](./assets/diagrams/decode-an-invented-instruction-picture-1.svg)
 
 ## Why it works
 

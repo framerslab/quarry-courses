@@ -68,7 +68,7 @@ drawing:
   alt: Receipt and Name list the pairs false/false, false/true, true/false and true/true. AND gives false, false, false and true, in that order. The last row is marked.
 ```
 
-![Receipt and Name list the pairs false/false, false/true, true/false and true/true. AND gives false, false, false and true, in that order. The last row is marked.](./fill-an-and-table-picture-1.svg)
+![Receipt and Name list the pairs false/false, false/true, true/false and true/true. AND gives false, false, false and true, in that order. The last row is marked.](./assets/diagrams/fill-an-and-table-picture-1.svg)
 
 ## Why it works
 

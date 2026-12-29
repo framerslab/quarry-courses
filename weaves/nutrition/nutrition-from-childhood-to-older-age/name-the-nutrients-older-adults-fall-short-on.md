@@ -61,7 +61,7 @@ drawing:
   alt: A table in two columns, group and number out of 100, with two rows.
 ```
 
-![A table in two columns, group and number out of 100, with two rows.](./name-the-nutrients-older-adults-fall-short-on-picture-1.svg)
+![A table in two columns, group and number out of 100, with two rows.](./assets/diagrams/name-the-nutrients-older-adults-fall-short-on-picture-1.svg)
 
 ## Why it works
 

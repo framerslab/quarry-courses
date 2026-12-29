@@ -1,0 +1,8 @@
+slug: clinch-and-takedowns
+title: The clinch and takedowns
+kind: unit
+summary: This unit covers the clinch range and the takedowns that start from it, as the US Army's combatives manual, TC 3-25.150, gives them, with the amateur rules that bound them.
+ordering: manual
+relationships:
+- targetSlug: kicks
+  type: extends

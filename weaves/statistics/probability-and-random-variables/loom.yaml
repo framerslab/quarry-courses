@@ -1,0 +1,8 @@
+slug: probability-and-random-variables
+title: Probability and random variables
+kind: unit
+summary: Probability is the mathematics of long-run chance.
+ordering: manual
+relationships:
+- targetSlug: exploring-data-and-study-design
+  type: extends

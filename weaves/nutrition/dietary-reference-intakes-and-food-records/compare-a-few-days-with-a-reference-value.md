@@ -66,7 +66,7 @@ drawing:
   alt: A table in two columns, day and carbohydrate share in percent of calories, with four rows.
 ```
 
-![A table in two columns, day and carbohydrate share in percent of calories, with four rows.](./compare-a-few-days-with-a-reference-value-picture-1.svg)
+![A table in two columns, day and carbohydrate share in percent of calories, with four rows.](./assets/diagrams/compare-a-few-days-with-a-reference-value-picture-1.svg)
 
 ## Why it works
 

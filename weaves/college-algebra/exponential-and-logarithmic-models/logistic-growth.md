@@ -47,7 +47,7 @@ params:
 caption: 'An S-curve: P(t) = 600 ÷ (1 + 5e^{−0.4t}), rounded.'
 ```
 
-![A table of the inputs t and the outputs P(t): 0 gives 100, 2 gives 185, 4 gives 299, 6 gives 413, 8 gives 498 and 12 gives 576.](./logistic-growth-picture-1.svg)
+![A table of the inputs t and the outputs P(t): 0 gives 100, 2 gives 185, 4 gives 299, 6 gives 413, 8 gives 498 and 12 gives 576.](./assets/diagrams/logistic-growth-picture-1.svg)
 
 ## Why it works
 

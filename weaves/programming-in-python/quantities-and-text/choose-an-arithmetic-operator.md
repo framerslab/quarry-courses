@@ -52,7 +52,7 @@ drawing:
   alt: Four 6 m rolls give 24 m. The spare 5 m brings it to 29 m. Cutting 9 m leaves 20 m. Dividing that among four frames gives 5 m per frame.
 ```
 
-![Four 6 m rolls give 24 m. The spare 5 m brings it to 29 m. Cutting 9 m leaves 20 m. Dividing that among four frames gives 5 m per frame.](./choose-an-arithmetic-operator-picture-1.svg)
+![Four 6 m rolls give 24 m. The spare 5 m brings it to 29 m. Cutting 9 m leaves 20 m. Dividing that among four frames gives 5 m per frame.](./assets/diagrams/choose-an-arithmetic-operator-picture-1.svg)
 
 ## Why it works
 

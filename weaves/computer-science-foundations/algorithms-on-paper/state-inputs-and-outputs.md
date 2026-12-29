@@ -70,7 +70,7 @@ drawing:
   alt: A table of four input rows and their outputs. The row 4 9 2 needs the output 9. The row 7 needs 7. The row 5 5 3 needs 5. The row -3 -8 needs -3. The one-card row and the row of negative numbers are marked.
 ```
 
-![A table of four input rows and their outputs. The row 4 9 2 needs the output 9. The row 7 needs 7. The row 5 5 3 needs 5. The row -3 -8 needs -3. The one-card row and the row of negative numbers are marked.](./state-inputs-and-outputs-picture-1.svg)
+![A table of four input rows and their outputs. The row 4 9 2 needs the output 9. The row 7 needs 7. The row 5 5 3 needs 5. The row -3 -8 needs -3. The one-card row and the row of negative numbers are marked.](./assets/diagrams/state-inputs-and-outputs-picture-1.svg)
 
 ## Why it works
 

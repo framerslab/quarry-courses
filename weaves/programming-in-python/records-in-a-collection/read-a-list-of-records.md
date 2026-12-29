@@ -93,7 +93,7 @@ drawing:
   alt: A table of three expressions on the list seeds of kale 3, pea 12 and leek 5. seeds index 1 is the tuple pea, 12. seeds index 1, index 0 is the string pea. seeds index 1, index 1 is 12. The second row is marked. [src:psf-tuples]
 ```
 
-![A table of three expressions on the list seeds of kale 3, pea 12 and leek 5. seeds index 1 is the tuple pea, 12. seeds index 1, index 0 is the string pea. seeds index 1, index 1 is 12. The second row is marked.](./read-a-list-of-records-picture-1.svg)
+![A table of three expressions on the list seeds of kale 3, pea 12 and leek 5. seeds index 1 is the tuple pea, 12. seeds index 1, index 0 is the string pea. seeds index 1, index 1 is 12. The second row is marked.](./assets/diagrams/read-a-list-of-records-picture-1.svg)
 
 ## Why it works
 

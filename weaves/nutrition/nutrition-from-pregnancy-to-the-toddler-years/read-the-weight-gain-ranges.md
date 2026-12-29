@@ -71,7 +71,7 @@ drawing:
   alt: A table in three columns, prepregnancy BMI, category and total gain in pounds, with four rows.
 ```
 
-![A table in three columns, prepregnancy BMI, category and total gain in pounds, with four rows.](./read-the-weight-gain-ranges-picture-1.svg)
+![A table in three columns, prepregnancy BMI, category and total gain in pounds, with four rows.](./assets/diagrams/read-the-weight-gain-ranges-picture-1.svg)
 
 ## Why it works
 

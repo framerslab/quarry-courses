@@ -81,7 +81,7 @@ drawing:
   alt: A table of the list scores after each line. At the start it holds 7, 4 and 9, three items. After scores[1] = 6 it holds 7, 6 and 9, still three. After scores.append(10) it holds 7, 6, 9 and 10, four items. The row for scores[1] = 6 is marked. [src:psf-lists]
 ```
 
-![A table of the list scores after each line. At the start it holds 7, 4 and 9, three items. After scores\[1\] = 6 it holds 7, 6 and 9, still three. After scores.append(10) it holds 7, 6, 9 and 10, four items. The row for scores\[1\] = 6 is marked.](./update-an-item-by-index-picture-1.svg)
+![A table of the list scores after each line. At the start it holds 7, 4 and 9, three items. After scores\[1\] = 6 it holds 7, 6 and 9, still three. After scores.append(10) it holds 7, 6, 9 and 10, four items. The row for scores\[1\] = 6 is marked.](./assets/diagrams/update-an-item-by-index-picture-1.svg)
 
 ## Why it works
 

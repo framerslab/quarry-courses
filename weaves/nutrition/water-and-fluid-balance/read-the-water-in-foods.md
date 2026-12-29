@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, food and percent water, with four rows.
 ```
 
-![A table in two columns, food and percent water, with four rows.](./read-the-water-in-foods-picture-1.svg)
+![A table in two columns, food and percent water, with four rows.](./assets/diagrams/read-the-water-in-foods-picture-1.svg)
 
 ## Why it works
 

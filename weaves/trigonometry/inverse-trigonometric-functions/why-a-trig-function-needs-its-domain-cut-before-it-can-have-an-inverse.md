@@ -62,7 +62,7 @@ params:
 caption: 'In two laps alone, the dashed line at height [[1|2]] crosses the sine wave four times, at [[π|6]], [[5π|6]], [[13π|6]] and [[17π|6]]: sine fails the horizontal line test.'
 ```
 
-![The graph of y = sin x for x from 0 to 4π, solid, beside y = 0.5, dashed.](./why-a-trig-function-needs-its-domain-cut-before-it-can-have-an-inverse-picture-1.svg)
+![The graph of y = sin x for x from 0 to 4π, solid, beside y = 0.5, dashed.](./assets/diagrams/why-a-trig-function-needs-its-domain-cut-before-it-can-have-an-inverse-picture-1.svg)
 
 ## Why it works
 

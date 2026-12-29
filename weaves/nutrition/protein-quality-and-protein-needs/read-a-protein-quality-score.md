@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, food and PDCAAS, with four rows.
 ```
 
-![A table in two columns, food and PDCAAS, with four rows.](./read-a-protein-quality-score-picture-1.svg)
+![A table in two columns, food and PDCAAS, with four rows.](./assets/diagrams/read-a-protein-quality-score-picture-1.svg)
 
 ## Why it works
 

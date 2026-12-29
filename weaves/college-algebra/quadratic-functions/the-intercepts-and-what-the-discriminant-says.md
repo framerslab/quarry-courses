@@ -53,7 +53,7 @@ params:
 caption: On the graph of f(x) = x² − 2x − 3, the two points on the x-axis have y = 0 and the one point on the y-axis has x = 0.
 ```
 
-![The graph of y = (x − 1)² − 4 for x from −3 to 5.](./the-intercepts-and-what-the-discriminant-says-picture-1.svg)
+![The graph of y = (x − 1)² − 4 for x from −3 to 5.](./assets/diagrams/the-intercepts-and-what-the-discriminant-says-picture-1.svg)
 
 ## Why it works
 

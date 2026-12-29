@@ -52,7 +52,7 @@ This unit covers what the rules of mixed martial arts (MMA) allow, who writes th
     caption: From the Association's undated amateur MMA rules.
   id: mma/rules/term/sanctioning-commission
 - term: novice division
-  plain: The Association's undated amateur MMA rules use novice division rules for fighters with fewer than three bouts, and advanced rules for fighters with more than three verifiable bouts under a recognized commission, subject to its matchmaking approval [src:abc-amateur-bouts].
+  plain: The Association's undated amateur MMA rules use novice division rules for fighters with fewer than three bouts, and advanced rules for fighters with more than three verifiable bouts under a recognized commission or a state-approved sanctioning body, subject to the commission's matchmaking approval [src:abc-amateur-bouts]. Those rules also say that a bout between fighters with three fights or fewer may not be contested under advanced division rules [src:abc-amateur-bouts].
   like: 'Like the beginners'' bracket of a tournament: the same contest, with a little less allowed.'
   example: Under the Association's undated amateur MMA rules, a fighter with two bouts on record competes in the novice division [src:abc-amateur-bouts].
   visual:
@@ -60,7 +60,7 @@ This unit covers what the rules of mixed martial arts (MMA) allow, who writes th
     params:
       lines:
       - 'Novice division: fewer than three bouts [src:abc-amateur-bouts]'
-      - 'Advanced division: more than three verifiable bouts, with the commission''s matchmaking approval [src:abc-amateur-bouts]'
+      - 'Advanced division: more than three verifiable bouts, with the commission''s matchmaking approval; not for a bout between fighters with three fights or fewer [src:abc-amateur-bouts]'
       - 'Novice bout: a strike to a grounded fighter''s head is a foul [src:abc-amateur-bouts]'
       - 'Advanced bout: the same strike is legal [src:abc-amateur-bouts]'
     caption: From the Association's undated amateur MMA rules.
@@ -95,7 +95,7 @@ This unit covers what the rules of mixed martial arts (MMA) allow, who writes th
 - term: making weight
   plain: Reaching the weight set for a bout by the weigh-in. The Association's health and safety sheet for combat sports describes extreme ways of making weight as a serious problem for combat sports [src:abc-health-sheet].
   like: Like a checked bag that must come in under an airline's weight limit.
-  example: 'This course gives no plan for making weight: the people to ask are a fighter''s own doctor and the commission.'
+  example: This course gives no plan for making weight, and sends the question to a fighter's own doctor and to the commission.
   visual:
     kind: note
     params:

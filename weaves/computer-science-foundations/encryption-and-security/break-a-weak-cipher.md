@@ -83,7 +83,7 @@ drawing:
   alt: A table of four keys tried on the ciphertext KHOOR. Key 1 gives JGNNQ, key 2 gives IFMMP, key 3 gives HELLO, and key 4 gives GDKKN. Only key 3 gives an English word, and that row is marked. [src:wp-caesar-cipher]
 ```
 
-![A table of four keys tried on the ciphertext KHOOR. Key 1 gives JGNNQ, key 2 gives IFMMP, key 3 gives HELLO, and key 4 gives GDKKN. Only key 3 gives an English word, and that row is marked.](./break-a-weak-cipher-picture-1.svg)
+![A table of four keys tried on the ciphertext KHOOR. Key 1 gives JGNNQ, key 2 gives IFMMP, key 3 gives HELLO, and key 4 gives GDKKN. Only key 3 gives an English word, and that row is marked.](./assets/diagrams/break-a-weak-cipher-picture-1.svg)
 
 ## Why it works
 

@@ -82,7 +82,7 @@ drawing:
   alt: A table of the four input pairs of two bits A and B with the output of an AND gate. For 0 and 0, the output is 0. For 0 and 1, it is 0. For 1 and 0, it is 0. For 1 and 1, it is 1. The fourth row is marked. [src:wp-truth-table]
 ```
 
-![A table of the four input pairs of two bits A and B with the output of an AND gate. For 0 and 0, the output is 0. For 0 and 1, it is 0. For 1 and 0, it is 0. For 1 and 1, it is 1. The fourth row is marked.](./read-a-gates-truth-table-picture-1.svg)
+![A table of the four input pairs of two bits A and B with the output of an AND gate. For 0 and 0, the output is 0. For 0 and 1, it is 0. For 1 and 0, it is 0. For 1 and 1, it is 1. The fourth row is marked.](./assets/diagrams/read-a-gates-truth-table-picture-1.svg)
 
 ## Why it works
 

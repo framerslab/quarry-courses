@@ -35,7 +35,7 @@ params:
 caption: The gap from the point at angle b to the point at angle a is a − b, and the chord between the two points depends on that gap alone.
 ```
 
-![An angle of 60°, turned counterclockwise from a side at 30°.](./the-cosine-of-a-difference-from-a-distance-on-the-circle-picture-1.svg)
+![An angle of 60°, turned counterclockwise from a side at 30°.](./assets/diagrams/the-cosine-of-a-difference-from-a-distance-on-the-circle-picture-1.svg)
 
 ## Why it works
 

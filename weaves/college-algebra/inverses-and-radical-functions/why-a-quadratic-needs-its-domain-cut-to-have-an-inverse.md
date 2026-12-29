@@ -53,7 +53,7 @@ params:
 caption: The horizontal line at height 4 meets y = x² twice, once on each side of the vertex, so the output 4 comes from two inputs.
 ```
 
-![The graph of y = x² for x from −4 to 4, with the vertex marked.](./why-a-quadratic-needs-its-domain-cut-to-have-an-inverse-picture-1.svg)
+![The graph of y = x² for x from −4 to 4, with the vertex marked.](./assets/diagrams/why-a-quadratic-needs-its-domain-cut-to-have-an-inverse-picture-1.svg)
 
 ## Why it works
 

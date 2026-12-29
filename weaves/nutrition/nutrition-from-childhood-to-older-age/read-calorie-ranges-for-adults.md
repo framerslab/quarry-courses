@@ -60,7 +60,7 @@ drawing:
   alt: A table in three columns, age, females and males, with three rows.
 ```
 
-![A table in three columns, age, females and males, with three rows.](./read-calorie-ranges-for-adults-picture-1.svg)
+![A table in three columns, age, females and males, with three rows.](./assets/diagrams/read-calorie-ranges-for-adults-picture-1.svg)
 
 ## Why it works
 

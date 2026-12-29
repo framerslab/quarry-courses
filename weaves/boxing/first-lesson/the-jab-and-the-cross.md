@@ -92,7 +92,7 @@ steps:
 - do: 'The lead fist goes straight out and lands palm down. Say: the jab [src:expertboxing-beginners-guide].'
   because: One coach's guide has the jab's lead fist go straight out and land palm down [src:expertboxing-beginners-guide].
 - do: 'Turn on the rear foot. Say: the cross [src:fightcamp-punch-numbers].'
-  because: The same guide pairs the cross with a turn on the rear foot [src:fightcamp-punch-numbers].
+  because: Another guide pairs the cross with a turn on the rear foot [src:fightcamp-punch-numbers].
 - do: 'The fist leaves the chin and turns over to land palm down. Say: the cross [src:expertboxing-beginners-guide].'
   because: One coach's guide has the rear fist leave the chin and turn over to land palm down [src:expertboxing-beginners-guide].
 - do: 'Called as the 1. Say: the jab [src:fightcamp-six-punches].'
@@ -124,9 +124,6 @@ If your fist comes back on a different line from the one it went out on, put it 
 ## Flash cards
 
 ```quarry-flash
-- q: What does a coach mean by 1 and by 2?
-  a: Coaches who call punches by number mean the jab by 1 and the cross by 2 [src:fightcamp-six-punches].
-  id: boxing/first-lesson/the-jab-and-the-cross/flash/what-does-a-coach-mean-by
 - q: When the jab or the cross lands, which way does the palm face?
   a: 'It faces down: the jab lands that way, and the cross turns over to land that way [src:expertboxing-beginners-guide].'
   id: boxing/first-lesson/the-jab-and-the-cross/flash/when-the-jab-or-the-cross
@@ -145,13 +142,13 @@ If your fist comes back on a different line from the one it went out on, put it 
   caption: The cross from the side.
 ```
 
-![A boxer seen from the side throwing a jab in the orthodox stance: the left arm straight out at shoulder height, the right fist still by the chin, and arrows for the line out and back.](./the-jab-and-the-cross-picture-1.svg)
+![A boxer seen from the side throwing a jab in the orthodox stance: the left arm straight out at shoulder height, the right fist still by the chin, and arrows for the line out and back.](./assets/diagrams/the-jab-and-the-cross-picture-1.svg)
 
-![A boxer seen from the side throwing a jab in the southpaw stance: the right arm straight out at shoulder height, the left fist still by the chin, and arrows for the line out and back.](./the-jab-and-the-cross-picture-2.svg)
+![A boxer seen from the side throwing a jab in the southpaw stance: the right arm straight out at shoulder height, the left fist still by the chin, and arrows for the line out and back.](./assets/diagrams/the-jab-and-the-cross-picture-2.svg)
 
-![A boxer seen from the side throwing a cross in the orthodox stance: the right arm straight out at shoulder height, the rear heel turned up, the left fist back by the chin, and arrows for the line out and back.](./the-jab-and-the-cross-picture-3.svg)
+![A boxer seen from the side throwing a cross in the orthodox stance: the right arm straight out at shoulder height, the rear heel turned up, the left fist back by the chin, and arrows for the line out and back.](./assets/diagrams/the-jab-and-the-cross-picture-3.svg)
 
-![A boxer seen from the side throwing a cross in the southpaw stance: the left arm straight out at shoulder height, the rear heel turned up, the right fist back by the chin, and arrows for the line out and back.](./the-jab-and-the-cross-picture-4.svg)
+![A boxer seen from the side throwing a cross in the southpaw stance: the left arm straight out at shoulder height, the rear heel turned up, the right fist back by the chin, and arrows for the line out and back.](./assets/diagrams/the-jab-and-the-cross-picture-4.svg)
 
 ## Quick checks
 

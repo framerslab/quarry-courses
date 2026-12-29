@@ -31,7 +31,7 @@ params: {}
 caption: 'Read the sign of a missing value here: cosine is negative left of the y-axis (II and III), and sine is negative below the x-axis (III and IV).'
 ```
 
-![Read the sign of a missing value here: cosine is negative left of the y-axis (II and III), and sine is negative below the x-axis (III and IV).](./using-the-formulas-from-one-value-of-each-angle-picture-1.svg)
+![Read the sign of a missing value here: cosine is negative left of the y-axis (II and III), and sine is negative below the x-axis (III and IV).](./assets/diagrams/using-the-formulas-from-one-value-of-each-angle-picture-1.svg)
 
 ## Why it works
 

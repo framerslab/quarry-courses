@@ -70,7 +70,7 @@ drawing:
   alt: A table of the input A, the output of a NAND gate with A on both inputs, and NOT A. For A = 0, both give 1. For A = 1, both give 0. The second row is marked. [src:wp-nand-logic]
 ```
 
-![A table of the input A, the output of a NAND gate with A on both inputs, and NOT A. For A = 0, both give 1. For A = 1, both give 0. The second row is marked.](./build-other-gates-from-nand-picture-1.svg)
+![A table of the input A, the output of a NAND gate with A on both inputs, and NOT A. For A = 0, both give 1. For A = 1, both give 0. The second row is marked.](./assets/diagrams/build-other-gates-from-nand-picture-1.svg)
 
 ## Why it works
 

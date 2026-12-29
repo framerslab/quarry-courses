@@ -60,7 +60,7 @@ params:
 caption: Plot the height sin t against the angle t and you get this wave. On each turn of length 2π it meets the line y = [[1|2]] twice, and the same pair comes back one turn later.
 ```
 
-![The graph of y = sin x for x from 0 to 4π, with the period marked.](./what-it-means-to-solve-a-trigonometric-equation-picture-1.svg)
+![The graph of y = sin x for x from 0 to 4π, with the period marked.](./assets/diagrams/what-it-means-to-solve-a-trigonometric-equation-picture-1.svg)
 
 ## Why it works
 

@@ -79,7 +79,7 @@ drawing:
   alt: A table of the four flip-flops of a 4-bit register at a rising edge of the clock. Bit 3 takes 1, bit 2 takes 0, bit 1 takes 1, and bit 0 takes 1, so the register holds 1011, which is 11. All four rows are marked. [src:wp-processor-register]
 ```
 
-![A table of the four flip-flops of a 4-bit register at a rising edge of the clock. Bit 3 takes 1, bit 2 takes 0, bit 1 takes 1, and bit 0 takes 1, so the register holds 1011, which is 11. All four rows are marked.](./group-flip-flops-into-a-register-picture-1.svg)
+![A table of the four flip-flops of a 4-bit register at a rising edge of the clock. Bit 3 takes 1, bit 2 takes 0, bit 1 takes 1, and bit 0 takes 1, so the register holds 1011, which is 11. All four rows are marked.](./assets/diagrams/group-flip-flops-into-a-register-picture-1.svg)
 
 ## Why it works
 

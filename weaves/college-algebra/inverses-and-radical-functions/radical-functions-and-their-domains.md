@@ -56,9 +56,9 @@ params:
 caption: The graph of y = √{2x + 6} starts at (−3, 0) and runs right, so its shadow on the x-axis, the domain, is [−3, ∞).
 ```
 
-![The graph of y = √(2(x + 3)) for x from −6 to 8, with the domain and the range marked.](./radical-functions-and-their-domains-picture-1.svg)
+![The graph of y = √(2(x + 3)) for x from −6 to 8, with the domain and the range marked.](./assets/diagrams/radical-functions-and-their-domains-picture-1.svg)
 
-![The graph of y = √(2(x + 3)) for x from −6 to 8, with the domain and the range marked.](./radical-functions-and-their-domains-picture-2.svg)
+![The graph of y = √(2(x + 3)) for x from −6 to 8, with the domain and the range marked.](./assets/diagrams/radical-functions-and-their-domains-picture-2.svg)
 
 ## Why it works
 

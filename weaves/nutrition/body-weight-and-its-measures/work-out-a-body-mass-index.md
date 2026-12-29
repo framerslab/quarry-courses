@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, step and value, with four rows.
 ```
 
-![A table in two columns, step and value, with four rows.](./work-out-a-body-mass-index-picture-1.svg)
+![A table in two columns, step and value, with four rows.](./assets/diagrams/work-out-a-body-mass-index-picture-1.svg)
 
 ## Why it works
 

@@ -39,7 +39,7 @@ params:
 caption: The left oval is the domain of f and the right oval is its range, and following every arrow backward makes the two ovals trade jobs.
 ```
 
-![A mapping diagram: 1 goes to 5, 2 goes to 7 and 3 goes to 9. It is a function.](./domain-and-range-trade-places-picture-1.svg)
+![A mapping diagram: 1 goes to 5, 2 goes to 7 and 3 goes to 9. It is a function.](./assets/diagrams/domain-and-range-trade-places-picture-1.svg)
 
 ## Why it works
 

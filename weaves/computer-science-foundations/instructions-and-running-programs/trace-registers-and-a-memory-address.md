@@ -84,7 +84,7 @@ drawing:
   alt: A table of the first four cells of the Pocket computer's memory, with their bits. Cell 0 holds LOAD 14, cell 1 holds ADD 15, cell 2 holds STORE 13 and cell 3 holds HALT. Elsewhere, cell 13 holds 0, cell 14 holds the number 5 and cell 15 holds 3. The STORE row is marked. [src:wp-program-counter]
 ```
 
-![A table of the first four cells of the Pocket computer's memory, with their bits. Cell 0 holds LOAD 14, cell 1 holds ADD 15, cell 2 holds STORE 13 and cell 3 holds HALT. Elsewhere, cell 13 holds 0, cell 14 holds the number 5 and cell 15 holds 3. The STORE row is marked.](./trace-registers-and-a-memory-address-picture-1.svg)
+![A table of the first four cells of the Pocket computer's memory, with their bits. Cell 0 holds LOAD 14, cell 1 holds ADD 15, cell 2 holds STORE 13 and cell 3 holds HALT. Elsewhere, cell 13 holds 0, cell 14 holds the number 5 and cell 15 holds 3. The STORE row is marked.](./assets/diagrams/trace-registers-and-a-memory-address-picture-1.svg)
 
 ## Why it works
 

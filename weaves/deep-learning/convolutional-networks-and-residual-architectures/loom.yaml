@@ -1,0 +1,8 @@
+slug: convolutional-networks-and-residual-architectures
+title: Convolutional networks and residual architectures
+kind: unit
+summary: Exploit spatial locality with multi-channel 2D convolutions, factorize spatial and channel mixing with pooling and depthwise separable blocks, propagate gradients across deep backbones with residual skip connections, and adapt pretrained visual encoders to classification, detection, and segmentation.
+ordering: manual
+relationships:
+- targetSlug: optimization-regularization-and-normalization
+  type: extends

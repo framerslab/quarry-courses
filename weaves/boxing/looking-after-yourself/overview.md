@@ -90,7 +90,7 @@ This unit covers what the injury records of a national amateur boxing squad show
   id: boxing/looking-after-yourself/term/concussion
 - term: relative rest
   plain: 'Daily living activities with less screen time, for up to the first 2 days after the injury, in place of strict rest: what the Concussion in Sport Group''s 2022 statement for clinicians gives. [src:concussion-in-sport-group-2022]'
-  like: Daily living goes on with less screen time, in place of strict rest. [src:concussion-in-sport-group-2022]
+  like: 'Like a quiet day at home, not a day in bed: the ordinary tasks go on, and the screens are on for less of it. [src:concussion-in-sport-group-2022]'
   example: The statement says light activity such as walking can start in the first 24 to 48 hours, as long as it does not make symptoms more than mildly worse. [src:concussion-in-sport-group-2022]
   visual:
     kind: note

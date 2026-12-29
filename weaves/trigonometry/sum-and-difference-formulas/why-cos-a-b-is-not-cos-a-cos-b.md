@@ -37,7 +37,7 @@ params:
 caption: 'Turn a = 45°, then b = 45° more from where you stopped: together they make one 90° turn, and cos(a + b) is the cosine of that whole turn.'
 ```
 
-![An angle of 90° split into 45° and 45°.](./why-cos-a-b-is-not-cos-a-cos-b-picture-1.svg)
+![An angle of 90° split into 45° and 45°.](./assets/diagrams/why-cos-a-b-is-not-cos-a-cos-b-picture-1.svg)
 
 ## Why it works
 

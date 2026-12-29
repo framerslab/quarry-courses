@@ -48,7 +48,7 @@ drawing:
   alt: Four kit trays each contain six filled marks for clips and three open marks for rings. That is nine marks per kit and 36 marks in all.
 ```
 
-![Four kit trays each contain six filled marks for clips and three open marks for rings. That is nine marks per kit and 36 marks in all.](./group-a-calculation-picture-1.svg)
+![Four kit trays each contain six filled marks for clips and three open marks for rings. That is nine marks per kit and 36 marks in all.](./assets/diagrams/group-a-calculation-picture-1.svg)
 
 ## Why it works
 

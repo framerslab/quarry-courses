@@ -75,7 +75,7 @@ drawing:
   alt: A table in two columns, mineral and food source, with four rows.
 ```
 
-![A table in two columns, mineral and food source, with four rows.](./find-a-food-source-of-a-mineral-picture-1.svg)
+![A table in two columns, mineral and food source, with four rows.](./assets/diagrams/find-a-food-source-of-a-mineral-picture-1.svg)
 
 ## Why it works
 

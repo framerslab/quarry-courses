@@ -1,0 +1,8 @@
+slug: optimization-regularization-and-normalization
+title: Optimization, regularization, and normalization
+kind: unit
+summary: Navigate ill-conditioned loss surfaces with momentum and AdamW, vary learning rates with schedules and cap gradient norms with clipping, modify training capacity and targets with weight decay, inverted dropout, and label smoothing, and standardize hidden activations across batch or feature axes with BatchNorm, LayerNorm, and RMSNorm.
+ordering: manual
+relationships:
+- targetSlug: neural-foundations-and-backpropagation
+  type: extends

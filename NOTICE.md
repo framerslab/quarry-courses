@@ -30,6 +30,66 @@ Names and marks of other organizations that appear in the lessons belong to thei
 
 The lessons cite these pages as sources of facts. Each source keeps its own terms, and the license above does not cover it.
 
+- O'Reilly Media. Chip Huyen: AI Engineering: Building Applications with Foundation Models. https://www.oreilly.com/library/view/ai-engineering/9781098166298/ (All rights reserved)
+- National Institute of Standards and Technology (NIST). Artificial Intelligence Risk Management Framework (AI RMF 1.0). https://www.nist.gov/itl/ai-risk-management-framework (Public domain (US Government))
+- OpenAI. OpenAI Developer Docs: Evaluation Best Practices. https://developers.openai.com/api/docs/guides/prompt-engineering (All rights reserved)
+- Full Stack Deep Learning. Full Stack Deep Learning: LLM Bootcamp. https://fullstackdeeplearning.com/llm-bootcamp/ (All rights reserved)
+- University of California, Berkeley. UC Berkeley: Large Language Model Agents MOOC. https://llmagents-learning.org/f24 (All rights reserved)
+- Manning Publications. Sebastian Raschka: Build a Large Language Model (From Scratch). https://www.manning.com/books/build-a-large-language-model-from-scratch (All rights reserved)
+- Stanford University. Dan Jurafsky & James H. Martin: Speech and Language Processing (3rd Ed. Draft). https://web.stanford.edu/~jurafsky/slp3/ (All rights reserved)
+- Stanford University. Stanford CS 224N: Natural Language Processing with Deep Learning. https://web.stanford.edu/class/cs224n/ (All rights reserved)
+- Anthropic. Anthropic Documentation: Prompt Engineering Overview. https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview (All rights reserved)
+- JSON Schema Organization. JSON Schema Specification (Draft 2020-12). https://json-schema.org/specification (AFL-2.1 / BSD-3-Clause)
+- Reddit r/LocalLLaMA. r/LocalLLaMA: RAG Embeddings Survey: Chunking, BM25 Hybrid Search & Reranker Settings. https://www.reddit.com/r/LocalLLaMA/comments/1kp558b/rag_embeddings_survey_what_are_your_chunking/ (All rights reserved)
+- OWASP Foundation. OWASP Top 10 for Large Language Model Applications. https://genai.owasp.org/llm-top-10/ (CC BY-SA 4.0)
+- O'Reilly Media. Martin Kleppmann: Designing Data-Intensive Applications (Messaging & Reliability). https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/
+- Manning Publications. JJ Geewax: API Design Patterns (Long-Running Operations & Retries). https://www.manning.com/books/api-design-patterns
+- Internet Engineering Task Force (IETF). IETF HTTPAPI Draft: The Idempotency-Key HTTP Header Field. https://datatracker.ietf.org/doc/draft-ietf-httpapi-idempotency-key-header/
+- OWASP Foundation. OWASP API Security & Webhook Verification Guidance. https://api-security.owasp.org/
+- Internet Engineering Task Force (IETF). RFC 6455: The WebSocket Protocol. https://www.rfc-editor.org/rfc/rfc6455.html
+- Mozilla. MDN Web Docs: Using Server-Sent Events (EventSource). https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events
+- Internet Engineering Task Force (IETF). RFC 8441: Bootstrapping WebSockets with HTTP/2. https://www.rfc-editor.org/rfc/rfc8441.html
+- GraphQL Foundation. GraphQL Specification & Best Practices (Batching, Security, Errors). https://spec.graphql.org/
+- Cloud Native Computing Foundation (CNCF). gRPC Documentation: Core Concepts, HTTP/2, Protobuf, and Deadlines. https://grpc.io/docs/what-is-grpc/core-concepts/
+- University of Helsinki. Full Stack Open: Backend APIs and GraphQL. https://fullstackopen.com/en/
+- Internet Engineering Task Force (IETF). RFC 9457: Problem Details for HTTP APIs. https://www.rfc-editor.org/rfc/rfc9457.html
+- OpenAPI Initiative / Linux Foundation. OpenAPI Specification. https://spec.openapis.org/oas/latest.html
+- Mozilla. MDN Web Docs: Server-Side Website Programming. https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side
+- OWASP Foundation. OWASP Password Storage Cheat Sheet (Argon2id & bcrypt). https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+- OWASP Foundation. OWASP Session Management Cheat Sheet. https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html
+- Mozilla. MDN Web Docs: Using HTTP Cookies. https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies
+- Internet Engineering Task Force (IETF). RFC 7519: JSON Web Token (JWT). https://www.rfc-editor.org/rfc/rfc7519.html
+- Internet Engineering Task Force (IETF). RFC 7636: Proof Key for Code Exchange by OAuth Public Clients (PKCE). https://www.rfc-editor.org/rfc/rfc7636.html
+- Internet Engineering Task Force (IETF). RFC 9700: Best Current Practice for OAuth 2.0 Security. https://www.rfc-editor.org/rfc/rfc9700.html
+- OWASP Foundation. OWASP Authorization Cheat Sheet (RBAC, ABAC, and Default Deny). https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html
+- OWASP Foundation. OWASP SQL Injection Prevention Cheat Sheet. https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
+- PostgreSQL Global Development Group. PostgreSQL Documentation: Connections, Prepared Statements, and Statement Timeouts. https://www.postgresql.org/docs/current/runtime-config-connection.html
+- Addison-Wesley / Pearson. Martin Fowler: Patterns of Enterprise Application Architecture. https://www.pearson.com/en-us/subject-catalog/p/patterns-of-enterprise-application-architecture/P200000009080/9780321127426
+- Harvard University. Harvard CS50W: SQL, Models, and Migrations. https://cs50.harvard.edu/web/
+- PostgreSQL Global Development Group. PostgreSQL Documentation: Concurrency Control and Explicit Locking. https://www.postgresql.org/docs/current/mvcc.html
+- Internet Engineering Task Force (IETF). RFC 9111: HTTP Caching (Cache-Control, ETags, Vary, and Shared Caches). https://www.rfc-editor.org/rfc/rfc9111.html
+- Mozilla. MDN Web Docs: HTTP Caching. https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching
+- Redis Ltd.. Redis Documentation: Client-Side & Server-Side Caching, TTLs, and Eviction Policies. https://redis.io/docs/latest/develop/use/patterns/
+- Internet Engineering Task Force (IETF). RFC 9110: HTTP Semantics (Methods, Safety, Idempotency, and Status Codes). https://www.rfc-editor.org/rfc/rfc9110.html
+- Mozilla. MDN Web Docs: HTTP Overview, Methods, and Status Codes. https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview
+- Internet Engineering Task Force (IETF). RFC 9745: The Deprecation HTTP Response Header Field. https://www.rfc-editor.org/rfc/rfc9745.html
+- Internet Engineering Task Force (IETF). RFC 8594: The Sunset HTTP Header Field. https://www.rfc-editor.org/rfc/rfc8594.html
+- Mozilla. MDN Web Docs: Cross-Origin Resource Sharing (CORS). https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
+- OWASP Foundation. OWASP Server-Side Request Forgery Prevention Cheat Sheet. https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html
+- Cloud Native Computing Foundation (CNCF). OpenTelemetry Documentation: Logs, Metrics, Traces, and W3C Context Propagation. https://opentelemetry.io/docs/concepts/signals/
+- Twelve-Factor.net. The Twelve-Factor App: XI. Logs. https://12factor.net/logs
+- Twelve-Factor.net. The Twelve-Factor App: Config, Backing Services, Processes, and Disposability. https://12factor.net/
+- Cloud Native Computing Foundation (CNCF). Kubernetes Documentation: Liveness, Readiness, Startup Probes, and Termination. https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/
+- Massachusetts Institute of Technology. MIT 6.5840 (6.824): Distributed Systems Engineering. https://pdos.csail.mit.edu/6.824/
+- National Cancer Institute, SEER Training Modules. SEER Training Modules: Introduction to the Skeletal System. https://training.seer.cancer.gov/anatomy/skeletal/ (A work of the U.S. federal government (National Institutes of Health), cited for facts in the course's own words.)
+- National Cancer Institute, SEER Training Modules. SEER Training Modules: Structure of Bone Tissue. https://training.seer.cancer.gov/anatomy/skeletal/tissue.html (A work of the U.S. federal government (National Institutes of Health), cited for facts in the course's own words.)
+- National Cancer Institute, SEER Training Modules. SEER Training Modules: Bone Development & Growth. https://training.seer.cancer.gov/anatomy/skeletal/growth.html (A work of the U.S. federal government (National Institutes of Health), cited for facts in the course's own words.)
+- National Cancer Institute, SEER Training Modules. SEER Training Modules: Divisions of the Skeleton. https://training.seer.cancer.gov/anatomy/skeletal/divisions/ (A work of the U.S. federal government (National Institutes of Health), cited for facts in the course's own words.)
+- National Cancer Institute, SEER Training Modules. SEER Training Modules: Axial Skeleton (80 bones). https://training.seer.cancer.gov/anatomy/skeletal/divisions/axial.html (A work of the U.S. federal government (National Institutes of Health), cited for facts in the course's own words.)
+- National Cancer Institute, SEER Training Modules. SEER Training Modules: Appendicular Skeleton (126 bones). https://training.seer.cancer.gov/anatomy/skeletal/divisions/appendicular.html (A work of the U.S. federal government (National Institutes of Health), cited for facts in the course's own words.)
+- Institute for Quality and Efficiency in Health Care (IQWiG), InformedHealth.org. In brief: How do hands work?. https://www.ncbi.nlm.nih.gov/books/NBK279362/ (Copyright IQWiG. Cited for facts in the course's own words.)
+- National Cancer Institute, SEER Training Modules. SEER Training Modules: Classification of Bones. https://training.seer.cancer.gov/anatomy/skeletal/classification.html (A work of the U.S. federal government (National Institutes of Health), cited for facts in the course's own words.)
+- National Cancer Institute, SEER Training Modules. SEER Training Modules: Articulations. https://training.seer.cancer.gov/anatomy/skeletal/articulations.html (A work of the U.S. federal government (National Institutes of Health), cited for facts in the course's own words.)
 - British Journal of Sports Medicine. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. https://bjsm.bmj.com/content/54/24/1451
 - U.S. Department of Health and Human Services. Physical Activity Guidelines for Americans, 2nd edition. https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf
 - NHS inform. How to reduce your risk of injury from exercise or physical activity. https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/how-to-reduce-your-risk-of-injury-from-exercise-or-physical-activity/
@@ -121,6 +181,34 @@ The lessons cite these pages as sources of facts. Each source keeps its own term
 - England Boxing. Sparring Resource. https://www.englandboxing.org/wp-content/uploads/2021/07/Sparring-Resource-Final.pdf
 - NHS. How to stretch after exercising. https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/
 - Medicine & Science in Sports & Exercise. American College of Sports Medicine position stand. Quantity and quality of exercise for developing and maintaining cardiorespiratory, musculoskeletal, and neuromotor fitness in apparently healthy adults: guidance for prescribing exercise. https://pubmed.ncbi.nlm.nih.gov/21694556/
+- Pearson / Addison-Wesley. Jez Humble and David Farley: Continuous Delivery: Deployment Pipelines. https://www.pearson.com/en-us/subject-catalog/p/continuous-delivery-reliable-software-releases-through-build-test-and-deployment-automation/P200000009113/9780321601919
+- Amazon Web Services. AWS Well-Architected Framework: Operational Excellence Pillar. https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html
+- Google / O'Reilly Media. Site Reliability Engineering: Release Engineering. https://sre.google/sre-book/table-of-contents/
+- Google / O'Reilly Media. Site Reliability Engineering: Handling Overload and Addressing Cascading Failures. https://sre.google/sre-book/handling-overload/
+- Carnegie Mellon University. 15-319 / 15-619 Cloud Computing Syllabus. https://www.cs.cmu.edu/~msakr/15619-f24/
+- Amazon Web Services. Amazon VPC User Guide: Subnets, Route Tables, NAT Gateways, and Security Groups. https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html
+- IETF. RFC 4632: Classless Inter-Domain Routing (CIDR). https://datatracker.ietf.org/doc/html/rfc4632
+- IETF. RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3. https://datatracker.ietf.org/doc/html/rfc8446
+- Linux man-pages project. namespaces(7) - Overview of Linux namespaces. https://man7.org/linux/man-pages/man7/namespaces.7.html
+- Linux man-pages project. cgroups(7) - Linux control groups. https://man7.org/linux/man-pages/man7/cgroups.7.html
+- University of Helsinki. DevOps with Docker: Containers and Images. https://devopswithdocker.com/
+- Stack Exchange. DevOps Stack Exchange: Why it is recommended to run only one process in a container. https://devops.stackexchange.com/questions/447/why-it-is-recommended-to-run-only-one-process-in-a-container
+- Docker. Docker Docs: Multi-stage builds and Dockerfile best practices. https://docs.docker.com/build/building/multi-stage/
+- Docker. Docker Compose Specification: Networking and Startup Order. https://docs.docker.com/compose/
+- Docker. Docker Docs: Manage data in Docker (Volumes, Bind Mounts, tmpfs). https://docs.docker.com/engine/storage/volumes/
+- HashiCorp. Terraform Documentation: Configuration Language and Plan/Apply Workflow. https://developer.hashicorp.com/terraform/language
+- HashiCorp. Terraform Documentation: State, Backends, Locking, and Drift. https://developer.hashicorp.com/terraform/language/state
+- Kubernetes Authors. Kubernetes Documentation: Cluster Components and Pod Lifecycle. https://kubernetes.io/docs/concepts/overview/components/
+- Cloud Native Computing Foundation (CNCF). Certified Kubernetes Administrator (CKA) Curriculum. https://www.cncf.io/training/certification/cka/
+- Manning Publications. Marko Luksa: Kubernetes in Action (2nd Edition). https://www.manning.com/books/kubernetes-in-action-second-edition
+- University of Helsinki. DevOps with Kubernetes: Core Workloads and Configuration. https://devopswithkubernetes.com/
+- Kubernetes Authors. Kubernetes Documentation: Deployments and ReplicaSets. https://kubernetes.io/docs/concepts/workloads/controllers/deployment/
+- Kubernetes Authors. Kubernetes Documentation: Services, Ingress, and Gateway API. https://kubernetes.io/docs/concepts/services-networking/service/
+- Kubernetes Authors. Kubernetes Documentation: Persistent Volumes and StorageClasses. https://kubernetes.io/docs/concepts/storage/persistent-volumes/
+- Kubernetes Authors. Kubernetes Documentation: Horizontal Pod Autoscaling. https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/
+- Kubernetes Authors. Kubernetes Documentation: Using RBAC Authorization. https://kubernetes.io/docs/reference/access-control/rbac/
+- Kubernetes Authors. Kubernetes Documentation: Network Policies. https://kubernetes.io/docs/concepts/services-networking/network-policies/
+- Helm / CNCF. Helm Documentation: Charts, Values, and Release Management. https://helm.sh/docs/topics/charts/
 - OpenStax. Precalculus 2e. https://openstax.org/books/precalculus-2e/pages/3-1-complex-numbers (CC BY-NC-SA 4.0)
 - OpenStax. Precalculus 2e. https://openstax.org/books/precalculus-2e/pages/3-5-dividing-polynomials (CC BY-NC-SA 4.0)
 - OpenStax. Precalculus 2e. https://openstax.org/books/precalculus-2e/pages/3-4-graphs-of-polynomial-functions (CC BY-NC-SA 4.0)
@@ -128,6 +216,46 @@ The lessons cite these pages as sources of facts. Each source keeps its own term
 - OpenStax. Precalculus 2e. https://openstax.org/books/precalculus-2e/pages/3-3-power-functions-and-polynomial-functions (CC BY-NC-SA 4.0)
 - OpenStax. Precalculus 2e. https://openstax.org/books/precalculus-2e/pages/3-2-quadratic-functions (CC BY-NC-SA 4.0)
 - OpenStax. Precalculus 2e. https://openstax.org/books/precalculus-2e/pages/3-6-zeros-of-polynomial-functions (CC BY-NC-SA 4.0)
+- IETF. RFC 4632: Classless Inter-Domain Routing (CIDR): The Internet Address Assignment and Aggregation Plan. https://www.rfc-editor.org/rfc/rfc4632.html (IETF Trust Legal Provisions)
+- Systems Approach LLC. Computer Networks: A Systems Approach: 3.2 Internet (IP). https://book.systemsapproach.org/internetworking/basic-ip.html (CC BY 4.0)
+- Pearson. Computer Networking: A Top-Down Approach (8th Edition): Chapter 4: The Network Layer: Data Plane. https://www.pearson.com/en-us/subject-catalog/p/computer-networking/P200000003334/9780136681557 (All rights reserved)
+- IETF. RFC 8200: Internet Protocol, Version 6 (IPv6) Specification. https://www.rfc-editor.org/rfc/rfc8200.html (IETF Trust Legal Provisions)
+- IETF. RFC 2131: Dynamic Host Configuration Protocol. https://www.rfc-editor.org/rfc/rfc2131.html (IETF Trust Legal Provisions)
+- IETF. RFC 792: Internet Control Message Protocol. https://www.rfc-editor.org/rfc/rfc792.html (IETF Trust Legal Provisions)
+- Systems Approach LLC. Computer Networks: A Systems Approach: 3.4 Routing (Distance-Vector and Link-State). https://book.systemsapproach.org/internetworking/routing.html (CC BY 4.0)
+- IETF. RFC 2328: OSPF Version 2. https://www.rfc-editor.org/rfc/rfc2328.html (IETF Trust Legal Provisions)
+- IETF. RFC 4271: A Border Gateway Protocol 4 (BGP-4). https://www.rfc-editor.org/rfc/rfc4271.html (IETF Trust Legal Provisions)
+- Systems Approach LLC. Computer Networks: A Systems Approach: 4.1 Global Internet (BGP). https://book.systemsapproach.org/scaling/global.html (CC BY 4.0)
+- Systems Approach LLC. Computer Networks: A Systems Approach: 2.4 Error Detection (CRC), 2.6 Ethernet, and 3.1 Switching. https://book.systemsapproach.org/direct/error.html (CC BY 4.0)
+- IETF. RFC 826: An Ethernet Address Resolution Protocol (ARP). https://www.rfc-editor.org/rfc/rfc826.html (IETF Trust Legal Provisions)
+- Systems Approach LLC. Computer Networks: A Systems Approach: 2.7 Wireless (802.11 Wi-Fi and Cellular). https://book.systemsapproach.org/direct/wireless.html (CC BY 4.0)
+- Loyola University Chicago. An Introduction to Computer Networks: Wi-Fi and Wireless LANs. https://intronetworks.cs.luc.edu/ (CC BY-NC-ND 3.0)
+- IETF. RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3. https://www.rfc-editor.org/rfc/rfc8446.html (IETF Trust Legal Provisions)
+- Systems Approach LLC. Computer Networks: A Systems Approach: Chapter 8: Network Security. https://book.systemsapproach.org/security.html (CC BY 4.0)
+- Wireshark Foundation. Wireshark User's Guide: Capturing Live Network Data and Display Filters. https://www.wireshark.org/docs/wsug_html_chunked/ (GPL-2.0)
+- CompTIA. CompTIA Network+ (N10-009): Network Troubleshooting Methodology. https://www.comptia.org/en-us/certifications/network/ (All rights reserved)
+- Systems Approach LLC. Computer Networks: A Systems Approach: Chapter 1: Foundation. https://book.systemsapproach.org/foundation.html (CC BY 4.0)
+- Systems Approach LLC. Computer Networks: A Systems Approach: 1.5 Performance. https://book.systemsapproach.org/foundation/performance.html (CC BY 4.0)
+- IETF. RFC 9113: HTTP/2. https://www.rfc-editor.org/rfc/rfc9113.html (IETF Trust Legal Provisions)
+- IETF. RFC 9114: HTTP/3. https://www.rfc-editor.org/rfc/rfc9114.html (IETF Trust Legal Provisions)
+- IETF. RFC 1035: Domain Names: Implementation and Specification. https://www.rfc-editor.org/rfc/rfc1035.html (IETF Trust Legal Provisions)
+- Systems Approach LLC. Computer Networks: A Systems Approach: Chapter 9: Applications. https://book.systemsapproach.org/applications.html (CC BY 4.0)
+- Systems Approach LLC. Computer Networks: A Systems Approach: 6.2 Queuing Disciplines and 6.5 Quality of Service. https://book.systemsapproach.org/congestion/queuing.html (CC BY 4.0)
+- IETF. RFC 2474: Definition of the Differentiated Services Field (DS Field). https://www.rfc-editor.org/rfc/rfc2474.html (IETF Trust Legal Provisions)
+- IETF. RFC 3168: The Addition of Explicit Congestion Notification (ECN) to IP. https://www.rfc-editor.org/rfc/rfc3168.html (IETF Trust Legal Provisions)
+- IETF. RFC 8289: Controlled Delay Active Queue Management (CoDel). https://www.rfc-editor.org/rfc/rfc8289.html (IETF Trust Legal Provisions)
+- Systems Approach LLC. Computer Networks: A Systems Approach: 6.4 Congestion-Avoidance Mechanisms (RED & ECN). https://book.systemsapproach.org/congestion/avoidance.html (CC BY 4.0)
+- Systems Approach LLC. Computer Networks: A Systems Approach: 3.5 Implementation & Software-Defined Networks. https://book.systemsapproach.org/internetworking/impl.html (CC BY 4.0)
+- University of California, Berkeley. UC Berkeley CS 168: Introduction to the Internet: Data Center Networks & SDN. https://cs168.io/ (All rights reserved)
+- IETF. RFC 768: User Datagram Protocol. https://www.rfc-editor.org/rfc/rfc768.html (IETF Trust Legal Provisions)
+- Systems Approach LLC. Computer Networks: A Systems Approach: 5.1 Simple Demultiplexer (UDP). https://book.systemsapproach.org/e2e/udp.html (CC BY 4.0)
+- Systems Approach LLC. Computer Networks: A Systems Approach: 2.5 Reliable Transmission (Sliding Window). https://book.systemsapproach.org/direct/reliable.html (CC BY 4.0)
+- IETF. RFC 9293: Transmission Control Protocol (TCP). https://www.rfc-editor.org/rfc/rfc9293.html (IETF Trust Legal Provisions)
+- Systems Approach LLC. Computer Networks: A Systems Approach: 5.2 Reliable Byte Stream (TCP). https://book.systemsapproach.org/e2e/tcp.html (CC BY 4.0)
+- Stack Exchange. Network Engineering Stack Exchange: Why TCP Requires a 3-Way Handshake. https://networkengineering.stackexchange.com/questions/24068/why-do-we-need-a-3-way-handshake-why-not-just-2-way (CC BY-SA 4.0)
+- IETF. RFC 5681: TCP Congestion Control. https://www.rfc-editor.org/rfc/rfc5681.html (IETF Trust Legal Provisions)
+- IETF. RFC 9438: CUBIC for Fast and Long-Distance Networks. https://www.rfc-editor.org/rfc/rfc9438.html (IETF Trust Legal Provisions)
+- Systems Approach LLC. Computer Networks: A Systems Approach: Chapter 6: Congestion Control. https://book.systemsapproach.org/congestion.html (CC BY 4.0)
 - College Board. AP Computer Science Principles Course and Exam Description. https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-and-exam-description.pdf (All rights reserved)
 - University of Canterbury Computer Science Education Research Group. Computer Science Field Guide: Algorithms, 2.1 What's the big picture?. https://www.csfieldguide.org.nz/en/chapters/algorithms/whats-the-big-picture/ (CC BY-SA 4.0)
 - University of Canterbury Computer Science Education Research Group. Computer Science Field Guide: Programming Languages, 3.1 What's the big picture?. https://www.csfieldguide.org.nz/en/chapters/programming-languages/whats-the-big-picture/ (CC BY-SA 4.0)
@@ -181,14 +309,249 @@ The lessons cite these pages as sources of facts. Each source keeps its own term
 - Python Software Foundation. Python 3.13 documentation, Built-in Types — Boolean Type. https://docs.python.org/3.13/library/stdtypes.html#boolean-type-bool (Python Software Foundation License Version 2)
 - University of Canterbury Computer Science Education Research Group. Computer Science Field Guide: Algorithms, 2.2 Searching. https://www.csfieldguide.org.nz/en/chapters/algorithms/searching/ (CC BY-SA 4.0)
 - University of Canterbury Computer Science Education Research Group. Computer Science Field Guide: Algorithms, 2.3 Sorting. https://www.csfieldguide.org.nz/en/chapters/algorithms/sorting/ (CC BY-SA 4.0)
+- University of Illinois Urbana-Champaign. Algorithms: Backtracking and Greedy Algorithms. https://jeffe.cs.illinois.edu/teaching/algorithms/ (CC BY 4.0)
+- Princeton University. Algorithms, 4th Edition: Data Compression and Huffman Coding. https://algs4.cs.princeton.edu/home/
+- ACM / IEEE-CS / AAAI. Computer Science Curricula 2023: Algorithmic Strategies. https://csed.acm.org/wp-content/uploads/2025/11/CS2023-Report.htm
+- MIT OpenCourseWare. 6.006 Introduction to Algorithms (Spring 2020) Syllabus. https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/syllabus/ (CC BY-NC-SA 4.0)
+- Python Software Foundation. Python 3.13 Library Reference: functools.lru_cache. https://docs.python.org/3.13/library/functools.html#functools.lru_cache (Python Software Foundation License Version 2)
+- Athabasca University Press. Open Data Structures: Introduction and Asymptotic Notation. https://opendatastructures.org/ (CC BY 4.0)
+- Khan Academy. Algorithms: Asymptotic Notation (Cormen and Balkcom). https://www.khanacademy.org/computing/computer-science/algorithms
+- Python Software Foundation. Python Wiki: TimeComplexity. https://wiki.python.org/moin/TimeComplexity
+- Python Software Foundation. Python 3.13 Library Reference: collections.deque. https://docs.python.org/3.13/library/collections.html#collections.deque (Python Software Foundation License Version 2)
+- Python Software Foundation. Python 3.13 Tutorial: Data Structures. https://docs.python.org/3.13/tutorial/datastructures.html (Python Software Foundation License Version 2)
+- Python Software Foundation. Python 3.13 Library Reference: bisect. https://docs.python.org/3.13/library/bisect.html (Python Software Foundation License Version 2)
+- Python Software Foundation. Python 3.13 Library Reference: heapq. https://docs.python.org/3.13/library/heapq.html (Python Software Foundation License Version 2)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Convolutions, Padding, Stride, and Multiple Channels. https://d2l.ai/chapter_convolutional-neural-networks/channels.html (CC BY-SA 4.0 / Apache-2.0)
+- MIT Press. Deep Learning (Chapter 9: Convolutional Networks). https://www.deeplearningbook.org/contents/convnets.html (All rights reserved (free online HTML edition))
+- Stanford University. CS231n Course Notes: Convolutional Neural Networks for Visual Recognition. https://cs231n.github.io/convolutional-networks/ (MIT)
+- PyTorch Foundation. PyTorch Documentation: Convolution and Pooling Layers. https://pytorch.org/docs/stable/nn.html#convolution-layers (BSD-3-Clause)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Pooling and Network in Network (NiN). https://d2l.ai/chapter_convolutional-neural-networks/pooling.html (CC BY-SA 4.0 / Apache-2.0)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Residual Networks (ResNet) and ResNeXt. https://d2l.ai/chapter_convolutional-modern/resnet.html (CC BY-SA 4.0 / Apache-2.0)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Fine-Tuning, Anchor Boxes, and Semantic Segmentation. https://d2l.ai/chapter_computer-vision/fine-tuning.html (CC BY-SA 4.0 / Apache-2.0)
+- Stanford University. CS231n Course Notes: Transfer Learning. https://cs231n.github.io/transfer-learning/ (MIT)
+- ICLR / arXiv. Auto-Encoding Variational Bayes (arXiv:1312.6114). https://arxiv.org/abs/1312.6114 (All rights reserved)
+- MIT Press. Deep Learning: Chapter 14 - Autoencoders. https://www.deeplearningbook.org/ (All rights reserved)
+- Stanford University. CS231n Convolutional Neural Networks for Visual Recognition: Generative Models. https://cs231n.github.io/ (All rights reserved)
+- NeurIPS / arXiv. Generative Adversarial Nets (arXiv:1406.2661). https://arxiv.org/abs/1406.2661 (All rights reserved)
+- NeurIPS / arXiv. Denoising Diffusion Probabilistic Models (arXiv:2006.11239). https://arxiv.org/abs/2006.11239 (All rights reserved)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Generative Adversarial Networks. https://d2l.ai/chapter_generative-adversarial-networks/index.html (CC BY-SA 4.0)
+- PyTorch Foundation. PyTorch Documentation: Automatic Mixed Precision (torch.amp). https://pytorch.org/docs/stable/amp.html (BSD-3-Clause)
+- PyTorch Foundation. PyTorch Documentation: Activation Checkpointing (torch.utils.checkpoint). https://pytorch.org/docs/stable/checkpoint.html (BSD-3-Clause)
+- SC20 / arXiv. ZeRO: Memory Optimizations Toward Training Trillion Parameter Models (arXiv:1910.02054). https://arxiv.org/abs/1910.02054 (All rights reserved)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Computational Performance. https://d2l.ai/chapter_computational-performance/index.html (CC BY-SA 4.0)
+- PyTorch Foundation. PyTorch Documentation: Distributed Data Parallel (DDP). https://pytorch.org/docs/stable/notes/ddp.html (BSD-3-Clause)
+- PyTorch Foundation. PyTorch Documentation: FullyShardedDataParallel (FSDP). https://pytorch.org/docs/stable/fsdp.html (BSD-3-Clause)
+- PyTorch Foundation. PyTorch Documentation: Quantization. https://pytorch.org/docs/stable/quantization.html (BSD-3-Clause)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Multilayer Perceptrons. https://d2l.ai/chapter_multilayer-perceptrons/mlp.html (CC BY-SA 4.0 / Apache-2.0)
+- MIT Press. Deep Learning (Chapter 6: Deep Feedforward Networks). https://www.deeplearningbook.org/contents/mlp.html (All rights reserved (free online HTML edition))
+- Stanford University. CS231n Course Notes: Neural Networks Part 1 and Backpropagation. https://cs231n.github.io/neural-networks-1/ (MIT)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Softmax Regression. https://d2l.ai/chapter_linear-classification/softmax-regression.html (CC BY-SA 4.0 / Apache-2.0)
+- PyTorch Foundation. PyTorch Documentation: torch.nn Loss Functions and Initialization. https://pytorch.org/docs/stable/nn.html (BSD-3-Clause)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Forward Propagation, Backward Propagation, and Computational Graphs. https://d2l.ai/chapter_multilayer-perceptrons/backprop.html (CC BY-SA 4.0 / Apache-2.0)
+- Stanford University. CS231n Course Notes: Backpropagation, Intuitions. https://cs231n.github.io/optimization-2/ (MIT)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Numerical Stability and Initialization. https://d2l.ai/chapter_multilayer-perceptrons/numerical-stability-and-init.html (CC BY-SA 4.0 / Apache-2.0)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Optimization Algorithms (Momentum, RMSProp, Adam). https://d2l.ai/chapter_optimization/adam.html (CC BY-SA 4.0 / Apache-2.0)
+- MIT Press. Deep Learning (Chapter 8: Optimization for Training Deep Models). https://www.deeplearningbook.org/contents/optimization.html (All rights reserved (free online HTML edition))
+- PyTorch Foundation. PyTorch Documentation: torch.optim Optimizers and LR Schedulers. https://pytorch.org/docs/stable/optim.html (BSD-3-Clause)
+- Stanford University. CS231n Course Notes: Neural Networks Part 3 (Learning and Evaluation). https://cs231n.github.io/neural-networks-3/ (MIT)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Learning Rate Scheduling. https://d2l.ai/chapter_optimization/lr-scheduler.html (CC BY-SA 4.0 / Apache-2.0)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Dropout and Weight Decay. https://d2l.ai/chapter_multilayer-perceptrons/dropout.html (CC BY-SA 4.0 / Apache-2.0)
+- MIT Press. Deep Learning (Chapter 7: Regularization for Deep Learning). https://www.deeplearningbook.org/contents/regularization.html (All rights reserved (free online HTML edition))
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Batch Normalization. https://d2l.ai/chapter_convolutional-modern/batch-norm.html (CC BY-SA 4.0 / Apache-2.0)
+- PyTorch Foundation. PyTorch Documentation: Normalization Layers (BatchNorm, LayerNorm, RMSNorm). https://pytorch.org/docs/stable/nn.html#normalization-layers (BSD-3-Clause)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Recurrent Neural Networks. https://d2l.ai/chapter_recurrent-neural-networks/index.html (CC BY-SA 4.0)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Modern Recurrent Neural Networks. https://d2l.ai/chapter_recurrent-modern/index.html (CC BY-SA 4.0)
+- NeurIPS / arXiv. Attention Is All You Need (arXiv:1706.03762). https://arxiv.org/abs/1706.03762 (All rights reserved)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Attention Mechanisms and Transformers. https://d2l.ai/chapter_attention-mechanisms-and-transformers/index.html (CC BY-SA 4.0)
+- arXiv. RoFormer: Enhanced Transformer with Rotary Position Embedding (arXiv:2104.09864). https://arxiv.org/abs/2104.09864 (All rights reserved)
+- ICML / arXiv. On Layer Normalization in the Transformer Architecture (arXiv:2002.04745). https://arxiv.org/abs/2002.04745 (All rights reserved)
+- Scott Chacon & Ben Straub / Git Project. Pro Git (2nd ed.): Basic Branching and Merging. https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging (CC BY-NC-SA 3.0)
+- Git Project. Git Reference Manual: git-switch. https://git-scm.com/docs/git-switch (GPL-2.0)
+- Scott Chacon & Ben Straub / Git Project. Pro Git (2nd ed.): Git Basics - Tagging. https://git-scm.com/book/en/v2/Git-Basics-Tagging (CC BY-NC-SA 3.0)
+- Scott Chacon & Ben Straub / Git Project. Pro Git (2nd ed.): Basic Merge Conflicts. https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging#_basic_merge_conflicts (CC BY-NC-SA 3.0)
+- Git Project. Git Reference Manual: git-merge. https://git-scm.com/docs/git-merge (GPL-2.0)
+- Scott Chacon & Ben Straub / Git Project. Pro Git (2nd ed.): Working with Remotes. https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes (CC BY-NC-SA 3.0)
+- Scott Chacon & Ben Straub / Git Project. Pro Git (2nd ed.): Remote Branches. https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches (CC BY-NC-SA 3.0)
+- Scott Chacon & Ben Straub / Git Project. Pro Git (2nd ed.): Contributing to a Project. https://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project (CC BY-NC-SA 3.0)
+- Scott Chacon & Ben Straub / Git Project. Pro Git (2nd ed.): Rebasing. https://git-scm.com/book/en/v2/Git-Branching-Rebasing (CC BY-NC-SA 3.0)
+- Git Project. Git Reference Manual: git-cherry-pick. https://git-scm.com/docs/git-cherry-pick (GPL-2.0)
+- Git Project. Git Reference Manual: git-push. https://git-scm.com/docs/git-push (GPL-2.0)
+- Scott Chacon & Ben Straub / Git Project. Pro Git (2nd ed.): First-Time Git Setup. https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup (CC BY-NC-SA 3.0)
+- Scott Chacon & Ben Straub / Git Project. Pro Git (2nd ed.): Recording Changes to the Repository. https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository (CC BY-NC-SA 3.0)
+- OpenBSD Project. OpenSSH Manual: ssh-keygen(1). https://man.openbsd.org/ssh-keygen.1 (ISC / BSD)
+- Git Project. Git Reference Manual: git-diff. https://git-scm.com/docs/git-diff (GPL-2.0)
+- Git Project. Git Reference Manual: git-log. https://git-scm.com/docs/git-log (GPL-2.0)
+- Git Project. Git Reference Manual: gitignore. https://git-scm.com/docs/gitignore (GPL-2.0)
+- Scott Chacon & Ben Straub / Git Project. Pro Git (2nd ed.): Undoing Things. https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things (CC BY-NC-SA 3.0)
+- Scott Chacon & Ben Straub / Git Project. Pro Git (2nd ed.): Reset Demystified. https://git-scm.com/book/en/v2/Git-Tools-Reset-Demystified (CC BY-NC-SA 3.0)
+- Scott Chacon & Ben Straub / Git Project. Pro Git (2nd ed.): Stashing and Cleaning. https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning (CC BY-NC-SA 3.0)
+- Scott Chacon & Ben Straub / Git Project. Pro Git (2nd ed.): Maintenance and Data Recovery. https://git-scm.com/book/en/v2/Git-Internals-Maintenance-and-Data-Recovery (CC BY-NC-SA 3.0)
+- Scott Chacon & Ben Straub / Git Project. Pro Git (2nd ed.): Debugging with Git. https://git-scm.com/book/en/v2/Git-Tools-Debugging-with-Git (CC BY-NC-SA 3.0)
+- Git Project. Git Reference Manual: git-bisect. https://git-scm.com/docs/git-bisect (GPL-2.0)
+- The Open Group / IEEE. IEEE Std 1003.1 (POSIX.1-2024) Shell & Utilities. https://pubs.opengroup.org/onlinepubs/9799919799/utilities/contents.html (All rights reserved)
+- William Shotts / LinuxCommand.org. The Linux Command Line: Navigation and Manipulating Files. https://linuxcommand.org/tlcl.php (CC BY-NC-ND 3.0)
+- The Open Group / IEEE. IEEE Std 1003.1 (POSIX.1-2024): chmod. https://pubs.opengroup.org/onlinepubs/9799919799/utilities/chmod.html (All rights reserved)
+- The Open Group / IEEE. IEEE Std 1003.1 (POSIX.1-2024): Environment Variables. https://pubs.opengroup.org/onlinepubs/9799919799/basedefs/V1_chap08.html (All rights reserved)
+- Free Software Foundation. GNU Bash Reference Manual. https://www.gnu.org/software/bash/manual/bash.html (GFDL-1.3)
+- The Open Group / IEEE. IEEE Std 1003.1 (POSIX.1-2024): Shell Command Language. https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html (All rights reserved)
+- MIT CSAIL. The Missing Semester of Your CS Education: Shell Tools and Scripting. https://missing.csail.mit.edu/2020/shell-tools/ (CC BY-NC-SA 4.0)
+- W3C. Selectors Level 4: Calculating a selector's specificity. https://www.w3.org/TR/selectors-4/
+- W3C. CSS Cascading and Inheritance Level 5. https://www.w3.org/TR/css-cascade-5/
+- Google Chrome Developers. web.dev Learn CSS. https://web.dev/learn/css
+- W3C. CSS Custom Properties for Cascading Variables Module Level 1. https://www.w3.org/TR/css-variables-1/
+- W3C WAI. Web Content Accessibility Guidelines (WCAG) 2.2 Quick Reference. https://www.w3.org/WAI/WCAG22/quickref/
+- W3C. CSS Box Model Module Level 3. https://www.w3.org/TR/css-box-3/
+- W3C. CSS Box Sizing Module Level 3. https://www.w3.org/TR/css-sizing-3/
+- W3C. CSS Values and Units Module Level 4. https://www.w3.org/TR/css-values-4/
+- W3C. CSS Backgrounds and Borders Module Level 3. https://www.w3.org/TR/css-backgrounds-3/
+- W3C. CSS Overflow Module Level 3. https://www.w3.org/TR/css-overflow-3/
+- W3C. CSS Flexible Box Layout Module Level 1. https://www.w3.org/TR/css-flexbox-1/
+- W3C. CSS Grid Layout Module Level 2. https://www.w3.org/TR/css-grid-2/
+- W3C. CSS Positioned Layout Module Level 3. https://www.w3.org/TR/css-position-3/
+- W3C. Media Queries Level 5. https://www.w3.org/TR/mediaqueries-5/
+- W3C. CSS Containment Module Level 3: Container Queries. https://www.w3.org/TR/css-contain-3/
+- W3C. CSS Transforms Module Level 1. https://www.w3.org/TR/css-transforms-1/
+- W3C. CSS Transitions. https://www.w3.org/TR/css-transitions-1/
+- W3C. CSS Animations Level 1. https://www.w3.org/TR/css-animations-1/
+- WHATWG. HTML Living Standard: Document metadata. https://html.spec.whatwg.org/multipage/semantics.html
+- WHATWG. HTML Living Standard: Sections. https://html.spec.whatwg.org/multipage/sections.html
+- WHATWG. HTML Living Standard: Grouping content. https://html.spec.whatwg.org/multipage/grouping-content.html
+- WHATWG. HTML Living Standard: Images and alt text requirements. https://html.spec.whatwg.org/multipage/images.html
+- WHATWG. HTML Living Standard: Tabular data. https://html.spec.whatwg.org/multipage/tables.html
+- W3C WAI. Web Accessibility Tutorials: Tables Concepts. https://www.w3.org/WAI/tutorials/tables/
+- WHATWG. HTML Living Standard: Media elements (audio, video, track). https://html.spec.whatwg.org/multipage/media.html
+- WHATWG. HTML Living Standard: The iframe element. https://html.spec.whatwg.org/multipage/iframe-embed-object.html
+- WHATWG. HTML Living Standard: Forms. https://html.spec.whatwg.org/multipage/forms.html
+- WHATWG. HTML Living Standard: The input element. https://html.spec.whatwg.org/multipage/input.html
+- Mozilla. MDN Web Docs: The event loop. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model
+- Mozilla. MDN Web Docs: Using promises. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises
+- Mozilla. MDN Web Docs: async function and await. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
+- Mozilla. MDN Web Docs: Promise.all() and Promise.allSettled(). https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all
+- Mozilla. MDN Web Docs: Using the Fetch API. https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
+- Mozilla. MDN Web Docs: Cross-Origin Resource Sharing (CORS). https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS
+- Mozilla. MDN Web Docs: JavaScript modules. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
+- Ecma International TC39. ECMAScript Language Specification: Modules. https://tc39.es/ecma262/#sec-modules
+- Microsoft. TypeScript Handbook: The Basics. https://www.typescriptlang.org/docs/handbook/2/basic-types.html
+- Microsoft. TypeScript Handbook: Everyday Types and Narrowing. https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+- Mozilla. MDN Web Docs: Introduction to the DOM. https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction
+- Mozilla. MDN Web Docs: Node.textContent. https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent
+- Mozilla. MDN Web Docs: The Script element (defer and async). https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script
+- Mozilla. MDN Web Docs: Introduction to events. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events
+- WHATWG. DOM Living Standard: Events and dispatching. https://dom.spec.whatwg.org/#events
+- Mozilla. MDN Web Docs: URL and URLSearchParams. https://developer.mozilla.org/en-US/docs/Web/API/URL
+- Mozilla. MDN Web Docs: Web Storage API. https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API
+- Mozilla. MDN Web Docs: Window setTimeout() and setInterval(). https://developer.mozilla.org/en-US/docs/Web/API/Window/setTimeout
+- Mozilla. MDN Web Docs: Working with objects. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects
+- Mozilla. MDN Web Docs: Destructuring assignment. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring
+- Mozilla. MDN Web Docs: Spread syntax (...). https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax
+- Mozilla. MDN Web Docs: Indexed collections. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections
+- Mozilla. MDN Web Docs: Array.prototype.reduce(). https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce
+- Mozilla. MDN Web Docs: Array.prototype.sort(). https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
+- Mozilla. MDN Web Docs: Keyed collections. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections
+- Mozilla. MDN Web Docs: JSON. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON
+- Mozilla. MDN Web Docs: Regular expressions. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions
+- Ecma International TC39. ECMAScript Language Specification: RegExp Objects. https://tc39.es/ecma262/#sec-regexp-regular-expression-objects
+- Mozilla. MDN Web Docs: Inheritance and the prototype chain. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain
+- Mozilla. MDN Web Docs: Using classes. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_classes
+- Mozilla. MDN Web Docs: this. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+- Mozilla. MDN Web Docs: Error. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error
+- Mozilla. MDN Web Docs: Control flow and error handling. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling
+- Ecma International TC39. ECMAScript Language Specification: IsStrictlyEqual and IsLooselyEqual. https://tc39.es/ecma262/#sec-isstrictlyequal
+- Mozilla. MDN Web Docs: Grammar and types. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types
+- Mozilla. MDN Web Docs: Equality comparisons and sameness. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Equality_comparisons_and_sameness
+- Mozilla. MDN Web Docs: Loops and iteration. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
+- Mozilla. MDN Web Docs: Expressions and operators. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators
+- Mozilla. MDN Web Docs: Text formatting. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Text_formatting
+- Mozilla. MDN Web Docs: Numbers and dates. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Numbers_and_dates
+- Mozilla. MDN Web Docs: Internationalization (Intl). https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Internationalization
+- Mozilla. MDN Web Docs: Functions. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions
+- Ecma International TC39. ECMAScript Language Specification: Arrow Function Definitions. https://tc39.es/ecma262/#sec-arrow-function-definitions
+- Mozilla. MDN Web Docs: Closures. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+- Ecma International TC39. ECMAScript Language Specification: Environment Records. https://tc39.es/ecma262/#sec-environment-records
+- Mozilla. MDN Web Docs: Functions (Recursion). https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions#recursion
+- The Linux Foundation. Filesystem Hierarchy Standard (FHS) Version 3.0. https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html (GFDL 1.1)
+- Linux man-pages Project (man7.org). hier(7): description of the filesystem hierarchy. https://man7.org/linux/man-pages/man7/hier.7.html (Linux man-pages)
+- Raphael Hertzog & Roland Mas / Debian Project. The Debian Administrator's Handbook: Architecture and Filesystems. https://www.debian.org/doc/manuals/debian-handbook/ (GPLv2+ / CC BY-SA 3.0)
+- Linux man-pages Project (man7.org). inode(7): file inode information. https://man7.org/linux/man-pages/man7/inode.7.html (Linux man-pages)
+- The Open Group / IEEE. IEEE Std 1003.1 (POSIX.1-2024) ln: link files. https://pubs.opengroup.org/onlinepubs/9799919799/utilities/ln.html (All rights reserved)
+- The Open Group / IEEE. IEEE Std 1003.1 (POSIX.1-2024) find: find files. https://pubs.opengroup.org/onlinepubs/9799919799/utilities/find.html (All rights reserved)
+- Linux man-pages Project (man7.org). man(1): an interface to the system reference manuals. https://man7.org/linux/man-pages/man1/man.1.html (Linux man-pages)
+- The Open Group / IEEE. IEEE Std 1003.1 (POSIX.1-2024) xargs: construct argument lists. https://pubs.opengroup.org/onlinepubs/9799919799/utilities/xargs.html (All rights reserved)
+- Vim Project. Vim Documentation: User Manual (usr_02 to usr_04). https://vimhelp.org/ (Vim license)
+- GNU Project. GNU nano Command Manual. https://www.nano-editor.org/dist/latest/nano.html (GFDL 1.3)
+- Massachusetts Institute of Technology. MIT Missing Semester: Editors (Vim). https://missing.csail.mit.edu/2020/editors/ (CC BY-NC-SA 4.0)
+- The Open Group / IEEE. IEEE Std 1003.1 (POSIX.1-2024) grep and Regular Expressions. https://pubs.opengroup.org/onlinepubs/9799919799/utilities/grep.html (All rights reserved)
+- The Open Group / IEEE. IEEE Std 1003.1 (POSIX.1-2024) sed: stream editor. https://pubs.opengroup.org/onlinepubs/9799919799/utilities/sed.html (All rights reserved)
+- The Open Group / IEEE. IEEE Std 1003.1 (POSIX.1-2024) awk: pattern scanning and processing language. https://pubs.opengroup.org/onlinepubs/9799919799/utilities/awk.html (All rights reserved)
+- Linux man-pages Project (man7.org). ip(8): show / manipulate routing, network devices, interfaces and tunnels. https://man7.org/linux/man-pages/man8/ip.8.html (Linux man-pages)
+- ISC / Linux man-pages. dig(1): DNS lookup utility. https://man7.org/linux/man-pages/man1/dig.1.html (MPL-2.0)
+- Linux man-pages Project (man7.org). ss(8): another utility to investigate sockets. https://man7.org/linux/man-pages/man8/ss.8.html (Linux man-pages)
+- curl Project (Daniel Stenberg). curl(1): transfer a URL. https://curl.se/docs/manpage.html (MIT / curl)
+- Stack Exchange (unix.stackexchange.com). Finding the PID of the process using a specific port. https://unix.stackexchange.com/questions/106561/finding-the-pid-of-the-process-using-a-specific-port (CC BY-SA 4.0)
+- IETF (rfc-editor.org). RFC 9293: Transmission Control Protocol (TCP). https://www.rfc-editor.org/rfc/rfc9293 (IETF Trust Legal Provisions)
+- OpenSSH Project (OpenBSD). ssh(1): OpenSSH remote login client. https://man.openbsd.org/ssh (ISC / BSD)
+- OpenSSH Project (OpenBSD). ssh_config(5): OpenSSH client configuration file. https://man.openbsd.org/ssh_config (ISC / BSD)
+- OpenSSH Project (OpenBSD). sshd_config(5): OpenSSH daemon configuration file. https://man.openbsd.org/sshd_config (ISC / BSD)
+- Netfilter Project. nftables Wiki: Quick Reference and Host Firewalls. https://wiki.nftables.org/ (GPLv2)
+- Linux man-pages Project (man7.org). ps(1): report a snapshot of the current processes. https://man7.org/linux/man-pages/man1/ps.1.html (Linux man-pages)
+- Linux man-pages Project (man7.org). proc(5): process information pseudo-filesystem. https://man7.org/linux/man-pages/man5/proc.5.html (Linux man-pages)
+- Linux man-pages Project (man7.org). top(1): display Linux processes. https://man7.org/linux/man-pages/man1/top.1.html (Linux man-pages)
+- Linux man-pages Project (man7.org). signal(7): overview of signals. https://man7.org/linux/man-pages/man7/signal.7.html (Linux man-pages)
+- Linux man-pages Project (man7.org). proc_pid_status(5): process memory and status in /proc. https://man7.org/linux/man-pages/man5/proc_pid_status.5.html (Linux man-pages)
+- systemd Project (freedesktop.org). bootup(7): System bootup process. https://www.freedesktop.org/software/systemd/man/latest/bootup.html (LGPL-2.1+)
+- systemd Project (freedesktop.org). systemd.service(5): Service unit configuration. https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html (LGPL-2.1+)
+- systemd Project (freedesktop.org). systemctl(1): Control the systemd system and service manager. https://www.freedesktop.org/software/systemd/man/latest/systemctl.html (LGPL-2.1+)
+- systemd Project (freedesktop.org). journalctl(1): Print log entries from the systemd journal. https://www.freedesktop.org/software/systemd/man/latest/journalctl.html (LGPL-2.1+)
+- Linux man-pages / Vixie Cron. crontab(5): tables for driving cron. https://man7.org/linux/man-pages/man5/crontab.5.html (Linux man-pages)
+- systemd Project (freedesktop.org). systemd.timer(5): Timer unit configuration. https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html (LGPL-2.1+)
+- Arch Linux Project. ArchWiki: pacman. https://wiki.archlinux.org/title/Pacman (GFDL 1.3)
+- Linux man-pages Project (man7.org). ldd(1): print shared object dependencies. https://man7.org/linux/man-pages/man1/ldd.1.html (Linux man-pages)
+- Linux man-pages Project (man7.org). lsblk(8): list block devices. https://man7.org/linux/man-pages/man8/lsblk.8.html (Linux man-pages)
+- Arch Linux Project. ArchWiki: LVM (Logical Volume Manager). https://wiki.archlinux.org/title/LVM (GFDL 1.3)
+- Linux man-pages Project (man7.org). mount(8): mount a filesystem. https://man7.org/linux/man-pages/man8/mount.8.html (Linux man-pages)
+- Linux man-pages Project (man7.org). fstab(5): static information about the filesystems. https://man7.org/linux/man-pages/man5/fstab.5.html (Linux man-pages)
+- Linux man-pages Project (man7.org). df(1) and du(1): filesystem disk space and file space usage. https://man7.org/linux/man-pages/man1/df.1.html (Linux man-pages)
+- GNU Project / Linux man-pages. tar(1): an archiving utility. https://man7.org/linux/man-pages/man1/tar.1.html (GPLv3+)
+- Samba Team / Linux man-pages. rsync(1): a fast, versatile, remote and local file-copying tool. https://man7.org/linux/man-pages/man1/rsync.1.html (GPLv3+)
+- Arch Linux Project. ArchWiki: rsync. https://wiki.archlinux.org/title/Rsync (GFDL 1.3)
+- Linux man-pages Project (man7.org). passwd(5): password file. https://man7.org/linux/man-pages/man5/passwd.5.html (Linux man-pages)
+- Linux man-pages Project (man7.org). shadow(5): shadowed password file. https://man7.org/linux/man-pages/man5/shadow.5.html (Linux man-pages)
+- Linux man-pages Project (man7.org). acl(5): Access Control Lists. https://man7.org/linux/man-pages/man5/acl.5.html (Linux man-pages)
+- Arch Linux Project. ArchWiki: Access Control Lists. https://wiki.archlinux.org/title/Access_Control_Lists (GFDL 1.3)
+- Sudo Project. sudoers(5) Manual: default sudo security policy plugin. https://www.sudo.ws/docs/man/sudoers.man/ (ISC)
+- Linux man-pages Project (man7.org). pam(8): Pluggable Authentication Modules for Linux. https://man7.org/linux/man-pages/man8/pam.8.html (Linux man-pages)
+- Springer / ISLR Authors. An Introduction to Statistical Learning with Applications in Python (ISLP). https://www.statlearning.com/ (All rights reserved)
+- Google Developers. Google Machine Learning Crash Course: Datasets and Generalization. https://developers.google.com/machine-learning/crash-course (CC BY 4.0)
+- scikit-learn Developers. scikit-learn User Guide: Preprocessing Data and Pipelines. https://scikit-learn.org/stable/modules/preprocessing.html (BSD-3-Clause)
+- Stanford University. CS229 Lecture Notes: Supervised Learning and Linear Regression. https://cs229.stanford.edu/ (All rights reserved)
+- Cambridge University Press / D2L.ai. Dive into Deep Learning: Linear Neural Networks for Regression. https://d2l.ai/ (CC BY-SA 4.0)
+- MIT Press. Probabilistic Machine Learning: An Introduction (Book 1). https://probml.github.io/pml-book/book1.html (CC BY-NC-ND 4.0)
+- scikit-learn Developers. scikit-learn User Guide: Cross-Validation and Linear Models. https://scikit-learn.org/stable/modules/cross_validation.html (BSD-3-Clause)
+- fast.ai. Practical Deep Learning for Coders: Neural Network Foundations. https://course.fast.ai/ (All rights reserved)
+- Carnegie Mellon University. CMU 10-601: Automatic Differentiation and Backpropagation. https://www.cs.cmu.edu/~mgormley/courses/10601/ (All rights reserved)
+- scikit-learn Developers. scikit-learn User Guide: Probability Calibration. https://scikit-learn.org/stable/modules/calibration.html (BSD-3-Clause)
+- scikit-learn Developers. scikit-learn User Guide: Permutation Feature Importance. https://scikit-learn.org/stable/modules/permutation_importance.html (BSD-3-Clause)
+- NeurIPS / arXiv. Lundberg & Lee (2017): A Unified Approach to Interpreting Model Predictions (SHAP). https://arxiv.org/abs/1705.07874 (All rights reserved)
+- scikit-learn Developers. scikit-learn User Guide: Classification Metrics and Scoring. https://scikit-learn.org/stable/modules/model_evaluation.html (BSD-3-Clause)
+- scikit-learn Developers. scikit-learn User Guide: Support Vector Machines. https://scikit-learn.org/stable/modules/svm.html (BSD-3-Clause)
+- MIT Press. Reinforcement Learning: An Introduction (2nd Edition). https://incompleteideas.net/book/the-book-2nd.html (CC BY-NC-ND 2.0)
+- scikit-learn Developers. scikit-learn User Guide: Decision Trees. https://scikit-learn.org/stable/modules/tree.html (BSD-3-Clause)
+- scikit-learn Developers. scikit-learn User Guide: Ensemble Methods. https://scikit-learn.org/stable/modules/ensemble.html (BSD-3-Clause)
+- scikit-learn Developers. scikit-learn User Guide: Clustering. https://scikit-learn.org/stable/modules/clustering.html (BSD-3-Clause)
+- scikit-learn Developers. scikit-learn User Guide: Gaussian Mixture Models. https://scikit-learn.org/stable/modules/mixture.html (BSD-3-Clause)
+- scikit-learn Developers. scikit-learn User Guide: Matrix Decomposition and PCA. https://scikit-learn.org/stable/modules/decomposition.html (BSD-3-Clause)
 - Headquarters, Department of the Army. TC 3-25.150, Combatives. https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN3118_TC%203-25x150%20FINAL%20WEB.pdf
+- GSP MMA Academy. MMA course outline. https://mmaacademy.gspofficial.com/courses/2147096
 - Association of Boxing Commissions. Amateur Mixed Martial Arts Rules. https://abcboxing.com/ABC%20Amateur%20MMA%20Unified%20Rules.pdf
+- International Mixed Martial Arts Federation. Grading in Mixed Martial Arts: what, why, how. https://immaf.org/2022/03/21/grading-in-mixed-martial-arts-what-why-how/
 - Association of Boxing Commissions and Combative Sports. Unified Rules of Mixed Martial Arts. https://www.abcboxing.com/wp-content/uploads/2026/08/Unified-Rules-of-MMA-8.2026.pdf
 - CDC. Athletes: MRSA Prevention and Control. https://www.cdc.gov/mrsa/prevention/athletes.html
 - International Brazilian Jiu-Jitsu Federation. IBJJF Rule Book, version 6.1. https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbTRaIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--c53798f1b94f5ebc202702cb44e9428a7606a19b/2024JUN_IBJJF_Rules_EN.pdf
 - Journal of Emergency Medicine. Cervical Artery Dissections and Ischemic Strokes Associated with Vascular Neck Compression Techniques (Sportive Chokes). https://pubmed.ncbi.nlm.nih.gov/35934648/
 - NHS. Symptoms of a stroke. https://www.nhs.uk/conditions/stroke/symptoms/
 - Association of Boxing Commissions. Health and Safety Information for Combat Sports. https://www.abcboxing.com/wp-content/uploads/2023/08/Health-and-Safety-Information-for-Combat-Sports.pdf
+- BJJ Fanatics. Blue Belt BJJ Requirements. https://bjjfanatics.com/blogs/news/blue-belt-bjj-requirements
+- BJJ Fanatics. Americana BJJ. https://bjjfanatics.com/blogs/news/americana-bjj
 - University of Hawai‘i at Mānoa Food Science and Human Nutrition Program. Human Nutrition: 2020 Edition, Indicators of Health: Body Mass Index, Body Fat Content, and Fat Distribution. https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/2-indicators-of-health-body-mass-index-body-fat-content-and-fat-distribution/ (CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/)
 - University of Hawai‘i at Mānoa Food Science and Human Nutrition Program. Human Nutrition: 2020 Edition, Factors Affecting Energy Intake. https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/8-factors-affecting-energy-intake/ (CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/)
 - University of Hawai‘i at Mānoa Food Science and Human Nutrition Program. Human Nutrition: 2020 Edition, Chapter 1, Introduction. https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/1-introduction/ (CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/)
@@ -393,9 +756,217 @@ The lessons cite these pages as sources of facts. Each source keeps its own term
 - Python Software Foundation. Python 3.13 Library Reference, Built-in Types: str.replace. https://docs.python.org/3.13/library/stdtypes.html#str.replace (Python Software Foundation License Version 2)
 - Python Software Foundation. Python 3.13 Library Reference, Built-in Types: str.lower. https://docs.python.org/3.13/library/stdtypes.html#str.lower (Python Software Foundation License Version 2)
 - Python Software Foundation. Python 3.13 Library Reference, Built-in Types: str.casefold. https://docs.python.org/3.13/library/stdtypes.html#str.casefold (Python Software Foundation License Version 2)
+- NumFOCUS / pandas Development Team. pandas User Guide: Group by - split-apply-combine. https://pandas.pydata.org/docs/user_guide/groupby.html (BSD-3-Clause)
+- University of California, Berkeley. UC Berkeley Data 100: Principles and Techniques of Data Science. https://ds100.org/ (CC BY-NC-SA 4.0)
+- NumFOCUS / pandas Development Team. pandas User Guide: Reshaping and pivot tables. https://pandas.pydata.org/docs/user_guide/reshaping.html (BSD-3-Clause)
+- UC Berkeley Data 8 / InferentialThinking.com. Computational and Inferential Thinking: Cross-Classification and Grouping. https://inferentialthinking.com/ (CC BY-NC 4.0)
+- NumFOCUS / pandas Development Team. pandas User Guide: Time series / date functionality. https://pandas.pydata.org/docs/user_guide/timeseries.html (BSD-3-Clause)
+- NumFOCUS / pandas Development Team. pandas User Guide: Windowing operations. https://pandas.pydata.org/docs/user_guide/window.html (BSD-3-Clause)
+- NumFOCUS / pandas Development Team. pandas User Guide: IO Tools (text, CSV, HDF5, Parquet, SQL). https://pandas.pydata.org/docs/user_guide/io.html (BSD-3-Clause)
+- Python Software Foundation. Python 3 Standard Library: sqlite3 - DB-API 2.0 interface for SQLite databases. https://docs.python.org/3/library/sqlite3.html (PSF-2.0)
+- NumFOCUS / pandas Development Team. pandas User Guide: Working with missing data. https://pandas.pydata.org/docs/user_guide/missing_data.html (BSD-3-Clause)
+- NumFOCUS / pandas Development Team. pandas User Guide: Categorical data. https://pandas.pydata.org/docs/user_guide/categorical.html (BSD-3-Clause)
+- NumFOCUS / pandas Development Team. pandas User Guide: Working with text data. https://pandas.pydata.org/docs/user_guide/text.html (BSD-3-Clause)
+- Python Software Foundation. Python 3 Standard Library: re - Regular expression operations. https://docs.python.org/3/library/re.html (PSF-2.0)
+- NumFOCUS / pandas Development Team. pandas User Guide: Merge, join, concatenate and compare. https://pandas.pydata.org/docs/user_guide/merging.html (BSD-3-Clause)
+- Matplotlib Development Team. Matplotlib User Guide: Quick start guide (Explicit Axes Interface). https://matplotlib.org/stable/users/explain/quick_start.html (PSF-based)
+- Michael Waskom / seaborn Developers. seaborn User Guide: Visualizing distributions of data. https://seaborn.pydata.org/tutorial/distributions.html (BSD-3-Clause)
+- Michael Waskom / seaborn Developers. seaborn User Guide: Visualizing statistical relationships. https://seaborn.pydata.org/tutorial/relational.html (BSD-3-Clause)
+- Matplotlib Development Team. Matplotlib Reference: Scales (linear, log, symlog). https://matplotlib.org/stable/gallery/scales/scales.html (PSF-based)
+- NumPy Developers. NumPy Reference: Random Sampling (numpy.random.default_rng). https://numpy.org/doc/stable/reference/random/index.html (BSD-3-Clause)
+- CRC Press / Chapman & Hall. Data Science: A First Introduction (Python Edition). https://python.datasciencebook.ca/ (CC BY-NC-SA 4.0)
+- Massachusetts Institute of Technology. MIT OCW 6.0002: Introduction to Computational Thinking and Data Science. https://ocw.mit.edu/courses/6-0002-introduction-to-computational-thinking-and-data-science-fall-2016/pages/syllabus/ (CC BY-NC-SA 4.0)
+- SciPy Developers. SciPy Reference: scipy.stats.permutation_test. https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.permutation_test.html (BSD-3-Clause)
+- scikit-learn Developers. scikit-learn User Guide: Common pitfalls and recommended practices. https://scikit-learn.org/stable/common_pitfalls.html (BSD-3-Clause)
+- scikit-learn Developers. scikit-learn User Guide: Pipelines and composite estimators. https://scikit-learn.org/stable/modules/compose.html (BSD-3-Clause)
+- Association for Computing Machinery (ACM). Computing Competencies for Undergraduate Data Science Curricula (Data Ethics & Governance). https://dstf.acm.org/ (All rights reserved)
+- Meta / React Core Team. React Docs: Describing the UI. https://react.dev/learn/describing-the-ui
+- Meta / React Core Team. React Docs: Writing Markup with JSX. https://react.dev/learn/writing-markup-with-jsx
+- Meta / React Core Team. React Docs: JavaScript in JSX with Curly Braces. https://react.dev/learn/javascript-in-jsx-with-curly-braces
+- Meta / React Core Team. React API Reference: createElement. https://react.dev/reference/react/createElement
+- Meta / React Core Team. React Docs: Your First Component. https://react.dev/learn/your-first-component
+- Meta / React Core Team. React Docs: Passing Props to a Component. https://react.dev/learn/passing-props-to-a-component
+- Meta / React Core Team. React Docs: Keeping Components Pure. https://react.dev/learn/keeping-components-pure
+- Meta / React Core Team. React Reference: Rules of React. https://react.dev/reference/rules
+- Meta / React Core Team. React Docs: Conditional Rendering. https://react.dev/learn/conditional-rendering
+- Meta / React Core Team. React Docs: Rendering Lists. https://react.dev/learn/rendering-lists
+- Meta / React Core Team. React Docs: Preserving and Resetting State. https://react.dev/learn/preserving-and-resetting-state
+- Meta / React Core Team. React Reference: Common Components (className and style). https://react.dev/reference/react-dom/components/common
+- Vite Team. Vite Features Guide: CSS Modules. https://vite.dev/guide/features.html#css-modules
+- Mozilla. MDN Web Docs: Using CSS custom properties (variables). https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascading_variables/Using_CSS_custom_properties
+- Meta / React Core Team. React Reference: Rules of Hooks. https://react.dev/reference/rules/rules-of-hooks
+- Meta / React Core Team. React Docs: Reusing Logic with Custom Hooks. https://react.dev/learn/reusing-logic-with-custom-hooks
+- Meta / React Core Team. React Docs: Fetching Data in Effects and Race Conditions. https://react.dev/learn/you-might-not-need-an-effect#fetching-data
+- Mozilla. MDN Web Docs: AbortController. https://developer.mozilla.org/en-US/docs/Web/API/AbortController
+- TanStack. TanStack Query Docs: Overview. https://tanstack.com/query/latest/docs/framework/react/overview
+- TanStack. TanStack Query Docs: Query Keys. https://tanstack.com/query/latest/docs/framework/react/guides/query-keys
+- Redux Team. Redux Toolkit Docs: Redux Essentials Overview. https://redux.js.org/tutorials/essentials/part-1-overview-concepts
+- Redux Team. Redux Toolkit Docs: Normalizing State Shape. https://redux.js.org/usage/structuring-reducers/normalizing-state-shape
+- Mozilla. MDN Web Docs: History API (pushState and popstate). https://developer.mozilla.org/en-US/docs/Web/API/History_API
+- Meta / React Core Team. React Docs: Extracting State Logic into a Reducer. https://react.dev/learn/extracting-state-logic-into-a-reducer
+- Meta / React Core Team. React Reference: useReducer. https://react.dev/reference/react/useReducer
+- Meta / React Core Team. React Docs: Passing Data Deeply with Context. https://react.dev/learn/passing-data-deeply-with-context
+- Meta / React Core Team. React Docs: Scaling Up with Reducer and Context. https://react.dev/learn/scaling-up-with-reducer-and-context
+- Meta / React Core Team. React Reference: useContext. https://react.dev/reference/react/useContext
+- Meta / React Core Team. React Docs: Referencing Values with Refs. https://react.dev/learn/referencing-values-with-refs
+- Meta / React Core Team. React Docs: Manipulating the DOM with Refs. https://react.dev/learn/manipulating-the-dom-with-refs
+- Meta / React Core Team. React Reference: useRef. https://react.dev/reference/react/useRef
+- Meta / React Core Team. React Docs: Synchronizing with Effects. https://react.dev/learn/synchronizing-with-effects
+- Meta / React Core Team. React Docs: You Might Not Need an Effect. https://react.dev/learn/you-might-not-need-an-effect
+- Meta / React Core Team. React Docs: Lifecycle of Reactive Effects. https://react.dev/learn/lifecycle-of-reactive-effects
+- Meta / React Core Team. React Reference: useEffect. https://react.dev/reference/react/useEffect
+- Remix Software. React Router Docs: Routing and Nested Outlets. https://reactrouter.com/start/declarative/routing
+- Remix Software. React Router Docs: Navigating (Link, NavLink, useNavigate). https://reactrouter.com/start/declarative/navigating
+- W3C. W3C ARIA Authoring Practices Guide (APG): Patterns and Rules of ARIA. https://www.w3.org/WAI/ARIA/apg/
+- Mozilla. MDN Web Docs: WAI-ARIA basics and Live Regions. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/WAI-ARIA_basics
+- Meta / React Core Team. React Reference: useId. https://react.dev/reference/react/useId
+- Meta / React Core Team. React Reference: Catching Rendering Errors with an Error Boundary. https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary
+- Meta / React Core Team. React Reference: lazy. https://react.dev/reference/react/lazy
+- Meta / React Core Team. React Reference: <Suspense>. https://react.dev/reference/react/Suspense
+- Meta / React Core Team. React Reference: memo. https://react.dev/reference/react/memo
+- Meta / React Core Team. React Reference: useMemo. https://react.dev/reference/react/useMemo
+- Meta / React Core Team. React Reference: useCallback. https://react.dev/reference/react/useCallback
+- Testing Library. Testing Library Docs: Guiding Principles. https://testing-library.com/docs/guiding-principles/
+- Testing Library. Testing Library Docs: About Queries and Priority. https://testing-library.com/docs/queries/about/
+- Vite Team. Vite Guide: Getting Started, HMR, Env Variables, and Building for Production. https://vite.dev/guide/env-and-mode.html
+- Meta / React Core Team. React Docs: React Developer Tools. https://react.dev/learn/react-developer-tools
+- Meta / React Core Team. React Docs: Using TypeScript. https://react.dev/learn/typescript
+- Microsoft TypeScript Team. TypeScript Handbook: JSX. https://www.typescriptlang.org/docs/handbook/jsx.html
+- Meta / React Core Team. React Docs: Responding to Events. https://react.dev/learn/responding-to-events
+- Meta / React Core Team. React Docs: State, A Component's Memory. https://react.dev/learn/state-a-components-memory
+- Meta / React Core Team. React Docs: Render and Commit. https://react.dev/learn/render-and-commit
+- Meta / React Core Team. React Docs: State as a Snapshot. https://react.dev/learn/state-as-a-snapshot
+- Meta / React Core Team. React Docs: Queueing a Series of State Updates. https://react.dev/learn/queueing-a-series-of-state-updates
+- Meta / React Core Team. React Docs: Updating Objects in State. https://react.dev/learn/updating-objects-in-state
+- Meta / React Core Team. React Docs: Updating Arrays in State. https://react.dev/learn/updating-arrays-in-state
+- Meta / React Core Team. React Reference: <input> (Controlled vs Uncontrolled). https://react.dev/reference/react-dom/components/input
+- Meta / React Core Team. React Docs: Reacting to Input with State. https://react.dev/learn/reacting-to-input-with-state
+- Mozilla. MDN Web Docs: FormData. https://developer.mozilla.org/en-US/docs/Web/API/FormData
+- Meta / React Core Team. React Docs: Sharing State Between Components. https://react.dev/learn/sharing-state-between-components
+- Meta / React Core Team. React Docs: Choosing the State Structure. https://react.dev/learn/choosing-the-state-structure
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 2.7 Aggregate Functions. https://www.postgresql.org/docs/current/tutorial-agg.html (PostgreSQL License)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 7.2.3 The GROUP BY and HAVING Clauses. https://www.postgresql.org/docs/current/queries-table-expressions.html#QUERIES-GROUP (PostgreSQL License)
+- SQLite Consortium. SQLite Query Language: Built-in Aggregate Functions. https://www.sqlite.org/lang_aggfunc.html (Public Domain)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 9.18.1 CASE. https://www.postgresql.org/docs/current/functions-conditional.html#FUNCTIONS-CASE (PostgreSQL License)
+- SQLite Consortium. SQLite Query Language: Expressions (CASE). https://www.sqlite.org/lang_expr.html#case (Public Domain)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 2.6 Joins Between Tables. https://www.postgresql.org/docs/current/tutorial-join.html (PostgreSQL License)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 7.2.1.1 Joined Tables. https://www.postgresql.org/docs/current/queries-table-expressions.html#QUERIES-JOIN (PostgreSQL License)
+- SQLite Consortium. SQLite Query Language: SELECT (JOIN Clause). https://www.sqlite.org/lang_select.html#fromclause (Public Domain)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 9.23 Subquery Expressions (EXISTS, IN). https://www.postgresql.org/docs/current/functions-subquery.html (PostgreSQL License)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 7.4 Combining Queries (UNION, INTERSECT, EXCEPT). https://www.postgresql.org/docs/current/queries-union.html (PostgreSQL License)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 2.5 Querying a Table. https://www.postgresql.org/docs/current/tutorial-select.html (PostgreSQL License)
+- SQLite Consortium. SQLite Query Language: SELECT. https://www.sqlite.org/lang_select.html (Public Domain)
+- SQLite Consortium. SQLite Query Language: Expressions. https://www.sqlite.org/lang_expr.html (Public Domain)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 9.2 Comparison Functions and Operators. https://www.postgresql.org/docs/current/functions-comparison.html (PostgreSQL License)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 7.5 Sorting Rows (ORDER BY). https://www.postgresql.org/docs/current/queries-order.html (PostgreSQL License)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 7.6 LIMIT and OFFSET. https://www.postgresql.org/docs/current/queries-limit.html (PostgreSQL License)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: SELECT Reference. https://www.postgresql.org/docs/current/sql-select.html (PostgreSQL License)
+- SQLite Consortium. SQLite Query Language: Built-In Scalar SQL Functions. https://www.sqlite.org/lang_corefunc.html (Public Domain)
+- SQLite Consortium. SQLite Query Language: Date And Time Functions. https://www.sqlite.org/lang_datefunc.html (Public Domain)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 9.18 Conditional Expressions (COALESCE, NULLIF). https://www.postgresql.org/docs/current/functions-conditional.html (PostgreSQL License)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 5.5 Constraints. https://www.postgresql.org/docs/current/ddl-constraints.html (PostgreSQL License)
+- SQLite Consortium. SQLite Query Language: CREATE TABLE. https://www.sqlite.org/lang_createtable.html (Public Domain)
+- SQLite Consortium. SQLite Documentation: Foreign Key Support. https://www.sqlite.org/foreignkeys.html (Public Domain)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: Chapter 5 Data Definition. https://www.postgresql.org/docs/current/ddl.html (PostgreSQL License)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 5.5.5 Foreign Keys. https://www.postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-FK (PostgreSQL License)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: Chapter 6 Data Manipulation (INSERT, UPDATE, DELETE, RETURNING). https://www.postgresql.org/docs/current/dml.html (PostgreSQL License)
+- SQLite Consortium. SQLite Query Language: RETURNING. https://www.sqlite.org/lang_returning.html (Public Domain)
+- SQLite Consortium. SQLite Query Language: UPSERT (ON CONFLICT). https://www.sqlite.org/lang_upsert.html (Public Domain)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 3.4 Transactions. https://www.postgresql.org/docs/current/tutorial-transactions.html (PostgreSQL License)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 13.2 Transaction Isolation. https://www.postgresql.org/docs/current/transaction-iso.html (PostgreSQL License)
+- SQLite Consortium. SQLite Query Language: Transaction. https://www.sqlite.org/lang_transaction.html (Public Domain)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: Chapter 11 Indexes. https://www.postgresql.org/docs/current/indexes.html (PostgreSQL License)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 14.1 Using EXPLAIN. https://www.postgresql.org/docs/current/using-explain.html (PostgreSQL License)
+- SQLite Consortium. SQLite Documentation: Query Planning and EXPLAIN QUERY PLAN. https://www.sqlite.org/queryplanner.html (Public Domain)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: PREPARE. https://www.postgresql.org/docs/current/sql-prepare.html (PostgreSQL License)
+- SQLite Consortium. SQLite C Interface: Binding Values To Prepared Statements. https://www.sqlite.org/c3ref/bind_blob.html (Public Domain)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 3.2 Views. https://www.postgresql.org/docs/current/tutorial-views.html (PostgreSQL License)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: CREATE VIEW. https://www.postgresql.org/docs/current/sql-createview.html (PostgreSQL License)
+- SQLite Consortium. SQLite Query Language: CREATE VIEW. https://www.sqlite.org/lang_createview.html (Public Domain)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 7.8 WITH Queries (Common Table Expressions). https://www.postgresql.org/docs/current/queries-with.html (PostgreSQL License)
+- SQLite Consortium. SQLite Query Language: The WITH Clause. https://www.sqlite.org/lang_with.html (Public Domain)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 3.5 Window Functions. https://www.postgresql.org/docs/current/tutorial-window.html (PostgreSQL License)
+- SQLite Consortium. SQLite Query Language: Window Functions. https://www.sqlite.org/windowfunctions.html (Public Domain)
+- PostgreSQL Global Development Group. PostgreSQL Documentation: 9.22 Window Functions. https://www.postgresql.org/docs/current/functions-window.html (PostgreSQL License)
+- arXiv / Google Research. Efficiently Scaling Transformer Inference. https://arxiv.org/abs/2211.05102 (arXiv perpetual non-exclusive license)
+- arXiv / Google Research. GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints. https://arxiv.org/abs/2305.13245 (arXiv perpetual non-exclusive license)
+- arXiv / UC Berkeley. Efficient Memory Management for Large Language Model Serving with PagedAttention. https://arxiv.org/abs/2309.06180 (arXiv perpetual non-exclusive license)
+- arXiv / University of Washington. The Curious Case of Neural Text Degeneration. https://arxiv.org/abs/1904.09751 (arXiv perpetual non-exclusive license)
+- arXiv / Salesforce Research. CTRL: A Conditional Transformer Language Model for Controllable Generation. https://arxiv.org/abs/1909.05858 (arXiv perpetual non-exclusive license)
+- arXiv / Normal Computing. Efficient Guided Generation for Large Language Models. https://arxiv.org/abs/2307.09702 (arXiv perpetual non-exclusive license)
+- arXiv / University of Washington. LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale. https://arxiv.org/abs/2208.07339 (arXiv perpetual non-exclusive license)
+- arXiv / MIT. SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models. https://arxiv.org/abs/2211.10438 (arXiv perpetual non-exclusive license)
+- arXiv / MIT. AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration. https://arxiv.org/abs/2306.00978 (arXiv perpetual non-exclusive license)
+- arXiv / Google Research. Fast Inference from Transformers via Speculative Decoding. https://arxiv.org/abs/2211.17192 (arXiv perpetual non-exclusive license)
+- arXiv / Nous Research. YaRN: Efficient Context Window Extension of Large Language Models. https://arxiv.org/abs/2309.00071 (arXiv perpetual non-exclusive license)
+- arXiv / Mistral AI. Mistral 7B. https://arxiv.org/abs/2310.06825 (arXiv perpetual non-exclusive license)
+- arXiv / UC Berkeley. SGLang: Efficient Execution of Structured Language Model Programs. https://arxiv.org/abs/2312.07104 (arXiv perpetual non-exclusive license)
+- Hugging Face. Transformers Documentation: Model Architectures Overview. https://huggingface.co/docs/transformers/index (Apache-2.0)
+- NeurIPS / arXiv. FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness. https://arxiv.org/abs/2205.14135 (All rights reserved)
+- Stanford University. CS336: Language Modeling from Scratch. https://cs336.stanford.edu/ (All rights reserved)
+- ICLR / arXiv. Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer. https://arxiv.org/abs/1701.06538 (All rights reserved)
+- JMLR / arXiv. Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity. https://arxiv.org/abs/2101.03961 (All rights reserved)
+- ICLR / arXiv. An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale. https://arxiv.org/abs/2010.11929 (All rights reserved)
+- NeurIPS / arXiv. Visual Instruction Tuning. https://arxiv.org/abs/2304.08485 (All rights reserved)
+- Hugging Face. Hugging Face LLM Course: Tool Calling and Special Tokens. https://huggingface.co/learn/llm-course (Apache-2.0)
+- arXiv / Google Research. Finetuned Language Models Are Zero-Shot Learners. https://arxiv.org/abs/2109.01652 (arXiv perpetual non-exclusive license)
+- arXiv / OpenAI. Training language models to follow instructions with human feedback. https://arxiv.org/abs/2203.02155 (arXiv perpetual non-exclusive license)
+- arXiv / Meta AI. LIMA: Less Is More for Alignment. https://arxiv.org/abs/2305.11206 (arXiv perpetual non-exclusive license)
+- Hugging Face. Transformers Documentation: Chat Templates. https://huggingface.co/docs/transformers/main/chat_templating (Apache-2.0)
+- arXiv / OpenAI. Proximal Policy Optimization Algorithms. https://arxiv.org/abs/1707.06347 (arXiv perpetual non-exclusive license)
+- arXiv / OpenAI. Scaling Laws for Reward Model Overoptimization. https://arxiv.org/abs/2210.10760 (arXiv perpetual non-exclusive license)
+- arXiv / Stanford University. Direct Preference Optimization: Your Language Model is Secretly a Reward Model. https://arxiv.org/abs/2305.18290 (arXiv perpetual non-exclusive license)
+- arXiv / DeepSeek-AI. DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models. https://arxiv.org/abs/2402.03300 (arXiv perpetual non-exclusive license)
+- arXiv / DeepSeek-AI. DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning. https://arxiv.org/abs/2501.12948 (arXiv perpetual non-exclusive license)
+- arXiv / Microsoft. LoRA: Low-Rank Adaptation of Large Language Models. https://arxiv.org/abs/2106.09685 (arXiv perpetual non-exclusive license)
+- arXiv / University of Washington. QLoRA: Efficient Finetuning of Quantized LLMs. https://arxiv.org/abs/2305.14314 (arXiv perpetual non-exclusive license)
+- arXiv / Google Research. Chain-of-Thought Prompting Elicits Reasoning in Large Language Models. https://arxiv.org/abs/2201.11903 (arXiv perpetual non-exclusive license)
+- arXiv / Google Research. Self-Consistency Improves Chain of Thought Reasoning in Language Models. https://arxiv.org/abs/2203.11171 (arXiv perpetual non-exclusive license)
+- arXiv / UC Berkeley. Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters. https://arxiv.org/abs/2408.03314 (arXiv perpetual non-exclusive license)
+- ACL / arXiv. Deduplicating Training Data Makes Language Models Better. https://arxiv.org/abs/2107.06499 (All rights reserved)
+- arXiv. Scaling Laws for Neural Language Models. https://arxiv.org/abs/2001.08361 (All rights reserved)
+- NeurIPS / arXiv. Training Compute-Optimal Large Language Models. https://arxiv.org/abs/2203.15556 (All rights reserved)
+- arXiv. Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism. https://arxiv.org/abs/1909.08053 (All rights reserved)
+- ACL / arXiv. Neural Machine Translation of Rare Words with Subword Units. https://arxiv.org/abs/1508.07909 (All rights reserved)
+- Stack Exchange (stats.stackexchange.com). What Exactly Are Keys, Queries, and Values in Attention Mechanisms. https://stats.stackexchange.com/questions/421935/what-exactly-are-keys-queries-and-values-in-attention-mechanisms (CC BY-SA 4.0)
+- ICLR / arXiv. Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation. https://arxiv.org/abs/2108.12409 (All rights reserved)
+- NeurIPS / arXiv. Root Mean Square Layer Normalization. https://arxiv.org/abs/1910.07467 (All rights reserved)
+- arXiv. GLU Variants Improve Transformer. https://arxiv.org/abs/2002.05202 (All rights reserved)
+- Stack Exchange (stats.stackexchange.com). Why Do Transformers Use Layer Norm Instead of Batch Norm. https://stats.stackexchange.com/questions/474440/why-do-transformers-use-layer-norm-instead-of-batch-norm (CC BY-SA 4.0)
+- Microsoft. The TypeScript Handbook: More on Functions. https://www.typescriptlang.org/docs/handbook/2/functions.html
+- Microsoft. The TypeScript Handbook: Generics. https://www.typescriptlang.org/docs/handbook/2/generics.html
+- Microsoft. TypeScript 3.4 Release Notes: const assertions. https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-4.html
+- Microsoft. TypeScript 4.9 Release Notes: The satisfies Operator. https://www.typescriptlang.org/docs/handbook/release-notes/typescript-4-9.html
+- Microsoft. The TypeScript Handbook: Narrowing. https://www.typescriptlang.org/docs/handbook/2/narrowing.html
+- Microsoft. TypeScript 3.7 Release Notes: Assertion Functions. https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-7.html
+- Microsoft. TypeScript 5.5 Release Notes: Inferred Type Predicates. https://www.typescriptlang.org/docs/handbook/release-notes/typescript-5-5.html
+- Microsoft. The TypeScript Handbook: Keyof Type Operator. https://www.typescriptlang.org/docs/handbook/2/keyof-types.html
+- Microsoft. The TypeScript Handbook: Typeof Type Operator. https://www.typescriptlang.org/docs/handbook/2/typeof-types.html
+- Microsoft. The TypeScript Handbook: Indexed Access Types. https://www.typescriptlang.org/docs/handbook/2/indexed-access-types.html
+- Microsoft. TypeScript Documentation: Utility Types. https://www.typescriptlang.org/docs/handbook/utility-types.html
+- Microsoft. The TypeScript Handbook: Mapped Types. https://www.typescriptlang.org/docs/handbook/2/mapped-types.html
+- Microsoft. The TypeScript Handbook: Conditional Types. https://www.typescriptlang.org/docs/handbook/2/conditional-types.html
+- Microsoft. The TypeScript Handbook: Template Literal Types. https://www.typescriptlang.org/docs/handbook/2/template-literal-types.html
+- Microsoft. The TypeScript Handbook: Object Types. https://www.typescriptlang.org/docs/handbook/2/objects.html
+- Microsoft. TypeScript TSConfig Reference. https://www.typescriptlang.org/tsconfig/
+- Microsoft. TypeScript Handbook: Modules - Theory. https://www.typescriptlang.org/docs/handbook/modules/theory.html
+- Microsoft. TypeScript Handbook: Modules - Reference. https://www.typescriptlang.org/docs/handbook/modules/reference.html
+- Microsoft. TypeScript Documentation: Declaration Files - Introduction. https://www.typescriptlang.org/docs/handbook/declaration-files/introduction.html
+- Microsoft. TypeScript Documentation: Declaration Files - Consumption. https://www.typescriptlang.org/docs/handbook/declaration-files/consumption.html
+- Microsoft. TypeScript Handbook: Declaration Merging. https://www.typescriptlang.org/docs/handbook/declaration-merging.html
+- Microsoft. TypeScript Handbook: Classes. https://www.typescriptlang.org/docs/handbook/2/classes.html
+- Microsoft. TypeScript 4.7 Release Notes: Optional Variance Annotations. https://www.typescriptlang.org/docs/handbook/release-notes/typescript-4-7.html
+- Microsoft. TypeScript Handbook: Migrating from JavaScript. https://www.typescriptlang.org/docs/handbook/migrating-from-javascript.html
+- Microsoft. TypeScript Handbook: Type Checking JavaScript Files. https://www.typescriptlang.org/docs/handbook/type-checking-javascript-files.html
+- Microsoft. TypeScript Handbook: JSDoc Reference. https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html
+- Microsoft. TypeScript Documentation: Type Compatibility. https://www.typescriptlang.org/docs/handbook/type-compatibility.html
+- Microsoft. TypeScript Documentation: Enums. https://www.typescriptlang.org/docs/handbook/enums.html
+- Mozilla. MDN Web Docs: typeof operator. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof
+- Microsoft. TypeScript TSConfig Reference: strictNullChecks. https://www.typescriptlang.org/tsconfig/strictNullChecks.html
 
 ## Safety
 
+- Biology: General biology education only, not medical advice. For a health question, an injury, pain or a blow to the head, speak with a qualified clinician.
 - Boxing: Stop at once on pain, dizziness or unusual breathlessness; for chest pain, call your local emergency number (999 in the UK, 911 in the US). Information for adults, not medical advice. Boxing is a contact sport; injury is a risk. Ask a doctor first if you have a health condition or injury, are pregnant or have long been inactive. Do partner or sparring work only in a club with a qualified coach.
 - Mixed martial arts (MMA): Stop at once on pain, dizziness or unusual breathlessness; for chest pain, call your local emergency number (999 in the UK, 911 in the US). Information for adults, not medical advice. MMA is a contact sport; injury, including to the head, is a risk. Ask a doctor first if you have a health condition or injury, or are pregnant. Do partner work only in a club with a qualified coach and a mouthguard.
 - Nutrition: General nutrition education only. For individual advice, speak with a qualified clinician or registered dietitian.
@@ -404,10 +975,13 @@ The lessons cite these pages as sources of facts. Each source keeps its own term
 
 These units are taught on Quarry School and are not in this repository. Each stays out for the reason beside it.
 
+- Applied AI Engineering (LLMs), "Safety, operations, and AI UX" (`ai-engineering/safety-operations-and-ux`): its text names material that stays private.
+- Cloud and DevOps, "Security, observability, SRE and FinOps" (`cloud-and-devops/security-observability-sre-and-finops`): its text names material that stays private.
 - College Algebra, "Absolute value functions" (`college-algebra/absolute-value-functions`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
 - College Algebra, "Composition of functions" (`college-algebra/composition-of-functions`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
 - College Algebra, "Conic sections" (`college-algebra/conic-sections`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
 - College Algebra, "Counting and the Binomial Theorem" (`college-algebra/counting-and-the-binomial-theorem`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
+- College Algebra, "Determinants and inverse matrices" (`college-algebra/determinants-and-inverse-matrices`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
 - College Algebra, "Domain and range" (`college-algebra/domain-and-range`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
 - College Algebra, "Exponents and roots" (`college-algebra/exponents-and-roots`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
 - College Algebra, "Functions and function notation" (`college-algebra/functions-and-function-notation`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
@@ -422,6 +996,7 @@ These units are taught on Quarry School and are not in this repository. Each sta
 - College Algebra, "Transformation of functions" (`college-algebra/transformation-of-functions`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
 - Computer Science Foundations, "Information in bits" (`computer-science-foundations/information-in-bits`): it was drafted from a page licensed CC BY-SA 4.0, whose ShareAlike term keeps an adaptation under that license.
 - Programming in Python, "First programs" (`programming-in-python/first-programs`): it was drafted from published pages, and the rights read of its current words against those pages is not done.
+- Python for Data Science, "Reproducible workflows, NumPy, and pandas" (`python-for-data-science/reproducible-arrays-and-tables`): its text names material that stays private.
 - Trigonometry, "Angles and their measure" (`trigonometry/angles-and-their-measure`): it is built from a class's instructor notes, which are not ours to license.
 - Trigonometry, "Complex numbers in polar form" (`trigonometry/complex-numbers-in-polar-form`): its pages hold or may hold material from OpenStax Precalculus 2e, licensed CC BY-NC-SA 4.0, whose NonCommercial term bars the commercial reuse CC BY 4.0 allows.
 - Trigonometry, "Graphs of sine and cosine" (`trigonometry/graphs-of-sine-and-cosine`): it is built from a class's instructor notes, which are not ours to license.

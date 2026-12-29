@@ -67,7 +67,7 @@ drawing:
   alt: A table of three lines run by the unit's interpreter with a = 5 and b = 3. c = a + b is done and leaves c = 8. d = c + c is done and leaves d = 16. c = d + f stops the run, because f has no cell in the name table. The third row is marked.
 ```
 
-![A table of three lines run by the unit's interpreter with a = 5 and b = 3. c = a + b is done and leaves c = 8. d = c + c is done and leaves d = 16. c = d + f stops the run, because f has no cell in the name table. The third row is marked.](./interpret-a-program-one-line-at-a-time-picture-1.svg)
+![A table of three lines run by the unit's interpreter with a = 5 and b = 3. c = a + b is done and leaves c = 8. d = c + c is done and leaves d = 16. c = d + f stops the run, because f has no cell in the name table. The third row is marked.](./assets/diagrams/interpret-a-program-one-line-at-a-time-picture-1.svg)
 
 ## Why it works
 

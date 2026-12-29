@@ -1,0 +1,8 @@
+slug: generative-models-and-training-at-scale
+title: Generative models and training at scale
+kind: unit
+summary: Formulate VAEs with reparameterization and ELBO, contrast adversarial GAN objectives against iterative denoising diffusion, budget GPU memory under mixed precision, checkpointing, and gradient accumulation, and analyze distributed sharding, quantization, and KV-cache sizing.
+ordering: manual
+relationships:
+- targetSlug: recurrent-attention-and-sequence-models
+  type: extends

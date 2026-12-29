@@ -67,7 +67,7 @@ drawing:
   alt: A table in two columns, vitamin and job, with one row for each of four vitamins.
 ```
 
-![A table in two columns, vitamin and job, with one row for each of four vitamins.](./match-a-vitamin-to-its-job-picture-1.svg)
+![A table in two columns, vitamin and job, with one row for each of four vitamins.](./assets/diagrams/match-a-vitamin-to-its-job-picture-1.svg)
 
 ## Why it works
 

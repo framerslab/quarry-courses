@@ -46,7 +46,7 @@ params:
 caption: a_{n} = n² − 1 at the first five positions.
 ```
 
-![A table of the inputs n and the outputs a_(n): 1 gives 0, 2 gives 3, 3 gives 8, 4 gives 15 and 5 gives 24.](./sequences-and-explicit-formulas-picture-1.svg)
+![A table of the inputs n and the outputs a_(n): 1 gives 0, 2 gives 3, 3 gives 8, 4 gives 15 and 5 gives 24.](./assets/diagrams/sequences-and-explicit-formulas-picture-1.svg)
 
 ## Why it works
 

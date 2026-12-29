@@ -36,7 +36,7 @@ params:
 caption: 'Every answer of the inverse cosine lies on this half-turn over the top: 0 at the right, [[π|2]] straight up, π at the left. This is the cap in Sine takes the Side, Cosine takes the Cap.'
 ```
 
-![An angle of 180°, turned counterclockwise from the positive x axis.](./the-inverse-cosine-picture-1.svg)
+![An angle of 180°, turned counterclockwise from the positive x axis.](./assets/diagrams/the-inverse-cosine-picture-1.svg)
 
 ## Why it works
 

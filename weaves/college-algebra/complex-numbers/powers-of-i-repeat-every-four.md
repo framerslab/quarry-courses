@@ -54,7 +54,7 @@ params:
 caption: The output row reads i, −1, −i, 1 under 1 through 4, and then the same four values again under 5 through 8.
 ```
 
-![A table of the inputs n and the outputs iⁿ: 1 gives i, 2 gives −1, 3 gives −i, 4 gives 1, 5 gives i, 6 gives −1, 7 gives −i and 8 gives 1.](./powers-of-i-repeat-every-four-picture-1.svg)
+![A table of the inputs n and the outputs iⁿ: 1 gives i, 2 gives −1, 3 gives −i, 4 gives 1, 5 gives i, 6 gives −1, 7 gives −i and 8 gives 1.](./assets/diagrams/powers-of-i-repeat-every-four-picture-1.svg)
 
 ## Why it works
 

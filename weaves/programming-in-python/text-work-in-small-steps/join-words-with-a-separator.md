@@ -75,7 +75,7 @@ drawing:
   alt: A table of three separators used to join the list of kale and pea. A comma and a space gives kale, comma, space, pea. A dash gives kale-pea. The empty string gives kalepea, with nothing between. The first row is marked. [src:psf-str-join]
 ```
 
-![A table of three separators used to join the list of kale and pea. A comma and a space gives kale, comma, space, pea. A dash gives kale-pea. The empty string gives kalepea, with nothing between. The first row is marked.](./join-words-with-a-separator-picture-1.svg)
+![A table of three separators used to join the list of kale and pea. A comma and a space gives kale, comma, space, pea. A dash gives kale-pea. The empty string gives kalepea, with nothing between. The first row is marked.](./assets/diagrams/join-words-with-a-separator-picture-1.svg)
 
 ## Why it works
 

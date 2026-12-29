@@ -79,7 +79,7 @@ params:
 caption: 'The dots are points on the graph of f(x) = x³ − 12x from x = −3 to x = 3, and the curve between them is not drawn: the hilltop touches the flat ceiling line at height 16, the valley touches the flat floor line at height −16, and the two end dots reach neither.'
 ```
 
-![The graph of y = 16 for x from −4 to 4.](./largest-and-smallest-values-on-an-interval-picture-1.svg)
+![The graph of y = 16 for x from −4 to 4.](./assets/diagrams/largest-and-smallest-values-on-an-interval-picture-1.svg)
 
 ## Why it works
 

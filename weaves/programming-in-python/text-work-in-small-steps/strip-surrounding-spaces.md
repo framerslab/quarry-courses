@@ -81,7 +81,7 @@ drawing:
   alt: A table of three typed values. Two spaces, kale, two spaces becomes kale. A space, red kale, a space becomes red kale, with the space between the words kept. kale with no spaces stays kale. The first row is marked. [src:psf-str-strip]
 ```
 
-![A table of three typed values. Two spaces, kale, two spaces becomes kale. A space, red kale, a space becomes red kale, with the space between the words kept. kale with no spaces stays kale. The first row is marked.](./strip-surrounding-spaces-picture-1.svg)
+![A table of three typed values. Two spaces, kale, two spaces becomes kale. A space, red kale, a space becomes red kale, with the space between the words kept. kale with no spaces stays kale. The first row is marked.](./assets/diagrams/strip-surrounding-spaces-picture-1.svg)
 
 ## Why it works
 

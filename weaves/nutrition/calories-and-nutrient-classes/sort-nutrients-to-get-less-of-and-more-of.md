@@ -64,7 +64,7 @@ drawing:
   alt: 'A table of the FDA guide’s two groups, with its get more of list set out in two columns. The guide’s get less of: saturated fat, sodium, added sugars. The guide’s get more of: dietary fiber, vitamin D, calcium, iron, potassium.'
 ```
 
-![A table of the FDA guide’s two groups, with its get more of list set out in two columns. The guide’s get less of: saturated fat, sodium, added sugars. The guide’s get more of: dietary fiber, vitamin D, calcium, iron, potassium.](./sort-nutrients-to-get-less-of-and-more-of-picture-1.svg)
+![A table of the FDA guide’s two groups, with its get more of list set out in two columns. The guide’s get less of: saturated fat, sodium, added sugars. The guide’s get more of: dietary fiber, vitamin D, calcium, iron, potassium.](./assets/diagrams/sort-nutrients-to-get-less-of-and-more-of-picture-1.svg)
 
 ## Why it works
 

@@ -82,7 +82,7 @@ drawing:
   alt: A table of two calls on the list 12, 3, 5. sorted of counts returns the new list 3, 5, 12 and leaves counts as 12, 3, 5. counts.sort returns None and leaves counts as 3, 5, 12. The first row is marked. [src:psf-sorted] [src:psf-list-sort]
 ```
 
-![A table of two calls on the list 12, 3, 5. sorted of counts returns the new list 3, 5, 12 and leaves counts as 12, 3, 5. counts.sort returns None and leaves counts as 3, 5, 12. The first row is marked.](./sort-numbers-and-strings-picture-1.svg)
+![A table of two calls on the list 12, 3, 5. sorted of counts returns the new list 3, 5, 12 and leaves counts as 12, 3, 5. counts.sort returns None and leaves counts as 3, 5, 12. The first row is marked.](./assets/diagrams/sort-numbers-and-strings-picture-1.svg)
 
 ## Why it works
 

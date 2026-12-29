@@ -72,7 +72,7 @@ drawing:
 text: Three cards under Macronutrients read Carbohydrate, Fat and Protein. The Micronutrients column shows Vitamin D and Calcium.
 ```
 
-![Three cards under Macronutrients read Carbohydrate, Fat and Protein. The Micronutrients column shows Vitamin D and Calcium.](./sort-macro-and-micronutrients-picture-1.svg)
+![Three cards under Macronutrients read Carbohydrate, Fat and Protein. The Micronutrients column shows Vitamin D and Calcium.](./assets/diagrams/sort-macro-and-micronutrients-picture-1.svg)
 
 ## Why it works
 

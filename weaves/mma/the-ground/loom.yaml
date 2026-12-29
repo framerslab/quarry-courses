@@ -1,0 +1,8 @@
+slug: the-ground
+title: The ground
+kind: unit
+summary: This unit covers the ground, as the US Army's combatives manual, TC 3-25.150, teaches it, with the amateur rules that bound it.
+ordering: manual
+relationships:
+- targetSlug: clinch-and-takedowns
+  type: extends

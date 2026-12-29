@@ -56,7 +56,7 @@ drawing:
   alt: A table in two columns, reason and what it is, with three rows.
 ```
 
-![A table in two columns, reason and what it is, with three rows.](./read-the-fluid-gap-in-older-age-picture-1.svg)
+![A table in two columns, reason and what it is, with three rows.](./assets/diagrams/read-the-fluid-gap-in-older-age-picture-1.svg)
 
 ## Why it works
 

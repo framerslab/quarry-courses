@@ -74,7 +74,7 @@ drawing:
   alt: A table of two instructions and the card each of two readers picks from the row 4 9 2. Told to pick a big card, the first reader picks 9 and the second picks 4. Told to pick the largest card, both pick 9. The row for the largest card is marked.
 ```
 
-![A table of two instructions and the card each of two readers picks from the row 4 9 2. Told to pick a big card, the first reader picks 9 and the second picks 4. Told to pick the largest card, both pick 9. The row for the largest card is marked.](./write-an-unambiguous-instruction-picture-1.svg)
+![A table of two instructions and the card each of two readers picks from the row 4 9 2. Told to pick a big card, the first reader picks 9 and the second picks 4. Told to pick the largest card, both pick 9. The row for the largest card is marked.](./assets/diagrams/write-an-unambiguous-instruction-picture-1.svg)
 
 ## Why it works
 

@@ -61,7 +61,7 @@ drawing:
   alt: A table in three columns, food, amino acids it lacks and its complement, with three rows.
 ```
 
-![A table in three columns, food, amino acids it lacks and its complement, with three rows.](./pair-complementary-proteins-picture-1.svg)
+![A table in three columns, food, amino acids it lacks and its complement, with three rows.](./assets/diagrams/pair-complementary-proteins-picture-1.svg)
 
 ## Why it works
 

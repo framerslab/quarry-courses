@@ -86,7 +86,7 @@ drawing:
   alt: A table of three roster questions. Who sits second is answered by the list, read with seats[1]. Cy's room is answered by the dictionary, read with rooms with the key Cy. Who is first is answered by the list, read with seats[0]. The first two rows are marked. [src:psf-lists] [src:psf-dictionaries]
 ```
 
-![A table of three roster questions. Who sits second is answered by the list, read with seats\[1\]. Cy's room is answered by the dictionary, read with rooms with the key Cy. Who is first is answered by the list, read with seats\[0\]. The first two rows are marked.](./choose-a-list-or-dictionary-for-a-roster-picture-1.svg)
+![A table of three roster questions. Who sits second is answered by the list, read with seats\[1\]. Cy's room is answered by the dictionary, read with rooms with the key Cy. Who is first is answered by the list, read with seats\[0\]. The first two rows are marked.](./assets/diagrams/choose-a-list-or-dictionary-for-a-roster-picture-1.svg)
 
 ## Why it works
 

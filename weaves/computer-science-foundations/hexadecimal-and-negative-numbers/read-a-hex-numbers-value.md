@@ -67,7 +67,7 @@ drawing:
   alt: A table of the places of the hex number 2F. In the 16s place the digit 2 is worth 32. In the 1s place the digit F is worth 15. The total, 32 plus 15, is 47. The last row is marked. [src:wp-hexadecimal]
 ```
 
-![A table of the places of the hex number 2F. In the 16s place the digit 2 is worth 32. In the 1s place the digit F is worth 15. The total, 32 plus 15, is 47. The last row is marked.](./read-a-hex-numbers-value-picture-1.svg)
+![A table of the places of the hex number 2F. In the 16s place the digit 2 is worth 32. In the 1s place the digit F is worth 15. The total, 32 plus 15, is 47. The last row is marked.](./assets/diagrams/read-a-hex-numbers-value-picture-1.svg)
 
 ## Why it works
 

@@ -57,7 +57,7 @@ drawing:
   alt: The CLOSED sign gives false for A and true for NOT A. The OPEN sign gives true for A and false for NOT A.
 ```
 
-![The CLOSED sign gives false for A and true for NOT A. The OPEN sign gives true for A and false for NOT A.](./negate-a-condition-picture-1.svg)
+![The CLOSED sign gives false for A and true for NOT A. The OPEN sign gives true for A and false for NOT A.](./assets/diagrams/negate-a-condition-picture-1.svg)
 
 ## Why it works
 

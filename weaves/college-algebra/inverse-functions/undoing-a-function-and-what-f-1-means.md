@@ -44,7 +44,7 @@ params:
 caption: 'Each arrow is f going forward. Follow an arrow from its tip back to its tail and you are using f^{−1}: the arrow from 3 to 7 gives f^{−1}(7) = 3.'
 ```
 
-![A mapping diagram: 1 goes to 5, 2 goes to 9, 3 goes to 7, 4 goes to 2 and 7 goes to 10. It is a function.](./undoing-a-function-and-what-f-1-means-picture-1.svg)
+![A mapping diagram: 1 goes to 5, 2 goes to 9, 3 goes to 7, 4 goes to 2 and 7 goes to 10. It is a function.](./assets/diagrams/undoing-a-function-and-what-f-1-means-picture-1.svg)
 
 ## Why it works
 

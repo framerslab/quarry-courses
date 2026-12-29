@@ -65,7 +65,7 @@ drawing:
   alt: A table of four process states. A ready process waits to run on a processor. A running process runs on the processor now. A blocked process waits for an event, such as input. A terminated process has finished. The second row, running, is marked. [src:wp-process-state]
 ```
 
-![A table of four process states. A ready process waits to run on a processor. A running process runs on the processor now. A blocked process waits for an event, such as input. A terminated process has finished. The second row, running, is marked.](./follow-a-process-through-its-states-picture-1.svg)
+![A table of four process states. A ready process waits to run on a processor. A running process runs on the processor now. A blocked process waits for an event, such as input. A terminated process has finished. The second row, running, is marked.](./assets/diagrams/follow-a-process-through-its-states-picture-1.svg)
 
 ## Why it works
 

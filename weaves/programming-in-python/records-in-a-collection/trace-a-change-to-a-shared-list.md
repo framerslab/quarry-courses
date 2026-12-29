@@ -79,7 +79,7 @@ drawing:
   alt: A table of three steps. After plan = beds, beds is kale and plan is the same list. After plan.append of pea, beds shows kale and pea, because plan is the same list. In a fresh run that starts again from beds = kale and makes plan with copy, beds stays kale and plan has its own list. The second row is marked. [src:psf-names-and-objects] [src:psf-more-on-lists]
 ```
 
-![A table of three steps. After plan = beds, beds is kale and plan is the same list. After plan.append of pea, beds shows kale and pea, because plan is the same list. In a fresh run that starts again from beds = kale and makes plan with copy, beds stays kale and plan has its own list. The second row is marked.](./trace-a-change-to-a-shared-list-picture-1.svg)
+![A table of three steps. After plan = beds, beds is kale and plan is the same list. After plan.append of pea, beds shows kale and pea, because plan is the same list. In a fresh run that starts again from beds = kale and makes plan with copy, beds stays kale and plan has its own list. The second row is marked.](./assets/diagrams/trace-a-change-to-a-shared-list-picture-1.svg)
 
 ## Why it works
 

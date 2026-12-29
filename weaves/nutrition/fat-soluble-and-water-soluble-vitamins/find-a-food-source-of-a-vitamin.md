@@ -67,7 +67,7 @@ drawing:
   alt: A table in two columns, vitamin and a food source, with one row for each of four vitamins.
 ```
 
-![A table in two columns, vitamin and a food source, with one row for each of four vitamins.](./find-a-food-source-of-a-vitamin-picture-1.svg)
+![A table in two columns, vitamin and a food source, with one row for each of four vitamins.](./assets/diagrams/find-a-food-source-of-a-vitamin-picture-1.svg)
 
 ## Why it works
 

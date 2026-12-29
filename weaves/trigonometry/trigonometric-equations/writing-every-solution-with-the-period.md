@@ -66,7 +66,7 @@ params:
 caption: The line y = [[1|2]] meets the sine wave twice in each full turn, a stretch of 2π that counts its start and not its end. The crossings form two rows, [[π|6]] + 2kπ and [[5π|6]] + 2kπ, each spaced one full turn apart.
 ```
 
-![The graph of y = sin x for x from −6.5 to 9.6, with the period marked.](./writing-every-solution-with-the-period-picture-1.svg)
+![The graph of y = sin x for x from −6.5 to 9.6, with the period marked.](./assets/diagrams/writing-every-solution-with-the-period-picture-1.svg)
 
 ## Why it works
 

@@ -46,7 +46,7 @@ params:
 caption: 'The product (3 + 2i)(1 + 4i) as four cells: add them to get 3 + 12i + 2i − 8 = −5 + 14i.'
 ```
 
-![The product (3 + 2i)(1 + 4i) as four cells: add them to get 3 + 12i + 2i − 8 = −5 + 14i.](./multiplying-complex-numbers-picture-1.svg)
+![The product (3 + 2i)(1 + 4i) as four cells: add them to get 3 + 12i + 2i − 8 = −5 + 14i.](./assets/diagrams/multiplying-complex-numbers-picture-1.svg)
 
 ## Why it works
 

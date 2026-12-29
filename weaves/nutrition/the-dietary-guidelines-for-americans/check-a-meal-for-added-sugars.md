@@ -65,7 +65,7 @@ drawing:
   alt: A table in two columns, item and whether it counts as added sugar, with four rows.
 ```
 
-![A table in two columns, item and whether it counts as added sugar, with four rows.](./check-a-meal-for-added-sugars-picture-1.svg)
+![A table in two columns, item and whether it counts as added sugar, with four rows.](./assets/diagrams/check-a-meal-for-added-sugars-picture-1.svg)
 
 ## Why it works
 

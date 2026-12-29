@@ -64,7 +64,7 @@ drawing:
   alt: A table in three columns, feature, anaerobic and aerobic, with four rows.
 ```
 
-![A table in three columns, feature, anaerobic and aerobic, with four rows.](./tell-anaerobic-from-aerobic-metabolism-picture-1.svg)
+![A table in three columns, feature, anaerobic and aerobic, with four rows.](./assets/diagrams/tell-anaerobic-from-aerobic-metabolism-picture-1.svg)
 
 ## Why it works
 

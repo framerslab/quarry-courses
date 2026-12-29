@@ -44,7 +44,7 @@ params:
 caption: The line adds 2 at every step; the curve y = 2^{x} doubles at every step.
 ```
 
-![The graph of y = 2^x for x from −2 to 5, solid, beside y = 2x + 1, dashed.](./linear-growth-adds-exponential-growth-multiplies-picture-1.svg)
+![The graph of y = 2^x for x from −2 to 5, solid, beside y = 2x + 1, dashed.](./assets/diagrams/linear-growth-adds-exponential-growth-multiplies-picture-1.svg)
 
 ## Why it works
 

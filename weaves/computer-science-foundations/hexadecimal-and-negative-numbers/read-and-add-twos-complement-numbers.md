@@ -70,7 +70,7 @@ drawing:
   alt: A table of four 4-bit two's-complement numbers, what the leftmost bit is worth and the value. 0111 has a leftmost 0 and is 7. 1000 has a leftmost bit worth -8 and is -8. 1101 is -8 + 4 + 1, which is -3. 1111 is -8 + 4 + 2 + 1, which is -1. The third row is marked. [src:wp-twos-complement]
 ```
 
-![A table of four 4-bit two's-complement numbers, what the leftmost bit is worth and the value. 0111 has a leftmost 0 and is 7. 1000 has a leftmost bit worth -8 and is -8. 1101 is -8 + 4 + 1, which is -3. 1111 is -8 + 4 + 2 + 1, which is -1. The third row is marked.](./read-and-add-twos-complement-numbers-picture-1.svg)
+![A table of four 4-bit two's-complement numbers, what the leftmost bit is worth and the value. 0111 has a leftmost 0 and is 7. 1000 has a leftmost bit worth -8 and is -8. 1101 is -8 + 4 + 1, which is -3. 1111 is -8 + 4 + 2 + 1, which is -1. The third row is marked.](./assets/diagrams/read-and-add-twos-complement-numbers-picture-1.svg)
 
 ## Why it works
 

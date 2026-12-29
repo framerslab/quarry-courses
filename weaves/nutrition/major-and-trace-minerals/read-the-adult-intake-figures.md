@@ -67,7 +67,7 @@ drawing:
   alt: A table in two columns, mineral and figure a day, with four rows.
 ```
 
-![A table in two columns, mineral and figure a day, with four rows.](./read-the-adult-intake-figures-picture-1.svg)
+![A table in two columns, mineral and figure a day, with four rows.](./assets/diagrams/read-the-adult-intake-figures-picture-1.svg)
 
 ## Why it works
 

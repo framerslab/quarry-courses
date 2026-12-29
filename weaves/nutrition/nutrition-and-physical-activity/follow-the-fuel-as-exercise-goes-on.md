@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, time and mainly from, with four rows.
 ```
 
-![A table in two columns, time and mainly from, with four rows.](./follow-the-fuel-as-exercise-goes-on-picture-1.svg)
+![A table in two columns, time and mainly from, with four rows.](./assets/diagrams/follow-the-fuel-as-exercise-goes-on-picture-1.svg)
 
 ## Why it works
 

@@ -70,7 +70,7 @@ drawing:
   alt: A table of two processes that both use virtual address 100. In this lesson's invented map, process A's addresses start at physical address 1000, so its address 100 is physical address 1100; process B's start at 2000, so its address 100 is physical address 2100. The second row is marked. [src:wp-virtual-memory]
 ```
 
-![A table of two processes that both use virtual address 100. In this lesson's invented map, process A's addresses start at physical address 1000, so its address 100 is physical address 1100; process B's start at 2000, so its address 100 is physical address 2100. The second row is marked.](./give-each-process-its-own-memory-picture-1.svg)
+![A table of two processes that both use virtual address 100. In this lesson's invented map, process A's addresses start at physical address 1000, so its address 100 is physical address 1100; process B's start at 2000, so its address 100 is physical address 2100. The second row is marked.](./assets/diagrams/give-each-process-its-own-memory-picture-1.svg)
 
 ## Why it works
 

@@ -55,7 +55,7 @@ params:
 caption: The curve y = sin t + cos t and the flat line y = 1 meet at 0° and at 90° (t = 0 and t = [[π|2]]) but are apart at 30°, where the curve is near 1.366, so sin t + cos t = 1 is an equation, not an identity.
 ```
 
-![The graph of y = 1.4142 sin(x + π/4) for x from 0 to 2π.](./what-an-identity-is-and-how-it-differs-from-an-equation-picture-1.svg)
+![The graph of y = 1.4142 sin(x + π/4) for x from 0 to 2π.](./assets/diagrams/what-an-identity-is-and-how-it-differs-from-an-equation-picture-1.svg)
 
 ## Why it works
 

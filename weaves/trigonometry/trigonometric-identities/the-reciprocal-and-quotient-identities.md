@@ -33,7 +33,7 @@ params:
 caption: 'Whatever the angle (called θ in the picture), the point''s x leg is the cosine and its y leg is the sine: secant flips the x leg, cosecant flips the y leg, tangent is y over x, and cotangent is x over y.'
 ```
 
-![The unit circle with the point P at 40° and its legs labelled x = cos θ and y = sin θ.](./the-reciprocal-and-quotient-identities-picture-1.svg)
+![The unit circle with the point P at 40° and its legs labelled x = cos θ and y = sin θ.](./assets/diagrams/the-reciprocal-and-quotient-identities-picture-1.svg)
 
 ## Why it works
 

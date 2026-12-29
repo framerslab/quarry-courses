@@ -72,7 +72,7 @@ drawing:
   alt: A table in two columns, detail and entry, with four rows.
 ```
 
-![A table in two columns, detail and entry, with four rows.](./read-a-food-record-picture-1.svg)
+![A table in two columns, detail and entry, with four rows.](./assets/diagrams/read-a-food-record-picture-1.svg)
 
 ## Why it works
 

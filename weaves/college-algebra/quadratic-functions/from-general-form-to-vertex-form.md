@@ -56,7 +56,7 @@ params:
 caption: The graph of f(x) = 2x² − 12x + 13 turns at (3, −5), the vertex that the vertex form 2(x − 3)² − 5 shows on sight.
 ```
 
-![The graph of y = 2(x − 3)² − 5 for x from −1 to 7, with the vertex marked.](./from-general-form-to-vertex-form-picture-1.svg)
+![The graph of y = 2(x − 3)² − 5 for x from −1 to 7, with the vertex marked.](./assets/diagrams/from-general-form-to-vertex-form-picture-1.svg)
 
 ## Why it works
 

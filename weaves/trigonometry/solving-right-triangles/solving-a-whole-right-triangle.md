@@ -40,7 +40,7 @@ params:
 caption: A = 28° and c = 20 give a ≈ 9.39 and b ≈ 17.66.
 ```
 
-![A right triangle with the angle θ, its opposite side 9.39, its adjacent side 17.66 and its hypotenuse 20, with the opposite side, adjacent side and hypotenuse highlighted.](./solving-a-whole-right-triangle-picture-1.svg)
+![A right triangle with the angle θ, its opposite side 9.39, its adjacent side 17.66 and its hypotenuse 20, with the opposite side, adjacent side and hypotenuse highlighted.](./assets/diagrams/solving-a-whole-right-triangle-picture-1.svg)
 
 ## Why it works
 

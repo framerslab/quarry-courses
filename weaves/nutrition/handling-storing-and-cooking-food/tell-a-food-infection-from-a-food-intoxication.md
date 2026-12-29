@@ -55,7 +55,7 @@ drawing:
   alt: A table in two columns, kind of illness and what causes it, with two rows.
 ```
 
-![A table in two columns, kind of illness and what causes it, with two rows.](./tell-a-food-infection-from-a-food-intoxication-picture-1.svg)
+![A table in two columns, kind of illness and what causes it, with two rows.](./assets/diagrams/tell-a-food-infection-from-a-food-intoxication-picture-1.svg)
 
 ## Why it works
 

@@ -70,7 +70,7 @@ drawing:
   alt: A table of four moments of a D flip-flop, starting with Q = 0. The clock rises with D = 1, and Q becomes 1. The clock is high and D changes to 0, and Q stays 1. The clock falls with D = 0, and Q stays 1. The clock rises with D = 0, and Q becomes 0. The fourth row is marked. [src:wp-flip-flop]
 ```
 
-![A table of four moments of a D flip-flop, starting with Q = 0. The clock rises with D = 1, and Q becomes 1. The clock is high and D changes to 0, and Q stays 1. The clock falls with D = 0, and Q stays 1. The clock rises with D = 0, and Q becomes 0. The fourth row is marked.](./store-a-bit-when-the-clock-rises-picture-1.svg)
+![A table of four moments of a D flip-flop, starting with Q = 0. The clock rises with D = 1, and Q becomes 1. The clock is high and D changes to 0, and Q stays 1. The clock falls with D = 0, and Q stays 1. The clock rises with D = 0, and Q becomes 0. The fourth row is marked.](./assets/diagrams/store-a-bit-when-the-clock-rises-picture-1.svg)
 
 ## Why it works
 

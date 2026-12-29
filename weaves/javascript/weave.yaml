@@ -1,0 +1,7 @@
+slug: javascript
+title: JavaScript Programming
+kind: course
+description: Write and trace modern JavaScript from bindings, closures, and arrays to DOM events, Promises, async/await, modules, and static types.
+license: CC-BY-4.0
+tags:
+- Computing

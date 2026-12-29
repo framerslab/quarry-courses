@@ -55,7 +55,7 @@ drawing:
   alt: A table in two columns, group and the position of its first double bond, with two rows.
 ```
 
-![A table in two columns, group and the position of its first double bond, with two rows.](./read-an-omega-name-picture-1.svg)
+![A table in two columns, group and the position of its first double bond, with two rows.](./assets/diagrams/read-an-omega-name-picture-1.svg)
 
 ## Why it works
 

@@ -49,7 +49,7 @@ params:
 caption: The dashed level line y = 0.6 crosses one turn of the sine wave twice; the calculator reports only the first crossing.
 ```
 
-![The graph of y = sin x for x from 0 to 6.3, solid, beside y = 0.6, dashed.](./inverse-values-on-a-calculator-and-why-one-answer-is-not-all-the-answers-picture-1.svg)
+![The graph of y = sin x for x from 0 to 6.3, solid, beside y = 0.6, dashed.](./assets/diagrams/inverse-values-on-a-calculator-and-why-one-answer-is-not-all-the-answers-picture-1.svg)
 
 ## Why it works
 

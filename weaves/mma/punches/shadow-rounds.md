@@ -85,7 +85,7 @@ id: mma/punches/shadow-rounds/example
 
 ## The trap
 
-A common slip is to stand still and throw short punches. The handbook names static feet and punches that do not reach their full extension among the problems of shadow boxing [src:england-boxing-handbook-shadow-boxing]. Put it right by moving after every combination.
+A common slip is to stand still and throw short punches. The handbook names static feet and punches that do not reach their full extension among the problems of shadow boxing [src:england-boxing-handbook-shadow-boxing]. Put it right by moving after every combination and letting each straight punch reach its full extension.
 
 ## Quick checks
 

@@ -61,7 +61,7 @@ drawing:
   alt: A table in two columns, pathway and what it produces, with two rows.
 ```
 
-![A table in two columns, pathway and what it produces, with two rows.](./tell-composting-from-landfilling-picture-1.svg)
+![A table in two columns, pathway and what it produces, with two rows.](./assets/diagrams/tell-composting-from-landfilling-picture-1.svg)
 
 ## Why it works
 

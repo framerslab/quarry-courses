@@ -67,7 +67,7 @@ drawing:
   alt: A table comparing the unit's compiler and interpreter on the program c = a + b, d = c + c. After a run, both have left the results in c and d; the compiler has also left 7 instructions, and the interpreter no code. To run again, the compiled program needs only the Pocket computer, while the interpreted one needs the interpreter and the two lines. The compiler works the lines out once; the interpreter works them out on every run. The first row is marked.
 ```
 
-![A table comparing the unit's compiler and interpreter on the program c = a + b, d = c + c. After a run, both have left the results in c and d; the compiler has also left 7 instructions, and the interpreter no code. To run again, the compiled program needs only the Pocket computer, while the interpreted one needs the interpreter and the two lines. The compiler works the lines out once; the interpreter works them out on every run. The first row is marked.](./compare-compiled-and-interpreted-programs-picture-1.svg)
+![A table comparing the unit's compiler and interpreter on the program c = a + b, d = c + c. After a run, both have left the results in c and d; the compiler has also left 7 instructions, and the interpreter no code. To run again, the compiled program needs only the Pocket computer, while the interpreted one needs the interpreter and the two lines. The compiler works the lines out once; the interpreter works them out on every run. The first row is marked.](./assets/diagrams/compare-compiled-and-interpreted-programs-picture-1.svg)
 
 ## Why it works
 

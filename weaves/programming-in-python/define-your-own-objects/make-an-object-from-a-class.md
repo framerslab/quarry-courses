@@ -87,7 +87,7 @@ drawing:
   alt: A table of three expressions. kale.name is the string kale. kale.packets is 3. pea.packets is 12, because pea is a separate object made from the same class. The third row is marked. [src:psf-instance-objects]
 ```
 
-![A table of three expressions. kale.name is the string kale. kale.packets is 3. pea.packets is 12, because pea is a separate object made from the same class. The third row is marked.](./make-an-object-from-a-class-picture-1.svg)
+![A table of three expressions. kale.name is the string kale. kale.packets is 3. pea.packets is 12, because pea is a separate object made from the same class. The third row is marked.](./assets/diagrams/make-an-object-from-a-class-picture-1.svg)
 
 ## Why it works
 

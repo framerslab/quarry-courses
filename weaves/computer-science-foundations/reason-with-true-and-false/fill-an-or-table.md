@@ -64,7 +64,7 @@ drawing:
   alt: The Phoned and Emailed columns show false/false, false/true, true/false and true/true. The Reported column is blank. The last row, with both inputs true, is marked.
 ```
 
-![The Phoned and Emailed columns show false/false, false/true, true/false and true/true. The Reported column is blank. The last row, with both inputs true, is marked.](./fill-an-or-table-picture-1.svg)
+![The Phoned and Emailed columns show false/false, false/true, true/false and true/true. The Reported column is blank. The last row, with both inputs true, is marked.](./assets/diagrams/fill-an-or-table-picture-1.svg)
 
 ## Why it works
 

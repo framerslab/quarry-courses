@@ -53,7 +53,7 @@ params:
 caption: 'Start at the point 3 + 2i, go 5 to the right to the corner 8 + 2i, then 4 up, and you land on 8 + 6i: the real part grew by 5 and the imaginary part grew by 4. The straight line joins the start to the end.'
 ```
 
-![The graph of y = 0.8x − 0.4 for x from −1 to 10.](./adding-and-subtracting-complex-numbers-picture-1.svg)
+![The graph of y = 0.8x − 0.4 for x from −1 to 10.](./assets/diagrams/adding-and-subtracting-complex-numbers-picture-1.svg)
 
 ## Why it works
 

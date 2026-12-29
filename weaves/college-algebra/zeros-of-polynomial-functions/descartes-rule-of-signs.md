@@ -62,7 +62,7 @@ params:
 caption: 'Notice the split at 0: the zeros 2 and 3 of x³ − 4x² + x + 6 sit on the positive side, where f(x) allowed 2 or 0, and −1 sits on the negative side, where f(−x) allowed exactly 1.'
 ```
 
-![A number line with the intervals (−∞, 0) and (0, ∞) marked, and a tick at −1, 2 and 3.](./descartes-rule-of-signs-picture-1.svg)
+![A number line with the intervals (−∞, 0) and (0, ∞) marked, and a tick at −1, 2 and 3.](./assets/diagrams/descartes-rule-of-signs-picture-1.svg)
 
 ## Why it works
 

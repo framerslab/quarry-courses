@@ -89,7 +89,7 @@ drawing:
   alt: 'A table of three calls and what each gives back. subtotal(4, 3) gives back 12. with_fee(12) gives back 15. receipt(4, 3) gives back the text Total: 15 coins. The row for receipt is marked.'
 ```
 
-![A table of three calls and what each gives back. subtotal(4, 3) gives back 12. with_fee(12) gives back 15. receipt(4, 3) gives back the text Total: 15 coins. The row for receipt is marked.](./compose-two-small-functions-picture-1.svg)
+![A table of three calls and what each gives back. subtotal(4, 3) gives back 12. with_fee(12) gives back 15. receipt(4, 3) gives back the text Total: 15 coins. The row for receipt is marked.](./assets/diagrams/compose-two-small-functions-picture-1.svg)
 
 ## Why it works
 

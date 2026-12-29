@@ -66,7 +66,7 @@ drawing:
   alt: A table of four turns. In turn 1 task X runs and is saved with PC 2 and A 4. In turn 2 task Y runs and is saved with PC 6 and A 10. In turn 3 task X is restored, halts and is saved with PC 4 and A 4. In turn 4 task Y is restored, halts and is saved with PC 8 and A 10. The third turn is marked. [src:wp-computer-multitasking]
 ```
 
-![A table of four turns. In turn 1 task X runs and is saved with PC 2 and A 4. In turn 2 task Y runs and is saved with PC 6 and A 10. In turn 3 task X is restored, halts and is saved with PC 4 and A 4. In turn 4 task Y is restored, halts and is saved with PC 8 and A 10. The third turn is marked.](./interleave-two-ready-tasks-picture-1.svg)
+![A table of four turns. In turn 1 task X runs and is saved with PC 2 and A 4. In turn 2 task Y runs and is saved with PC 6 and A 10. In turn 3 task X is restored, halts and is saved with PC 4 and A 4. In turn 4 task Y is restored, halts and is saved with PC 8 and A 10. The third turn is marked.](./assets/diagrams/interleave-two-ready-tasks-picture-1.svg)
 
 ## Why it works
 

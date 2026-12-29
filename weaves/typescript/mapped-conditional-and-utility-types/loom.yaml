@@ -1,0 +1,8 @@
+slug: mapped-conditional-and-utility-types
+title: Mapped, conditional, and utility types
+kind: unit
+summary: Derive new types directly from existing values and object shapes with keyof, typeof, and indexed access, transform structures using built-in utilities and custom mapped types, branch and extract inner types with conditional types and infer, and compose string patterns and recursive shapes.
+ordering: manual
+relationships:
+- targetSlug: functions-generics-and-inference
+  type: extends

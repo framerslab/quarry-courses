@@ -68,7 +68,7 @@ drawing:
   alt: A table in three columns, body weight, low end and high end, with three rows.
 ```
 
-![A table in three columns, body weight, low end and high end, with three rows.](./work-out-a-protein-goal-picture-1.svg)
+![A table in three columns, body weight, low end and high end, with three rows.](./assets/diagrams/work-out-a-protein-goal-picture-1.svg)
 
 ## Why it works
 

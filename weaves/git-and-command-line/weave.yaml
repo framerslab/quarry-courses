@@ -1,0 +1,7 @@
+slug: git-and-command-line
+title: Git and the Command Line
+kind: course
+description: Navigate files, chain Unix commands with pipes and redirection, track snapshots with Git, resolve merge conflicts, and recover work safely.
+license: CC-BY-4.0
+tags:
+- Computing

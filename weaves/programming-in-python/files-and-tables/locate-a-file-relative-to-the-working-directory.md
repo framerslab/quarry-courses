@@ -101,7 +101,7 @@ drawing:
   alt: A table of the parts of the path data/seeds.txt. Its name is seeds.txt, its suffix is .txt and its parent is data. The whole path is marked. [src:psf-pathlib-properties]
 ```
 
-![A table of the parts of the path data/seeds.txt. Its name is seeds.txt, its suffix is .txt and its parent is data. The whole path is marked.](./locate-a-file-relative-to-the-working-directory-picture-1.svg)
+![A table of the parts of the path data/seeds.txt. Its name is seeds.txt, its suffix is .txt and its parent is data. The whole path is marked.](./assets/diagrams/locate-a-file-relative-to-the-working-directory-picture-1.svg)
 
 ## Why it works
 

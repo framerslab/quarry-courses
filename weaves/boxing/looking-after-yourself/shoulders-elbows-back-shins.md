@@ -48,7 +48,7 @@ quarry:
 
 ## In plain words
 
-For a shoulder, the NHS's lists of when to see a GP and when to get urgent advice are in the parts titled **Shoulder pain: when the NHS says to see a GP** and **Shoulder pain: when the NHS says to get urgent advice** [src:nhs-shoulder-pain]. For an elbow, the NHS's list is in the part titled **Elbow pain: when the NHS says to see a GP** [src:nhs-tennis-elbow]. For the back, the NHS's lists are in the parts titled **Back pain: when the NHS says to get urgent advice** and **Back pain: when the NHS says to call 999 or go to A&E** [src:nhs-back-pain]. For a shin, the NHS's lists are in the parts titled **Shin pain: when the NHS says to see a GP** and **Shin pain: when the NHS says to get help from NHS 111** [src:nhs-shin-splints]. Apart from those lists, one small pilot study of boxing training for adults recorded two injuries in its boxing group of six people: tennis elbow in week 1 and a strained calf muscle in week 8 [src:cheema-2015].
+For a shoulder, the NHS's lists of when to see a GP and when to get urgent advice are in the parts titled **Shoulder pain: when the NHS says to see a GP** and **Shoulder pain: when the NHS says to get urgent advice** [src:nhs-shoulder-pain]. For an elbow, the NHS's list is in the part titled **Elbow pain: when the NHS says to see a GP** [src:nhs-tennis-elbow]. For the back, the NHS's lists are in the parts titled **Back pain: when the NHS says to get urgent advice** and **Back pain: when the NHS says to call 999 or go to A&E** [src:nhs-back-pain]. For a shin, the NHS's lists are in the parts titled **Shin pain: when the NHS says to see a GP** and **Shin pain: when the NHS says to get help from NHS 111** [src:nhs-shin-splints]. Apart from those lists, one small pilot study of boxing training for adults recorded two injuries in its boxing group of six people: tennis elbow in week 1 and a strained calf muscle in week 8 [src:cheema-2015]. This lesson quotes no NHS list for a calf.
 
 ## Picture
 
@@ -87,15 +87,15 @@ When a line of one of this lesson's quoted parts covers the case, the next step 
 
 ```quarry-example
 title: Three cases, three parts
-q: 'Here are three cases: an arm that hangs at the side and will not lift; back pain with both legs tingling and weak; a shin knocked hard on a step. Without moving, say aloud or write down which quoted part covers each one [src:nhs-shoulder-pain].'
+q: 'Here are three cases: a shoulder that has swelled up badly; back pain with pain in the chest too; a shoulder that aches as much after three weeks as on the first day. Without moving, say aloud or write down which quoted part covers each one [src:nhs-shoulder-pain].'
 steps:
-- do: 'Case one, the arm that hangs at the side and will not lift: the part titled **Shoulder pain: when the NHS says to get urgent advice** covers it [src:nhs-shoulder-pain].'
-  because: '"you cannot move your arm" Information from the NHS website, as at 201126. [src:nhs-shoulder-pain]'
-- do: 'Case two, the back pain with both legs tingling and weak: the part titled **Back pain: when the NHS says to call 999 or go to A&E** covers it [src:nhs-back-pain].'
-  because: '"pain, tingling, weakness or numbness in both legs" Information from the NHS website, as at 201126. [src:nhs-back-pain]'
-- do: 'Case three, the shin knocked hard on a step: the part titled **Shin pain: when the NHS says to get help from NHS 111** covers it [src:nhs-shin-splints].'
-  because: '"you''ve injured your shin" Information from the NHS website, as at 201126. [src:nhs-shin-splints]'
-a: 'The arm: the shoulder''s urgent advice part [src:nhs-shoulder-pain]. The back: the back''s emergency part [src:nhs-back-pain]. The shin: the shin''s NHS 111 part [src:nhs-shin-splints].'
+- do: 'Case one, the shoulder that has swelled up badly: the part titled **Shoulder pain: when the NHS says to get urgent advice** covers it [src:nhs-shoulder-pain].'
+  because: '"your arm or shoulder has changed shape or is badly swollen" Information from the NHS website, as at 251226. [src:nhs-shoulder-pain]'
+- do: 'Case two, the back pain with pain in the chest too: the part titled **Back pain: when the NHS says to call 999 or go to A&E** covers it [src:nhs-back-pain].'
+  because: '"chest pain" Information from the NHS website, as at 251226. [src:nhs-back-pain]'
+- do: 'Case three, the shoulder that aches as much after three weeks as on the first day: the part titled **Shoulder pain: when the NHS says to see a GP** covers it [src:nhs-shoulder-pain].'
+  because: '"shoulder pain is getting worse or does not improve after 2 weeks" Information from the NHS website, as at 251226. [src:nhs-shoulder-pain]'
+a: 'The swollen shoulder: the shoulder''s urgent advice part [src:nhs-shoulder-pain]. The back: the back''s emergency part [src:nhs-back-pain]. The shoulder of three weeks: the shoulder''s GP part [src:nhs-shoulder-pain].'
 id: boxing/looking-after-yourself/shoulders-elbows-back-shins/example
 ```
 

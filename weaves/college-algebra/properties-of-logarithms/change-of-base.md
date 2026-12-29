@@ -45,7 +45,7 @@ params:
 caption: log_{b} 50 for several bases b, each found as [[ln 50|ln b]].
 ```
 
-![A table of the inputs b and the outputs log_b 50: 2 gives 5.6439, 3 gives 3.5609, 5 gives 2.4307, 6 gives 2.1833 and 10 gives 1.699.](./change-of-base-picture-1.svg)
+![A table of the inputs b and the outputs log_b 50: 2 gives 5.6439, 3 gives 3.5609, 5 gives 2.4307, 6 gives 2.1833 and 10 gives 1.699.](./assets/diagrams/change-of-base-picture-1.svg)
 
 ## Why it works
 

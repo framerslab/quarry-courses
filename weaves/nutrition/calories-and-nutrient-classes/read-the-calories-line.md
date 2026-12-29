@@ -80,7 +80,7 @@ drawing:
   alt: A table for the FDA’s sample lasagna label. One serving is 1 cup and 280 calories. Two servings are 2 cups and 560 calories. The whole package is four servings and 1,120 calories.
 ```
 
-![A table for the FDA’s sample lasagna label. One serving is 1 cup and 280 calories. Two servings are 2 cups and 560 calories. The whole package is four servings and 1,120 calories.](./read-the-calories-line-picture-1.svg)
+![A table for the FDA’s sample lasagna label. One serving is 1 cup and 280 calories. Two servings are 2 cups and 560 calories. The whole package is four servings and 1,120 calories.](./assets/diagrams/read-the-calories-line-picture-1.svg)
 
 ## Why it works
 

@@ -34,9 +34,9 @@ params:
 caption: At [[π|4]] the height and the across are both [[√{2}|2]], so tan [[π|4]] = 1 and arctan 1 = [[π|4]]; every arctan answer ends on the right half of the circle, never at its very top or bottom.
 ```
 
-![The unit circle with the point π/4 at 45° and its legs labelled x = cos θ and y = sin θ.](./the-inverse-tangent-picture-1.svg)
+![The unit circle with the point π/4 at 45° and its legs labelled x = cos θ and y = sin θ.](./assets/diagrams/the-inverse-tangent-picture-1.svg)
 
-![The unit circle with the point π/4 at 45° and its legs labelled x = cos θ and y = sin θ.](./the-inverse-tangent-picture-2.svg)
+![The unit circle with the point π/4 at 45° and its legs labelled x = cos θ and y = sin θ.](./assets/diagrams/the-inverse-tangent-picture-2.svg)
 
 ## Why it works
 

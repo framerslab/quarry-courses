@@ -42,7 +42,7 @@ params:
 caption: The graph of y = [[1|x − 3]] has no point above or below x = 3, so its shadow on the x-axis has a gap at 3.
 ```
 
-![The graph of y = 1/(x − 3) for x from −2 to 8, with the domain marked.](./the-domain-of-a-rational-function-picture-1.svg)
+![The graph of y = 1/(x − 3) for x from −2 to 8, with the domain marked.](./assets/diagrams/the-domain-of-a-rational-function-picture-1.svg)
 
 ## Why it works
 

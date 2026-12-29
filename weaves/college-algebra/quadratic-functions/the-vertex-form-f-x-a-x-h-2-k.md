@@ -70,7 +70,7 @@ params:
 caption: Notice that f(x) = (x − 2)² + 3 is the dashed y = x² moved 2 right and 3 up, so its vertex is (2, 3), the h and k in the formula.
 ```
 
-![The graph of y = (x − 2)² + 3 for x from −4 to 6, solid, beside y = x², dashed, with the vertex marked.](./the-vertex-form-f-x-a-x-h-2-k-picture-1.svg)
+![The graph of y = (x − 2)² + 3 for x from −4 to 6, solid, beside y = x², dashed, with the vertex marked.](./assets/diagrams/the-vertex-form-f-x-a-x-h-2-k-picture-1.svg)
 
 ## Why it works
 

@@ -45,7 +45,7 @@ params:
 caption: 'Multiply by 2 each time: a geometric sequence with a_{1} = 3 and r = 2.'
 ```
 
-![A table of the inputs n and the outputs a_(n): 1 gives 3, 2 gives 6, 3 gives 12, 4 gives 24 and 5 gives 48.](./geometric-sequences-picture-1.svg)
+![A table of the inputs n and the outputs a_(n): 1 gives 3, 2 gives 6, 3 gives 12, 4 gives 24 and 5 gives 48.](./assets/diagrams/geometric-sequences-picture-1.svg)
 
 ## Why it works
 

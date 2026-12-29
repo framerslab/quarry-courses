@@ -89,7 +89,7 @@ drawing:
   alt: A table of four kinds of names and the style PEP 8 gives each. A function is written packets_left. A variable is written seeds_used. A class is written SeedPacket. A constant is written MAX_PACKETS. The fourth row is marked. [src:pep8]
 ```
 
-![A table of four kinds of names and the style PEP 8 gives each. A function is written packets_left. A variable is written seeds_used. A class is written SeedPacket. A constant is written MAX_PACKETS. The fourth row is marked.](./name-things-the-pep-8-way-picture-1.svg)
+![A table of four kinds of names and the style PEP 8 gives each. A function is written packets_left. A variable is written seeds_used. A class is written SeedPacket. A constant is written MAX_PACKETS. The fourth row is marked.](./assets/diagrams/name-things-the-pep-8-way-picture-1.svg)
 
 ## Why it works
 

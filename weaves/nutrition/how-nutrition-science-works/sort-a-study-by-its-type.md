@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, type of study and what it does, with four rows.
 ```
 
-![A table in two columns, type of study and what it does, with four rows.](./sort-a-study-by-its-type-picture-1.svg)
+![A table in two columns, type of study and what it does, with four rows.](./assets/diagrams/sort-a-study-by-its-type-picture-1.svg)
 
 ## Why it works
 

@@ -56,7 +56,7 @@ drawing:
   alt: A table in two columns, example statement and its kind, with three rows.
 ```
 
-![A table in two columns, example statement and its kind, with three rows.](./sort-a-label-claim-into-its-kind-picture-1.svg)
+![A table in two columns, example statement and its kind, with three rows.](./assets/diagrams/sort-a-label-claim-into-its-kind-picture-1.svg)
 
 ## Why it works
 

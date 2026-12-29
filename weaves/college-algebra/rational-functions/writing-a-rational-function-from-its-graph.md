@@ -51,7 +51,7 @@ params:
 caption: 'Notice the crossing at x = 2, the wall at x = −1 and the point (0, −6): they give the top factor, the bottom factor and a = 3 in f(x) = [[3(x − 2)|x + 1]].'
 ```
 
-![The graph of y = −9/(x + 1) + 3 for x from −10 to 8, with the asymptotes marked.](./writing-a-rational-function-from-its-graph-picture-1.svg)
+![The graph of y = −9/(x + 1) + 3 for x from −10 to 8, with the asymptotes marked.](./assets/diagrams/writing-a-rational-function-from-its-graph-picture-1.svg)
 
 ## Why it works
 

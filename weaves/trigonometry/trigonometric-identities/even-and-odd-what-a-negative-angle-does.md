@@ -34,7 +34,7 @@ params:
 caption: 'Here t = 40°, so −t is a turn of 40° clockwise: it ends where 320° ends, straight below the point for 40°, at (cos t, −sin t).'
 ```
 
-![The unit circle with the point (cos t, −sin t) at 320° and its two legs to the axes.](./even-and-odd-what-a-negative-angle-does-picture-1.svg)
+![The unit circle with the point (cos t, −sin t) at 320° and its two legs to the axes.](./assets/diagrams/even-and-odd-what-a-negative-angle-does-picture-1.svg)
 
 ## Why it works
 

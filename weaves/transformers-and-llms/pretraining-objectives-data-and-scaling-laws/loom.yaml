@@ -1,0 +1,8 @@
+slug: pretraining-objectives-data-and-scaling-laws
+title: Pretraining objectives, data, and scaling laws
+kind: unit
+summary: Derive shifted next-token cross-entropy, perplexity, and tokenizer-independent bits per byte, engineer multi-stage filtering and MinHash LSH deduplication pipelines, allocate compute via 6ND Chinchilla scaling laws, and configure AdamW, learning-rate schedules, mixed precision, and 3D parallelism.
+ordering: manual
+relationships:
+- targetSlug: modern-decoder-architectures-and-moe
+  type: extends

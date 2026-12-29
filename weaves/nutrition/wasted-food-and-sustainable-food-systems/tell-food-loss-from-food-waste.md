@@ -58,7 +58,7 @@ drawing:
   alt: A table in two columns, term and where or how it is used, with four rows.
 ```
 
-![A table in two columns, term and where or how it is used, with four rows.](./tell-food-loss-from-food-waste-picture-1.svg)
+![A table in two columns, term and where or how it is used, with four rows.](./assets/diagrams/tell-food-loss-from-food-waste-picture-1.svg)
 
 ## Why it works
 

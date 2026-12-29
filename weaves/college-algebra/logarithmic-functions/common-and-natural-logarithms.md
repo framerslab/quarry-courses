@@ -45,7 +45,7 @@ params:
 caption: 'Common logarithms of powers of 10: each value is the exponent.'
 ```
 
-![A table of the inputs x and the outputs log x: 0.01 gives −2, 0.1 gives −1, 1 gives 0, 10 gives 1 and 100 gives 2.](./common-and-natural-logarithms-picture-1.svg)
+![A table of the inputs x and the outputs log x: 0.01 gives −2, 0.1 gives −1, 1 gives 0, 10 gives 1 and 100 gives 2.](./assets/diagrams/common-and-natural-logarithms-picture-1.svg)
 
 ## Why it works
 

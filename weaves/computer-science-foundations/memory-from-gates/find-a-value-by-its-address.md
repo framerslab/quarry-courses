@@ -71,7 +71,7 @@ drawing:
   alt: A table of a memory of four locations, each with a 2-bit address. Address 00 holds 5, address 01 holds 0, address 10 holds 7, and address 11 holds 2. The third row, address 10, is marked. [src:wp-memory-address]
 ```
 
-![A table of a memory of four locations, each with a 2-bit address. Address 00 holds 5, address 01 holds 0, address 10 holds 7, and address 11 holds 2. The third row, address 10, is marked.](./find-a-value-by-its-address-picture-1.svg)
+![A table of a memory of four locations, each with a 2-bit address. Address 00 holds 5, address 01 holds 0, address 10 holds 7, and address 11 holds 2. The third row, address 10, is marked.](./assets/diagrams/find-a-value-by-its-address-picture-1.svg)
 
 ## Why it works
 

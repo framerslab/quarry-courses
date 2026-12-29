@@ -64,7 +64,7 @@ drawing:
   alt: A table in two columns, vitamins and whether the body stores them, with one row for each of three groups.
 ```
 
-![A table in two columns, vitamins and whether the body stores them, with one row for each of three groups.](./say-which-vitamins-the-body-stores-picture-1.svg)
+![A table in two columns, vitamins and whether the body stores them, with one row for each of three groups.](./assets/diagrams/say-which-vitamins-the-body-stores-picture-1.svg)
 
 ## Why it works
 

@@ -51,7 +51,7 @@ params:
 caption: 'The graph of y = [[2x + 1|x − 1]]: far to the left and far to the right the curve flattens toward the line y = 2, which is 2 ÷ 1, the leading coefficients.'
 ```
 
-![The graph of y = 3/(x − 1) + 2 for x from −8 to 10, with the asymptotes marked.](./horizontal-and-slant-asymptotes-picture-1.svg)
+![The graph of y = 3/(x − 1) + 2 for x from −8 to 10, with the asymptotes marked.](./assets/diagrams/horizontal-and-slant-asymptotes-picture-1.svg)
 
 ## Why it works
 

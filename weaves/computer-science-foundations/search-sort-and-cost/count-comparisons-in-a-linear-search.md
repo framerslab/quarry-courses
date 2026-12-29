@@ -77,7 +77,7 @@ drawing:
   alt: A table of three linear searches of the row 7 3 9 4. The target 7 takes 1 comparison and is found at position 1. The target 9 takes 3 comparisons and is found at position 3. The target 5 takes 4 comparisons and is not found. The row for 5 is marked. [src:fg-searching]
 ```
 
-![A table of three linear searches of the row 7 3 9 4. The target 7 takes 1 comparison and is found at position 1. The target 9 takes 3 comparisons and is found at position 3. The target 5 takes 4 comparisons and is not found. The row for 5 is marked.](./count-comparisons-in-a-linear-search-picture-1.svg)
+![A table of three linear searches of the row 7 3 9 4. The target 7 takes 1 comparison and is found at position 1. The target 9 takes 3 comparisons and is found at position 3. The target 5 takes 4 comparisons and is not found. The row for 5 is marked.](./assets/diagrams/count-comparisons-in-a-linear-search-picture-1.svg)
 
 ## Why it works
 

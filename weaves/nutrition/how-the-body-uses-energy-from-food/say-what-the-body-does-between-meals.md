@@ -58,7 +58,7 @@ drawing:
   alt: A table in three columns, state, energy balance and what it does, with two rows.
 ```
 
-![A table in three columns, state, energy balance and what it does, with two rows.](./say-what-the-body-does-between-meals-picture-1.svg)
+![A table in three columns, state, energy balance and what it does, with two rows.](./assets/diagrams/say-what-the-body-does-between-meals-picture-1.svg)
 
 ## Why it works
 

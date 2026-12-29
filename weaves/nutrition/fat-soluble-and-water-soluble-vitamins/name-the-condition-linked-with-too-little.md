@@ -67,7 +67,7 @@ drawing:
   alt: A table in two columns, vitamin and condition, with one row for each of four vitamins.
 ```
 
-![A table in two columns, vitamin and condition, with one row for each of four vitamins.](./name-the-condition-linked-with-too-little-picture-1.svg)
+![A table in two columns, vitamin and condition, with one row for each of four vitamins.](./assets/diagrams/name-the-condition-linked-with-too-little-picture-1.svg)
 
 ## Why it works
 

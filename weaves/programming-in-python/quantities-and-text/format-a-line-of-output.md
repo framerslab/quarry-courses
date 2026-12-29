@@ -45,7 +45,7 @@ drawing:
   alt: 'In the f-string, the name field connects to Oak, the text colon and space stays where it is, and the length field with .2f connects to 3.50. A space and m finish the printed line Oak: 3.50 m.'
 ```
 
-![In the f-string, the name field connects to Oak, the text colon and space stays where it is, and the length field with .2f connects to 3.50. A space and m finish the printed line Oak: 3.50 m.](./format-a-line-of-output-picture-1.svg)
+![In the f-string, the name field connects to Oak, the text colon and space stays where it is, and the length field with .2f connects to 3.50. A space and m finish the printed line Oak: 3.50 m.](./assets/diagrams/format-a-line-of-output-picture-1.svg)
 
 ## Why it works
 

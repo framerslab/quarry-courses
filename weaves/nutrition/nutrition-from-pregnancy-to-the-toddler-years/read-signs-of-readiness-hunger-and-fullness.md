@@ -65,7 +65,7 @@ drawing:
   alt: A table in two columns, sign and what it may mean, with four rows.
 ```
 
-![A table in two columns, sign and what it may mean, with four rows.](./read-signs-of-readiness-hunger-and-fullness-picture-1.svg)
+![A table in two columns, sign and what it may mean, with four rows.](./assets/diagrams/read-signs-of-readiness-hunger-and-fullness-picture-1.svg)
 
 ## Why it works
 

@@ -67,7 +67,7 @@ drawing:
   alt: A table of a two-line program and its compiled instructions. The line c = a + b becomes LOAD, ADD and STORE in cells 0 to 2. The line d = c + c becomes LOAD, ADD and STORE in cells 3 to 5. The end of the program becomes HALT in cell 6. The second row is marked.
 ```
 
-![A table of a two-line program and its compiled instructions. The line c = a + b becomes LOAD, ADD and STORE in cells 0 to 2. The line d = c + c becomes LOAD, ADD and STORE in cells 3 to 5. The end of the program becomes HALT in cell 6. The second row is marked.](./compile-a-program-before-it-runs-picture-1.svg)
+![A table of a two-line program and its compiled instructions. The line c = a + b becomes LOAD, ADD and STORE in cells 0 to 2. The line d = c + c becomes LOAD, ADD and STORE in cells 3 to 5. The end of the program becomes HALT in cell 6. The second row is marked.](./assets/diagrams/compile-a-program-before-it-runs-picture-1.svg)
 
 ## Why it works
 

@@ -54,7 +54,7 @@ params:
 caption: The graph of f(x) = x² − 2x − 3 = (x + 1)(x − 3) meets the x-axis at −1 and 3 and passes the y-axis at −3.
 ```
 
-![The graph of y = (x − 1)² − 4 for x from −3 to 5.](./intercepts-of-a-polynomial-picture-1.svg)
+![The graph of y = (x − 1)² − 4 for x from −3 to 5.](./assets/diagrams/intercepts-of-a-polynomial-picture-1.svg)
 
 ## Why it works
 

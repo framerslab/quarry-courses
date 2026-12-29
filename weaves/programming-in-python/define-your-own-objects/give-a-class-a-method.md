@@ -88,7 +88,7 @@ drawing:
   alt: A table of two method calls on a Seed object named k. In k.add of 2, self is k and n is 2. In k.seeds of 10, self is k and per_packet is 10. The first row is marked. [src:psf-method-objects]
 ```
 
-![A table of two method calls on a Seed object named k. In k.add of 2, self is k and n is 2. In k.seeds of 10, self is k and per_packet is 10. The first row is marked.](./give-a-class-a-method-picture-1.svg)
+![A table of two method calls on a Seed object named k. In k.add of 2, self is k and n is 2. In k.seeds of 10, self is k and per_packet is 10. The first row is marked.](./assets/diagrams/give-a-class-a-method-picture-1.svg)
 
 ## Why it works
 

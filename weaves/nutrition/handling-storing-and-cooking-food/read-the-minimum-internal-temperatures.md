@@ -58,7 +58,7 @@ drawing:
   alt: A table in two columns, food and temperature, with four rows.
 ```
 
-![A table in two columns, food and temperature, with four rows.](./read-the-minimum-internal-temperatures-picture-1.svg)
+![A table in two columns, food and temperature, with four rows.](./assets/diagrams/read-the-minimum-internal-temperatures-picture-1.svg)
 
 ## Why it works
 

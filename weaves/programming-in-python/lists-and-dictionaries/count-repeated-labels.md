@@ -91,7 +91,7 @@ drawing:
   alt: A table of the first three passes of the vote count. The first vote, tea, is not a key, so tea is stored with 1. Milk is not a key either, so milk is stored with 1. The next tea is already a key, so its count becomes 2. The third row is marked. [src:psf-dictionaries]
 ```
 
-![A table of the first three passes of the vote count. The first vote, tea, is not a key, so tea is stored with 1. Milk is not a key either, so milk is stored with 1. The next tea is already a key, so its count becomes 2. The third row is marked.](./count-repeated-labels-picture-1.svg)
+![A table of the first three passes of the vote count. The first vote, tea, is not a key, so tea is stored with 1. Milk is not a key either, so milk is stored with 1. The next tea is already a key, so its count becomes 2. The third row is marked.](./assets/diagrams/count-repeated-labels-picture-1.svg)
 
 ## Why it works
 

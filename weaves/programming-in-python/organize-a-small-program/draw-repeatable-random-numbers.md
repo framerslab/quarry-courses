@@ -93,7 +93,7 @@ drawing:
   alt: A table of three calls from the random module. randint of 1 and 6 can give any whole number from 1 to 6, both ends included. randint of 0 and 1 gives 0 or 1. choice of a list of crops gives one of its items. The first row is marked. [src:psf-random-randint] [src:psf-random-choice]
 ```
 
-![A table of three calls from the random module. randint of 1 and 6 can give any whole number from 1 to 6, both ends included. randint of 0 and 1 gives 0 or 1. choice of a list of crops gives one of its items. The first row is marked.](./draw-repeatable-random-numbers-picture-1.svg)
+![A table of three calls from the random module. randint of 1 and 6 can give any whole number from 1 to 6, both ends included. randint of 0 and 1 gives 0 or 1. choice of a list of crops gives one of its items. The first row is marked.](./assets/diagrams/draw-repeatable-random-numbers-picture-1.svg)
 
 ## Why it works
 

@@ -55,7 +55,7 @@ drawing:
   alt: A table in two columns, mineral and condition, with two rows.
 ```
 
-![A table in two columns, mineral and condition, with two rows.](./name-the-condition-linked-with-too-little-picture-1.svg)
+![A table in two columns, mineral and condition, with two rows.](./assets/diagrams/name-the-condition-linked-with-too-little-picture-1.svg)
 
 ## Why it works
 

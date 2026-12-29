@@ -65,7 +65,7 @@ drawing:
   alt: A table in two columns, body part and what it senses, with three rows.
 ```
 
-![A table in two columns, body part and what it senses, with three rows.](./follow-how-the-body-keeps-the-balance-picture-1.svg)
+![A table in two columns, body part and what it senses, with three rows.](./assets/diagrams/follow-how-the-body-keeps-the-balance-picture-1.svg)
 
 ## Why it works
 

@@ -46,7 +46,7 @@ params:
 caption: y = 1,000e^{0.05t} doubles to 2,000 at t ≈ 13.86 years.
 ```
 
-![The graph of y = 1000·e^(0.05x) for x from 0 to 25.](./doubling-time-and-growth-equations-picture-1.svg)
+![The graph of y = 1000·e^(0.05x) for x from 0 to 25.](./assets/diagrams/doubling-time-and-growth-equations-picture-1.svg)
 
 ## Why it works
 

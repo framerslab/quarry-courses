@@ -443,4 +443,4 @@ steps:
   caption: The linear remainder 2x + 10 completes the dividend.
 ```
 
-![The linear remainder 2x + 10 completes the dividend.](./dividing-by-a-divisor-of-degree-two-picture-1.svg)
+![The linear remainder 2x + 10 completes the dividend.](./assets/diagrams/dividing-by-a-divisor-of-degree-two-picture-1.svg)

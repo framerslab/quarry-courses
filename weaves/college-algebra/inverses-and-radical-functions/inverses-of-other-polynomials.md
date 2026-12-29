@@ -56,7 +56,7 @@ params:
 caption: Each horizontal line meets the graph of y = x³ at one point, so every output comes from one input.
 ```
 
-![The graph of y = x³ for x from −2.5 to 2.5.](./inverses-of-other-polynomials-picture-1.svg)
+![The graph of y = x³ for x from −2.5 to 2.5.](./assets/diagrams/inverses-of-other-polynomials-picture-1.svg)
 
 ## Why it works
 

@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, agency and its job, with four rows.
 ```
 
-![A table in two columns, agency and its job, with four rows.](./name-who-oversees-the-food-supply-picture-1.svg)
+![A table in two columns, agency and its job, with four rows.](./assets/diagrams/name-who-oversees-the-food-supply-picture-1.svg)
 
 ## Why it works
 

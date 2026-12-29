@@ -85,7 +85,7 @@ drawing:
   alt: A table of two calls. k.describe on a Seed object runs Seed's describe. b.describe on a Herb object runs Herb's describe, which overrides Seed's. The second row is marked. [src:psf-inheritance]
 ```
 
-![A table of two calls. k.describe on a Seed object runs Seed's describe. b.describe on a Herb object runs Herb's describe, which overrides Seed's. The second row is marked.](./override-a-method-picture-1.svg)
+![A table of two calls. k.describe on a Seed object runs Seed's describe. b.describe on a Herb object runs Herb's describe, which overrides Seed's. The second row is marked.](./assets/diagrams/override-a-method-picture-1.svg)
 
 ## Why it works
 

@@ -1,0 +1,8 @@
+slug: differential-equations-intro
+title: Introductory differential equations
+kind: unit
+summary: Many laws of physics, chemistry, and biology never hand you an explicit formula for temperature, population, or drug level.
+ordering: manual
+relationships:
+- targetSlug: integration-and-the-fundamental-theorem
+  type: extends

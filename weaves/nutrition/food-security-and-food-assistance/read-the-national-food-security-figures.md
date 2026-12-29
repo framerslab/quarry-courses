@@ -56,7 +56,7 @@ drawing:
   alt: A table in two columns, status and percent of households, with three rows.
 ```
 
-![A table in two columns, status and percent of households, with three rows.](./read-the-national-food-security-figures-picture-1.svg)
+![A table in two columns, status and percent of households, with three rows.](./assets/diagrams/read-the-national-food-security-figures-picture-1.svg)
 
 ## Why it works
 

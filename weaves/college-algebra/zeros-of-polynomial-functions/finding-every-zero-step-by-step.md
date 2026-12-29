@@ -54,7 +54,7 @@ params:
 caption: 'The eight candidates of x³ − 8x + 8 and their outputs: only the column under 2 holds a 0, and the outputs under −4 and −2 have opposite signs, so another zero hides between them for the formula to find.'
 ```
 
-![A table of the inputs x and the outputs f(x): −8 gives −440, −4 gives −24, −2 gives 16, −1 gives 15, 1 gives 1, 2 gives 0, 4 gives 40 and 8 gives 456.](./finding-every-zero-step-by-step-picture-1.svg)
+![A table of the inputs x and the outputs f(x): −8 gives −440, −4 gives −24, −2 gives 16, −1 gives 15, 1 gives 1, 2 gives 0, 4 gives 40 and 8 gives 456.](./assets/diagrams/finding-every-zero-step-by-step-picture-1.svg)
 
 ## Why it works
 

@@ -1,0 +1,8 @@
+slug: ip-addressing-and-routing
+title: IP addressing and internet routing
+kind: unit
+summary: Partition IPv4 blocks with CIDR binary masks and longest-prefix match, deploy IPv6, DHCP, NAT, and ICMP, compute shortest paths via link-state and distance-vector routing, and trace inter-AS BGP policies.
+ordering: manual
+relationships:
+- targetSlug: transport-layer-udp-and-tcp
+  type: extends

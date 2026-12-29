@@ -63,7 +63,7 @@ drawing:
   alt: A table in three columns, organ, juice and what it works on, with four rows.
 ```
 
-![A table in three columns, organ, juice and what it works on, with four rows.](./match-each-juice-to-its-organ-picture-1.svg)
+![A table in three columns, organ, juice and what it works on, with four rows.](./assets/diagrams/match-each-juice-to-its-organ-picture-1.svg)
 
 ## Why it works
 

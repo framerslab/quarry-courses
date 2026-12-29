@@ -111,7 +111,7 @@ drawing:
   alt: A table of three lists and the lines they become. The header list becomes variety,packets. The list of kale and the number 7 becomes kale,7. The list of basil and 12 becomes basil,12. The kale row is marked. [src:psf-csv-writer-objects]
 ```
 
-![A table of three lists and the lines they become. The header list becomes variety,packets. The list of kale and the number 7 becomes kale,7. The list of basil and 12 becomes basil,12. The kale row is marked.](./write-a-summary-csv-picture-1.svg)
+![A table of three lists and the lines they become. The header list becomes variety,packets. The list of kale and the number 7 becomes kale,7. The list of basil and 12 becomes basil,12. The kale row is marked.](./assets/diagrams/write-a-summary-csv-picture-1.svg)
 
 ## Why it works
 

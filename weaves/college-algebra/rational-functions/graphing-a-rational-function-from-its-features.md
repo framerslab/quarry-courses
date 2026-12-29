@@ -60,7 +60,7 @@ params:
 caption: 'A finished sketch of g(x) = [[2x − 4|x + 1]]: the dashed asymptotes go down first, then the plotted points, then one branch on each side of x = −1.'
 ```
 
-![The graph of y = −6/(x + 1) + 2 for x from −9 to 7, with the asymptotes marked.](./graphing-a-rational-function-from-its-features-picture-1.svg)
+![The graph of y = −6/(x + 1) + 2 for x from −9 to 7, with the asymptotes marked.](./assets/diagrams/graphing-a-rational-function-from-its-features-picture-1.svg)
 
 ## Why it works
 

@@ -69,7 +69,7 @@ drawing:
   alt: A table of the message MEET-AT-NOON split into three pieces of 4 characters. Piece 1 of 3 holds MEET, piece 2 of 3 holds -AT- and piece 3 of 3 holds NOON. The row for piece 2 is marked. [src:ap-csp-ced]
 ```
 
-![A table of the message MEET-AT-NOON split into three pieces of 4 characters. Piece 1 of 3 holds MEET, piece 2 of 3 holds -AT- and piece 3 of 3 holds NOON. The row for piece 2 is marked.](./split-a-message-into-numbered-pieces-picture-1.svg)
+![A table of the message MEET-AT-NOON split into three pieces of 4 characters. Piece 1 of 3 holds MEET, piece 2 of 3 holds -AT- and piece 3 of 3 holds NOON. The row for piece 2 is marked.](./assets/diagrams/split-a-message-into-numbered-pieces-picture-1.svg)
 
 ## Why it works
 

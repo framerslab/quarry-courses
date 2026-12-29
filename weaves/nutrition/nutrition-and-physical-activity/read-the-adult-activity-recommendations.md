@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, activity and a week, with four rows.
 ```
 
-![A table in two columns, activity and a week, with four rows.](./read-the-adult-activity-recommendations-picture-1.svg)
+![A table in two columns, activity and a week, with four rows.](./assets/diagrams/read-the-adult-activity-recommendations-picture-1.svg)
 
 ## Why it works
 

@@ -51,7 +51,7 @@ params:
 caption: 'Plot the height sin t for one turn: the flat line at 0.4 crosses it twice, and the second crossing sits as far before π as the first sits after 0.'
 ```
 
-![The graph of y = sin x for x from 0 to 2π.](./equations-a-calculator-finishes-picture-1.svg)
+![The graph of y = sin x for x from 0 to 2π.](./assets/diagrams/equations-a-calculator-finishes-picture-1.svg)
 
 ## Why it works
 

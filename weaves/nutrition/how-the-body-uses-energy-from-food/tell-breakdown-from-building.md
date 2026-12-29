@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, pathway and kind, with four rows.
 ```
 
-![A table in two columns, pathway and kind, with four rows.](./tell-breakdown-from-building-picture-1.svg)
+![A table in two columns, pathway and kind, with four rows.](./assets/diagrams/tell-breakdown-from-building-picture-1.svg)
 
 ## Why it works
 

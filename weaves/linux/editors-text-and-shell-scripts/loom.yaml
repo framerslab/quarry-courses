@@ -1,0 +1,8 @@
+slug: editors-text-and-shell-scripts
+title: Editors, text, and shell scripts
+kind: unit
+summary: Edit configuration files with vim and nano, control exported environment variables and shell startup profiles, transform log streams with regular expressions, grep, sed, and awk, and write defensive Bash scripts.
+ordering: manual
+relationships:
+- targetSlug: processes-services-and-packages
+  type: extends

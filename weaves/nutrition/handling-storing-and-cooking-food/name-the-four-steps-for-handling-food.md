@@ -58,7 +58,7 @@ drawing:
   alt: A table in two columns, step and what it covers, with four rows.
 ```
 
-![A table in two columns, step and what it covers, with four rows.](./name-the-four-steps-for-handling-food-picture-1.svg)
+![A table in two columns, step and what it covers, with four rows.](./assets/diagrams/name-the-four-steps-for-handling-food-picture-1.svg)
 
 ## Why it works
 

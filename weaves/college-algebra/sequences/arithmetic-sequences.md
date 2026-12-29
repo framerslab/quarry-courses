@@ -45,7 +45,7 @@ params:
 caption: 'Add 3 each time: an arithmetic sequence with a_{1} = 5 and d = 3.'
 ```
 
-![A table of the inputs n and the outputs a_(n): 1 gives 5, 2 gives 8, 3 gives 11, 4 gives 14 and 5 gives 17.](./arithmetic-sequences-picture-1.svg)
+![A table of the inputs n and the outputs a_(n): 1 gives 5, 2 gives 8, 3 gives 11, 4 gives 14 and 5 gives 17.](./assets/diagrams/arithmetic-sequences-picture-1.svg)
 
 ## Why it works
 

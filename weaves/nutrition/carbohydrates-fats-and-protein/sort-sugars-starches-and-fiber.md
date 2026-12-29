@@ -66,7 +66,7 @@ drawing:
   alt: A table in three columns, group, kind and example, with one row for each of four kinds of carbohydrate.
 ```
 
-![A table in three columns, group, kind and example, with one row for each of four kinds of carbohydrate.](./sort-sugars-starches-and-fiber-picture-1.svg)
+![A table in three columns, group, kind and example, with one row for each of four kinds of carbohydrate.](./assets/diagrams/sort-sugars-starches-and-fiber-picture-1.svg)
 
 ## Why it works
 

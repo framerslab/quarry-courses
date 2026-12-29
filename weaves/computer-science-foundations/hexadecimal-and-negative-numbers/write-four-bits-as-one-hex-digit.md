@@ -70,7 +70,7 @@ drawing:
   alt: A table of four groups of four bits with their values and hex digits. 1001 is 9, written 9. 1010 is 10, written A. 1110 is 14, written E. 1111 is 15, written F. The second row, the first letter digit, is marked. [src:fg-numbers]
 ```
 
-![A table of four groups of four bits with their values and hex digits. 1001 is 9, written 9. 1010 is 10, written A. 1110 is 14, written E. 1111 is 15, written F. The second row, the first letter digit, is marked.](./write-four-bits-as-one-hex-digit-picture-1.svg)
+![A table of four groups of four bits with their values and hex digits. 1001 is 9, written 9. 1010 is 10, written A. 1110 is 14, written E. 1111 is 15, written F. The second row, the first letter digit, is marked.](./assets/diagrams/write-four-bits-as-one-hex-digit-picture-1.svg)
 
 ## Why it works
 

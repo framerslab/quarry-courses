@@ -76,7 +76,7 @@ params:
 caption: 'The solid U is y = x², an even power, and the dashed curve is y = x³, an odd power: both pass through (0, 0) and (1, 1), but on the left the even one climbs back to (−1, 1) while the odd one drops to (−1, −1).'
 ```
 
-![The graph of y = x² for x from −2 to 2, solid, beside y = x³, dashed.](./power-functions-picture-1.svg)
+![The graph of y = x² for x from −2 to 2, solid, beside y = x³, dashed.](./assets/diagrams/power-functions-picture-1.svg)
 
 ## Why it works
 

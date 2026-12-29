@@ -71,7 +71,7 @@ drawing:
 text: The tiles read 0.00125 g, 1.25 mg and 1,250 mcg from left to right. At each step right multiply by 1,000. At each step left divide by 1,000.
 ```
 
-![The tiles read 0.00125 g, 1.25 mg and 1,250 mcg from left to right. At each step right multiply by 1,000. At each step left divide by 1,000.](./read-grams-milligrams-and-micrograms-picture-1.svg)
+![The tiles read 0.00125 g, 1.25 mg and 1,250 mcg from left to right. At each step right multiply by 1,000. At each step left divide by 1,000.](./assets/diagrams/read-grams-milligrams-and-micrograms-picture-1.svg)
 
 ## Why it works
 

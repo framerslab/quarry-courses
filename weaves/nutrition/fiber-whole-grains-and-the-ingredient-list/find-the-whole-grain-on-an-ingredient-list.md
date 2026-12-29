@@ -62,7 +62,7 @@ drawing:
   alt: A table in two columns, kind of food and grams of whole grains, with two rows.
 ```
 
-![A table in two columns, kind of food and grams of whole grains, with two rows.](./find-the-whole-grain-on-an-ingredient-list-picture-1.svg)
+![A table in two columns, kind of food and grams of whole grains, with two rows.](./assets/diagrams/find-the-whole-grain-on-an-ingredient-list-picture-1.svg)
 
 ## Why it works
 

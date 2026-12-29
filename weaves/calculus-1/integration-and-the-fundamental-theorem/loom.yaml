@@ -1,0 +1,8 @@
+slug: integration-and-the-fundamental-theorem
+title: Integration and the Fundamental Theorem
+kind: unit
+summary: Differentiation takes a total and reports how fast it changes at every instant.
+ordering: manual
+relationships:
+- targetSlug: derivatives-and-differentiation-rules
+  type: extends

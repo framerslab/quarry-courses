@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, question and what to look for, with four rows.
 ```
 
-![A table in two columns, question and what to look for, with four rows.](./check-where-a-claim-comes-from-picture-1.svg)
+![A table in two columns, question and what to look for, with four rows.](./assets/diagrams/check-where-a-claim-comes-from-picture-1.svg)
 
 ## Why it works
 

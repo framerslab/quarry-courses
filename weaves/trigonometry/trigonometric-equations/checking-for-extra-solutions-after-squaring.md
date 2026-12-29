@@ -58,7 +58,7 @@ params:
 caption: On one turn, [0, 2π), the wave y = sin t + cos t meets the line y = 1 at t = 0 and t = [[π|2]] and the line y = −1 at t = π and t = [[3π|2]]; squaring counts all four meetings, and the check keeps only the first two. The right edge, 2π, starts the next turn.
 ```
 
-![The graph of y = 1.4142 sin(x + π/4) for x from 0 to 2π.](./checking-for-extra-solutions-after-squaring-picture-1.svg)
+![The graph of y = 1.4142 sin(x + π/4) for x from 0 to 2π.](./assets/diagrams/checking-for-extra-solutions-after-squaring-picture-1.svg)
 
 ## Why it works
 

@@ -76,7 +76,7 @@ params:
 caption: Notice that the vertex (2, −1) is the lowest point, and that (0, 3) and (4, 3) sit at the same height, two steps left and two steps right of the fold line x = 2.
 ```
 
-![The graph of y = (x − 2)² − 1 for x from −1 to 5, with the vertex marked.](./the-parabola-and-its-parts-picture-1.svg)
+![The graph of y = (x − 2)² − 1 for x from −1 to 5, with the vertex marked.](./assets/diagrams/the-parabola-and-its-parts-picture-1.svg)
 
 ## Why it works
 

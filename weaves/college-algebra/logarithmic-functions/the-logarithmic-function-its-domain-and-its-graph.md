@@ -43,7 +43,7 @@ params:
 caption: y = log_{2} x (solid) and y = 2^{x} (dashed) are mirror images across the line y = x.
 ```
 
-![The graph of y = log₂ x for x from −4 to 8, solid, beside y = 2^x, dashed.](./the-logarithmic-function-its-domain-and-its-graph-picture-1.svg)
+![The graph of y = log₂ x for x from −4 to 8, solid, beside y = 2^x, dashed.](./assets/diagrams/the-logarithmic-function-its-domain-and-its-graph-picture-1.svg)
 
 ## Why it works
 

@@ -85,7 +85,7 @@ drawing:
   alt: A table of two places. In the file you run, __name__ is the string __main__. In the imported math module, __name__ is math. The first row is marked. [src:psf-main] [src:psf-modules]
 ```
 
-![A table of two places. In the file you run, __name__ is the string __main__. In the imported math module, __name__ is math. The first row is marked.](./trace-the-programs-entry-point-picture-1.svg)
+![A table of two places. In the file you run, __name__ is the string __main__. In the imported math module, __name__ is math. The first row is marked.](./assets/diagrams/trace-the-programs-entry-point-picture-1.svg)
 
 ## Why it works
 

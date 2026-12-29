@@ -89,7 +89,7 @@ drawing:
   alt: A table of three parts of a program and what each does. The def line names the body. The body waits to be run. A call runs the body. The row for the call is marked.
 ```
 
-![A table of three parts of a program and what each does. The def line names the body. The body waits to be run. A call runs the body. The row for the call is marked.](./give-a-repeated-task-a-name-picture-1.svg)
+![A table of three parts of a program and what each does. The def line names the body. The body waits to be run. A call runs the body. The row for the call is marked.](./assets/diagrams/give-a-repeated-task-a-name-picture-1.svg)
 
 ## Why it works
 

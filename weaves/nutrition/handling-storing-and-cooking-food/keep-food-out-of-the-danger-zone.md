@@ -65,7 +65,7 @@ drawing:
   alt: A table in two columns, what and the limit, with four rows.
 ```
 
-![A table in two columns, what and the limit, with four rows.](./keep-food-out-of-the-danger-zone-picture-1.svg)
+![A table in two columns, what and the limit, with four rows.](./assets/diagrams/keep-food-out-of-the-danger-zone-picture-1.svg)
 
 ## Why it works
 

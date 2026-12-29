@@ -1,0 +1,5 @@
+slug: graphs-trees-and-automata
+title: Graphs, trees, and automata
+kind: unit
+summary: 'Networks, hierarchies, schedules, and parsers all share one mathematical language: vertices linked by edges and states linked by transitions.'
+ordering: manual

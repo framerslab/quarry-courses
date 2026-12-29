@@ -76,7 +76,7 @@ drawing:
   alt: A table of the four input pairs of A and B with the half adder's carry C and sum S. For 0 and 0, C is 0 and S is 0. For 0 and 1, C is 0 and S is 1. For 1 and 0, C is 0 and S is 1. For 1 and 1, C is 1 and S is 0, which reads 10, two. The fourth row is marked. [src:wp-adder]
 ```
 
-![A table of the four input pairs of A and B with the half adder's carry C and sum S. For 0 and 0, C is 0 and S is 0. For 0 and 1, C is 0 and S is 1. For 1 and 0, C is 0 and S is 1. For 1 and 1, C is 1 and S is 0, which reads 10, two. The fourth row is marked.](./add-two-bits-with-a-half-adder-picture-1.svg)
+![A table of the four input pairs of A and B with the half adder's carry C and sum S. For 0 and 0, C is 0 and S is 0. For 0 and 1, C is 0 and S is 1. For 1 and 0, C is 0 and S is 1. For 1 and 1, C is 1 and S is 0, which reads 10, two. The fourth row is marked.](./assets/diagrams/add-two-bits-with-a-half-adder-picture-1.svg)
 
 ## Why it works
 

@@ -54,7 +54,7 @@ drawing:
   alt: A table in two columns, household and number of questions, with two rows.
 ```
 
-![A table in two columns, household and number of questions, with two rows.](./classify-a-household-from-its-answers-picture-1.svg)
+![A table in two columns, household and number of questions, with two rows.](./assets/diagrams/classify-a-household-from-its-answers-picture-1.svg)
 
 ## Why it works
 

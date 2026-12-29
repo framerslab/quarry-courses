@@ -50,7 +50,7 @@ params:
 caption: The graph of f(x) = [[2x + 1|x − 3]] never touches the dashed line x = 3 (the input it cannot take) or the dashed line y = 2 (the output it never gives).
 ```
 
-![The graph of y = 7/(x − 3) + 2 for x from −7 to 13, with the asymptotes marked.](./inverses-of-rational-functions-picture-1.svg)
+![The graph of y = 7/(x − 3) + 2 for x from −7 to 13, with the asymptotes marked.](./assets/diagrams/inverses-of-rational-functions-picture-1.svg)
 
 ## Why it works
 

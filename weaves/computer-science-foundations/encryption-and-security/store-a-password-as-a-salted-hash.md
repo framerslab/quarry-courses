@@ -64,7 +64,7 @@ drawing:
   alt: A table of what a site stores for two users who both chose the password sunflower. Ana's salt is k3 and her stored SHA-256 hash begins a9bd1427. Ben's salt is 9w and his stored hash begins ae62d392. The hashes differ because the salts differ, and the password itself is not stored. The second row is marked. [src:fg-storing-passwords]
 ```
 
-![A table of what a site stores for two users who both chose the password sunflower. Ana's salt is k3 and her stored SHA-256 hash begins a9bd1427. Ben's salt is 9w and his stored hash begins ae62d392. The hashes differ because the salts differ, and the password itself is not stored. The second row is marked.](./store-a-password-as-a-salted-hash-picture-1.svg)
+![A table of what a site stores for two users who both chose the password sunflower. Ana's salt is k3 and her stored SHA-256 hash begins a9bd1427. Ben's salt is 9w and his stored hash begins ae62d392. The hashes differ because the salts differ, and the password itself is not stored. The second row is marked.](./assets/diagrams/store-a-password-as-a-salted-hash-picture-1.svg)
 
 ## Why it works
 

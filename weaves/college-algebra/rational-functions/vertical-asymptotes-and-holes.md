@@ -48,7 +48,7 @@ params:
 caption: The graph of f(x) = [[x − 4|x² − 6x + 8]] has a wall at x = 2, where the curve runs off the page, and an open circle at (4, [[1|2]]), the one missing point, where the curve carries on at the same height.
 ```
 
-![The graph of y = 1/(x − 2) for x from −2 to 6, with the asymptotes marked.](./vertical-asymptotes-and-holes-picture-1.svg)
+![The graph of y = 1/(x − 2) for x from −2 to 6, with the asymptotes marked.](./assets/diagrams/vertical-asymptotes-and-holes-picture-1.svg)
 
 ## Why it works
 

@@ -75,7 +75,7 @@ drawing:
   alt: A table of the list queue. Index 0 holds Ada, the first item. Index 1 holds Ben. Index 2 holds Cy, which index -1 also gives. The row for index 0 is marked. [src:psf-lists]
 ```
 
-![A table of the list queue. Index 0 holds Ada, the first item. Index 1 holds Ben. Index 2 holds Cy, which index -1 also gives. The row for index 0 is marked.](./build-an-ordered-list-picture-1.svg)
+![A table of the list queue. Index 0 holds Ada, the first item. Index 1 holds Ben. Index 2 holds Cy, which index -1 also gives. The row for index 0 is marked.](./assets/diagrams/build-an-ordered-list-picture-1.svg)
 
 ## Why it works
 

@@ -70,7 +70,7 @@ drawing:
   alt: A table in three columns, label line, grams and where the grams are included, with one row for each of three label lines.
 ```
 
-![A table in three columns, label line, grams and where the grams are included, with one row for each of three label lines.](./read-the-carbohydrate-lines-picture-1.svg)
+![A table in three columns, label line, grams and where the grams are included, with one row for each of three label lines.](./assets/diagrams/read-the-carbohydrate-lines-picture-1.svg)
 
 ## Why it works
 

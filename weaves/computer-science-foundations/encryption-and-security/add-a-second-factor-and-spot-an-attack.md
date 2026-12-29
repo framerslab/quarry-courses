@@ -69,7 +69,7 @@ drawing:
   alt: 'A table of the three kinds of authentication factor with an example of each. Something you know: a PIN. Something you have: a bank card. Something you are: a fingerprint. The second row is marked. [src:wp-multi-factor-authentication]'
 ```
 
-![A table of the three kinds of authentication factor with an example of each. Something you know: a PIN. Something you have: a bank card. Something you are: a fingerprint. The second row is marked.](./add-a-second-factor-and-spot-an-attack-picture-1.svg)
+![A table of the three kinds of authentication factor with an example of each. Something you know: a PIN. Something you have: a bank card. Something you are: a fingerprint. The second row is marked.](./assets/diagrams/add-a-second-factor-and-spot-an-attack-picture-1.svg)
 
 ## Why it works
 

@@ -67,7 +67,7 @@ drawing:
   alt: A table in two columns, goes in and comes out, with four rows.
 ```
 
-![A table in two columns, goes in and comes out, with four rows.](./follow-food-energy-into-atp-picture-1.svg)
+![A table in two columns, goes in and comes out, with four rows.](./assets/diagrams/follow-food-energy-into-atp-picture-1.svg)
 
 ## Why it works
 

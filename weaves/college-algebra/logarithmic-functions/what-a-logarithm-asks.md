@@ -48,7 +48,7 @@ params:
 caption: 'Powers of 2 read backward: log_{2} of each output is the input above it.'
 ```
 
-![A table of the inputs y and the outputs 2^y: −2 gives 1/4, −1 gives 1/2, 0 gives 1, 1 gives 2, 2 gives 4 and 3 gives 8.](./what-a-logarithm-asks-picture-1.svg)
+![A table of the inputs y and the outputs 2^y: −2 gives 1/4, −1 gives 1/2, 0 gives 1, 1 gives 2, 2 gives 4 and 3 gives 8.](./assets/diagrams/what-a-logarithm-asks-picture-1.svg)
 
 ## Why it works
 

@@ -32,7 +32,7 @@ params: {}
 caption: 'Sine is negative in Quadrants III and IV, cosine in II and III, tangent in II and IV. Each range keeps exactly one of its function''s negative quadrants: IV for sine and tangent, II for cosine.'
 ```
 
-![Sine is negative in Quadrants III and IV, cosine in II and III, tangent in II and IV. Each range keeps exactly one of its function's negative quadrants: IV for sine and tangent, II for cosine.](./exact-values-by-the-sign-and-the-quadrant-picture-1.svg)
+![Sine is negative in Quadrants III and IV, cosine in II and III, tangent in II and IV. Each range keeps exactly one of its function's negative quadrants: IV for sine and tangent, II for cosine.](./assets/diagrams/exact-values-by-the-sign-and-the-quadrant-picture-1.svg)
 
 ## Why it works
 

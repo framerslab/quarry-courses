@@ -56,7 +56,7 @@ drawing:
   alt: A table in two columns, dimension and its test, with three rows.
 ```
 
-![A table in two columns, dimension and its test, with three rows.](./name-the-three-dimensions-of-a-sustainable-food-system-picture-1.svg)
+![A table in two columns, dimension and its test, with three rows.](./assets/diagrams/name-the-three-dimensions-of-a-sustainable-food-system-picture-1.svg)
 
 ## Why it works
 

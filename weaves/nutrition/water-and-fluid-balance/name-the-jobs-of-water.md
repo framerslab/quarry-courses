@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, job and example, with one row for each of four jobs.
 ```
 
-![A table in two columns, job and example, with one row for each of four jobs.](./name-the-jobs-of-water-picture-1.svg)
+![A table in two columns, job and example, with one row for each of four jobs.](./assets/diagrams/name-the-jobs-of-water-picture-1.svg)
 
 ## Why it works
 

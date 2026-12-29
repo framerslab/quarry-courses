@@ -77,7 +77,7 @@ drawing:
   alt: A table of four names. bed_2 is valid. _count, which starts with an underscore, is valid. 2nd_bed is not valid, because it starts with a digit. bed-2 is not a name, because a hyphen is not allowed in one. The third row is marked. [src:psf-identifiers]
 ```
 
-![A table of four names. bed_2 is valid. _count, which starts with an underscore, is valid. 2nd_bed is not valid, because it starts with a digit. bed-2 is not a name, because a hyphen is not allowed in one. The third row is marked.](./choose-a-valid-name-picture-1.svg)
+![A table of four names. bed_2 is valid. _count, which starts with an underscore, is valid. 2nd_bed is not valid, because it starts with a digit. bed-2 is not a name, because a hyphen is not allowed in one. The third row is marked.](./assets/diagrams/choose-a-valid-name-picture-1.svg)
 
 ## Why it works
 

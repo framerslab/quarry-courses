@@ -72,7 +72,7 @@ drawing:
   alt: A table in two columns, line and what it says, with four rows.
 ```
 
-![A table in two columns, line and what it says, with four rows.](./read-a-supplement-facts-panel-picture-1.svg)
+![A table in two columns, line and what it says, with four rows.](./assets/diagrams/read-a-supplement-facts-panel-picture-1.svg)
 
 ## Why it works
 

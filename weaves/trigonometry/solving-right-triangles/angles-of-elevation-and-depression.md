@@ -35,7 +35,7 @@ params:
 caption: An angle of elevation of 38° from the level ground to the line of sight.
 ```
 
-![An angle of 38°, turned counterclockwise from the positive x axis.](./angles-of-elevation-and-depression-picture-1.svg)
+![An angle of 38°, turned counterclockwise from the positive x axis.](./assets/diagrams/angles-of-elevation-and-depression-picture-1.svg)
 
 ## Why it works
 

@@ -72,7 +72,7 @@ drawing:
   alt: A table in two columns, age and sodium limit, with four rows.
 ```
 
-![A table in two columns, age and sodium limit, with four rows.](./check-sodium-and-saturated-fat-picture-1.svg)
+![A table in two columns, age and sodium limit, with four rows.](./assets/diagrams/check-sodium-and-saturated-fat-picture-1.svg)
 
 ## Why it works
 

@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, step number and step, with four rows.
 ```
 
-![A table in two columns, step number and step, with four rows.](./name-the-steps-of-the-scientific-method-picture-1.svg)
+![A table in two columns, step number and step, with four rows.](./assets/diagrams/name-the-steps-of-the-scientific-method-picture-1.svg)
 
 ## Why it works
 

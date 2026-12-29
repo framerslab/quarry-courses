@@ -62,7 +62,7 @@ drawing:
   alt: A table in two columns, figure and grams per kilogram, with two rows.
 ```
 
-![A table in two columns, figure and grams per kilogram, with two rows.](./work-out-a-protein-rda-picture-1.svg)
+![A table in two columns, figure and grams per kilogram, with two rows.](./assets/diagrams/work-out-a-protein-rda-picture-1.svg)
 
 ## Why it works
 

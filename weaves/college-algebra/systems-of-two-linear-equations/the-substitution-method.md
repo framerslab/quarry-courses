@@ -48,7 +48,7 @@ params:
 caption: y = 2x + 1 and y = −1.5x + 8 meet at (2, 5).
 ```
 
-![The graph of y = 2x + 1 for x from −1 to 5, solid, beside y = −1.5x + 8, dashed.](./the-substitution-method-picture-1.svg)
+![The graph of y = 2x + 1 for x from −1 to 5, solid, beside y = −1.5x + 8, dashed.](./assets/diagrams/the-substitution-method-picture-1.svg)
 
 ## Why it works
 

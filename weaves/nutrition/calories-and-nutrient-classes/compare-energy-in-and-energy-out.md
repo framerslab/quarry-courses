@@ -79,7 +79,7 @@ drawing:
   alt: 'A table of three cases over time. Energy in the same as energy out: weight stays the same. More in than out: weight goes up. More out than in: weight goes down.'
 ```
 
-![A table of three cases over time. Energy in the same as energy out: weight stays the same. More in than out: weight goes up. More out than in: weight goes down.](./compare-energy-in-and-energy-out-picture-1.svg)
+![A table of three cases over time. Energy in the same as energy out: weight stays the same. More in than out: weight goes up. More out than in: weight goes down.](./assets/diagrams/compare-energy-in-and-energy-out-picture-1.svg)
 
 ## Why it works
 

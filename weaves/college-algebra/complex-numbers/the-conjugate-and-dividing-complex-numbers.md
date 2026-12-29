@@ -63,7 +63,7 @@ params:
 caption: 'The flat line is the real axis, the surface of the lake: 3 + 2i sits 2 above it and its conjugate 3 − 2i sits 2 below it, at the same place across.'
 ```
 
-![The graph of y = 0 for x from −1 to 5.](./the-conjugate-and-dividing-complex-numbers-picture-1.svg)
+![The graph of y = 0 for x from −1 to 5.](./assets/diagrams/the-conjugate-and-dividing-complex-numbers-picture-1.svg)
 
 ## Why it works
 

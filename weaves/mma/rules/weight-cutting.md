@@ -45,7 +45,7 @@ caption: What the commissions' sheet says about cutting weight
 
 ## Why it works
 
-The warning is the commissions' own, so this lesson gives each point in the sheet's name and adds nothing to it: no method, no diet and no number of pounds. A fighter's own doctor and the commission are the people to ask about making weight [src:abc-health-sheet].
+The warning is the commissions' own, so this lesson gives each point in the sheet's name and adds nothing to it: no method, no diet and no number of pounds. In this course, a question about making weight goes to a fighter's own doctor and to the commission.
 
 ## The rule
 
@@ -58,7 +58,7 @@ The Association of Boxing Commissions' health and safety sheet for combat sports
 3. Say the sheet's view of extreme ways of making weight in combat sports: a serious problem [src:abc-health-sheet].
 4. Give the 39 percent figure as the finding of one study the sheet does not name [src:abc-health-sheet].
 5. Say where the sheet says heat illness and death in athletes have already happened: in wrestling and MMA [src:abc-health-sheet].
-6. Say who to ask about making weight: a fighter's own doctor and the commission [src:abc-health-sheet].
+6. Say where this course sends a question about making weight: to a fighter's own doctor and to the commission.
 
 ## Worked example
 

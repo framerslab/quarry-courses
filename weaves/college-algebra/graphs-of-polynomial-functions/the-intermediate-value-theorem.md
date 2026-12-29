@@ -63,7 +63,7 @@ params:
 caption: The curve y = x³ − 2 is below the x-axis at x = 1 and above it at x = 2, so it must cross the axis somewhere between.
 ```
 
-![The graph of y = x³ − 2 for x from −1 to 2.5.](./the-intermediate-value-theorem-picture-1.svg)
+![The graph of y = x³ − 2 for x from −1 to 2.5.](./assets/diagrams/the-intermediate-value-theorem-picture-1.svg)
 
 ## Why it works
 

@@ -34,7 +34,7 @@ params:
 caption: 'For t = 300°, which ends in Quadrant IV, the half angle 150° ends here in Quadrant II: left of the y-axis, so cos 150° is negative although cos 300° is positive.'
 ```
 
-![The unit circle with the point t/2 = 150° at 150° and its legs labelled x = cos θ and y = sin θ.](./the-half-angle-formulas-and-the-sign-of-the-answer-picture-1.svg)
+![The unit circle with the point t/2 = 150° at 150° and its legs labelled x = cos θ and y = sin θ.](./assets/diagrams/the-half-angle-formulas-and-the-sign-of-the-answer-picture-1.svg)
 
 ## Why it works
 

@@ -1,0 +1,7 @@
+slug: typescript
+title: TypeScript Programming
+kind: course
+description: 'Build reliable software with TypeScript: structural typing, narrowing, generics, mapped and conditional types, tsconfig, declaration files, and runtime boundary validation.'
+license: CC-BY-4.0
+tags:
+- Computing

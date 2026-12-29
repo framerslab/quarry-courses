@@ -58,7 +58,7 @@ drawing:
   alt: A table in two columns, the Guidelines' verb and one example it applies to, with four rows.
 ```
 
-![A table in two columns, the Guidelines' verb and one example it applies to, with four rows.](./read-what-the-guidelines-say-about-highly-processed-foods-picture-1.svg)
+![A table in two columns, the Guidelines' verb and one example it applies to, with four rows.](./assets/diagrams/read-what-the-guidelines-say-about-highly-processed-foods-picture-1.svg)
 
 ## Why it works
 

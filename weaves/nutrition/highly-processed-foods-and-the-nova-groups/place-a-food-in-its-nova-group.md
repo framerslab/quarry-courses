@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, food and its NOVA group, with four rows.
 ```
 
-![A table in two columns, food and its NOVA group, with four rows.](./place-a-food-in-its-nova-group-picture-1.svg)
+![A table in two columns, food and its NOVA group, with four rows.](./assets/diagrams/place-a-food-in-its-nova-group-picture-1.svg)
 
 ## Why it works
 

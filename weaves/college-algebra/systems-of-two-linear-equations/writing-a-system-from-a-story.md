@@ -48,7 +48,7 @@ params:
 caption: 'Break-even: cost C = 1,200 + 15x (solid) meets revenue R = 35x (dashed) at (60, 2,100).'
 ```
 
-![The graph of y = 15x + 1200 for x from 0 to 100, solid, beside y = 35x, dashed.](./writing-a-system-from-a-story-picture-1.svg)
+![The graph of y = 15x + 1200 for x from 0 to 100, solid, beside y = 35x, dashed.](./assets/diagrams/writing-a-system-from-a-story-picture-1.svg)
 
 ## Why it works
 

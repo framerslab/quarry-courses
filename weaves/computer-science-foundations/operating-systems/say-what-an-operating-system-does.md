@@ -57,7 +57,7 @@ drawing:
   alt: A table of three resources and what the operating system gives each program of them. Of the processor, it gives turns of time. Of memory, it gives each program a space of its own. Of the disk and the network, it gives a common way to use them. The first row is marked. [src:wp-operating-system]
 ```
 
-![A table of three resources and what the operating system gives each program of them. Of the processor, it gives turns of time. Of memory, it gives each program a space of its own. Of the disk and the network, it gives a common way to use them. The first row is marked.](./say-what-an-operating-system-does-picture-1.svg)
+![A table of three resources and what the operating system gives each program of them. Of the processor, it gives turns of time. Of memory, it gives each program a space of its own. Of the disk and the network, it gives a common way to use them. The first row is marked.](./assets/diagrams/say-what-an-operating-system-does-picture-1.svg)
 
 ## Why it works
 

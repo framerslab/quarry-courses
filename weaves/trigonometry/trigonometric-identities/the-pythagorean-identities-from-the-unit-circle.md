@@ -35,7 +35,7 @@ params:
 caption: The legs x = cos θ and y = sin θ and the radius 1 form a right triangle, so cos²θ + sin²θ = 1, where θ is the angle this lesson calls t.
 ```
 
-![The unit circle with the point P at 30° and its legs labelled x = cos θ and y = sin θ.](./the-pythagorean-identities-from-the-unit-circle-picture-1.svg)
+![The unit circle with the point P at 30° and its legs labelled x = cos θ and y = sin θ.](./assets/diagrams/the-pythagorean-identities-from-the-unit-circle-picture-1.svg)
 
 ## Why it works
 

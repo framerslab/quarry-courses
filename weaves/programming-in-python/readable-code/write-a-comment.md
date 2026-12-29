@@ -75,7 +75,7 @@ drawing:
   alt: 'A table of three parts of a program. The assignment seeds = 12 is run. A comment that starts with a hash and the words packets is skipped. The string Bed #2 in quotation marks is kept as text, hash and all. The second row is marked. [src:psf-comments]'
 ```
 
-![A table of three parts of a program. The assignment seeds = 12 is run. A comment that starts with a hash and the words packets is skipped. The string Bed #2 in quotation marks is kept as text, hash and all. The second row is marked.](./write-a-comment-picture-1.svg)
+![A table of three parts of a program. The assignment seeds = 12 is run. A comment that starts with a hash and the words packets is skipped. The string Bed #2 in quotation marks is kept as text, hash and all. The second row is marked.](./assets/diagrams/write-a-comment-picture-1.svg)
 
 ## Why it works
 

@@ -44,7 +44,7 @@ params:
 caption: '$1,000 at 6% paid monthly: the smooth curve A(t) = 1,000 · 1.005^{12t} joins the month-end balances, about $1,348.85 after 5 years; the balance itself changes only when a payment is made.'
 ```
 
-![The graph of y = 1000·1.0617^x for x from 0 to 10.](./compound-interest-picture-1.svg)
+![The graph of y = 1000·1.0617^x for x from 0 to 10.](./assets/diagrams/compound-interest-picture-1.svg)
 
 ## Why it works
 

@@ -56,7 +56,7 @@ drawing:
   alt: A table in two columns, figure and value, with three rows.
 ```
 
-![A table in two columns, figure and value, with three rows.](./read-how-much-food-the-us-wastes-picture-1.svg)
+![A table in two columns, figure and value, with three rows.](./assets/diagrams/read-how-much-food-the-us-wastes-picture-1.svg)
 
 ## Why it works
 

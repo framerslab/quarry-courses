@@ -70,7 +70,7 @@ drawing:
   alt: A table in two columns, question and answer, with three rows.
 ```
 
-![A table in two columns, question and answer, with three rows.](./name-who-publishes-the-guidelines-picture-1.svg)
+![A table in two columns, question and answer, with three rows.](./assets/diagrams/name-who-publishes-the-guidelines-picture-1.svg)
 
 ## Why it works
 

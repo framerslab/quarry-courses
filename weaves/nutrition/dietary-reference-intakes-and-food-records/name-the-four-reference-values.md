@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, value and what it marks, with four rows.
 ```
 
-![A table in two columns, value and what it marks, with four rows.](./name-the-four-reference-values-picture-1.svg)
+![A table in two columns, value and what it marks, with four rows.](./assets/diagrams/name-the-four-reference-values-picture-1.svg)
 
 ## Why it works
 

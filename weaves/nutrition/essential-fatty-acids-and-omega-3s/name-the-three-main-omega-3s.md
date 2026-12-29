@@ -56,7 +56,7 @@ drawing:
   alt: A table in two columns, omega-3 and where it is found, with three rows.
 ```
 
-![A table in two columns, omega-3 and where it is found, with three rows.](./name-the-three-main-omega-3s-picture-1.svg)
+![A table in two columns, omega-3 and where it is found, with three rows.](./assets/diagrams/name-the-three-main-omega-3s-picture-1.svg)
 
 ## Why it works
 

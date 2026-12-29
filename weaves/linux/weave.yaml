@@ -1,0 +1,7 @@
+slug: linux
+title: Linux and Systems Administration
+kind: course
+description: 'Administer Linux systems from the terminal: navigate the filesystem and permissions, manage storage, processes, systemd services, Bash scripts, networking, SSH, and firewalls.'
+license: CC-BY-4.0
+tags:
+- Computing

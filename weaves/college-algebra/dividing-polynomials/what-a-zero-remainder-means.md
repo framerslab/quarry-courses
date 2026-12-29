@@ -40,7 +40,7 @@ params:
 caption: Notice that a zero remainder means the divisor and the quotient are the two sides of a rectangle that the dividend fills exactly.
 ```
 
-![Notice that a zero remainder means the divisor and the quotient are the two sides of a rectangle that the dividend fills exactly.](./what-a-zero-remainder-means-picture-1.svg)
+![Notice that a zero remainder means the divisor and the quotient are the two sides of a rectangle that the dividend fills exactly.](./assets/diagrams/what-a-zero-remainder-means-picture-1.svg)
 
 ## Why it works
 

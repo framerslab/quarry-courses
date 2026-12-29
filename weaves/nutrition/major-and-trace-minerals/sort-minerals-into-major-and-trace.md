@@ -59,7 +59,7 @@ drawing:
   alt: A table in two columns, mineral and group, with four rows.
 ```
 
-![A table in two columns, mineral and group, with four rows.](./sort-minerals-into-major-and-trace-picture-1.svg)
+![A table in two columns, mineral and group, with four rows.](./assets/diagrams/sort-minerals-into-major-and-trace-picture-1.svg)
 
 ## Why it works
 

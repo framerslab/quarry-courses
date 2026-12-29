@@ -1,0 +1,5 @@
+slug: combinatorics-recurrences-and-probability
+title: Combinatorics and probability
+kind: unit
+summary: Counting finite configurations accurately unlocks both algorithm cost analysis and discrete probability.
+ordering: manual

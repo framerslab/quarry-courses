@@ -76,7 +76,7 @@ drawing:
   alt: A table of two names of the Seed class. kind is kept on the class and shared by every object. name is kept on each object and not shared. The second row is marked. [src:psf-class-and-instance-variables]
 ```
 
-![A table of two names of the Seed class. kind is kept on the class and shared by every object. name is kept on each object and not shared. The second row is marked.](./keep-each-objects-own-values-picture-1.svg)
+![A table of two names of the Seed class. kind is kept on the class and shared by every object. name is kept on each object and not shared. The second row is marked.](./assets/diagrams/keep-each-objects-own-values-picture-1.svg)
 
 ## Why it works
 

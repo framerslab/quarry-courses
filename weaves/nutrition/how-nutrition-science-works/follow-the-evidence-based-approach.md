@@ -67,7 +67,7 @@ drawing:
   alt: A table in two columns, stage and what happens, with four rows.
 ```
 
-![A table in two columns, stage and what happens, with four rows.](./follow-the-evidence-based-approach-picture-1.svg)
+![A table in two columns, stage and what happens, with four rows.](./assets/diagrams/follow-the-evidence-based-approach-picture-1.svg)
 
 ## Why it works
 

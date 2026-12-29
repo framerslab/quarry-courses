@@ -45,7 +45,7 @@ params:
 caption: The solid cup y = x² has both arms up, and the dashed y = −x² is the same curve turned upside down by a negative k, so both of its arms point down.
 ```
 
-![The graph of y = x² for x from −4 to 4, solid, beside y = −x², dashed.](./end-behavior-of-a-power-function-picture-1.svg)
+![The graph of y = x² for x from −4 to 4, solid, beside y = −x², dashed.](./assets/diagrams/end-behavior-of-a-power-function-picture-1.svg)
 
 ## Why it works
 

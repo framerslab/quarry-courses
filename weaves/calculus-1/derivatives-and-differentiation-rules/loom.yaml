@@ -1,0 +1,8 @@
+slug: derivatives-and-differentiation-rules
+title: Derivatives and differentiation rules
+kind: unit
+summary: A derivative turns a limit of average rates of change into an exact instantaneous slope at a single point.
+ordering: manual
+relationships:
+- targetSlug: limits-and-continuity
+  type: extends

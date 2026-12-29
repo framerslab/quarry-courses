@@ -62,18 +62,18 @@ Under the unified rules for professional MMA, as amended in August 2026, an acti
 
 ```quarry-example
 title: 'Foul or not: five actions'
-q: 'Read the five actions below, each from a professional bout. For each one, say aloud whether it is a foul under the unified rules for professional MMA, as amended in August 2026, and name the foul if it is one. Then check your answers against this lesson and mark any you were unsure of. One: a fighter leans back on the fence with both hands off it. Two: a fighter holds on to the other fighter''s shorts. Three: a fighter kicks the head of an opponent who has one knee on the canvas. Four: a fighter holds the other fighter''s arm. Five: a fighter uses the toes to hold the ropes.'
+q: 'Read the five actions below, each from a professional bout. For each one, say aloud whether it is a foul under the unified rules for professional MMA, as amended in August 2026, and name the foul if it is one. Then check your answers against this lesson and mark any you were unsure of. One: a fighter leans back on the fence with both hands off it. Two: a fighter pulls the other fighter''s hair. Three: a fighter stomps on an opponent who lies flat on their back. Four: a fighter holds the other fighter''s arm. Five: a fighter strikes the back of the other fighter''s head.'
 steps:
 - do: Say aloud whether action one is a foul, and name it if it is one.
   because: 'None of this lesson''s fouls fits: the unified rules for professional MMA, as amended in August 2026, list using fingers or toes to hold the fence or the ropes as a foul, and this fighter is not holding the fence at all [src:abc-pro-fouls].'
 - do: Say aloud whether action two is a foul, and name it if it is one.
-  because: 'It is a foul: the unified rules for professional MMA, as amended in August 2026, list holding on to the other fighter''s shorts or gloves as a foul [src:abc-pro-fouls].'
+  because: 'It is a foul: the unified rules for professional MMA, as amended in August 2026, list pulling hair as a foul [src:abc-pro-fouls].'
 - do: For action three, say what touches the canvas, then whether it is a foul.
-  because: 'It is a foul: under the unified rules for professional MMA, as amended in August 2026, a fighter is grounded when any body part but a hand or foot touches the canvas, as the knee does here, and a knee or kick to a grounded opponent''s head is a foul [src:abc-pro-fouls].'
+  because: 'It is a foul: under the unified rules for professional MMA, as amended in August 2026, a fighter is grounded when any body part but a hand or foot touches the canvas, as the back does here, and stomping on a grounded fighter is a foul [src:abc-pro-fouls].'
 - do: Say aloud whether action four is a foul, and name it if it is one.
   because: 'None of this lesson''s fouls fits: the unified rules for professional MMA, as amended in August 2026, list holding on to the other fighter''s shorts or gloves as a foul, and an arm is neither of those [src:abc-pro-fouls].'
 - do: Say aloud whether action five is a foul, and name it if it is one.
-  because: 'It is a foul: the unified rules for professional MMA, as amended in August 2026, list using fingers or toes to hold the fence or the ropes as a foul [src:abc-pro-fouls].'
+  because: 'It is a foul: the unified rules for professional MMA, as amended in August 2026, list striking the back of the head as a foul [src:abc-pro-fouls].'
 - do: Check each answer against this lesson, and mark any you were unsure of.
   because: The marks show which fouls to read again.
 a: 'Doing it well: you give an answer for each action before you check, you name the foul each time you call one, and you say what touches the canvas before you decide action three. Your answers match the steps above, and each one you were unsure of carries a mark.'

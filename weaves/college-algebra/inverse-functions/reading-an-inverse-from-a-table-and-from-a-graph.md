@@ -60,7 +60,7 @@ params:
 caption: 'The solid line is f and the dashed line is f^{−1}: each labeled point on one line is a labeled point on the other with its two numbers traded, and (−1, −1) stays where it is.'
 ```
 
-![The graph of y = 2x + 1 for x from −3 to 6, solid, beside y = 0.5x − 0.5, dashed.](./reading-an-inverse-from-a-table-and-from-a-graph-picture-1.svg)
+![The graph of y = 2x + 1 for x from −3 to 6, solid, beside y = 0.5x − 0.5, dashed.](./assets/diagrams/reading-an-inverse-from-a-table-and-from-a-graph-picture-1.svg)
 
 ## Why it works
 

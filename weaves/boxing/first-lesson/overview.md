@@ -353,7 +353,7 @@ questions:
   - After the X's and the thumb lock
   correct: 2
   why: One coach's guide winds the knuckles after the X's and the thumb lock. One maker's version puts the knuckles before the finger passes. [src:expertboxing-wraps] [src:everlast-wraps]
-- q: How does one maker say to wash and dry cloth wraps?
+- q: Your cloth wraps are damp after a class. Which care does one maker's guide give them?
   choices:
   - Hot wash, then a tumble dryer
   - Wash cold in a mesh bag with mild detergent, then air-dry on a line or flat

@@ -64,7 +64,7 @@ drawing:
   alt: A table in two columns, what is absorbed and where, with three rows.
 ```
 
-![A table in two columns, what is absorbed and where, with three rows.](./say-where-nutrients-are-absorbed-picture-1.svg)
+![A table in two columns, what is absorbed and where, with three rows.](./assets/diagrams/say-where-nutrients-are-absorbed-picture-1.svg)
 
 ## Why it works
 

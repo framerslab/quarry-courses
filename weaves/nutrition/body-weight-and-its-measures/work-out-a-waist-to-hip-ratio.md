@@ -57,7 +57,7 @@ drawing:
   alt: A table in two columns, step and value, with three rows.
 ```
 
-![A table in two columns, step and value, with three rows.](./work-out-a-waist-to-hip-ratio-picture-1.svg)
+![A table in two columns, step and value, with three rows.](./assets/diagrams/work-out-a-waist-to-hip-ratio-picture-1.svg)
 
 ## Why it works
 
