@@ -20,7 +20,7 @@ quarry:
     publisher: U.S. Department of Agriculture and U.S. Department of Health and Human Services
     title: Dietary Guidelines for Americans, 2020–2025
     url: https://www.dietaryguidelines.gov/sites/default/files/2021-03/Dietary_Guidelines_for_Americans-2020-2025.pdf
-    accessed: "2026-12-07"
+    accessed: "2026-12-28"
     license: A work of the U.S. federal government, cited for facts in the course's own words.
     section: 'Chapter 3: Children and Adolescents (Healthy Dietary Patterns; Children Ages 2 Through 8; Children and Adolescents Ages 9 Through 13; Adolescents Ages 14 Through 18); Chapter 4: Adults (Healthy Dietary Patterns); Chapter 6: Older Adults (Introduction; Healthy Dietary Patterns; Protein; Vitamin B12; Beverages)'
 ---
@@ -68,13 +68,13 @@ Read the gap as the Guidelines give it: on average, adults 60 and older drink ab
 
 ## How to do it
 
-1. Start from the two groups the Guidelines compare: adults 59 and under, and adults 60 and older. [src:dga-2020]
-2. Read the gap: about 2 fewer cups of beverages a day for the older group, on average. [src:dga-2020]
-3. Name where most of the gap comes from: drinking less water. [src:dga-2020]
+1. Start from a made-up town where adults 59 and under drink 9 cups of beverages a day on average. [src:dga-2020]
+2. Take away the gap the Guidelines give for adults 60 and older: about 2 cups. [src:dga-2020]
+3. Read the result: if the town has the same gap, its adults 60 and older drink about 7 cups a day on average. [src:dga-2020]
 
 ## The trap
 
-The gap is mostly water, not every drink alike. [src:dga-2020] The Guidelines say most of the 2 fewer cups a day is due to drinking less water. [src:dga-2020]
+The gap is an average between two age groups. [src:dga-2020] Do not take it as how much less any one older adult drinks.
 
 ## Quick checks
 

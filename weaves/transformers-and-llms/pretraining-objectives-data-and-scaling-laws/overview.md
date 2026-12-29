@@ -36,7 +36,7 @@ Derive shifted next-token cross-entropy, perplexity, and tokenizer-independent b
   plain: The exponentiated mean next-token negative log-likelihood exp(L), measuring the effective branching factor of a model's token predictions under its own tokenizer.
 - id: minhash-deduplication
   term: MinHash LSH deduplication
-  plain: A sub-quadratic near-duplicate detection method that hashes document k-shingles into compact signatures and buckets matching signature bands to approximate Jaccard similarity.
+  plain: A near-duplicate detection method that hashes document k-shingles into compact signatures and compares only documents whose signature bands match, so few pairs need checking when few documents collide.
 - id: compute-optimal-frontier
   term: compute-optimal frontier
   plain: The parameter count N*(C) and token count D*(C) that minimize pretraining cross-entropy loss for a fixed training FLOP budget C ~= 6 * N * D.

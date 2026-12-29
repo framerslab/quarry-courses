@@ -16,23 +16,23 @@ quarry:
     url: https://github.com/framerslab/quarry-courses
     licenseUrl: https://creativecommons.org/licenses/by/4.0/
   sources:
-  - id: fg-encryption-big-picture
-    publisher: University of Canterbury Computer Science Education Research Group
-    title: 'Computer Science Field Guide: Coding - Encryption, What''s the big picture?'
-    url: https://www.csfieldguide.org.nz/en/chapters/coding-encryption/whats-the-big-picture/
-    accessed: "2026-12-06"
-    license: CC BY-SA 4.0
+  - id: sweigart-caesar-cipher
+    publisher: Al Sweigart
+    title: 'Invent Your Own Computer Games with Python, 4th Edition, Chapter 14: Caesar Cipher'
+    url: https://inventwithpython.com/invent4thed/chapter14.html
+    accessed: "2026-12-25"
+    license: Creative Commons
   - id: wp-caesar-cipher
     publisher: Wikipedia contributors
     title: 'Wikipedia: Caesar cipher'
     url: https://en.wikipedia.org/wiki/Caesar_cipher
     accessed: "2026-12-06"
     license: CC BY-SA 4.0
-  - id: fg-substitution-ciphers
-    publisher: University of Canterbury Computer Science Education Research Group
-    title: 'Computer Science Field Guide: Coding - Encryption, Substitution ciphers'
-    url: https://www.csfieldguide.org.nz/en/chapters/coding-encryption/substitution-ciphers/
-    accessed: "2026-12-06"
+  - id: wp-rot13
+    publisher: Wikipedia contributors
+    title: 'Wikipedia: ROT13'
+    url: https://en.wikipedia.org/wiki/ROT13
+    accessed: "2026-12-25"
     license: CC BY-SA 4.0
 ---
 
@@ -42,15 +42,15 @@ quarry:
 
 A note passed across a classroom can be read by everyone it passes, unless it is written in a code only the reader knows.
 
-An encryption system turns readable data, the **plaintext**, into a form that looks like nonsense, the **ciphertext**, and a second step, **decryption**, turns the ciphertext back into the plaintext. [src:fg-encryption-big-picture] The **key** is the secret value or setting that unlocks an encrypted message. [src:fg-encryption-big-picture] A **Caesar cipher** replaces each letter of the plaintext with the letter a fixed number of places along the alphabet, and that number is its key. [src:wp-caesar-cipher] [src:fg-substitution-ciphers]
+An encryption system turns readable data, the **plaintext**, into a form that looks like nonsense, the **ciphertext**, and a second step, **decryption**, turns the ciphertext back into the plaintext. [src:sweigart-caesar-cipher] The **key** is the secret value or setting that unlocks an encrypted message. [src:sweigart-caesar-cipher] A **Caesar cipher** replaces each letter of the plaintext with the letter a fixed number of places along the alphabet, and that number is its key. [src:wp-caesar-cipher]
 
-Remember one sentence: encrypt by counting the key forward from each letter, and decrypt by counting it back. To look it up, see the Field Guide's section Substitution ciphers. [src:fg-substitution-ciphers]
+Remember one sentence: encrypt by counting the key forward from each letter, and decrypt by counting it back. To look it up, see the chapter Caesar Cipher of Al Sweigart's book Invent Your Own Computer Games with Python. [src:sweigart-caesar-cipher]
 
 ## Picture
 
 ```quarry-visual
-caption: Letters encrypted by a Caesar cipher with key 3 [src:wp-caesar-cipher]
-alt: A table of four plaintext letters and their ciphertext letters with key 3. C becomes F, A becomes D, T becomes W, and Y becomes B, because counting 3 on from Y runs past Z and goes back to A. The fourth row is marked. [src:wp-caesar-cipher]
+caption: Letters encrypted by a Caesar cipher with key 3
+alt: A table of four plaintext letters and their ciphertext letters with key 3. C becomes F, A becomes D, T becomes W, and Y becomes B, because counting 3 on from Y runs past Z and goes back to A. The fourth row is marked.
 drawing:
   kind: value_rows
   params:
@@ -68,16 +68,16 @@ drawing:
       - B
     focus:
     - 4
-  alt: A table of four plaintext letters and their ciphertext letters with key 3. C becomes F, A becomes D, T becomes W, and Y becomes B, because counting 3 on from Y runs past Z and goes back to A. The fourth row is marked. [src:wp-caesar-cipher]
+  alt: A table of four plaintext letters and their ciphertext letters with key 3. C becomes F, A becomes D, T becomes W, and Y becomes B, because counting 3 on from Y runs past Z and goes back to A. The fourth row is marked.
 ```
 
 ![A table of four plaintext letters and their ciphertext letters with key 3. C becomes F, A becomes D, T becomes W, and Y becomes B, because counting 3 on from Y runs past Z and goes back to A. The fourth row is marked.](./assets/diagrams/encrypt-with-a-caesar-cipher-picture-1.svg)
 
 ## Why it works
 
-Numbering the letters A as 0 up to Z as 25, encryption with key n adds n to a letter's number and keeps the remainder after dividing by 26; decryption subtracts n and adds 26 when the result falls below 0, so B, which is 1, minus 3 gives Y, which is 24. [src:wp-caesar-cipher] That remainder is why counting on from Y with key 3 gives B: the count runs past Z and starts again at A. [src:wp-caesar-cipher]
+Numbering the letters A as 0 up to Z as 25, encryption with key n adds n to a letter's number and keeps the remainder after dividing by 26; decryption subtracts n and adds 26 when the result falls below 0, so B, which is 1, minus 3 gives Y, which is 24. [src:wp-caesar-cipher] That remainder is why counting on from Y with key 3 gives B: the count runs past Z and starts again at A. [src:wp-caesar-cipher] [src:sweigart-caesar-cipher]
 
-The same replacement is used for the whole message, so a Caesar cipher is a substitution cipher: every A in the plaintext becomes the same ciphertext letter. [src:wp-caesar-cipher] [src:fg-substitution-ciphers]
+The same replacement is used for the whole message, so a Caesar cipher is a substitution cipher: every A in the plaintext becomes the same ciphertext letter. [src:wp-caesar-cipher]
 
 ## The rule
 
@@ -93,7 +93,7 @@ With key k, a Caesar cipher encrypts each letter as the letter k places later in
 ## Trace
 
 ```quarry-trace
-caption: Trace the encryption of ZOO with key 3 [src:wp-caesar-cipher]
+caption: Trace the encryption of ZOO with key 3
 columns:
 - Letter
 - Count 3 on
@@ -103,12 +103,12 @@ rows:
   - Z
   - A, B, C
   - C
-  text: Counting on from Z goes back to A, so Z becomes C. [src:wp-caesar-cipher]
+  text: Counting on from Z goes back to A, so Z becomes C.
 - cells:
   - O
   - P, Q, R
   - R
-  text: Three places on from O is R. [src:wp-caesar-cipher]
+  text: Three places on from O is R.
 - cells:
   - O
   - P, Q, R
@@ -118,14 +118,14 @@ rows:
   - ZOO
   - —
   - CRR
-  text: The ciphertext is CRR. [src:wp-caesar-cipher]
+  text: The ciphertext is CRR.
 ```
 
 ## The trap
 
 Decrypting counts back, not forward: with key 3, the ciphertext letter D decrypts to A, while counting 3 on would give G. [src:wp-caesar-cipher]
 
-A key of 26 counts all the way round the alphabet and leaves every letter as it was, so it hides nothing. [src:fg-substitution-ciphers] Key 13 is the one key that is its own reverse: counting 13 on twice is 26, so the same step encrypts and decrypts, as ROT13 does. [src:fg-substitution-ciphers]
+A key of 26 counts all the way round the alphabet and leaves every letter as it was, so it hides nothing. [src:sweigart-caesar-cipher] Key 13 is its own reverse: counting 13 on twice is 26, so the same step encrypts and decrypts, as ROT13 does. [src:wp-rot13]
 
 ## Quick checks
 
@@ -139,5 +139,5 @@ A key of 26 counts all the way round the alphabet and leaves every letter as it 
   q: With key 13, what does N encrypt to, and what does A encrypt to?
   a: N encrypts to A, and A encrypts to N.
   why: Thirteen places on from N runs past Z to A, and thirteen on from A is N, so key 13 swaps the two halves of the alphabet.
-  cite: fg-substitution-ciphers
+  cite: wp-rot13
 ```

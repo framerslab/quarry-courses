@@ -106,10 +106,10 @@ England Boxing's 2026 rule book has all male senior boxers box without head guar
 ## How to do it
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
-2. Before any club session, read the signs in the Knocks to the head lesson again, since England Boxing's 2026 rule book defines sparring as training in which blows reach the target area [src:england-boxing-rules-2026-coaches-and-sparring].
+2. Before any club session, read the signs in the Knocks to the head lesson again.
 3. Ask the club coach which kind of sparring, if any, a session holds, as England Boxing's handbook calls a novice's first sparring a key point for careful coaching [src:england-boxing-handbook-sparring].
 4. Ask what the club's governing body requires on head guards: England Boxing's 2026 rule book has male senior boxers compete without them and every other category with them, and USA Boxing's 2026 rule book requires headgear in all divisions of its competitions [src:england-boxing-rules-2026-dress] [src:usa-boxing-rules-2026-equipment].
-5. Ask the club coach how the club applies its rule book after a blow to the head in sparring, which England Boxing's 2026 rule book defines as training in which blows reach the target area [src:england-boxing-rules-2026-coaches-and-sparring].
+5. Ask the club coach how the club applies its rule book after a blow to the head in sparring.
 6. Read the What a club requires before you spar lesson in this unit for what England Boxing's 2026 rule book asks before a person spars [src:england-boxing-rules-2026-coaches-and-sparring].
 
 ## Worked example
@@ -140,9 +140,9 @@ A common slip is to read England Boxing's 2026 rule book on head guards as if it
 
 ```quarry-remind
 - skill: Knocks to the head
-  text: Keep the signs from the Knocks to the head lesson, and what the bodies there say to do after a knock to the head, beside England Boxing's 2026 rule book's definition of sparring as training in which blows reach the target area [src:england-boxing-rules-2026-coaches-and-sparring].
+  text: That lesson holds two lists to read again before any club session, one titled When the NHS says to call 999 after a hit to the head, and one titled The CDC's danger signs in adults.
 - skill: 'Sparring: what clubs require'
-  text: 'Recall the three kinds of sparring from the Sparring: what clubs require lesson and England Boxing''s rules around them, beside England Boxing''s handbook''s list of gum shields, head guards and groin guards for sparring [src:england-boxing-handbook-sparring].'
+  text: 'That lesson named three kinds of sparring: technique, conditioned and open. Even open sparring is a learning experience and not a contest, in England Boxing''s handbook [src:england-boxing-handbook-sparring].'
 ```
 
 ## Quick checks

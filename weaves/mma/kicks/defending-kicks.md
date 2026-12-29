@@ -64,9 +64,8 @@ Evade a kick by moving quickly back out of range; check it by lifting the target
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
 2. Alone: from your stance, step back with unit 4's backward footwork, then set your stance again [src:tc-evading-a-kick].
-3. Ask the coach what pads the club uses for kick drills [src:tc-kicks].
-4. In a club: ask the coach to teach the check, with a partner throwing slow kicks [src:tc-kicks].
-5. When you check, use the leg, never the hands or arms [src:tc-checking-a-kick].
+3. In a club: ask the coach to teach the check, with the club's pads on and a partner throwing slow kicks [src:tc-kicks].
+4. When you check, use the leg, never the hands or arms [src:tc-checking-a-kick].
 
 ## Worked example
 

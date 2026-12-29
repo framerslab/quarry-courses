@@ -20,7 +20,7 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, The Essential Elements of Physical Fitness'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/16-essential-elements-of-physical-fitness/
-    accessed: "2026-12-07"
+    accessed: "2026-12-28"
     license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Cardiorespiratory Endurance; Muscle Strength; Flexibility; Body Composition; Metabolic Fitness; Physical Activity Recommendations
     attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
@@ -30,9 +30,9 @@ quarry:
 
 ## In plain words
 
-The textbook Human Nutrition reports the recommendations of the CDC and the American College of Sports Medicine (ACSM). [src:hawaii-fitness] “Adults should get at least 150 minutes of moderate-intensity aerobic physical activity or 75 minutes of vigorous-intensity aerobic physical activity each week,” the textbook says in its summary of them. [src:hawaii-fitness]
+The textbook Human Nutrition reports the recommendations of the CDC and the American College of Sports Medicine (ACSM). [src:hawaii-fitness] For adults, its summary gives two weekly figures to choose from: “at least 150 minutes of moderate-intensity aerobic physical activity” and “75 minutes of vigorous-intensity aerobic physical activity,” in the textbook’s words. [src:hawaii-fitness]
 
-It adds that adults are recommended to do “muscle strengthening activities on each major muscle group two or three times each week,” in its words, and that the ACSM recommends “flexibility exercises at least two to three times a week,” in the textbook’s words again. [src:hawaii-fitness]
+It adds that adults are recommended to do “muscle strengthening activities on each major muscle group,” in the textbook’s words, two or three times a week. [src:hawaii-fitness] It says the ACSM recommends “flexibility exercises at least two to three times a week,” in its words again. [src:hawaii-fitness]
 
 ## Picture
 
@@ -84,8 +84,8 @@ The aerobic figures are minutes a week, not minutes a day. [src:hawaii-fitness]
 ```quarry-quick
 - id: nutrition/nutrition-and-physical-activity/read-the-adult-activity-recommendations/vigorous
   q: How many minutes a week of vigorous-intensity aerobic activity do the recommendations give for adults?
-  a: "75 minutes."
-  why: The textbook reports 75 minutes a week of vigorous-intensity aerobic physical activity.
+  a: At least 75 minutes.
+  why: The textbook reports at least 150 minutes of moderate-intensity or 75 minutes of vigorous-intensity aerobic physical activity each week, so 75 is the least for vigorous intensity.
   cite: hawaii-fitness
 - id: nutrition/nutrition-and-physical-activity/read-the-adult-activity-recommendations/made-up-week
   q: A made-up week has 25 minutes of moderate activity on each of 6 days. How many minutes is that?

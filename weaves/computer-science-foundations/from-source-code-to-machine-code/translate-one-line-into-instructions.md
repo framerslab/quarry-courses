@@ -19,14 +19,14 @@ quarry:
   - id: fg-big-picture
     publisher: University of Canterbury Computer Science Education Research Group
     title: 'Computer Science Field Guide: Programming Languages, 3.1 What''s the big picture?'
-    url: https://www.csfieldguide.org.nz/en/chapters/programming-languages/whats-the-big-picture/
-    accessed: "2026-12-05"
+    url: https://github.com/uccser/cs-field-guide/blob/develop/csfieldguide/chapters/content/en/programming-languages/sections/whats-the-big-picture.md
+    accessed: "2026-12-25"
     license: CC BY-SA 4.0
   - id: fg-machine-code
     publisher: University of Canterbury Computer Science Education Research Group
     title: 'Computer Science Field Guide: Programming Languages, 3.2 Machine code (low level languages)'
-    url: https://www.csfieldguide.org.nz/en/chapters/programming-languages/machine-code/
-    accessed: "2026-12-05"
+    url: https://github.com/uccser/cs-field-guide/blob/develop/csfieldguide/chapters/content/en/programming-languages/sections/machine-code.md
+    accessed: "2026-12-25"
     license: CC BY-SA 4.0
   - id: wp-high-level-language
     publisher: Wikipedia contributors
@@ -44,7 +44,7 @@ A recipe that asks for a sauce leaves a new cook needing each step: melt, stir, 
 
 A processor follows only a short list of simple instructions, its machine code. [src:fg-big-picture] A **high-level language** lets a programmer write with names and arithmetic instead of registers and memory addresses. [src:wp-high-level-language] This unit writes programs in an invented **line language**, whose rules are the unit's own. Its forms, its name table and its translation rules are made up for practice, so no source states them. Each line has one of three forms: `x = y`, `x = y + z` or `x = y - z`, where x, y and z are names. A **name table**, also the unit's own, gives each name a cell of the previous unit's Pocket computer: here a is cell 14, b is cell 15, c is cell 13 and d is cell 12. The line `c = a + b` becomes three Pocket computer instructions: LOAD 14 puts a into A, ADD 15 adds b, and STORE 13 puts the sum in c.
 
-Remember one sentence: one line with names becomes several instructions with cell numbers. To look it up, see sections 3.1 and 3.2 of the Computer Science Field Guide's chapter on programming languages. [src:fg-big-picture] [src:fg-machine-code]
+Remember one sentence: one line with names becomes several instructions with cell numbers. To look it up, see sections 3.1 and 3.2 of the Computer Science Field Guide's chapter on programming languages.
 
 ## Picture
 
@@ -73,9 +73,13 @@ drawing:
 
 ## Why it works
 
-Machine code works through registers: it puts values into registers and does arithmetic with them. [src:fg-machine-code] By the previous unit's rules, the Pocket computer adds only into its register A, and it has no instruction that adds two cells and puts the sum in a third. So the line is split into the steps the machine has, using the name table to turn each name into a cell number. The Field Guide describes two ways to carry out a high-level program on such a machine: compiling, which replaces its instructions with machine code that can then be run, and interpreting, where each instruction is converted and followed in turn. [src:fg-big-picture]
+Machine code works through registers: it puts values into registers and does arithmetic with them. [src:fg-machine-code] By the previous unit's rules, the Pocket computer adds only into its register A, and it has no instruction that adds two cells and puts the sum in a third. So the line is split into the steps the machine has, using the name table to turn each name into a cell number.
 
-The line language hides A and the cell numbers; a reader of `c = a + b` sees only names and a sum. Dealing with names and expressions instead of registers and memory addresses is what makes a language high-level. [src:wp-high-level-language]
+The Field Guide describes two ways to carry out a high-level program on such a machine: compiling, which replaces its instructions with machine code that can then be run, and interpreting, where each instruction is converted and followed in turn. [src:fg-big-picture]
+
+The line language hides A and the cell numbers; a reader of `c = a + b` sees only names and a sum.
+
+Dealing with names and expressions instead of registers and memory addresses is what makes a language high-level. [src:wp-high-level-language]
 
 ## The rule
 

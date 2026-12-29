@@ -19,9 +19,21 @@ quarry:
   - id: python-313-boolean-ops
     publisher: Python Software Foundation
     title: 'Python 3.13 Built-in Types: Boolean Operations'
-    url: https://docs.python.org/3.13/library/stdtypes.html#boolean-operations-and-or-not
-    accessed: "2026-11-26"
+    url: https://docs.python.org/3.13/builtins/stdtypes.html#boolean-operations-and-or-not
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
+  - id: openstax-statements
+    publisher: OpenStax
+    title: Contemporary Mathematics, 2.1 Statements and Quantifiers
+    url: https://openstax.org/books/contemporary-mathematics/pages/2-1-statements-and-quantifiers
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
+  - id: uw-boolean-logic
+    publisher: University of Washington
+    title: 'CSE 390B, Winter 2022: Boolean Logic and Functions'
+    url: https://courses.cs.washington.edu/courses/cse390b/22wi/readings/boolean_logic.html
+    accessed: "2026-12-25"
+    license: All rights reserved
 ---
 
 # Negate a condition
@@ -30,9 +42,9 @@ quarry:
 
 Imagine a shop sign that always shows exactly one of its two faces, OPEN or CLOSED. At noon it shows CLOSED. Keep that moment fixed as you work.
 
-Let A stand for the condition “the sign shows OPEN.” Here a condition is a statement you can mark true if it fits what you see or false if it doesn’t. A is false. Read NOT A as “the sign does not show OPEN.” That statement is true. [src:python-313-boolean-ops]
+Let A stand for the condition “the sign shows OPEN.” Here a condition is a statement you can mark true if it fits what you see or false if it doesn’t. A is false. Read NOT A as “the sign does not show OPEN.” That statement is true. [src:openstax-statements]
 
-True and false are called truth values. To negate a condition, take its known truth value and write the other one. Use the table to look up the two cases. [src:python-313-boolean-ops]
+True and false are called truth values. To negate a condition, take its known truth value and write the other one. Use the table to look up the two cases. [src:openstax-statements]
 
 ## Picture
 
@@ -61,18 +73,18 @@ drawing:
 
 ## Why it works
 
-Each row shows one possible view of the sign at noon. Read both statements against the face in that row. The OPEN face fits “the sign shows OPEN,” and the CLOSED face fits “the sign does not show OPEN.” Exactly one statement fits the face in each row. [src:python-313-boolean-ops]
+Each row shows one possible view of the sign at noon. Read both statements against the face in that row. The OPEN face fits “the sign shows OPEN,” and the CLOSED face fits “the sign does not show OPEN.” Exactly one statement fits the face in each row.
 
 ## The rule
 
-The input to NOT is the known value you start with, here the value of A. In this paper model it can be either of the two Boolean values, false or true. Write those values in lowercase and use uppercase NOT to show that you’re reversing a value. The output is the value you get from the rule. For false, write true. For true, write false. [src:python-313-boolean-ops]
+As in the AND and OR tables, the input is the known value you start with. Here it is the value of A, one of the two Boolean values, false or true. Write those values in lowercase and use uppercase NOT to show that you’re reversing a value. The output is the value you get from the rule. For false, write true. For true, write false. [src:python-313-boolean-ops] [src:uw-boolean-logic]
 
 ## How to do it
 
 1. Draw a table on paper with rows for CLOSED and OPEN. Add columns for A and NOT A and leave their cells blank.
 2. Start with CLOSED. Check whether that row’s face shows OPEN to fill in A. Then use NOT to write the other value beside it.
 3. Repeat that process for OPEN. Once both rows have a NOT A value, stop filling the table.
-4. Check by using each value in the NOT A column as the input to the rule one more time. From top to bottom, true gives false and false gives true. Compare false, then true, with the original A column. Both rows match. [src:python-313-boolean-ops]
+4. Check by using each value in the NOT A column as the input to the rule one more time. From top to bottom, true gives false and false gives true. Compare false, then true, with the original A column. Both rows match. [src:openstax-statements]
 
 ## Trace
 

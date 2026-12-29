@@ -22,6 +22,12 @@ quarry:
     url: https://en.wikipedia.org/wiki/Adder_(electronics)
     accessed: "2026-12-06"
     license: CC BY-SA 4.0
+  - id: cornell-adder-lab
+    publisher: Christopher Batten, Cornell University
+    title: 'CURIE Academy, Summer 2021, Lab 1 Notes: Computer Engineering – Hardware Perspective'
+    url: https://www.csl.cornell.edu/curie2021/handouts/curie2021-lab1-notes.pdf
+    accessed: "2026-12-25"
+    license: All rights reserved
 ---
 
 # Add two numbers with full adders
@@ -37,8 +43,8 @@ Remember one sentence: each place adds its two bits and the carry from the right
 ## Picture
 
 ```quarry-visual
-caption: Adding 11 and 01 with two full adders [src:wp-adder]
-alt: A table of two places of the sum 11 plus 01 and the answer. In the 1s place, A is 1, B is 1 and the carry in is 0, so the carry out is 1 and the sum bit is 0. In the 2s place, A is 1, B is 0 and the carry in is 1, so the carry out is 1 and the sum bit is 0. The answer row gives 11 plus 01 as 100, four. The second row is marked. [src:wp-adder]
+caption: Adding 11 and 01 with two full adders
+alt: A table of two places of the sum 11 plus 01 and the answer. In the 1s place, A is 1, B is 1 and the carry in is 0, so the carry out is 1 and the sum bit is 0. In the 2s place, A is 1, B is 0 and the carry in is 1, so the carry out is 1 and the sum bit is 0. The answer row gives 11 plus 01 as 100, four. The second row is marked. [src:cornell-adder-lab]
 drawing:
   kind: value_rows
   params:
@@ -58,20 +64,20 @@ drawing:
       - "100"
     focus:
     - 2
-  alt: A table of two places of the sum 11 plus 01 and the answer. In the 1s place, A is 1, B is 1 and the carry in is 0, so the carry out is 1 and the sum bit is 0. In the 2s place, A is 1, B is 0 and the carry in is 1, so the carry out is 1 and the sum bit is 0. The answer row gives 11 plus 01 as 100, four. The second row is marked. [src:wp-adder]
+  alt: A table of two places of the sum 11 plus 01 and the answer. In the 1s place, A is 1, B is 1 and the carry in is 0, so the carry out is 1 and the sum bit is 0. In the 2s place, A is 1, B is 0 and the carry in is 1, so the carry out is 1 and the sum bit is 0. The answer row gives 11 plus 01 as 100, four. The second row is marked. [src:cornell-adder-lab]
 ```
 
 ![A table of two places of the sum 11 plus 01 and the answer. In the 1s place, A is 1, B is 1 and the carry in is 0, so the carry out is 1 and the sum bit is 0. In the 2s place, A is 1, B is 0 and the carry in is 1, so the carry out is 1 and the sum bit is 0. The answer row gives 11 plus 01 as 100, four. The second row is marked.](./assets/diagrams/add-two-numbers-with-full-adders-picture-1.svg)
 
 ## Why it works
 
-The first adder, in the 1s place, has no place to its right, so its carry in is 0; it may be a half adder instead. [src:wp-adder] Each next full adder must wait for the carry from the adder before it, so a ripple-carry adder is relatively slow. [src:wp-adder]
+The first adder, in the 1s place, has no place to its right, so its carry in is 0; it may be a half adder instead. [src:cornell-adder-lab] [src:wp-adder] Each next full adder must wait for the carry from the adder before it, so a ripple-carry adder is relatively slow. [src:wp-adder]
 
-The last carry out becomes the top bit of the answer. In the table, 11 is three and 01 is one, and the answer reads Cout, then the 2s sum bit, then the 1s sum bit: 100, which is four. [src:wp-adder] Two numbers of two bits can need three bits for their sum, because the last carry is an overflow into a third place. [src:wp-adder]
+The last carry out becomes the top bit of the answer. In the table, 11 is three and 01 is one, and the answer reads Cout, then the 2s sum bit, then the 1s sum bit: 100, which is four. [src:cornell-adder-lab] Two numbers of two bits can need three bits for their sum, because the last carry is an overflow into a third place. [src:cornell-adder-lab]
 
 ## The rule
 
-A full adder's two outputs count how many of A, B and Cin are 1: Cout is the 2s bit of that count and S its 1s bit, since the sum equals 2 Cout + S. [src:wp-adder] In a ripple-carry adder each Cin is the Cout of the adder before it, and the first Cin is 0. [src:wp-adder]
+A full adder's two outputs count how many of A, B and Cin are 1: Cout is the 2s bit of that count and S its 1s bit, since the sum equals 2 Cout + S. [src:wp-adder] In a ripple-carry adder each Cin is the Cout of the adder before it, and the first Cin is 0. [src:wp-adder] [src:cornell-adder-lab]
 
 ## How to do it
 
@@ -83,7 +89,7 @@ A full adder's two outputs count how many of A, B and Cin are 1: Cout is the 2s 
 ## Trace
 
 ```quarry-trace
-caption: Trace 10 + 11 with two full adders [src:wp-adder]
+caption: Trace 10 + 11 with two full adders
 columns:
 - Place
 - A, B, Cin
@@ -111,12 +117,12 @@ rows:
   - —
   - —
   - "101"
-  text: 'The last Cout, then the 2s and 1s sum bits: 101, five, which is two plus three. [src:wp-adder]'
+  text: 'The last Cout, then the 2s and 1s sum bits: 101, five, which is two plus three. [src:cornell-adder-lab]'
 ```
 
 ## The trap
 
-Dropping the last carry out loses the top of the answer: two places alone show 00 for 11 + 01, but the answer is 100, four. [src:wp-adder]
+Dropping the last carry out loses the top of the answer: two places alone show 00 for 11 + 01, but the answer is 100, four. [src:cornell-adder-lab]
 
 Carries move left, to the next place up, never right: the 1s place is worked out first because every other place needs the carry from the one before it.
 

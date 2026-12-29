@@ -97,7 +97,7 @@ caption: The first three lines come from England Boxing's Technical & Competitio
 
 ## Why it works
 
-England Boxing's coaching handbook gives its view that for most young and novice boxers, matching on club shows is the best option [src:england-boxing-handbook-competition]. USA Boxing's 2026 rule book has coaches and referees discourage aggression and heavy punching in a Developmental Bout [src:usa-boxing-rules-2026-developmental-bouts]. Boxing Canada's 2016 manual holds that nobody should take part in a competition before being judged skilled and fit enough [src:boxing-canada-manual-health-and-progressions].
+England Boxing's coaching handbook gives its view that for most young and novice boxers, matching on club shows is the best option [src:england-boxing-handbook-competition]. USA Boxing's 2026 rule book has coaches and referees discourage aggression and heavy punching in a Developmental Bout [src:usa-boxing-rules-2026-developmental-bouts].
 
 ## The rule
 
@@ -107,7 +107,7 @@ From June 1, 2026, England Boxing's 2026 rule book asks for an annual medical re
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
 2. Ask the club coach whether you are judged skilled and fit enough for a competition, as Boxing Canada's 2016 manual requires before any [src:boxing-canada-manual-health-and-progressions].
-3. In England, ask the club to check the Digital BCR1 annual medical and the 30 days of active sparring on The Locker that England Boxing's 2026 rule book requires before a first bout [src:england-boxing-rules-2026-sparring].
+3. In England, ask the club to check that your Digital BCR1 annual medical is recorded on The Locker [src:england-boxing-rules-2026-registration] and that you have at least 30 days of active sparring, as England Boxing's 2026 rule book requires before a first bout [src:england-boxing-rules-2026-sparring].
 4. In the United States, declare all your combat sports experience when you register or renew, as USA Boxing's 2026 rule book requires [src:usa-boxing-rules-2026-combat-experience].
 5. Ask which first bout the club has in mind, naming the Development bouts and For One Night Only of England Boxing's 2026 rule book [src:england-boxing-rules-2026-one-night-only]. In the United States, name the Developmental Bouts of USA Boxing's 2026 rule book [src:usa-boxing-rules-2026-developmental-bouts].
 6. Ask how many contests a season the club plans, naming the 18 at most that England Boxing's 2026 rule book recommends for Senior boxers [src:england-boxing-rules-2026-seniors].
@@ -140,7 +140,7 @@ Bouts in another combat sport do not take the place of these first steps in Engl
 
 ```quarry-remind
 - skill: 'Sparring: what clubs require'
-  text: England Boxing's 2026 rule book asks, from June 1, 2026, for an annual medical recorded on The Locker and at least 30 days of active sparring before a first bout [src:england-boxing-rules-2026-sparring].
+  text: That lesson named three kinds of sparring, technique, conditioned and open. Ask the coach which of them count toward the 30 days of active sparring that England Boxing's 2026 rule book asks for, from June 1, 2026, before a first bout [src:england-boxing-rules-2026-sparring].
 ```
 
 ## Quick checks

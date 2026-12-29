@@ -19,44 +19,65 @@ quarry:
   - id: roformer-2021
     publisher: arXiv / Zhuiyi Technology
     title: 'RoFormer: Enhanced Transformer with Rotary Position Embedding'
-    url: https://arxiv.org/abs/2104.09864
-    accessed: "2026-12-10"
-    license: arXiv perpetual non-exclusive license
+    url: https://arxiv.org/pdf/2104.09864
+    accessed: "2026-12-24"
+    license: CC BY-NC-ND 4.0
   - id: yarn-2023
     publisher: arXiv / Nous Research
     title: 'YaRN: Efficient Context Window Extension of Large Language Models'
-    url: https://arxiv.org/abs/2309.00071
-    accessed: "2026-12-10"
-    license: arXiv perpetual non-exclusive license
+    url: https://arxiv.org/pdf/2309.00071
+    accessed: "2026-12-24"
+    license: CC BY 4.0
   - id: mistral-2023
     publisher: arXiv / Mistral AI
     title: Mistral 7B
-    url: https://arxiv.org/abs/2310.06825
-    accessed: "2026-12-10"
-    license: arXiv perpetual non-exclusive license
+    url: https://arxiv.org/pdf/2310.06825
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+    section: "2 Architectural details"
   - id: pagedattention-2023
     publisher: arXiv / UC Berkeley
     title: Efficient Memory Management for Large Language Model Serving with PagedAttention
-    url: https://arxiv.org/abs/2309.06180
-    accessed: "2026-12-10"
-    license: arXiv perpetual non-exclusive license
+    url: https://arxiv.org/pdf/2309.06180
+    accessed: "2026-12-24"
+    license: CC BY 4.0
   - id: sglang-2024
     publisher: arXiv / UC Berkeley
     title: 'SGLang: Efficient Execution of Structured Language Model Programs'
-    url: https://arxiv.org/abs/2312.07104
-    accessed: "2026-12-10"
-    license: arXiv perpetual non-exclusive license
+    url: https://arxiv.org/pdf/2312.07104
+    accessed: "2026-12-24"
+    license: arXiv non-exclusive distribution license 1.0
+    section: "3 Efficient KV Cache Reuse with RadixAttention"
+  - id: vllm-prefix-caching
+    publisher: vLLM project
+    title: 'vLLM documentation: Automatic Prefix Caching'
+    url: https://docs.vllm.ai/en/stable/design/prefix_caching/
+    accessed: "2026-12-25"
+    license: Apache-2.0
+  - id: retrieval-head-2024
+    publisher: arXiv / Peking University
+    title: Retrieval Head Mechanistically Explains Long-Context Factuality
+    url: https://arxiv.org/pdf/2404.15574
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+    section: "5 Discussions"
+  - id: longppl-2024
+    publisher: ICLR / arXiv
+    title: What is Wrong with Perplexity for Long-context Language Modeling?
+    url: https://arxiv.org/pdf/2410.23771
+    accessed: "2026-12-24"
+    license: CC BY-NC-SA 4.0
 ---
 
 # Long context, RoPE scaling, and PagedAttention
 
 ## In plain words
 
-Modern Transformers encode token order with **Rotary Position Embedding (RoPE)**, rotating each 2D pair `(2i, 2i+1)` of query and key vectors at position `m` by angle `m * theta_i`, where `theta_i = base^(-2*i / d)`. Because dot products of rotated pairs depend solely on `(m - n) * theta_i`, attention scores encode relative distance directly. Extending context length by factor `s = L_target / L_train` without modifying frequencies pushes long-wavelength pairs into unseen phase angles. **Linear Position Interpolation (PI)** divides every position by `s` (`m / s`), crowding neighboring local tokens together; **NTK-aware scaling** instead raises the RoPE base to `base' = base * s^(d / (d - 2))`, stretching low-frequency dimensions while preserving high-frequency local resolution; and **YaRN** partitions dimensions by wavelength (leaving short wavelengths unscaled, interpolating long wavelengths, and blending the middle band) alongside an attention logit temperature factor `sqrt(1 / t) = 0.1 * ln(s) + 1`. [src:roformer-2021] [src:yarn-2023]
+Modern Transformers encode token order with **Rotary Position Embedding (RoPE)**, rotating each 2D pair `(2i, 2i+1)` of query and key vectors at position `m` by angle `m * theta_i`, where `theta_i = base^(-2*i / d)`. Positions enter the dot product of two rotated pairs only through `(m - n) * theta_i`, so attention scores carry relative distance along with content. [src:roformer-2021] [src:yarn-2023] Extending context length by factor `s = L_target / L_train` without modifying frequencies pushes long-wavelength pairs into unseen phase angles. **Linear Position Interpolation (PI)** divides every position by `s` (`m / s`), crowding neighboring local tokens together; **NTK-aware scaling** instead raises the RoPE base to `base' = base * s^(d / (d - 2))`, stretching low-frequency dimensions while preserving high-frequency local resolution; and **YaRN** partitions dimensions by wavelength (leaving short wavelengths unscaled, interpolating long wavelengths, and blending the middle band) and multiplies queries and keys each by `sqrt(1 / t) = 0.1 * ln(s) + 1`, so the attention logits are multiplied by `1 / t`. [src:yarn-2023]
 
-To bound per-layer attention memory on long streams, **Sliding-Window Attention (SWA)** (used in Mistral 7B) restricts each token at layer `l` to attend to at most `W` positions (itself and the preceding `W - 1` tokens), capping each layer's KV ring buffer at `W` slots regardless of total stream length. Across `N` stacked layers, each layer extends reach by `W - 1` earlier positions for a maximum receptive field of `1 + N * (W - 1)` tokens, trading verbatim single-hop recall of distant tokens for constant `O(W)` cache size per layer. [src:mistral-2023]
+To bound per-layer attention memory on long streams, **Sliding-Window Attention (SWA)** (used in Mistral 7B) restricts each token at layer `l` to attend to at most `W` positions (itself and the preceding `W - 1` tokens), capping each layer's KV ring buffer at `W` slots regardless of total stream length. Across `N` stacked layers the reach grows to about `N * W` tokens (`1 + N * (W - 1)` when each window counts the token itself). [src:mistral-2023] The price of the constant `O(W)` cache is exact recall of distant text: Mistral 7B v0.1, with such a window, could not pass a needle-in-a-haystack test. [src:retrieval-head-2024]
 
-Even with full attention, naive serving engines pre-allocate a contiguous KV buffer of length `max_seq_len` per request, causing **internal fragmentation** (reserved future slots never reached before `[EOS]` when actual lengths vary), while contiguous reservations of differing sizes introduce **external fragmentation** (unusable gaps between variable-length buffers). **PagedAttention** (vLLM) divides each sequence's KV cache into fixed-size blocks (for example `B = 16` tokens) stored non-contiguously in a GPU block pool and indexed via a logical-to-physical **block table**, capping internal waste at `B - 1` tokens per sequence. Because blocks are addressed indirectly, **prefix caching** (such as vLLM block hashing and SGLang **RadixAttention**) maps identical leading system prompts or shared few-shot prefixes from multiple requests onto the same read-only physical KV blocks via copy-on-write, skipping redundant prefill compute and duplicate KV storage. [src:pagedattention-2023] [src:sglang-2024]
+Even with full attention, naive serving engines pre-allocate a contiguous KV buffer of length `max_seq_len` per request, causing **internal fragmentation** (reserved future slots never reached before `[EOS]` when actual lengths vary), while contiguous reservations of differing sizes introduce **external fragmentation** (unusable gaps between variable-length buffers). **PagedAttention** (vLLM) divides each sequence's KV cache into fixed-size blocks (for example `B = 16` tokens) stored non-contiguously in a GPU block pool and indexed via a logical-to-physical **block table**, capping internal waste at `B - 1` tokens per sequence. [src:pagedattention-2023] Because blocks are addressed indirectly, **prefix caching** (such as vLLM block hashing and SGLang **RadixAttention**) lets requests with an identical leading prompt read the same physical KV blocks, which saves the prefill compute and the storage for them. vLLM shares only full blocks: with 16-token blocks, a common prefix of 20 tokens shares its first 16. All later tokens go into blocks of their own. [src:vllm-prefix-caching] [src:sglang-2024]
 
 ## Picture
 
@@ -80,19 +101,19 @@ drawing:
 
 ## Why it works
 
-In Kwon et al.'s serving experiments, contiguous `max_seq_len` KV pre-allocation left 60% to 80% of allocated KV-cache memory unused under variable-length workloads, directly capping concurrent batch throughput. [src:pagedattention-2023] On the positional-encoding side, uniform linear position interpolation compresses high-frequency pairs too aggressively and blurs fine local token order, whereas separating scaling by wavelength preserves local resolution while bringing long-range rotations back inside trained phase bounds. [src:yarn-2023]
+In Kwon et al.'s serving experiments, systems that store each request's KV cache in one contiguous stretch held real token states in only 20.4% to 38.2% of that memory, so about 60% to 80% of it stood unused and could not serve more requests. [src:pagedattention-2023] On the positional-encoding side, uniform linear position interpolation compresses high-frequency pairs too aggressively and blurs fine local token order, whereas scaling by wavelength preserves local resolution and slows the longest wavelengths the most. [src:yarn-2023]
 
 ## The rule
 
-Compute RoPE angles via `m * base^(-2*i / d)` and extend beyond `L_train` with NTK base scaling `base' = base * s^(d / (d - 2))` or YaRN wavelength-band interpolation plus attention temperature `sqrt(1 / t) = 0.1 * ln(s) + 1`; manage KV memory in fixed `B`-token paged blocks indexed by per-sequence block tables, hashing immutable prefix blocks for cross-request sharing. [src:roformer-2021] [src:yarn-2023] [src:pagedattention-2023]
+Compute RoPE angles via `m * base^(-2*i / d)` and extend beyond `L_train` with NTK base scaling `base' = base * s^(d / (d - 2))` or YaRN wavelength-band interpolation plus the factor `sqrt(1 / t) = 0.1 * ln(s) + 1` on queries and keys; [src:roformer-2021] [src:yarn-2023] manage KV memory in fixed `B`-token paged blocks indexed by per-sequence block tables, hashing immutable prefix blocks for cross-request sharing. [src:pagedattention-2023] [src:vllm-prefix-caching]
 
 ## How to do it
 
-1. Compute each RoPE pair's wavelength `lambda_i = 2 * pi / theta_i` against `L_train` to partition dimensions into YaRN's three bands: short wavelengths that complete many cycles (unscaled), long wavelengths spanning partial cycles (interpolated by `s`), and intermediate wavelengths (linearly blended between the two). [src:yarn-2023]
+1. Compare each RoPE pair's wavelength `lambda_i = 2 * pi / theta_i` with `L_train`. With YaRN's settings for Llama, a pair that turns more than 32 times within `L_train` stays unscaled, one that turns less than once is slowed by the full `s`, and those between are blended linearly. [src:yarn-2023]
 2. When deploying Sliding-Window Attention with window `W`, implement a fixed-size rolling KV ring buffer of length `W` per layer using modulo indexing `pos % W` so memory stays `O(W)` on long streams. [src:mistral-2023]
-3. Choose a PagedAttention block size `B` (commonly `16` or `32` tokens) balancing low internal fragmentation (`<= B - 1` wasted slots per sequence) against GPU block-table lookup and kernel coalescing overhead. [src:pagedattention-2023]
-4. Place deterministic, byte-identical static system instructions and shared documents before per-request variables so prefix caches (block-hash tables or radix trees) can match and share those leading KV blocks across requests with identical prefixes. [src:sglang-2024]
-5. Evaluate long-context models with needle-in-a-haystack retrieval across all depths and context positions, not average perplexity alone, because sliding-window or poorly scaled RoPE layers can show smooth perplexity while missing distant facts. [src:yarn-2023] [src:mistral-2023]
+3. Choose a PagedAttention block size `B` (commonly `16` or `32` tokens) balancing low internal fragmentation (`<= B - 1` wasted slots per sequence) against the GPU's parallelism, which very small blocks leave partly unused. [src:pagedattention-2023]
+4. Place byte-identical static system instructions and shared documents before per-request variables, so the prefix cache can share the leading full blocks across requests. [src:sglang-2024] [src:vllm-prefix-caching] [src:pagedattention-2023]
+5. Evaluate long-context models with needle-in-a-haystack retrieval across all depths and context positions, not average perplexity alone, because perplexity averages over all tokens and hides the few that need the long context, and a sliding-window model can fail the needle test. [src:longppl-2024] [src:retrieval-head-2024]
 
 ## Worked example
 
@@ -130,13 +151,13 @@ Compute RoPE angles via `m * base^(-2*i / d)` and extend beyond `L_train` with N
     Angles at m=4096 (rad) | PI : [1024.0, 102.4, 10.24, 1.02]
     Angles at m=4096 (rad) | NTK: [4096.0, 258.03, 16.25, 1.02]
     KV slots: actual=2224 | contig=16384 | paged(B=16)=2240 | paged+prefix=1472
-  text: At position `m = 4096`, Linear PI compresses every RoPE frequency by `4x` (shrinking the highest-frequency pair from `4096.0` to `1024.0` rad), whereas NTK-aware scaling keeps the highest-frequency local pair at `4096.0` rad while compressing the lowest-frequency pair to `1.02` rad, matching PI at the long-wavelength end. Across the 4 requests (`2224` total tokens), contiguous `max_seq_len = 4096` allocation reserves `16384` slots, PagedAttention (`B = 16`) uses `2240` slots (only `16` wasted slots total), and sharing the 256-token system prefix drops physical slots to `1472`. [src:yarn-2023] [src:pagedattention-2023] [src:sglang-2024]
+  text: At position `m = 4096`, Linear PI compresses every RoPE frequency by `4x` (shrinking the highest-frequency pair from `4096.0` to `1024.0` rad), whereas NTK-aware scaling keeps the highest-frequency local pair at `4096.0` rad while compressing the lowest-frequency pair to `1.02` rad, matching PI at the long-wavelength end. Across the 4 requests (`2224` total tokens), contiguous `max_seq_len = 4096` allocation reserves `16384` slots, PagedAttention (`B = 16`) uses `2240` slots (only `16` wasted slots total), and sharing the 256-token system prefix drops physical slots to `1472`.
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Compare KV cache memory layouts and long-context mechanisms [src:mistral-2023] [src:pagedattention-2023] [src:sglang-2024]
+caption: Compare KV cache memory layouts and long-context mechanisms
 columns:
 - Mechanism
 - KV memory layout
@@ -146,27 +167,27 @@ rows:
   - Contiguous max_seq_len buffer
   - One flat slice of max_seq_len per request
   - Reserving equally sized max_seq_len slices causes high internal fragmentation when actual lengths vary; external fragmentation arises when contiguous reservation sizes vary
-  text: Simple pointer arithmetic, though Kwon et al.'s experiments measured 60% to 80% unused space within allocated KV-cache memory. [src:pagedattention-2023]
+  text: Fits deep learning frameworks that want each tensor in one contiguous stretch; in Kwon et al.'s experiments, the baseline that always reserved the model's maximum length held token states in only 20.4% of its KV-cache memory. [src:pagedattention-2023]
 - cells:
   - Sliding-Window Attention
   - Fixed rolling ring buffer of W slots per layer
   - Constant O(W) per-layer KV memory; indirect multi-hop recall beyond W tokens
-  text: Information older than W tokens must be compressed into intermediate hidden states and relayed hop by hop across stacked layers, which degrades exact verbatim recall compared to direct full-context attention. [src:mistral-2023]
+  text: Information older than W tokens reaches the current token only through the stacked layers, at most W tokens further a layer; Mistral 7B v0.1 failed a needle-in-a-haystack test with this window and passed it with full attention in v0.2. [src:mistral-2023] [src:retrieval-head-2024]
 - cells:
   - PagedAttention
   - Non-contiguous B-token blocks + block table
   - Bounds internal waste to `<= B - 1` tokens per request; adds block-table indirection in attention kernel
-  text: Removes external fragmentation because every physical block has identical size. [src:pagedattention-2023]
+  text: A growing sequence takes one more free block from anywhere in the pool, so no cached token has to move. [src:pagedattention-2023]
 - cells:
   - Prefix caching / RadixAttention
-  - Reference-counted shared prefix blocks (copy-on-write)
-  - Reuses KV blocks and skips prefill for shared prefixes; requires byte-identical prefix tokens
-  text: Differing timestamps or user IDs prevent KV block reuse from the first differing token onward (any identical cacheable prefix before that token can still hit). [src:sglang-2024]
+  - Shared prefix blocks, read-only; new tokens go into new blocks
+  - Skips prefill for shared prefixes; needs identical tokens, and in vLLM a full block of them
+  text: Differing timestamps or user IDs prevent KV block reuse from the first differing token onward (any identical cacheable prefix before that token can still hit). [src:sglang-2024] [src:vllm-prefix-caching]
 ```
 
 ## The trap
 
-Placing a per-request timestamp, UUID, or user-specific variable at the start of a system prompt prevents prefix caching from sharing subsequent blocks: because autoregressive attention is causal, changing token `0` alters every subsequent key-value vector even when the remaining thousands of prompt tokens are identical. [src:sglang-2024]
+Placing a per-request timestamp, UUID, or user-specific variable at the start of a system prompt prevents prefix caching from sharing subsequent blocks: a cached block is reused only when its own tokens and all tokens before it are identical, because key and value vectors can depend on every earlier token. A changed token `0` therefore rules out reuse even when the remaining thousands of prompt tokens match. [src:pagedattention-2023] [src:vllm-prefix-caching] [src:sglang-2024]
 
 ## Quick checks
 
@@ -174,16 +195,16 @@ Placing a per-request timestamp, UUID, or user-specific variable at the start of
 - id: transformers-and-llms/inference-kv-cache-quantization-and-long-context/long-context-rope-scaling-and-paged-attention/ntk-yarn-vs-linear-pi
   q: Why do NTK-aware scaling and YaRN scale low-frequency RoPE dimensions more heavily than high-frequency dimensions when extending context length?
   a: High-frequency dimensions complete many full rotations within `L_train` and encode fine local token distances, so scaling them uniformly crowds nearby tokens; low-frequency dimensions span the full window and are the pairs that hit out-of-distribution angles past `L_train`.
-  why: Partitioning scaling by wavelength preserves local position resolution while keeping global phases inside the trained range.
+  why: Nearby tokens are told apart by the short wavelengths, so leaving those almost unscaled keeps local order readable; the longest wavelengths are slowed by the full factor `s`.
   cite: yarn-2023
 - id: transformers-and-llms/inference-kv-cache-quantization-and-long-context/long-context-rope-scaling-and-paged-attention/swa-receptive-field
   q: In a 32-layer Transformer where every layer uses Sliding-Window Attention with window `W = 4096` (including the current token), what is the maximum per-layer KV buffer size and the maximum multi-layer receptive field?
   a: Each layer stores at most `W = 4096` token slots in its rolling KV buffer. Because each layer attends to the current token plus `W - 1 = 4095` earlier positions, stacking 32 layers gives a maximum receptive field of `1 + 32 * (4096 - 1) = 131,041` tokens.
-  why: Each of the 32 layers extends reach by `W - 1 = 4095` earlier positions from the previous layer's hidden states, plus 1 for the current position.
+  why: The earliest position that a token reads in one layer already carries what that position read in the layer below, so every layer adds `W - 1 = 4095` positions.
   cite: mistral-2023
 - id: transformers-and-llms/inference-kv-cache-quantization-and-long-context/long-context-rope-scaling-and-paged-attention/paged-internal-waste-bound
   q: With PagedAttention using block size `B = 16`, what is the maximum number of unused KV token slots wasted per active sequence, and why is external fragmentation zero?
   a: At most `B - 1 = 15` slots are unused in the sequence's final partially filled block; external fragmentation is zero because all physical blocks in the pool are fixed, uniform size `B` and need not be contiguous.
-  why: Fixed-size block paging allocates any free physical block to any sequence's logical block table.
+  why: With contiguous buffers of different sizes, a free gap can be too small for the next request. Here any free block fits any sequence.
   cite: pagedattention-2023
 ```

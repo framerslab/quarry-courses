@@ -28,6 +28,18 @@ quarry:
     url: https://en.wikipedia.org/wiki/Flip-flop_(electronics)
     accessed: "2026-12-07"
     license: CC BY-SA 4.0
+  - id: uvm-clock
+    publisher: Clayton Cafiero, University of Vermont
+    title: 'CS 2210 Computer Organization: Clock'
+    url: https://www.uvm.edu/~cbcafier/cs2210/content/05_cpu_alu/clock.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
+  - id: wp-synchronous-circuit
+    publisher: Wikipedia contributors
+    title: 'Wikipedia: Synchronous circuit'
+    url: https://en.wikipedia.org/wiki/Synchronous_circuit
+    accessed: "2026-12-25"
+    license: CC BY-SA 4.0
 ---
 
 # Store a bit when the clock rises
@@ -36,15 +48,15 @@ quarry:
 
 A photograph keeps what was in front of the camera at the moment the shutter clicked, whatever moves after.
 
-A **clock signal** goes between a high and a low state at a steady rate and is used like a metronome to keep the parts of a digital circuit in step. [src:wp-clock-signal] Its **rising edge** is the moment it goes from low to high. [src:wp-clock-signal] A **D flip-flop** captures the value of its input D at the rising edge of the clock, and that value becomes its output Q; at other times Q does not change. [src:wp-flip-flop]
+A **clock signal** goes between a high and a low state at a steady rate and is used like a metronome to keep the parts of a digital circuit in step. [src:wp-clock-signal] Its **rising edge** is the moment it goes from low to high. [src:uvm-clock] A **D flip-flop** captures the value of its input D at the rising edge of the clock, and that value becomes its output Q; at other times Q does not change. [src:wp-flip-flop]
 
 Remember one sentence: Q takes D's value at each rising edge and keeps it until the next one. To look it up, see Wikipedia's article Flip-flop (electronics), section D flip-flop. [src:wp-flip-flop]
 
 ## Picture
 
 ```quarry-visual
-caption: A D flip-flop over four moments of the clock [src:wp-flip-flop]
-alt: A table of four moments of a D flip-flop, starting with Q = 0. The clock rises with D = 1, and Q becomes 1. The clock is high and D changes to 0, and Q stays 1. The clock falls with D = 0, and Q stays 1. The clock rises with D = 0, and Q becomes 0. The fourth row is marked. [src:wp-flip-flop]
+caption: A D flip-flop over four moments of the clock
+alt: A table of four moments of a D flip-flop, starting with Q = 0. The clock rises with D = 1, and Q becomes 1. The clock is high and D changes to 0, and Q stays 1. The clock falls with D = 0, and Q stays 1. The clock rises with D = 0, and Q becomes 0. The fourth row is marked.
 drawing:
   kind: value_rows
   params:
@@ -67,14 +79,14 @@ drawing:
       - "0"
     focus:
     - 4
-  alt: A table of four moments of a D flip-flop, starting with Q = 0. The clock rises with D = 1, and Q becomes 1. The clock is high and D changes to 0, and Q stays 1. The clock falls with D = 0, and Q stays 1. The clock rises with D = 0, and Q becomes 0. The fourth row is marked. [src:wp-flip-flop]
+  alt: A table of four moments of a D flip-flop, starting with Q = 0. The clock rises with D = 1, and Q becomes 1. The clock is high and D changes to 0, and Q stays 1. The clock falls with D = 0, and Q stays 1. The clock rises with D = 0, and Q becomes 0. The fourth row is marked.
 ```
 
 ![A table of four moments of a D flip-flop, starting with Q = 0. The clock rises with D = 1, and Q becomes 1. The clock is high and D changes to 0, and Q stays 1. The clock falls with D = 0, and Q stays 1. The clock rises with D = 0, and Q becomes 0. The fourth row is marked.](./assets/diagrams/store-a-bit-when-the-clock-rises-picture-1.svg)
 
 ## Why it works
 
-A flip-flop ignores its inputs except when the clock changes, so every flip-flop on one clock changes at the same moment, and a circuit's gates have the time between edges to settle. [src:wp-flip-flop] [src:wp-clock-signal]
+A flip-flop ignores its inputs except when the clock changes, so every flip-flop on one clock changes at the same moment, and a circuit's gates have the time between edges to settle. [src:wp-flip-flop] [src:wp-synchronous-circuit]
 
 A latch with an enable input is different: while it is enabled it is transparent, and its output follows its input the whole time. [src:wp-flip-flop] A D flip-flop can be built from two such latches in a row, enabled on opposite halves of the clock. [src:wp-flip-flop]
 
@@ -91,7 +103,7 @@ At each rising edge of the clock, a D flip-flop's Q becomes the value of D; betw
 ## Trace
 
 ```quarry-trace
-caption: Trace a D flip-flop that starts with Q = 0 [src:wp-flip-flop]
+caption: Trace a D flip-flop that starts with Q = 0
 columns:
 - Clock, D
 - Q before
@@ -123,7 +135,7 @@ rows:
 
 A D flip-flop does not follow D while the clock is high: in the fourth row of the trace D is 1 and the clock is high, and Q stays 0 until the next rising edge. [src:wp-flip-flop] A transparent latch, by contrast, would follow D while enabled. [src:wp-flip-flop]
 
-Some flip-flops change on the falling edge, from high to low, instead; this unit's flip-flops change on the rising edge. [src:wp-flip-flop]
+Some flip-flops change on the falling edge, from high to low, instead; this unit's flip-flops change on the rising edge. [src:wp-flip-flop] [src:uvm-clock]
 
 ## Quick checks
 
@@ -137,5 +149,5 @@ Some flip-flops change on the falling edge, from high to low, instead; this unit
   q: What is the rising edge of a clock signal?
   a: The moment the clock goes from low to high.
   why: A clock goes between a low and a high state, and the rising edge is the change from low to high.
-  cite: wp-clock-signal
+  cite: uvm-clock
 ```

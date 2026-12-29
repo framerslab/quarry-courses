@@ -19,8 +19,8 @@ quarry:
   - id: fg-process
     publisher: University of Canterbury Computer Science Education Research Group
     title: 'Computer Science Field Guide: Programming Languages, 3.4 How does the computer process your program?'
-    url: https://www.csfieldguide.org.nz/en/chapters/programming-languages/how-does-the-computer-process-your-program/
-    accessed: "2026-12-05"
+    url: https://github.com/uccser/cs-field-guide/blob/develop/csfieldguide/chapters/content/en/programming-languages/sections/how-does-the-computer-process-your-program.md
+    accessed: "2026-12-25"
     license: CC BY-SA 4.0
   - id: wp-interpreter
     publisher: Wikipedia contributors
@@ -36,9 +36,11 @@ quarry:
 
 A printed timetable is made once and kept; a guide beside you works out each step again on every trip.
 
-This lesson runs the same two-line program, `c = a + b` and `d = c + c`, through the unit's own compiler and its own interpreter. The cell numbers and codes in this lesson follow rules this unit and the previous one made up for practice, so no source is cited for them. The compiler leaves seven instructions in cells 0 to 6, and the Pocket computer can run them again on new numbers with no compiler present. The interpreter keeps no instructions, so every run needs the interpreter and the two lines again. In the Field Guide's account, a program in machine code can be handed to people who have no interpreter for its language, without giving them its **source code**, the program text the programmer writes. [src:fg-process] It adds that most modern languages mix the two: most Java programs are compiled to an intermediate language, **bytecode**, which an interpreter then runs. [src:fg-process]
+This lesson runs the same two-line program, `c = a + b` and `d = c + c`, through the unit's own compiler and its own interpreter. The cell numbers and codes in this lesson follow rules this unit and the previous one made up for practice, so no source is cited for them. The compiler leaves seven instructions in cells 0 to 6, and the Pocket computer can run them again on new numbers with no compiler present. The interpreter keeps no instructions, so every run needs the interpreter and the two lines again.
 
-Remember one sentence: the unit's compiler leaves machine code behind; its interpreter leaves only the results. To look it up, see section 3.4 of the Field Guide's chapter on programming languages. [src:fg-process]
+In the Field Guide's account, a program in machine code can be handed to people who have no interpreter for its language, without giving them its **source code**, the program text the programmer writes. [src:fg-process] It adds that most modern languages mix the two: most Java programs are compiled to an intermediate language, **bytecode**, which an interpreter then runs. [src:fg-process]
+
+Remember one sentence: the unit's compiler leaves machine code behind; its interpreter leaves only the results. To look it up, see section 3.4 of the Field Guide's chapter on programming languages.
 
 ## Picture
 

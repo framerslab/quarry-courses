@@ -76,20 +76,18 @@ Boxing Canada's manual has a boxer keep the knees flexed, keep an adequate base 
 ## Worked example
 
 ```quarry-example
-title: Say the types and the three things
-q: Without moving, say aloud the two types of balance Boxing Canada's manual names and the three things it says a boxer does for balance, then check each answer against the steps below [src:boxing-canada-manual-balance-concepts].
+title: Which balance, and what is missing
+q: Each step below describes a boxer. Say which type of balance the moment needs, or which of the three things for balance is missing, then check the answer in the step [src:boxing-canada-manual-balance-concepts].
 steps:
-- do: 'Say the first type: static balance, control of the body while it is still [src:boxing-canada-manual-balance-concepts].'
-  because: The manual's example of static balance is a boxer getting set to drive a punch [src:boxing-canada-manual-balance-concepts].
-- do: 'Say the second type: dynamic balance, control of the body while it moves [src:boxing-canada-manual-balance-concepts].'
-  because: The manual's example of dynamic balance is a boxer moving the body to get out of the way of a punch [src:boxing-canada-manual-balance-concepts].
-- do: 'Say the first thing: flex the knees [src:boxing-canada-manual-balance-concepts].'
-  because: The manual says a boxer with straight legs cannot keep proper balance [src:boxing-canada-manual-balance-concepts].
-- do: 'Say the second thing: keep an adequate base, with a sufficient gap between the feet and one foot ahead of the other [src:boxing-canada-manual-balance-concepts].'
-  because: The manual says a boxer with the feet close together cannot keep proper balance [src:boxing-canada-manual-balance-concepts].
-- do: 'Say the third thing: when moving, slide with the knees flexed instead of hopping [src:boxing-canada-manual-balance-concepts].'
-  because: The manual names sliding, not hopping, as how a boxer moves for balance [src:boxing-canada-manual-balance-concepts].
-a: 'Each answer matches a step: static and dynamic balance, then flexed knees, an adequate base with a gap and one foot ahead, and sliding instead of hopping [src:boxing-canada-manual-balance-concepts].'
+- do: A boxer stays still in the stance, getting set to drive a punch. The answer is static balance [src:boxing-canada-manual-balance-concepts].
+  because: The body is under control while it is still, and this is the manual's own example of static balance [src:boxing-canada-manual-balance-concepts].
+- do: A boxer moves the body out of the way of a punch and stays in control. The answer is dynamic balance [src:boxing-canada-manual-balance-concepts].
+  because: The body is under control while it moves, and this is the manual's example of dynamic balance [src:boxing-canada-manual-balance-concepts].
+- do: A boxer moves forward with both knees bent, and hops at every step. What is missing is the slide [src:boxing-canada-manual-balance-concepts].
+  because: The manual has a boxer slide with the knees flexed when moving, instead of hopping [src:boxing-canada-manual-balance-concepts].
+- do: A boxer stands with straight legs and the feet side by side, close together. Two things are missing, the bent knees and the base, which is a gap between the feet with one foot ahead of the other [src:boxing-canada-manual-balance-concepts].
+  because: The manual says a boxer with straight legs and the feet close together cannot keep proper balance [src:boxing-canada-manual-balance-concepts].
+a: Static balance, then dynamic balance, then the slide, and last the bent knees and the base [src:boxing-canada-manual-balance-concepts].
 id: boxing/stance-and-footwork/balance/example
 ```
 

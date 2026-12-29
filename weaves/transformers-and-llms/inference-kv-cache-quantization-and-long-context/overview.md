@@ -36,7 +36,7 @@ Account for prefill and decode hardware bottlenecks with exact KV-cache memory f
   plain: Stored key and value attention tensors from earlier tokens across all layers so autoregressive decoding reuses past projections instead of recomputing them.
 - id: arithmetic-intensity
   term: arithmetic intensity
-  plain: The ratio of floating-point operations to memory bytes transferred (FLOPs per byte), identifying whether a kernel hits compute limits or memory-bandwidth limits.
+  plain: The ratio of floating-point operations to memory bytes transferred (FLOPs per byte), which shows whether compute or memory bandwidth sets the lower speed ceiling for a kernel.
 - id: nucleus-sampling
   term: nucleus (top-p) sampling
   plain: Truncating the sorted next-token probability distribution to the smallest prefix whose cumulative mass reaches at least p, then renormalizing and sampling.

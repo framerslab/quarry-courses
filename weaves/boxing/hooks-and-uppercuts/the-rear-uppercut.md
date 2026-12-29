@@ -54,7 +54,7 @@ caption: Each line comes from England Boxing's handbook, page 78. [src:england-b
 
 ## Why it works
 
-England Boxing's handbook has the uppercut start with a shift of weight, from a mobile upper body and head over a base of good balance. [src:england-boxing-handbook-rear-uppercut] In the handbook, the weight moves onto the rear foot first, and after that the legs and hips drive up. [src:england-boxing-handbook-rear-uppercut]
+England Boxing's handbook has the uppercut start with a shift of weight, from a mobile upper body and head over a base of good balance. [src:england-boxing-handbook-rear-uppercut] Without the drive of the legs and hips, the handbook calls it an arm punch. [src:england-boxing-handbook-rear-uppercut]
 
 ## The rule
 
@@ -63,7 +63,7 @@ England Boxing's handbook throws the rear uppercut from the guard: the weight mo
 ## How to do it
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
-2. Stand in your guard facing a mirror, and throw every rear uppercut slowly into the air, with no bag: England Boxing's handbook says novices do not hit punch bags until they have had some basic coaching in punching technique. [src:england-boxing-handbook-punch-bags]
+2. Stand in your guard facing a mirror, and throw every rear uppercut slowly into the air, with no bag. Leave bags for a club, after some basic coaching in punching technique. [src:england-boxing-handbook-punch-bags]
 3. Move your weight onto your rear foot as the rear wrist turns the palm to face inward.
 4. Keep the rear knee slightly bent and let the rear heel lift.
 5. Drive up with the legs and hips, and raise the forearm, kept upright, in a short punch.

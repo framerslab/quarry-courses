@@ -33,13 +33,13 @@ Understand how autoregressive language models split text into subword tokens, at
 ```quarry-vocab
 - id: bpe-tokenization
   term: Byte-Pair Encoding (BPE)
-  plain: A subword tokenization algorithm that iteratively merges frequent adjacent byte or character pairs into vocabulary tokens so common words stay single tokens while rare strings split cleanly.
+  plain: A subword tokenization algorithm that iteratively merges frequent adjacent byte or character pairs into vocabulary tokens, so common words often become one token while rare strings split into several.
 - id: context-window
   term: context window
-  plain: The maximum total number of input and generated tokens a foundation model can process in one request.
+  plain: The maximum number of tokens, input and generated together, that a foundation model can handle in one request.
 - id: temperature
   term: temperature
-  plain: 'A decoding divisor applied to next-token logits before softmax: low values sharpen probability onto top tokens, while high values flatten the distribution for more variety.'
+  plain: A positive number that next-token logits are divided by before softmax. Values below 1 shift probability onto the top tokens, and values above 1 spread it out. A setting of 0 stands for picking the top token without sampling.
 - id: top-p-sampling
   term: top-p (nucleus) sampling
   plain: A decoding filter that keeps only the smallest set of highest-probability tokens whose cumulative probability reaches p before sampling.
@@ -48,5 +48,5 @@ Understand how autoregressive language models split text into subword tokens, at
   plain: Supplying a handful of worked input-output examples inside the prompt to steer format, edge-case handling, and label boundaries without changing model weights.
 - id: constrained-decoding
   term: constrained decoding
-  plain: Masking invalid next-token logits during generation so every emitted token conforms to a grammar or JSON Schema.
+  plain: Masking, at each generation step, the next tokens that a grammar or JSON Schema does not allow.
 ```

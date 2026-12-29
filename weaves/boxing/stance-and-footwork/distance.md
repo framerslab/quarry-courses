@@ -63,10 +63,9 @@ AIBA's coaches manual sets three distances [src:aiba-coaches-manual-distances]. 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
 2. Stand alone in your guard in front of a mirror, and picture an opponent at long distance, out of reach [src:aiba-coaches-manual-distances].
 3. At long distance, step forward as you throw a jab, then step back out again [src:aiba-coaches-manual-distances].
-4. Picture the opponent closer, at medium distance, and throw a jab and a straight rear hand without a step, the arms not fully extended [src:aiba-coaches-manual-distances].
+4. Picture the opponent closer, at medium distance, and throw a jab and a straight rear hand without a step, the arms not fully extended [src:aiba-coaches-manual-distances]. Keep your guard active between the punches, as Boxing Australia's manual has it at this distance [src:boxing-australia-manual-distance].
 5. Picture the opponent at short distance, the gloves almost touching, and throw short hooks and uppercuts slowly in the air [src:aiba-coaches-manual-distances] [src:boxing-australia-manual-distance].
-6. Keep an active guard at each distance [src:boxing-australia-manual-distance].
-7. Step back out to long distance before you start again.
+6. Come back to your guard after the punches at each distance, and step back out to long distance before you start again.
 
 ## Worked example
 

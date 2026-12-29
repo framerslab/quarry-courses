@@ -25,7 +25,7 @@ quarry:
 
 ## The story
 
-Measure AI applications rigorously before changing prompts or weights: build golden datasets with deterministic assertions and retrieval metrics, calibrate LLM-as-judge rubrics behind CI regression gates, and decide cleanly among prompting, RAG, and SFT or LoRA fine-tuning.
+Measure AI applications rigorously before changing prompts or weights: build golden datasets with deterministic assertions and retrieval metrics, calibrate LLM-as-judge rubrics behind CI regression gates, and choose among prompting, RAG, and fine-tuning.
 
 ## Vocabulary
 
@@ -35,16 +35,16 @@ Measure AI applications rigorously before changing prompts or weights: build gol
   plain: A curated, versioned collection of real user inputs, edge cases, and expected answers or rubrics used to measure quality on the same inputs across changes.
 - id: recall-at-k
   term: Recall@k
-  plain: The fraction of relevant documents for a query retrieved inside the top k results (which equals a binary hit or miss when each query has one relevant document).
+  plain: The fraction of a query's relevant documents that appear in the top k results. With one relevant document per query it is a hit or a miss.
 - id: mrr
   term: Mean Reciprocal Rank (MRR)
-  plain: The average of 1 / rank of the first relevant result across queries, rewarding retrievers that place the right chunk at rank 1 rather than rank 5.
+  plain: The average over queries of 1 / rank of the first relevant result, with 0 for a miss, so a relevant chunk at rank 1 counts more than one at rank 5.
 - id: llm-as-judge
   term: LLM-as-judge
-  plain: Using a calibrated language model with a concrete rubric to grade open-ended outputs at scale when exact string matching is too rigid.
+  plain: Using a language model with a concrete rubric to grade open-ended outputs that code cannot check, after comparing its verdicts with human labels.
 - id: sft
   term: supervised fine-tuning (SFT)
-  plain: Post-training a foundation model on curated input-output demonstrations to specialize its formatting, style, domain jargon, or latency profile.
+  plain: Training a foundation model further on curated input-output examples, for example to fix its format, style, or domain language.
 - id: lora
   term: LoRA (Low-Rank Adaptation)
   plain: A parameter-efficient fine-tuning method that freezes base model weights and trains small low-rank adapter matrices added to selected weight layers.

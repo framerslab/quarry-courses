@@ -96,7 +96,7 @@ This unit covers the two straight punches to the body and the elbow block, gone 
 - term: medical card
   plain: The card that England Boxing's coaching handbook calls best practice for a boxer to hold before taking part in open sparring [src:england-boxing-handbook-sparring].
   like: Like a pass you have ready before you step in.
-  example: Following what England Boxing's handbook calls best practice, the boxer has a suitable medical card before taking part in open sparring [src:england-boxing-handbook-sparring].
+  example: In England Boxing's 2026 rule book, every boxer who spars has completed an annual medical and been declared fit to box by a doctor [src:england-boxing-rules-2026-sparring].
   visual:
     kind: note
     params:
@@ -104,7 +104,7 @@ This unit covers the two straight punches to the body and the elbow block, gone 
       - The boxer's medical card
       - Whether it suits the boxer
       - 'When it matters: before open sparring'
-    caption: England Boxing's handbook calls it best practice to take part in open sparring only with a suitable medical card [src:england-boxing-handbook-sparring].
+    caption: What to check about a medical card, from England Boxing's handbook [src:england-boxing-handbook-sparring].
   id: boxing/going-further-in-a-club/term/medical-card
 - term: "16-ounce gloves"
   plain: 'Boxing gloves that weigh 16 ounces: one of the three weights Boxing Canada''s 2016 manual gives for sparring gloves, beside 14 and 18 ounces [src:boxing-canada-manual-kit]. One coach''s guide says to use 16-ounce gloves for sparring every time [src:expertboxing-guide-equipment].'

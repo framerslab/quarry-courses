@@ -19,8 +19,8 @@ quarry:
   - id: fg-machine-code
     publisher: University of Canterbury Computer Science Education Research Group
     title: 'Computer Science Field Guide: Programming Languages, 3.2 Machine code (low level languages)'
-    url: https://www.csfieldguide.org.nz/en/chapters/programming-languages/machine-code/
-    accessed: "2026-12-05"
+    url: https://github.com/uccser/cs-field-guide/blob/develop/csfieldguide/chapters/content/en/programming-languages/sections/machine-code.md
+    accessed: "2026-12-25"
     license: CC BY-SA 4.0
   - id: wp-high-level-language
     publisher: Wikipedia contributors
@@ -34,12 +34,18 @@ quarry:
     url: https://en.wikipedia.org/wiki/Compiler
     accessed: "2026-12-05"
     license: CC BY-SA 4.0
-  - id: fg-process
-    publisher: University of Canterbury Computer Science Education Research Group
-    title: 'Computer Science Field Guide: Programming Languages, 3.4 How does the computer process your program?'
-    url: https://www.csfieldguide.org.nz/en/chapters/programming-languages/how-does-the-computer-process-your-program/
-    accessed: "2026-12-05"
+  - id: wp-machine-code
+    publisher: Wikipedia contributors
+    title: 'Wikipedia: Machine code'
+    url: https://en.wikipedia.org/wiki/Machine_code
+    accessed: "2026-12-25"
     license: CC BY-SA 4.0
+  - id: think-java-compiling
+    publisher: Allen Downey and Chris Mayfield
+    title: 'Think Java, 2nd edition: 1.4 Compiling Java Programs'
+    url: https://chrismayfield.github.io/ThinkJava2/ch01.html#compiling-java-programs
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
 ---
 
 # Translate one line for two machines
@@ -50,7 +56,7 @@ A recipe written in words can be followed in any kitchen; the knob settings that
 
 Every computer has its own machine code, its **instruction set**. [src:fg-machine-code] Machine code is tied to the instruction set of one kind of machine, and high-level languages let the same program be written without those details. [src:wp-high-level-language] The cell numbers and codes in this lesson follow rules this unit and the previous one made up for practice, so no source is cited for them. This unit invents a second machine, Pocket B, whose rules are the unit's own: it has the five instructions the line programs use, but other operation codes: LOAD is 1000, ADD 1001, SUB 1010, STORE 1011 and HALT 1111. The Pocket computer's codes are LOAD 0001, ADD 0010, SUB 0011, STORE 0100 and HALT 0000. The line `c = a + b` is the same for both machines; its bits are not.
 
-Remember one sentence: one source line, one translation for each machine. To look it up, see section 3.2 of the Field Guide's chapter on programming languages. [src:fg-machine-code]
+Remember one sentence: one source line, one translation for each machine. To look it up, see section 1.4 of Think Java, by Allen Downey and Chris Mayfield. [src:think-java-compiling]
 
 ## Picture
 
@@ -85,11 +91,11 @@ drawing:
 
 By this unit's rules, both machines read the first 4 bits of an instruction as its operation code, but they give the codes different meanings: 0001 is LOAD on the Pocket computer, while Pocket B has no instruction with that code. Machine code written for one machine does the wrong thing, or nothing, on the other.
 
-So machine code has to be produced for each kind of processor a program runs on; a **cross-compiler** produces code for a different processor or operating system from the one it runs on. [src:wp-compiler] In this unit, the line `c = a - b` is written once and translated for each machine.
+So machine code has to be produced for each kind of processor a program runs on; [src:think-java-compiling] a **cross-compiler** produces code for a different processor or operating system from the one it runs on. [src:wp-compiler] In this unit, the line `c = a - b` is written once and translated for each machine.
 
 ## The rule
 
-Each kind of processor has its own instruction set, so the same high-level line becomes different machine code on different machines. [src:fg-machine-code] [src:wp-high-level-language] In this unit, Pocket B's codes are LOAD 1000, ADD 1001, SUB 1010, STORE 1011 and HALT 1111, and its address bits are read as on the Pocket computer.
+Each kind of processor has its own instruction set, so the same high-level line becomes different machine code on different machines. [src:wp-machine-code] [src:think-java-compiling] In this unit, Pocket B's codes are LOAD 1000, ADD 1001, SUB 1010, STORE 1011 and HALT 1111, and its address bits are read as on the Pocket computer.
 
 ## How to do it
 
@@ -134,7 +140,7 @@ rows:
 
 Copying the Pocket computer's bits to Pocket B does not run the program there: Pocket B reads 0001 as no instruction at all.
 
-The source line does not change between machines; only its translation does. A programmer who writes `c = a - b` writes it once. [src:wp-high-level-language]
+The source line does not change between machines; only its translation does. [src:wp-high-level-language] [src:think-java-compiling] A programmer who writes `c = a - b` writes it once.
 
 ## Quick checks
 
@@ -148,5 +154,5 @@ The source line does not change between machines; only its translation does. A p
   q: A program in the line language runs on the Pocket computer and on Pocket B. Is its source text the same for both, or is its machine code the same?
   a: Its source text is the same; its machine code differs.
   why: Each machine has its own instruction set, so the same line is translated into different bits for each.
-  cite: fg-machine-code
+  cite: think-java-compiling
 ```

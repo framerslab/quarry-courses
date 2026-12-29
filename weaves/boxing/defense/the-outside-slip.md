@@ -52,7 +52,7 @@ caption: The outside slip as England Boxing's handbook describes it [src:england
 
 ## Why it works
 
-England Boxing's handbook has the outside slip learned before the inside slip, because the outside slip takes the defender outside the line of the attacking punch [src:england-boxing-handbook-slip]. The handbook calls the inside slip a more advanced move that is not for beginners [src:england-boxing-handbook-slip]. In the handbook's words, the inside slip puts the defender inside the line of the punch, within the attacker's range and within reach of the attacker's free hand, so it has to be linked to a counter [src:england-boxing-handbook-slip]. The handbook also says slipping movements are small and keep the defender's balanced position [src:england-boxing-handbook-slip]. Boxing Canada's manual lists slip technique as a skill of its Train to Box stage, along with parry technique [src:boxing-canada-manual-train-to-box].
+England Boxing's handbook has the outside slip learned before the inside slip, because the outside slip takes the defender outside the line of the attacking punch [src:england-boxing-handbook-slip]. The handbook also says slipping movements are small and keep the defender's balanced position [src:england-boxing-handbook-slip]. Boxing Canada's manual lists slip technique as a skill of its Train to Box stage, along with parry technique [src:boxing-canada-manual-train-to-box].
 
 ## The rule
 

@@ -62,7 +62,7 @@ caption: Hooks to the body as AIBA's coaches manual describes them [src:aiba-coa
 
 ## Why it works
 
-Boxing Canada's 2016 manual warns that the lead hook to the body asks the lead hand to drop before it goes, which leaves a brief opening for the opponent's rear hand, and it keeps the punch for countering [src:boxing-canada-club-coach-lead-hook-body]. The same manual says the punch needs constant practice, because it only works when it is precise and accurate [src:boxing-canada-club-coach-lead-hook-body]. England Boxing's handbook says novices do not hit punch bags until they have had some basic coaching in punching technique, which is why this lesson throws the punch into the air [src:england-boxing-handbook-punch-bags].
+Boxing Canada's 2016 manual warns that the lead hook to the body asks the lead hand to drop before it goes, which leaves a brief opening for the opponent's rear hand, and it keeps the punch for countering [src:boxing-canada-club-coach-lead-hook-body]. The same manual says the punch needs constant practice, because it only works when it is precise and accurate [src:boxing-canada-club-coach-lead-hook-body].
 
 ## The rule
 
@@ -71,7 +71,7 @@ AIBA's coaches manual throws a hook to the body from the stance with the knees b
 ## How to do it
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
-2. Stand in your guard facing a mirror, and throw each hook slowly into the air, with no bag [src:england-boxing-handbook-punch-bags].
+2. Stand in your guard facing a mirror, and throw each hook slowly into the air, with no bag. Leave bags for a club, after some basic coaching in punching technique [src:england-boxing-handbook-punch-bags].
 3. Bend your knees until your lead shoulder is level with a target on the pictured opponent's body, and let your weight move onto your lead leg [src:aiba-coaches-manual-lead-hook-body].
 4. Swing the lead arm round with the elbow bent close to a right angle and the knuckles pointing at the target, while the rear hand stays firm by your body [src:aiba-coaches-manual-lead-hook-body].
 5. Bring the arm back along the shortest path and return to your stance [src:aiba-coaches-manual-lead-hook-body].

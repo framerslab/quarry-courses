@@ -60,10 +60,28 @@ quarry:
     license: Python Software Foundation License Version 2
   - id: psf-print
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Functions: print'
-    url: https://docs.python.org/3.13/library/functions.html#print
-    accessed: "2026-12-02"
+    title: Python 3.13 Tutorial, 3.2 First Steps Towards Programming
+    url: https://docs.python.org/3.13/tutorial/introduction.html#first-steps-towards-programming
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
+  - id: rfc4180
+    publisher: Internet Engineering Task Force
+    title: RFC 4180, Common Format and MIME Type for Comma-Separated Values (CSV) Files, section 2
+    url: https://www.rfc-editor.org/rfc/rfc4180.html#section-2
+    accessed: "2026-12-25"
+    license: BCP 78
+  - id: atbs-csv
+    publisher: Al Sweigart
+    title: 'Automate the Boring Stuff with Python, 3rd edition, chapter 18: CSV, JSON, and XML Files'
+    url: https://automatetheboringstuff.com/3e/chapter18.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 3.0
+  - id: uvm-elementary-statistics
+    publisher: Clayton Cafiero, University of Vermont
+    title: 'An Introduction to Programming and Computer Science with Python: Elementary statistics'
+    url: https://www.uvm.edu/~cbcafier/cs1210/book/14_data_analysis_and_presentation/elem_stats.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
 ---
 
 # Read CSV rows
@@ -72,15 +90,15 @@ quarry:
 
 A seed list on paper has a heading line and then one line a variety, each with its name and its count.
 
-A **CSV file** stores a table that way: each row, or record, is a line, with commas between the fields (a field in quote marks may hold line breaks, and then its record runs over more than one line). [src:psf-csv-dialects] [src:psf-csv-reader-objects] The `csv` module reads it. `csv.reader` gives each row as a **list of strings**, and `next(reader)` takes one row, such as the header. [src:psf-csv-reader] [src:psf-csv-reader-objects] The csv page says to open the file with `newline=""`. [src:psf-csv-reader]
+A **CSV file** stores a table that way: each row, or record, is a line, with commas between the fields (a field in quote marks may hold line breaks, and then its record runs over more than one line). [src:rfc4180] [src:psf-csv-reader-objects] The `csv` module reads it. `csv.reader` gives each row as a **list of strings**, and `next(reader)` takes one row, such as the header. [src:psf-csv-reader] [src:psf-csv-reader-objects] The csv page says to open the file with `newline=""`. [src:psf-csv-reader]
 
 Remember one sentence: each CSV row comes back as a list of strings. To look it up, see the csv page of the Python 3.13 library reference. [src:psf-csv-reader]
 
 ## Picture
 
 ```quarry-visual
-caption: Each line of seeds.csv and the two strings of the row csv.reader gives for it [src:psf-csv-reader]
-alt: A table of three lines of a CSV file and the two fields of the row csv.reader gives for each. The header line variety,packets gives the strings variety and packets. The line kale,3 gives the strings kale and 3. The line basil,12 gives the strings basil and 12. The kale row is marked. [src:psf-csv-reader]
+caption: Each line of seeds.csv and the two strings of the row csv.reader gives for it
+alt: A table of three lines of a CSV file and the two fields of the row csv.reader gives for each. The header line variety,packets gives the strings variety and packets. The line kale,3 gives the strings kale and 3. The line basil,12 gives the strings basil and 12. The kale row is marked.
 drawing:
   kind: value_rows
   params:
@@ -100,7 +118,7 @@ drawing:
       - '''12'''
     focus:
     - 2
-  alt: A table of three lines of a CSV file and the two fields of the row csv.reader gives for each. The header line variety,packets gives the strings variety and packets. The line kale,3 gives the strings kale and 3. The line basil,12 gives the strings basil and 12. The kale row is marked. [src:psf-csv-reader]
+  alt: A table of three lines of a CSV file and the two fields of the row csv.reader gives for each. The header line variety,packets gives the strings variety and packets. The line kale,3 gives the strings kale and 3. The line basil,12 gives the strings basil and 12. The kale row is marked.
 ```
 
 ![A table of three lines of a CSV file and the two fields of the row csv.reader gives for each. The header line variety,packets gives the strings variety and packets. The line kale,3 gives the strings kale and 3. The line basil,12 gives the strings basil and 12. The kale row is marked.](./assets/diagrams/read-csv-rows-picture-1.svg)
@@ -109,21 +127,21 @@ drawing:
 
 The reader does no conversion: a count such as `3` comes back as the string `'3'`. [src:psf-csv-reader] So a row's fields are reached by index, as in any list, with `row[0]` for the first. [src:psf-lists] `+` on two fields joins their text instead of adding numbers. [src:psf-text]
 
-`next(reader)` returns the next row, so calling it once before the loop takes the header and the loop then starts at the first data row. [src:psf-csv-reader-objects]
+`next(reader)` returns the next row, so calling it once before the loop takes the header and the loop then starts at the first data row. [src:psf-csv-reader-objects] [src:uvm-elementary-statistics]
 
-A field that holds a comma is written inside quote marks, and the reader keeps that comma in the field instead of splitting there. [src:psf-csv-dialects] That is the reason to read CSV with the module rather than cut each line at every comma by hand.
+A field that holds a comma is written inside quote marks, and the reader keeps that comma in the field instead of splitting there. [src:psf-csv-dialects] [src:atbs-csv] That is the reason to read CSV with the module rather than cut each line at every comma by hand.
 
 ## The rule
 
-Open a CSV file with `newline=""` and pass it to `csv.reader`; each row is a list of strings, and `next(reader)` takes one row, such as the header. [src:psf-csv-reader] [src:psf-csv-reader-objects] A quoted field keeps its comma. [src:psf-csv-dialects]
+Open a CSV file with `newline=""` and pass it to `csv.reader`; each row is a list of strings, and `next(reader)` takes one row, such as the header. [src:psf-csv-reader] [src:psf-csv-reader-objects] A quoted field keeps its comma. [src:psf-csv-dialects] [src:atbs-csv]
 
 ## How to do it
 
 1. Write `import csv` at the top of the program; it makes the module available under the name `csv`, as in `csv.reader(f)`. [src:psf-modules]
 2. Open the file with `encoding="utf-8"` and `newline=""`, in a with block. [src:psf-reading-writing-files] [src:psf-csv-reader]
 3. Make the reader with `csv.reader(f)`. [src:psf-csv-reader]
-4. If the first line is a header, take it with `next(reader)`. [src:psf-csv-reader-objects]
-5. Loop over the reader and reach each field by its index. [src:psf-csv-reader] [src:psf-lists]
+4. If the first line is a header, take it with `next(reader)`. [src:psf-csv-reader-objects] [src:uvm-elementary-statistics]
+5. Loop over the reader and reach each field by its index. [src:atbs-csv] [src:psf-lists]
 
 ## Worked example
 
@@ -186,13 +204,13 @@ Open a CSV file with `newline=""` and pass it to `csv.reader`; each row is a lis
   output: |
     ['basil, sweet', '12']
     2
-  text: Run the file. The line holds two commas, but the first is inside quote marks, so the row has two fields, and the first keeps its comma. [src:psf-csv-dialects] [src:psf-csv-reader] `len(row)` gives the number of items in the list. [src:psf-lists]
+  text: Run the file. The line holds two commas, but the first is inside quote marks, so the row has two fields, and the first keeps its comma. [src:psf-csv-dialects] [src:atbs-csv] `len(row)` gives the number of items in the list. [src:psf-lists]
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Trace the program that takes the header first [src:psf-csv-reader-objects]
+caption: Trace the program that takes the header first
 columns:
 - Step
 - Row
@@ -202,12 +220,12 @@ rows:
   - '`next(reader)`, then `print(header)`'
   - header
   - '[''variety'', ''packets'']'
-  text: The first row is taken before the loop and printed as a list. [src:psf-csv-reader-objects]
+  text: The first row is taken before the loop and printed as a list.
 - cells:
   - loop, first pass
   - kale row
   - kale has 3 packets
-  text: '`row[0]` is `''kale''` and `row[1]` is `''3''`. [src:psf-csv-reader]'
+  text: '`row[0]` is `''kale''` and `row[1]` is `''3''`.'
 - cells:
   - loop, second pass
   - basil row
@@ -217,9 +235,9 @@ rows:
 
 ## The trap
 
-Forgetting to take the header makes the loop treat `variety` and `packets` as data. Take it with `next(reader)` first. [src:psf-csv-reader-objects]
+Forgetting to take the header makes the loop treat `variety` and `packets` as data. Take it with `next(reader)` first. [src:psf-csv-reader-objects] [src:uvm-elementary-statistics]
 
-Cutting a line at every comma by hand breaks a quoted field such as `"basil, sweet"` in two. Let the reader split it. [src:psf-csv-dialects]
+Cutting a line at every comma by hand breaks a quoted field such as `"basil, sweet"` in two. Let the reader split it. [src:atbs-csv]
 
 ## Quick checks
 

@@ -83,24 +83,20 @@ Boxing Canada's correction grid checks the stance at a mirror, the lower body fi
 ## Worked example
 
 ```quarry-example
-title: Say the checks, lower body first
-q: Without moving, say aloud the order Boxing Canada's correction grid works through a stance, then the stance and guard points each body gives, and check each answer against the steps [src:boxing-canada-manual-stance-grid].
+title: Find the error in the mirror
+q: Four boxers look at themselves in the mirror. Say which point of the stance or the guard each one misses, then say which part of the body to put right first, and check each answer against the steps [src:boxing-canada-manual-stance-grid].
 steps:
-- do: 'Say the order: the lower body first, then the shoulders, the head and the hands [src:boxing-canada-manual-stance-grid].'
+- do: The first stands with the feet far wider than the shoulders. The answer is a stance that is too wide [src:england-boxing-handbook-stance] [src:boxing-canada-manual-stance-grid].
+  because: England Boxing's handbook sets the feet a little wider than the shoulders and names feet too wide as an error, and Boxing Canada's correction grid lists a stance that is too wide as well [src:england-boxing-handbook-stance] [src:boxing-canada-manual-stance-grid].
+- do: The second has the rear foot flat on the floor. The answer is the rear heel, which is slightly raised [src:england-boxing-handbook-stance].
+  because: England Boxing's handbook names a flat back heel among its stance errors [src:england-boxing-handbook-stance].
+- do: The third holds both hands down at the waist. The answer is hands that are too low [src:england-boxing-handbook-guard].
+  because: England Boxing's handbook bends the elbows until the thumbs are in line with the cheekbones, and it names hands too low among its guard errors [src:england-boxing-handbook-guard].
+- do: The fourth looks into the mirror with the chin in the air. The answer is the look through the eyebrows, with the head still [src:boxing-canada-manual-stance].
+  because: Boxing Canada's manual has the boxer watch the opponent that way so that the chin does not lift, and England Boxing's handbook names the chin in the air as a guard error [src:boxing-canada-manual-stance] [src:england-boxing-handbook-guard].
+- do: One boxer makes all four errors at once. The answer is to start with the lower body, the feet and the rear heel [src:boxing-canada-manual-stance-grid].
   because: Boxing Canada's correction grid works on the lower body first, then on the shoulders, the head and the hands [src:boxing-canada-manual-stance-grid].
-- do: 'Say Boxing Canada''s lower body points: feet at about 45 degrees to the opponent, rear knee flexed more than the front knee [src:boxing-canada-manual-stance-grid].'
-  because: Boxing Canada's correction grid sets those two points for the stance [src:boxing-canada-manual-stance-grid].
-- do: 'Say England Boxing''s stance points: feet a little wider than the shoulders, knees slightly bent, rear foot offset with its heel slightly raised, both feet aimed at 45 degrees [src:england-boxing-handbook-stance].'
-  because: England Boxing's handbook names feet too wide, feet too narrow, a flat back heel and a stance too square on to the opponent as its stance errors [src:england-boxing-handbook-stance].
-- do: 'Say Boxing Canada''s shoulder point: the trunk as upright as possible, with the front shoulder slightly raised [src:boxing-canada-manual-stance-grid].'
-  because: Boxing Canada's correction grid sets the shoulder position that way [src:boxing-canada-manual-stance-grid].
-- do: 'Say Boxing Canada''s head point: head still, eyes on the opponent through the eyebrows [src:boxing-canada-manual-stance].'
-  because: Boxing Canada's manual has the boxer watch through the eyebrows so that the chin does not lift [src:boxing-canada-manual-stance].
-- do: 'Say England Boxing''s guard points: thumbs in line with the cheekbones, hands closed but not clenched, forearms vertical, lead hand level with the lead shoulder and slightly forward [src:england-boxing-handbook-guard].'
-  because: England Boxing's handbook names hands too low, hands clenched, the chin in the air, elbows out to the sides, hands too high or too far in front of the face, and the free hand wandering while punching as its guard errors [src:england-boxing-handbook-guard].
-- do: 'Say Boxing Canada''s hand points: lead hand at shoulder height, rear hand by the collarbone, both wrists straight, both elbows tucked in at the ribs [src:boxing-canada-manual-stance-grid].'
-  because: Boxing Canada's correction grid lists those hand points for the stance [src:boxing-canada-manual-stance-grid].
-a: A good run gives the grid's order, the lower body first, then the shoulders, the head and the hands, and names each point with the body that gives it [src:boxing-canada-manual-stance-grid].
+a: Feet too wide, a flat rear heel, hands too low and a lifted chin, with the lower body put right first [src:england-boxing-handbook-stance] [src:england-boxing-handbook-guard] [src:boxing-canada-manual-stance-grid].
 id: boxing/stance-and-footwork/stance-and-guard-errors/example
 ```
 

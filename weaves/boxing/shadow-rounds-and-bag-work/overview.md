@@ -52,7 +52,7 @@ This unit covers shadow boxing in timed rounds with a theme for each round, as E
 - term: wall bag
   plain: In Boxing Canada's manual, a wall bag is a bag fixed to a wall, and the manual names combinations of straight-arm punches as its use [src:boxing-canada-manual-gym-equipment].
   like: Like a cushion fixed flat to a wall.
-  example: Boxing Canada's manual names combinations of straight-arm punches as what a wall bag is used for [src:boxing-canada-manual-gym-equipment].
+  example: A jab and then a cross is a combination of straight-arm punches, the use the manual gives a wall bag [src:boxing-canada-manual-gym-equipment].
   visual:
     kind: note
     params:

@@ -139,7 +139,7 @@ A boxer registered on The Locker still needs documented medical clearance before
 
 ```quarry-remind
 - skill: 'Sparring: what clubs require'
-  text: 'Recall who may run sparring: England Boxing''s 2026 rule book has all sparring supervised by an active and fully licensed Level 2 coach registered on The Locker [src:england-boxing-rules-2026-coaches-and-sparring]. Recall what England Boxing asks for before a person spars: England Boxing''s 2026 rule book asks for registration on The Locker and documented medical clearance [src:england-boxing-rules-2026-coaches-and-sparring].'
+  text: 'That lesson had you ask the club for the weight of your sparring gloves. Put the questions of this lesson beside it: your registration, your medical and the level of the coach who supervises.'
 ```
 
 ## Quick checks

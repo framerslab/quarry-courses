@@ -63,7 +63,7 @@ caption: What to look at in the two body punches and the elbow block
 
 ## Why it works
 
-It treats the straight power punch to the body as a counter, thrown in answer to a boxer who moves in to attack [src:boxing-canada-manual-body]. In the elbow block against the jab, both hands stay high, ready to punch back [src:boxing-canada-manual-body]. Throwing at a person, or blocking a person's punch, is partner work, done only in a club, with a qualified coach present.
+Boxing Canada's manual treats the straight power punch to the body as a counter, thrown in answer to a boxer who moves in to attack [src:boxing-canada-manual-body]. In the elbow block against the jab, both hands stay high, ready to punch back [src:boxing-canada-manual-body]. Throwing at a person, or blocking a person's punch, is partner work, done only in a club, with a qualified coach present.
 
 ## The rule
 

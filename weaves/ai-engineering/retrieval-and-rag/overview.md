@@ -33,7 +33,7 @@ Turn raw documents into searchable knowledge: encode passages as dense vectors, 
 ```quarry-vocab
 - id: dense-embedding
   term: dense embedding
-  plain: A fixed-length list of floating-point numbers produced by an encoder model so passages with similar meaning point in nearby directions.
+  plain: A fixed-length list of floating-point numbers produced by an encoder model, trained so that passages with similar meaning tend to point in nearby directions.
 - id: cosine-similarity
   term: cosine similarity
   plain: The dot product of two vectors divided by the product of their magnitudes, measuring the cosine of the angle between them from -1 to 1.
@@ -48,5 +48,5 @@ Turn raw documents into searchable knowledge: encode passages as dense vectors, 
   plain: A second-stage relevance model that reads the query and a candidate passage together through full cross-attention to score fine-grained relevance.
 - id: faithfulness
   term: faithfulness (groundedness)
-  plain: The degree to which every factual claim in a generated answer is directly supported by the retrieved context rather than invented.
+  plain: The degree to which the factual claims in a generated answer are supported by the retrieved context rather than invented.
 ```

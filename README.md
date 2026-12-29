@@ -49,9 +49,9 @@ You can also study the lessons at [Quarry School](https://quarry.school), where 
 | [Linear Algebra](weaves/linear-algebra/) | 6 | 22 | [Course page](https://quarry.school/courses/linear-algebra/) |
 | [Data Structures and Algorithms](weaves/data-structures-and-algorithms/) | 4 | 15 | [Course page](https://quarry.school/courses/data-structures-and-algorithms/) |
 | [Discrete Mathematics](weaves/discrete-mathematics/) | 6 | 24 | [Course page](https://quarry.school/courses/discrete-mathematics/) |
-| [Cloud and DevOps](weaves/cloud-and-devops/) | 5 | 18 | [Course page](https://quarry.school/courses/cloud-and-devops/) |
-| [Applied AI Engineering (LLMs)](weaves/ai-engineering/) | 4 | 14 | [Course page](https://quarry.school/courses/ai-engineering/) |
-| [Python for Data Science](weaves/python-for-data-science/) | 4 | 15 | [Course page](https://quarry.school/courses/python-for-data-science/) |
+| [Cloud and DevOps](weaves/cloud-and-devops/) | 6 | 22 | [Course page](https://quarry.school/courses/cloud-and-devops/) |
+| [Applied AI Engineering (LLMs)](weaves/ai-engineering/) | 5 | 18 | [Course page](https://quarry.school/courses/ai-engineering/) |
+| [Python for Data Science](weaves/python-for-data-science/) | 5 | 19 | [Course page](https://quarry.school/courses/python-for-data-science/) |
 | [Computer Networking](weaves/computer-networking/) | 5 | 19 | [Course page](https://quarry.school/courses/computer-networking/) |
 | [Backend Development and APIs](weaves/backend-development/) | 5 | 20 | [Course page](https://quarry.school/courses/backend-development/) |
 | [React Web Interfaces](weaves/react/) | 5 | 20 | [Course page](https://quarry.school/courses/react/) |

@@ -22,12 +22,24 @@ quarry:
     url: https://en.wikipedia.org/wiki/Two%27s_complement
     accessed: "2026-12-07"
     license: CC BY-SA 4.0
-  - id: fg-numbers
-    publisher: University of Canterbury Computer Science Education Research Group
-    title: 'Computer Science Field Guide: Data Representation, Numbers'
-    url: https://www.csfieldguide.org.nz/en/chapters/data-representation/numbers/
-    accessed: "2026-12-07"
-    license: CC BY-SA 4.0
+  - id: dis-signed-integers
+    publisher: Suzanne J. Matthews, Tia Newhall and Kevin C. Webb
+    title: 'Dive Into Systems: 4.3. Signed Binary Integers'
+    url: https://diveintosystems.org/book/C4-Binary/signed.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-ND 4.0
+  - id: dis-addition
+    publisher: Suzanne J. Matthews, Tia Newhall and Kevin C. Webb
+    title: 'Dive Into Systems: 4.4.1. Addition'
+    url: https://diveintosystems.org/book/C4-Binary/arithmetic_addition.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-ND 4.0
+  - id: uvm-overflow
+    publisher: Clayton Cafiero, University of Vermont
+    title: 'CS 2210 Computer Organization: Overflow'
+    url: https://www.uvm.edu/~cbcafier/cs2210/content/03_bits_bytes_words/overflow.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
 ---
 
 # Read and add two's-complement numbers
@@ -36,14 +48,14 @@ quarry:
 
 On a clock face, going 9 hours forward from 6 lands on 3, and two's-complement sums wrap around in the same way.
 
-In 4-bit two's complement the leftmost bit is worth -8 instead of 8, and the other bits keep their values 4, 2 and 1, so 1010 is -8 + 2, which is -6. [src:wp-twos-complement] Two's-complement numbers are added exactly as ordinary binary numbers are, column by column with carries, as the full adders of the unit Logic gates and an adder add them, and any carry out of the leftmost place is dropped. [src:wp-twos-complement]
+In 4-bit two's complement the leftmost bit is worth -8 instead of 8, and the other bits keep their values 4, 2 and 1, so 1010 is -8 + 2, which is -6. [src:wp-twos-complement] Two's-complement numbers are added exactly as ordinary binary numbers are, column by column with carries, as the full adders of the unit Logic gates and an adder add them, and any carry out of the leftmost place is dropped. [src:wp-twos-complement] [src:dis-addition]
 
 Remember one sentence: the leftmost bit counts as negative, and a carry out of it is dropped. To look it up, see Wikipedia's article Two's complement. [src:wp-twos-complement]
 
 ## Picture
 
 ```quarry-visual
-caption: Reading four 4-bit two's-complement numbers [src:wp-twos-complement]
+caption: Reading four 4-bit two's-complement numbers
 alt: A table of four 4-bit two's-complement numbers, what the leftmost bit is worth and the value. 0111 has a leftmost 0 and is 7. 1000 has a leftmost bit worth -8 and is -8. 1101 is -8 + 4 + 1, which is -3. 1111 is -8 + 4 + 2 + 1, which is -1. The third row is marked. [src:wp-twos-complement]
 drawing:
   kind: value_rows
@@ -74,13 +86,13 @@ drawing:
 
 ## Why it works
 
-The leftmost bit, worth minus 8 in 4 bits, takes away more than the other bits can add, so every pattern starting with 1 is negative. [src:wp-twos-complement] Because addition works the same as for ordinary binary numbers, one adding circuit serves for both. [src:wp-twos-complement]
+The leftmost bit, worth minus 8 in 4 bits, takes away more than the other bits can add, so every pattern starting with 1 is negative. [src:dis-signed-integers] Because addition works the same as for ordinary binary numbers, one adding circuit serves for both. [src:wp-twos-complement]
 
-A sum too big or too small for the bits **overflows**: in 8 bits, 01111111 is 127, and adding 1 gives 10000000, which is -128. [src:fg-numbers]
+A sum too big or too small for the bits **overflows**: in 8 bits, 01111111 is 127, and adding 1 gives 10000000, which is -128. [src:uvm-overflow]
 
 ## The rule
 
-In two's complement the leftmost bit is worth minus its usual place value, so -8 in 4 bits and -128 in 8 bits; add as for ordinary binary numbers and drop any carry out of the leftmost place, and a result outside the range is an overflow. [src:wp-twos-complement] [src:fg-numbers]
+In two's complement the leftmost bit is worth minus its usual place value, so -8 in 4 bits and -128 in 8 bits; add as for ordinary binary numbers and drop any carry out of the leftmost place, and a result outside the range is an overflow. [src:wp-twos-complement] [src:uvm-overflow]
 
 ## How to do it
 
@@ -92,7 +104,7 @@ In two's complement the leftmost bit is worth minus its usual place value, so -8
 ## Trace
 
 ```quarry-trace
-caption: Trace adding 6 and -3 in 4-bit two's complement [src:wp-twos-complement]
+caption: Trace adding 6 and -3 in 4-bit two's complement
 columns:
 - Step
 - Bits
@@ -102,7 +114,7 @@ rows:
   - "6"
   - "0110"
   - "6"
-  text: "6 is 4 + 2. [src:wp-twos-complement]"
+  text: "6 is 4 + 2."
 - cells:
   - "-3"
   - "1101"
@@ -112,19 +124,19 @@ rows:
   - add
   - "10011"
   - —
-  text: "0110 + 1101 is 10011 in binary, five bits long. [src:wp-twos-complement]"
+  text: "0110 + 1101 is 10011 in binary, five bits long."
 - cells:
   - drop the carry
   - "0011"
   - "3"
-  text: Dropping the carry leaves 0011, which is 3, and 6 + -3 is 3. [src:wp-twos-complement]
+  text: Dropping the carry leaves 0011, which is 3, and 6 + -3 is 3.
 ```
 
 ## The trap
 
-The dropped carry is not an error: 6 + -3 produces a fifth bit, and dropping it gives the right answer, 3. [src:wp-twos-complement]
+The dropped carry is not an error [src:wp-twos-complement]: 6 + -3 produces a fifth bit, and dropping it gives the right answer, 3.
 
-A sum can be wrong without any carry being dropped: in 4 bits, 0111 + 0001 is 1000, which reads as -8, not 8, because 8 is outside the range -8 to 7. [src:wp-twos-complement] [src:fg-numbers]
+A sum can be wrong without any carry being dropped: in 4 bits, 0111 + 0001 is 1000, which reads as -8, not 8, because 8 is outside the range -8 to 7. [src:wp-twos-complement] [src:uvm-overflow]
 
 ## Quick checks
 

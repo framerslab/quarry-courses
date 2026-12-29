@@ -17,34 +17,74 @@ quarry:
     licenseUrl: https://creativecommons.org/licenses/by/4.0/
   sources:
   - id: jurafsky-slp3
-    publisher: Stanford University
-    title: 'Speech and Language Processing (3rd ed.): Subword Tokenization'
-    url: https://web.stanford.edu/~jurafsky/slp3/
-    accessed: "2026-12-10"
+    publisher: Daniel Jurafsky and James H. Martin, Stanford University
+    title: 'Speech and Language Processing (3rd ed. draft), chapter 7: Transformers and Pretraining'
+    url: https://web.stanford.edu/~jurafsky/slp3/7.pdf
+    accessed: "2026-12-24"
     license: All rights reserved
   - id: cs336
     publisher: Stanford University
-    title: 'CS336: Language Modeling from Scratch'
-    url: https://cs336.stanford.edu/
-    accessed: "2026-12-10"
+    title: 'CS336: Language Modeling from Scratch, Assignment 1 (basics): Building a Transformer LM'
+    url: https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf
+    accessed: "2026-12-24"
+    license: MIT
+  - id: cs336-lecture-3
+    publisher: Stanford University
+    title: 'CS336: Language Modeling from Scratch, Lecture 3: Everything you didn''t want to know about LM architecture and hyperparameters'
+    url: https://raw.githubusercontent.com/stanford-cs336/lectures/de53a9f979a6ee35f7d13a5e1aadee5ea1afc58e/lecture_03.pdf
+    accessed: "2026-12-24"
     license: All rights reserved
+    section: What are typical vocabulary sizes?
   - id: sennrich-bpe
     publisher: ACL / arXiv
     title: Neural Machine Translation of Rare Words with Subword Units
-    url: https://arxiv.org/abs/1508.07909
-    accessed: "2026-12-10"
-    license: All rights reserved
+    url: https://arxiv.org/pdf/1508.07909
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+    section: "3.2 Byte Pair Encoding (BPE)"
+  - id: kudo-unigram
+    publisher: ACL / arXiv
+    title: 'Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates'
+    url: https://arxiv.org/pdf/1804.10959
+    accessed: "2026-12-24"
+    license: arXiv non-exclusive distribution license 1.0
+    section: "3.2 Unigram language model"
   - id: hf-docs
     publisher: Hugging Face
-    title: 'Transformers Documentation: Summary of the Tokenizers'
-    url: https://huggingface.co/docs/transformers/index
-    accessed: "2026-12-10"
+    title: 'Transformers Documentation: Tokenization algorithms'
+    url: https://huggingface.co/docs/transformers/tokenizer_summary
+    accessed: "2026-12-24"
+    license: Apache-2.0
+  - id: hf-llm-course
+    publisher: Hugging Face
+    title: 'LLM Course, chapter 2: Behind the pipeline'
+    url: https://huggingface.co/learn/llm-course/chapter2/2
+    accessed: "2026-12-24"
+    license: Apache-2.0
+    section: Preprocessing with a tokenizer
+  - id: hf-llm-course-normalization
+    publisher: Hugging Face
+    title: 'LLM Course, chapter 6: Normalization and pre-tokenization'
+    url: https://huggingface.co/learn/llm-course/chapter6/4
+    accessed: "2026-12-24"
     license: Apache-2.0
   - id: d2l
     publisher: Cambridge University Press / D2L.ai
-    title: 'Dive into Deep Learning: Embeddings and Sequence Inputs'
-    url: https://d2l.ai/
-    accessed: "2026-12-10"
+    title: 'Dive into Deep Learning, section 8.2: From Text to Tokens'
+    url: https://d2l.ai/chapter_recurrent-neural-networks/text-sequence.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: d2l-kv-cache
+    publisher: Cambridge University Press / D2L.ai
+    title: 'Dive into Deep Learning, section 11.3: The KV Cache and Cache Reduction'
+    url: https://d2l.ai/chapter_transformers/kv-cache.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: d2l-softmax-cost
+    publisher: Cambridge University Press / D2L.ai
+    title: 'Dive into Deep Learning, section 18.2: Approximate Training'
+    url: https://d2l.ai/chapter_natural-language-processing-pretraining/approx-training.html
+    accessed: "2026-12-24"
     license: CC BY-SA 4.0
 ---
 
@@ -52,11 +92,11 @@ quarry:
 
 ## In plain words
 
-Language models operate on fixed-width integer sequences rather than raw strings. Character vocabularies keep the table small while producing long sequences; whole-word vocabularies shorten sequences while leaving unseen words out-of-vocabulary. **Subword tokenization** balances sequence length and vocabulary size `V` (often 32,000 to 256,000 entries) by keeping common words intact and splitting rare strings into reusable pieces. [src:jurafsky-slp3] [src:cs336]
+Language models operate on integer sequences rather than raw strings. Character vocabularies keep the table small while producing long sequences; whole-word vocabularies shorten sequences while leaving unseen words out-of-vocabulary. [src:d2l] **Subword tokenization** balances sequence length and vocabulary size `V` (often 32,000 to 256,000 entries) by keeping common words intact and splitting rare strings into reusable pieces. [src:d2l] [src:hf-docs] [src:cs336-lecture-3]
 
-Three training algorithms define most modern vocabularies. **Byte-Pair Encoding (BPE)** initializes with base characters or all 256 UTF-8 bytes and repeatedly merges the most frequent adjacent symbol pair until reaching target size `V`; byte-level BPE encodes any UTF-8 byte sequence without unknown tokens. **WordPiece** uses a similar greedy merge loop, scoring each candidate pair `(a, b)` by `count(ab) / (count(a) * count(b))` to favor strongly co-occurring pieces. **Unigram LM** starts with a large candidate seed vocabulary and iteratively prunes entries that yield the smallest increase in corpus negative log-likelihood under an Expectation-Maximization model, selecting segmentations via Viterbi decoding. [src:sennrich-bpe] [src:hf-docs]
+Three subword training algorithms are in common use. **Byte-Pair Encoding (BPE)** initializes with base characters or all 256 byte values and repeatedly merges the most frequent adjacent symbol pair until reaching target size `V`; byte-level BPE encodes any UTF-8 byte sequence without unknown tokens. **WordPiece** uses a similar greedy merge loop, and Hugging Face's documentation scores each candidate pair `(a, b)` by `count(ab) / (count(a) * count(b))`, which favors strongly co-occurring pieces. [src:hf-docs] **Unigram LM** starts with a large candidate seed vocabulary and iteratively prunes entries that yield the smallest increase in corpus negative log-likelihood under an Expectation-Maximization model, selecting segmentations via Viterbi decoding. [src:kudo-unigram]
 
-After mapping a string to token IDs `t_1, ..., t_T`, the model performs a row lookup into an **embedding matrix** `E` of shape `(V, d_model)`, producing input tensor `X` of shape `(T, d_model)`. At the output layer, a linear **unembedding** projection `W_U` of shape `(d_model, V)` maps final hidden states to vocabulary logits; many architectures set `W_U = E^T` (**weight tying**) to share `V * d_model` parameters between input lookup and output projection. [src:d2l] [src:cs336]
+After mapping a string to token IDs `t_1, ..., t_T`, the model performs a row lookup into an **embedding matrix** `E` of shape `(V, d_model)`, producing input tensor `X` of shape `(T, d_model)`. At the output layer, a linear **unembedding** projection `W_U` of shape `(d_model, V)` maps final hidden states to vocabulary logits; many architectures set `W_U = E^T` (**weight tying**) to share `V * d_model` parameters between input lookup and output projection. [src:jurafsky-slp3]
 
 ## Picture
 
@@ -81,19 +121,19 @@ drawing:
 
 ## Why it works
 
-Every token added to a sequence increases quadratic attention compute (`O(T^2)`) and linear KV-cache memory, while every entry added to `V` adds `d_model` parameters to `E` and `W_U` plus `O(V)` work per output softmax. [src:cs336] Byte-level base alphabets ensure every Unicode code point and arbitrary binary-adjacent text maps to valid IDs without `<unk>` fallback. [src:hf-docs]
+Longer token sequences raise attention compute (`O(T^2)`) and KV-cache memory (`O(T)`). A larger vocabulary adds a row of `d_model` parameters per entry to `E` and a column to an untied `W_U`, and every output softmax does `O(V)` work. [src:jurafsky-slp3] [src:d2l-kv-cache] [src:d2l-softmax-cost]
 
 ## The rule
 
-Treat tokenization as a fixed, deterministic codec: freeze the tokenizer's vocabulary, segmentation rules or scores (for example BPE merge tables or Unigram piece scores), and special-token IDs (`<bos>`, `<eos>`, role delimiters) between pretraining and inference, and budget `V * d_model` parameters for each untied embedding table. [src:cs336] [src:hf-docs]
+Freeze the trained tokenizer: keep its vocabulary, segmentation rules or scores (for example BPE merge tables or Unigram piece scores), and special-token IDs (`<bos>`, `<eos>`, role delimiters) the same from pretraining to inference, and budget `V * d_model` parameters for each untied embedding table. [src:d2l] [src:hf-llm-course] [src:jurafsky-slp3]
 
 ## How to do it
 
-1. Normalize text (such as NFKC or byte-level UTF-8 encoding) and apply a regex pre-tokenizer to bound merges at whitespace, punctuation, and digit runs. [src:hf-docs]
-2. Reserve dedicated special-token IDs outside the merge loop so control markers never split or merge with user text. [src:cs336]
-3. Count adjacent symbol pair frequencies across the training corpus, replace occurrences of the highest-frequency pair `(a, b)` with merged symbol `ab`, record `(a, b) -> ab` in an ordered merge table, and recount pairs iteratively until reaching vocabulary size `V`. [src:sennrich-bpe]
-4. Measure corpus fertility (average tokens per word or bytes per token) across English, non-Latin scripts, and source code before locking `V`. [src:jurafsky-slp3]
-5. Apply the frozen merge table (or segmentation model) to split input text into subword pieces, map each piece to its integer vocabulary ID in `0..V-1`, and index embedding matrix `E` of shape `(V, d_model)` with those IDs to produce input matrix `X` of shape `(T, d_model)`. [src:d2l]
+1. Cut out reserved control markers such as `<bos>` first, so that each stays one token. Normalize the text between them if your design calls for it (for example with NFKC), and apply a regex pre-tokenizer that bounds merges at whitespace, punctuation, and digit runs. A byte-level tokenizer then encodes each resulting piece as UTF-8 bytes. [src:cs336] [src:hf-llm-course-normalization] [src:d2l]
+2. Give the control markers fixed IDs outside the merge loop, so that training never merges them with ordinary text. [src:cs336]
+3. Count adjacent symbol pair frequencies across the training corpus, replace occurrences of the highest-frequency pair `(a, b)` with merged symbol `ab`, record `(a, b) -> ab` in an ordered merge table, and recount pairs iteratively until reaching vocabulary size `V`. [src:sennrich-bpe] [src:cs336]
+4. Measure the tokenizer's fertility (average tokens per word) and its bytes per token across English, non-Latin scripts, and source code before locking `V`. [src:d2l]
+5. Apply the frozen merge table (or segmentation model) to split input text into subword pieces, map each piece to its integer vocabulary ID in `0..V-1`, and index embedding matrix `E` of shape `(V, d_model)` with those IDs to produce input matrix `X` of shape `(T, d_model)`. [src:d2l] [src:jurafsky-slp3]
 
 ## Worked example
 
@@ -146,13 +186,13 @@ Treat tokenization as a fixed, deterministic codec: freeze the tokenizer's vocab
     lower tokens: ['low', 'e', 'r</w>']
     lower ids: [5, 2, 10]
     embedding table shape: (14, 4) lookup shape: (3, 4)
-  text: Starting from the 11-symbol base alphabet, the loop appends `('o', 'w')`, `('l', 'ow')`, and `('r', '</w>')` to grow the vocabulary to 14 entries, reducing `'lower'` from six symbols to three tokens `['low', 'e', 'r</w>']` mapped to IDs `[5, 2, 10]` and a `(3, 4)` embedding slice. [src:sennrich-bpe] [src:d2l]
+  text: Starting from the 11-symbol base alphabet, the loop merges three pairs and appends `'ow'`, `'low'`, and `'r</w>'`, which grows the vocabulary to 14 entries, reducing `'lower'` from six symbols to three tokens `['low', 'e', 'r</w>']` mapped to IDs `[5, 2, 10]` and a `(3, 4)` embedding slice.
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Compare the three standard subword tokenization algorithms [src:jurafsky-slp3] [src:hf-docs]
+caption: Compare the three standard subword tokenization algorithms [src:hf-docs]
 columns:
 - Algorithm
 - Selection criterion
@@ -162,22 +202,22 @@ rows:
   - Byte-level BPE
   - Highest adjacent pair frequency
   - Replay ordered merge rules greedily
-  text: 'Merge order is deterministic at inference: omitting an early merge rule forces downstream subwords to fall back to shorter pieces. [src:sennrich-bpe]'
+  text: 'Merge order is deterministic at inference: omitting an early merge rule can force later merges to fall back to shorter pieces. [src:d2l]'
 - cells:
   - WordPiece
   - Maximizes count(ab) / (count(a) * count(b))
   - Longest-match-first from left to right
-  text: Favors pairs whose joint frequency exceeds what independent frequencies predict. [src:hf-docs]
+  text: In Hugging Face's description, the score favors pairs whose joint frequency exceeds what independent frequencies predict. [src:hf-docs]
 - cells:
   - Unigram LM
   - Prunes tokens with lowest NLL increase
   - Viterbi highest-probability segmentation
-  text: Assigns probabilities to subwords and supports subword regularization by sampling splits. [src:jurafsky-slp3]
+  text: Assigns probabilities to subwords and supports subword regularization by sampling splits. [src:kudo-unigram]
 ```
 
 ## The trap
 
-Applying BPE without digit-splitting or whitespace regex rules can merge multi-digit numbers (`202` + `6` vs `20` + `26`) inconsistently and split leading-space words differently (`' cat'` vs `'cat'`). Switching or editing a tokenizer after pretraining invalidates every row of `E` and `W_U`. [src:cs336] [src:hf-docs]
+Applying BPE without digit-splitting or whitespace regex rules can merge multi-digit numbers (`202` + `6` vs `20` + `26`) inconsistently and learn tokens that run across word boundaries (`'of the '`). [src:d2l] Do not switch or edit the tokenizer after pretraining: new text has to be split and numbered as the pretraining text was, and each row of `E` belongs to one token of that vocabulary. [src:hf-llm-course] [src:jurafsky-slp3]
 
 ## Quick checks
 
@@ -196,5 +236,5 @@ Applying BPE without digit-splitting or whitespace regex rules can merge multi-d
   q: How does Unigram LM vocabulary construction move in the opposite direction of BPE?
   a: BPE builds bottom-up by merging pairs from a small base alphabet, whereas Unigram LM prunes top-down from a large initial candidate vocabulary.
   why: Unigram LM drops subwords whose removal causes the smallest corpus log-likelihood loss until reaching size `V`.
-  cite: jurafsky-slp3
+  cite: hf-docs
 ```

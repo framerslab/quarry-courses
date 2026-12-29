@@ -58,7 +58,7 @@ caption: The lead uppercut as Boxing Australia's coach manual and AIBA's coaches
 
 ## Why it works
 
-Boxing Australia's manual drives the lead uppercut from the front leg through the hips, with the leg's drive and the punch made together [src:boxing-australia-manual-uppercuts]. AIBA's manual keeps the elbow bent and brings the arm back along the same path it went out on [src:aiba-coaches-manual-lead-uppercut]. England Boxing's handbook says novices do not hit punch bags until they have had some basic coaching in punching technique, which is why this lesson throws the punch into the air [src:england-boxing-handbook-punch-bags].
+Boxing Australia's manual drives the lead uppercut from the front leg through the hips, with the leg's drive and the punch made together [src:boxing-australia-manual-uppercuts]. AIBA's manual keeps the elbow bent and brings the arm back along the same path it went out on [src:aiba-coaches-manual-lead-uppercut].
 
 ## The rule
 
@@ -68,7 +68,7 @@ Boxing Australia's manual throws the lead uppercut with the palm turned in and t
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
 2. Stand in your guard facing a mirror, and throw the lead hand from where it sits, with no wind-up [src:boxing-australia-manual-uppercuts].
-3. Throw it slowly into the air, with no bag [src:england-boxing-handbook-punch-bags].
+3. Throw it slowly into the air, with no bag. Leave bags for a club, after some basic coaching in punching technique [src:england-boxing-handbook-punch-bags].
 4. Bend your knees a little and turn your upper body very slightly to the lead side as your weight moves onto your lead leg [src:boxing-australia-manual-uppercuts] [src:aiba-coaches-manual-lead-uppercut].
 5. Turn the lead wrist so the palm faces you, and drive up from the front leg as its heel lifts [src:boxing-australia-manual-uppercuts].
 6. Send the punch upward with the forearm upright and the elbow bent, keeping your rear arm up and firm [src:boxing-australia-manual-uppercuts] [src:aiba-coaches-manual-lead-uppercut].
@@ -116,9 +116,9 @@ The error to watch for is winding up the uppercut, which Boxing Australia's manu
   why: The manual shifts the body weight to the lead leg as the upper body turns very slightly to the lead side [src:aiba-coaches-manual-lead-uppercut].
   cite: aiba-coaches-manual-lead-uppercut
   id: boxing/hooks-and-uppercuts/quick/in-aiba-s-lead-uppercut-which-leg
-- q: Which mistake does Boxing Australia's manual name for an uppercut that travels across the body?
-  a: Driving across instead of upward [src:boxing-australia-manual-uppercuts].
-  why: The manual lists driving across instead of upward among the uppercut's mistakes [src:boxing-australia-manual-uppercuts].
+- q: In Boxing Australia's lead uppercut, when does the front leg drive?
+  a: Together with the punch [src:boxing-australia-manual-uppercuts].
+  why: The manual has the front leg's drive and the punch made together, so the power comes from the leg through the hips [src:boxing-australia-manual-uppercuts].
   cite: boxing-australia-manual-uppercuts
   id: boxing/hooks-and-uppercuts/quick/which-mistake-does-boxing-australia-s-manual
 ```

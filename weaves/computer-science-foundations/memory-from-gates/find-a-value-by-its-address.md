@@ -34,6 +34,19 @@ quarry:
     url: https://en.wikipedia.org/wiki/Memory_cell_(computing)
     accessed: "2026-12-07"
     license: CC BY-SA 4.0
+  - id: uvm-memory-interface
+    publisher: Clayton Cafiero, University of Vermont
+    title: 'CS 2210 Computer Organization: Memory interface'
+    url: https://www.uvm.edu/~cbcafier/cs2210/content/07_memory_hierarchy/memory_interface.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
+  - id: wp-little-man-computer
+    publisher: Wikipedia contributors
+    title: 'Wikipedia: Little Man Computer'
+    url: https://en.wikipedia.org/wiki/Little_man_computer
+    accessed: "2026-12-25"
+    license: CC BY-SA 4.0
+    section: Instructions
 ---
 
 # Find a value by its address
@@ -42,15 +55,15 @@ quarry:
 
 Numbered lockers let you go straight to locker 10 without opening the others first.
 
-A computer's main memory is many **memory locations**, each with its own **address**, a number that names it. [src:wp-memory-address] **Writing** puts a value into the location at an address, and **reading** gives back the value stored there. [src:wp-memory-address] **Random-access memory**, RAM, can be read and changed in any order, and reading any location takes almost the same time wherever the data sits. [src:wp-ram]
+A computer's main memory is many **memory locations**, each with its own **address**, a number that names it. [src:wp-memory-address] **Writing** puts a value into the location at an address, and **reading** gives back the value stored there. [src:uvm-memory-interface] **Random-access memory**, RAM, can be read and changed in any order, and reading any location takes almost the same time wherever the data sits. [src:wp-ram]
 
-Remember one sentence: the address says where, and reading or writing says what to do there. To look it up, see the opening of Wikipedia's article Memory address. [src:wp-memory-address]
+Remember one sentence: the address says where, and reading or writing says what to do there. To look it up, see the opening of Wikipedia's article Memory address. [src:wp-memory-address] [src:uvm-memory-interface]
 
 ## Picture
 
 ```quarry-visual
-caption: A memory of four locations with 2-bit addresses [src:wp-memory-address]
-alt: A table of a memory of four locations, each with a 2-bit address. Address 00 holds 5, address 01 holds 0, address 10 holds 7, and address 11 holds 2. The third row, address 10, is marked. [src:wp-memory-address]
+caption: A memory of four locations with 2-bit addresses
+alt: A table of a memory of four locations, each with a 2-bit address. Address 00 holds 5, address 01 holds 0, address 10 holds 7, and address 11 holds 2. The third row, address 10, is marked.
 drawing:
   kind: value_rows
   params:
@@ -68,7 +81,7 @@ drawing:
       - "2"
     focus:
     - 3
-  alt: A table of a memory of four locations, each with a 2-bit address. Address 00 holds 5, address 01 holds 0, address 10 holds 7, and address 11 holds 2. The third row, address 10, is marked. [src:wp-memory-address]
+  alt: A table of a memory of four locations, each with a 2-bit address. Address 00 holds 5, address 01 holds 0, address 10 holds 7, and address 11 holds 2. The third row, address 10, is marked.
 ```
 
 ![A table of a memory of four locations, each with a 2-bit address. Address 00 holds 5, address 01 holds 0, address 10 holds 7, and address 11 holds 2. The third row, address 10, is marked.](./assets/diagrams/find-a-value-by-its-address-picture-1.svg)
@@ -81,7 +94,7 @@ RAM is normally volatile: what it stores is lost when the power is removed. [src
 
 ## The rule
 
-Writing a value at an address replaces what that location held; reading an address gives the value last written there and changes nothing. [src:wp-memory-address] [src:wp-memory-cell] With n address bits, a memory can name 2 to the power n locations.
+Writing a value at an address replaces what that location held; reading an address gives the value last written there and changes nothing. [src:wp-little-man-computer] [src:wp-memory-cell] With n address bits, a memory can name 2 to the power n locations.
 
 ## How to do it
 
@@ -93,7 +106,7 @@ Writing a value at an address replaces what that location held; reading an addre
 ## Trace
 
 ```quarry-trace
-caption: Trace a write and two reads; the picture shows the memory after the write [src:wp-memory-address]
+caption: Trace a write and two reads; the picture shows the memory after the write
 columns:
 - Operation
 - Address
@@ -103,24 +116,24 @@ rows:
   - write 7
   - "10"
   - "10 holds 7"
-  text: Writing replaces what address 10 held with 7. [src:wp-memory-address]
+  text: Writing replaces what address 10 held with 7.
 - cells:
   - read
   - "10"
   - "7"
-  text: Reading address 10 gives the 7 written in the row before. [src:wp-memory-address]
+  text: Reading address 10 gives the 7 written in the row before.
 - cells:
   - read
   - "01"
   - "0"
-  text: Address 01 was not written, so it still holds 0. [src:wp-memory-address]
+  text: Address 01 was not written, so it still holds 0.
 ```
 
 ## The trap
 
 An address is not the value stored there: address 10 is the binary number 2, and in the picture it holds 7. [src:wp-memory-address]
 
-Reading does not remove a value: after address 10 is read it still holds 7, and only a write changes it. [src:wp-memory-cell]
+Reading does not remove a value: after address 10 is read it still holds 7, and only a write changes it. [src:wp-little-man-computer] [src:wp-memory-cell]
 
 ## Quick checks
 

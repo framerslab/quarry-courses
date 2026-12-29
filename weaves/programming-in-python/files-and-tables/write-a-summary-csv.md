@@ -54,9 +54,9 @@ quarry:
     license: Python Software Foundation License Version 2
   - id: psf-repr
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Functions: repr'
-    url: https://docs.python.org/3.13/library/functions.html#repr
-    accessed: "2026-12-02"
+    title: Python 3.13 Tutorial, 7.1 Fancier Output Formatting
+    url: https://docs.python.org/3.13/tutorial/inputoutput.html#fancier-output-formatting
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
   - id: psf-reading-writing-files
     publisher: Python Software Foundation
@@ -70,12 +70,24 @@ quarry:
     url: https://docs.python.org/3.13/tutorial/introduction.html#lists
     accessed: "2026-12-02"
     license: Python Software Foundation License Version 2
-  - id: psf-for-statements
+  - id: psf-dict-type
     publisher: Python Software Foundation
-    title: Python 3.13 Tutorial, 4.2 for Statements
-    url: https://docs.python.org/3.13/tutorial/controlflow.html#for-statements
-    accessed: "2026-12-02"
+    title: 'Python 3.13 Built-ins Reference, Built-in Types: Mapping Types, dict'
+    url: https://docs.python.org/3.13/builtins/stdtypes.html#mapping-types-dict
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
+  - id: rfc4180
+    publisher: Internet Engineering Task Force
+    title: RFC 4180, Common Format and MIME Type for Comma-Separated Values (CSV) Files, section 2
+    url: https://www.rfc-editor.org/rfc/rfc4180.html#section-2
+    accessed: "2026-12-25"
+    license: BCP 78
+  - id: uvm-iterating-strings
+    publisher: Clayton Cafiero, University of Vermont
+    title: 'An Introduction to Programming and Computer Science with Python: Iterating over strings'
+    url: https://www.uvm.edu/~cbcafier/cs1210/book/11_loops/iterating_over_strings.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
 ---
 
 # Write a summary CSV
@@ -91,8 +103,8 @@ Remember one sentence: one list in, one row out. To look it up, see csv.writer o
 ## Picture
 
 ```quarry-visual
-caption: Each list passed to writerow and the line it becomes [src:psf-csv-writer-objects]
-alt: A table of three lists and the lines they become. The header list becomes variety,packets. The list of kale and the number 7 becomes kale,7. The list of basil and 12 becomes basil,12. The kale row is marked. [src:psf-csv-writer-objects]
+caption: Each list passed to writerow and the line it becomes
+alt: A table of three lists and the lines they become. The header list becomes variety,packets. The list of kale and the number 7 becomes kale,7. The list of basil and 12 becomes basil,12. The kale row is marked.
 drawing:
   kind: value_rows
   params:
@@ -108,14 +120,14 @@ drawing:
       - basil,12
     focus:
     - 2
-  alt: A table of three lists and the lines they become. The header list becomes variety,packets. The list of kale and the number 7 becomes kale,7. The list of basil and 12 becomes basil,12. The kale row is marked. [src:psf-csv-writer-objects]
+  alt: A table of three lists and the lines they become. The header list becomes variety,packets. The list of kale and the number 7 becomes kale,7. The list of basil and 12 becomes basil,12. The kale row is marked.
 ```
 
 ![A table of three lists and the lines they become. The header list becomes variety,packets. The list of kale and the number 7 becomes kale,7. The list of basil and 12 becomes basil,12. The kale row is marked.](./assets/diagrams/write-a-summary-csv-picture-1.svg)
 
 ## Why it works
 
-A dictionary keeps one total a key, and looping over it gives its keys in the order they were first added, so the summary lists kale before basil. [src:psf-dictionaries] The loop asks `variety in counts`: a variety already in the dictionary has its packets added to its total, and a new one is stored with its first count. [src:psf-dictionaries]
+A dictionary keeps one total a key, and looping over it gives its keys in the order they were first added, so the summary lists kale before basil. [src:psf-dictionaries] [src:psf-dict-type] The loop asks `variety in counts`: a variety already in the dictionary has its packets added to its total, and a new one is stored with its first count. [src:psf-dictionaries]
 
 A writer row may hold strings or numbers, [src:psf-csv-writer-objects] and the writer turns the numbers into text. [src:psf-csv-writer] So reading the summary back gives `'7'`, a string, as in the reading lesson. [src:psf-csv-reader]
 
@@ -123,15 +135,15 @@ The default line ending is `\r\n`, and the reader accepts it. [src:psf-csv-diale
 
 ## The rule
 
-`csv.writer(f)` on a file opened with `newline=""` writes each list passed to `writerow` as one row, a line unless a field holds a line break; numbers become text, a field holding a comma is quoted, and each row ends with `\r\n` by default. [src:psf-csv-writer] [src:psf-csv-writer-objects] [src:psf-csv-quote-minimal] [src:psf-csv-dialects]
+`csv.writer(f)` on a file opened with `newline=""` writes each list passed to `writerow` as one row, a line unless a field holds a line break; [src:psf-csv-writer] [src:psf-csv-writer-objects] [src:rfc4180] numbers become text, a field holding a comma is quoted, and each row ends with `\r\n` by default. [src:psf-csv-writer] [src:psf-csv-quote-minimal] [src:psf-csv-dialects]
 
 ## How to do it
 
-1. Work out the summary first, such as a dictionary of totals. [src:psf-dictionaries]
+1. Work out the summary first, such as a dictionary of totals.
 2. Open the output file with `"w"`, `encoding="utf-8"` and `newline=""`, in a with block. [src:psf-reading-writing-files] [src:psf-csv-writer]
 3. Make the writer with `csv.writer(f)` and write the header row. [src:psf-csv-writer]
-4. Write one row a key, as a list of the key and its total. [src:psf-csv-writer-objects]
-5. Read the file back with `csv.reader` and check its rows. [src:psf-csv-reader]
+4. Write one row a key, as a list of the key and its total.
+5. Read the file back with `csv.reader` and check its rows.
 
 ## Worked example
 
@@ -187,7 +199,7 @@ The default line ending is `\r\n`, and the reader accepts it. [src:psf-csv-diale
 ## Trace
 
 ```quarry-trace
-caption: Trace the totals before the summary is written [src:psf-dictionaries]
+caption: Trace the totals before the summary is written
 columns:
 - Row
 - Key
@@ -197,7 +209,7 @@ rows:
   - '[''kale'', ''3'']'
   - kale
   - kale 3
-  text: kale is not a key yet, so it is stored with 3. [src:psf-dictionaries]
+  text: kale is not a key yet, so it is stored with 3.
 - cells:
   - '[''basil'', ''12'']'
   - basil
@@ -207,14 +219,14 @@ rows:
   - '[''kale'', ''4'']'
   - kale
   - kale 7, basil 12
-  text: kale already has 3, so its total becomes 7; its place stays first. [src:psf-dictionaries]
+  text: kale already has 3, so its total becomes 7; its place stays first.
 ```
 
 ## The trap
 
 Opening the output file without `newline=""` can put an extra `\r` into each line on some systems. [src:psf-csv-writer]
 
-A row is any iterable of strings or numbers, and a string is an iterable of its characters, so `writer.writerow("kale,7")` writes each character as a field of its own. Pass a list. [src:psf-csv-writer-objects] [src:psf-for-statements]
+A row is any iterable of strings or numbers, and a string is an iterable of its characters, so `writer.writerow("kale,7")` writes each character as a field of its own. Pass a list. [src:psf-csv-writer-objects] [src:uvm-iterating-strings]
 
 ## Quick checks
 

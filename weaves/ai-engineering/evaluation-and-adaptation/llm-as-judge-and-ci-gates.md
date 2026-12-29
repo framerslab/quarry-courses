@@ -16,53 +16,114 @@ quarry:
     url: https://github.com/framerslab/quarry-courses
     licenseUrl: https://creativecommons.org/licenses/by/4.0/
   sources:
-  - id: huyen-ai-eng
-    publisher: O'Reilly Media
-    title: 'Chip Huyen: AI Engineering: Building Applications with Foundation Models'
-    url: https://www.oreilly.com/library/view/ai-engineering/9781098166298/
-    accessed: "2026-12-09"
-    license: All rights reserved
-  - id: berkeley-agents
-    publisher: University of California, Berkeley
-    title: 'UC Berkeley: Large Language Model Agents MOOC'
-    url: https://llmagents-learning.org/f24
-    accessed: "2026-12-09"
-    license: All rights reserved
   - id: openai-pe
     publisher: OpenAI
-    title: 'OpenAI Developer Docs: Evals and Model Grading'
-    url: https://developers.openai.com/api/docs/guides/prompt-engineering
-    accessed: "2026-12-09"
+    title: 'OpenAI Developer Docs: Evaluation Best Practices'
+    url: https://developers.openai.com/api/docs/guides/evaluation-best-practices
+    accessed: "2026-12-24"
     license: All rights reserved
-  - id: fsdl-llm
-    publisher: Full Stack Deep Learning
-    title: 'Full Stack Deep Learning: LLM Bootcamp'
-    url: https://fullstackdeeplearning.com/llm-bootcamp/
-    accessed: "2026-12-09"
+  - id: anthropic-evals
+    publisher: Anthropic
+    title: Demystifying evals for AI agents
+    url: https://www.anthropic.com/research/demystifying-evals-for-ai-agents
+    accessed: "2026-12-24"
     license: All rights reserved
-  - id: nist-ai-rmf
-    publisher: National Institute of Standards and Technology (NIST)
-    title: Artificial Intelligence Risk Management Framework (AI RMF 1.0)
-    url: https://www.nist.gov/itl/ai-risk-management-framework
-    accessed: "2026-12-09"
-    license: Public domain (US Government)
+  - id: phoenix-code
+    publisher: Arize AI
+    title: 'Phoenix documentation: Code evaluators'
+    url: https://arize.com/docs/phoenix/evaluation/concepts-evals/code-evaluators
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: claude-evals
+    publisher: Anthropic
+    title: 'Claude Platform Docs: Define success criteria and build evaluations'
+    url: https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+    accessed: "2026-12-24"
+    license: All rights reserved
+    section: Grade your evaluations
+  - id: mt-bench
+    publisher: arXiv
+    title: 'Zheng et al.: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena'
+    url: https://arxiv.org/pdf/2306.05685
+    accessed: "2026-12-24"
+    license: arXiv perpetual non-exclusive license
+  - id: openai-structured
+    publisher: OpenAI
+    title: 'OpenAI Developer Docs: Structured model outputs'
+    url: https://developers.openai.com/api/docs/guides/structured-outputs
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: judge-cookbook
+    publisher: OpenAI
+    title: 'OpenAI Cookbook: Custom LLM as a Judge to Detect Hallucinations with Braintrust'
+    url: https://developers.openai.com/cookbook/examples/custom-llm-as-a-judge
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: self-bias
+    publisher: arXiv
+    title: 'Spiliopoulou et al.: Play Favorites: A Statistical Method to Measure Self-Bias in LLM-as-a-Judge'
+    url: https://arxiv.org/pdf/2508.06709
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+  - id: error-bars
+    publisher: arXiv
+    title: 'Miller: Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations'
+    url: https://arxiv.org/pdf/2411.00640
+    accessed: "2026-12-24"
+    license: arXiv perpetual non-exclusive license
+  - id: agreeableness
+    publisher: arXiv
+    title: 'Jain et al.: Beyond Consensus: Mitigating the Agreeableness Bias in LLM Judge Evaluations'
+    url: https://arxiv.org/pdf/2510.11822
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+  - id: judge-report
+    publisher: arXiv
+    title: 'Lee et al.: How to Correctly Report LLM-as-a-Judge Evaluations'
+    url: https://arxiv.org/pdf/2511.21140
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: promptfoo-ci
+    publisher: Promptfoo
+    title: 'Promptfoo documentation: CI/CD Integration for LLM Eval and Security'
+    url: https://www.promptfoo.dev/docs/integrations/ci-cd/
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: databricks-align
+    publisher: Databricks
+    title: 'Databricks documentation: Align LLM judges with human feedback'
+    url: https://docs.databricks.com/aws/en/mlflow3/genai/eval-monitor/align-judges
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: judge-temperature
+    publisher: arXiv
+    title: 'Tamba: Necessary, Not Sufficient, and No Longer Available: Grader Non-Determinism After the Withdrawal of Sampling Controls'
+    url: https://arxiv.org/pdf/2606.26185
+    accessed: "2026-12-24"
+    license: CC BY-NC-ND 4.0
+  - id: position-study
+    publisher: arXiv
+    title: 'Shi et al.: Judging the Judges: A Systematic Study of Position Bias in LLM-as-a-Judge'
+    url: https://arxiv.org/pdf/2406.07791
+    accessed: "2026-12-24"
+    license: CC BY-NC-SA 4.0
 ---
 
 # LLM judges and regression CI gates
 
 ## In plain words
 
-**LLM-as-judge** grades open-ended properties (such as faithfulness, completeness, or policy adherence) using a separate model guided by a concrete binary or narrow rubric. Before relying on a judge inside **CI regression gates**, engineers calibrate it against human-labeled examples to measure agreement and test for position, verbosity, and self-preference biases. [src:huyen-ai-eng] [src:berkeley-agents]
+**LLM-as-judge** grades open-ended properties (such as faithfulness, helpfulness, or tone) using a separate model guided by a concrete binary or narrow rubric. [src:phoenix-code] [src:claude-evals] Before relying on a judge inside **CI regression gates**, engineers calibrate it against human-labeled examples to measure agreement and test for position, verbosity, and self-preference biases. [src:anthropic-evals] [src:mt-bench]
 
-Use an LLM judge only for open-ended criteria like faithfulness or tone that deterministic golden-set assertions cannot capture. Constrain every judge call to a strict JSON Schema with a brief rationale before a binary pass/fail verdict so CI pipelines parse scores cleanly. Binary pass/fail rubrics check each criterion against explicit pass and fail conditions, whereas 1-to-10 scales assign graded numeric scores with intermediate values such as `6` and `7` between endpoints. [src:huyen-ai-eng] [src:openai-pe]
+A binary rubric states what passes and what fails, whereas a 1-to-10 scale leaves open what separates a `6` from a `7`. [src:judge-cookbook] [src:claude-evals]
 
-Known judge biases include **position bias** (favoring a reply because of where it appears, such as in the first or second position), **verbosity bias** (rewarding longer answers even when padded), and **self-preference** (a model family scoring its own outputs higher). Mitigate them by swapping candidate order in pairwise runs, using a distinct strong judge model, and comparing candidate CI scores against a baseline with statistical margins across repeated runs. [src:berkeley-agents] [src:huyen-ai-eng]
+Known judge biases include **position bias** (favoring a reply because of where it appears, such as in the first or second position), **verbosity bias** (rewarding longer answers even when padded), and **self-preference** (a model family scoring its own outputs higher). [src:mt-bench] [src:self-bias] Pick a strong judge model other than the one that wrote the outputs, so that it does not score its own work. [src:openai-pe] [src:claude-evals] [src:self-bias] As a separate step, compare candidate CI scores against a baseline with statistical margins across repeated runs, so that noise does not pass for a real change. [src:error-bars]
 
 ## Picture
 
 ```quarry-visual
-caption: A prompt-change pull request blocks on failed deterministic checks and compares calibrated judge scores against the baseline before merging. [src:huyen-ai-eng]
-alt: 'Top-down flowchart: Prompt change flows to Run golden set, then decision Code checks pass?; no goes to Block release, while yes goes to Calibrated judge, then decision Statistically clear regression vs baseline?; yes goes to Block release and no goes to Merge change. [src:huyen-ai-eng]'
+caption: A prompt-change pull request blocks on failed deterministic checks and compares calibrated judge scores against the baseline before merging.
+alt: 'Top-down flowchart: Prompt change flows to Run golden set, then decision Code checks pass?; no goes to Block release, while yes goes to Calibrated judge, then decision Statistically clear regression vs baseline?; yes goes to Block release and no goes to Merge change.'
 drawing:
   kind: mermaid
   params:
@@ -76,26 +137,26 @@ drawing:
         Gate -->|yes| Block
         Gate -->|no| Ship[Merge change]
     title: Automated AI regression CI gate
-  alt: 'Top-down flowchart: Prompt change flows to Run golden set, then decision Code checks pass?; no goes to Block release, while yes goes to Calibrated judge, then decision Statistically clear regression vs baseline?; yes goes to Block release and no goes to Merge change. [src:huyen-ai-eng]'
+  alt: 'Top-down flowchart: Prompt change flows to Run golden set, then decision Code checks pass?; no goes to Block release, while yes goes to Calibrated judge, then decision Statistically clear regression vs baseline?; yes goes to Block release and no goes to Merge change.'
 ```
 
 ![Top-down flowchart: Prompt change flows to Run golden set, then decision Code checks pass?; no goes to Block release, while yes goes to Calibrated judge, then decision Statistically clear regression vs baseline?; yes goes to Block release and no goes to Merge change.](./assets/diagrams/llm-as-judge-and-ci-gates-picture-1.svg)
 
 ## Why it works
 
-Human review cannot grade 500 outputs on every pull request, yet uncalibrated judges can quietly approve fabricated answers or reward wordy fluff. [src:huyen-ai-eng] Measuring judge true-positive and true-negative rates on a small human-graded calibration set records how often the judge agrees with human labels on both passing and failing outputs before gating merges. [src:berkeley-agents] [src:nist-ai-rmf]
+Human review is too slow and expensive to grade every output on every pull request, yet an uncalibrated judge can approve wrong answers or reward length. [src:openai-pe] [src:agreeableness] [src:mt-bench] Its true-positive and true-negative rates on human-graded outputs show which of the two mistakes it makes, and how often. [src:judge-report] [src:agreeableness]
 
 ## The rule
 
-Write concrete binary rubrics (one criterion per judge), calibrate the judge against human labels for true-positive and true-negative rates before trusting it, swap order on pairwise comparisons, and block CI merges on failed deterministic checks or statistically clear regressions against the baseline. [src:huyen-ai-eng] [src:berkeley-agents]
+Write binary rubrics with one criterion per judge. [src:claude-evals] [src:anthropic-evals] Measure the judge's true-positive and true-negative rates against human labels before you trust it. [src:judge-report] [src:agreeableness] Swap the order in pairwise comparisons. [src:mt-bench] Block merges on failed deterministic checks or a statistically clear regression. [src:promptfoo-ci] [src:error-bars]
 
 ## How to do it
 
-1. Split grading into single-criterion binary checks (for example `faithful: pass/fail`, `addresses_question: pass/fail`) rather than one overloaded 1-to-10 score. [src:huyen-ai-eng]
-2. Hand-label 30 to 50 diverse model outputs (both passing and subtle failures) as a calibration set. [src:huyen-ai-eng]
-3. Run the judge prompt at `T = 0` with JSON Schema output (`rationale` before `pass`) and compute human agreement, true-positive rate (TPR), and true-negative rate (TNR). [src:openai-pe]
-4. For A/B pairwise judging, run both `(A, B)` and `(B, A)` orders and record any comparison whose winner flips under the swapped order as a tie rather than a win. [src:berkeley-agents]
-5. Wire the calibrated eval suite into CI so prompt, model, or chunking changes block release when deterministic checks fail or pass rate shows a statistically clear regression against the baseline. [src:fsdl-llm]
+1. Split grading into single-criterion binary checks (for example `faithful: pass/fail`, `addresses_question: pass/fail`) rather than one overloaded 1-to-10 score. [src:anthropic-evals] [src:openai-pe]
+2. Hand-label 50 to 100 diverse model outputs, at least 30 percent of them failures. Use most of them to bring the judge into line with the human labels. Keep about a fifth aside to measure it, and make sure that this part holds both passes and failures. [src:databricks-align]
+3. Give the judge a strict JSON Schema for its output, with a brief `rationale` before `pass`, so that CI can parse the verdict, [src:openai-structured] and `T = 0` where the model accepts it. Verdicts can still flip between runs, so grade each output an odd number of times and take the majority. Compute agreement, true-positive rate (TPR), and true-negative rate (TNR) from the majority verdicts, and use the same rule in CI. [src:judge-cookbook] [src:judge-report] [src:judge-temperature]
+4. For A/B pairwise judging, run both `(A, B)` and `(B, A)` orders and record any comparison whose winner flips under the swapped order as a tie rather than a win. [src:mt-bench]
+5. Run the suite in CI and block the release when a deterministic check fails. For the judge's verdicts, take the candidate's result minus the baseline's on each case (1 for pass, 0 for fail). With mean difference `d` and standard deviation `s` over `n` independent cases, block when `d + 1.96 * s / sqrt(n)` is below 0: the 95 percent interval then lies wholly on the worse side. [src:error-bars] [src:promptfoo-ci] The formula needs a good number of cases whose verdict changed; with only a few, add cases or use an exact paired test. A real drop can also stay inside the margin of a small suite.
 
 ## Worked example
 
@@ -119,13 +180,13 @@ Write concrete binary rubrics (one criterion per judge), calibrate the judge aga
   output: |
     Agreement: 0.9
     TPR: 1.0 TNR: 0.8
-  text: The judge catches 4 of 5 human-flagged failures (`TNR = 0.8`) and passes all 5 good answers (`TPR = 1.0`), revealing one false-positive failure mode to inspect and tighten in the rubric. [src:huyen-ai-eng]
+  text: The judge catches 4 of 5 human-flagged failures (`TNR = 0.8`) and passes all 5 good answers (`TPR = 1.0`). Read the one wrong pass, tighten the rubric for it, and measure the judge again on freshly labeled outputs.
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Common LLM-as-judge biases and concrete mitigations [src:berkeley-agents]
+caption: Common LLM-as-judge biases and concrete mitigations
 columns:
 - Bias
 - How it distorts evals
@@ -133,41 +194,41 @@ columns:
 rows:
 - cells:
   - Position bias
-  - Favors a reply because of where it appears, such as in the first or second position
+  - Favors a reply because of where it appears
   - Run `(A, B)` and `(B, A)`; require consistency
-  text: Swapping candidate order flags pairs with inconsistent preferences across `(A, B)` and `(B, A)`, and running each pair in both orders across repeated comparisons is a method used to test for position bias alongside run-to-run judge variability. [src:berkeley-agents]
+  text: A winner that flips once can also be ordinary judge noise. Repeated runs in both orders help to tell the two apart. [src:position-study]
 - cells:
   - Verbosity bias
-  - Tends to favor longer answers even when the extra length adds no quality.
-  - Use binary factuality rubrics penalizing fluff
-  text: Explicitly instruct the judge not to reward extra length. [src:huyen-ai-eng]
+  - Tends to favor longer answers even when the extra length adds nothing
+  - Tell the judge to ignore length
+  text: If padding matters to you, give it a check of its own. A factuality judge that punishes it would mix two criteria in one verdict.
 - cells:
   - Self-preference
   - Judge favors outputs generated by itself or related models
   - Grade with an independent model family
-  text: Self-preference occurs when a judge tends to favor outputs generated by itself (sometimes extending to related models); stylistic preference alone does not establish self-preference. Grading with an independent model family uses different model weights, though it can still share stylistic preferences. [src:huyen-ai-eng]
+  text: A higher score for its own output is no proof of bias, since that output may be better. A judge from another family does not score its own work, though it can have other biases. [src:self-bias] [src:claude-evals]
 ```
 
 ## The trap
 
-Measuring a 1-to-10 judge score without calibrating against human labels often hides a lenient judge that scores nearly every output `8` or `9`, including hallucinated ones. Include deliberate failure cases in calibration and track true-negative rate (how often the judge flags human-rejected outputs on the calibration set). [src:huyen-ai-eng]
+Trusting a judge score without calibrating it against human labels can hide a lenient judge that passes most of the outputs a human would reject. [src:agreeableness] Include deliberate failure cases in calibration and track true-negative rate (how often the judge flags human-rejected outputs on the calibration set). [src:databricks-align] [src:agreeableness]
 
 ## Quick checks
 
 ```quarry-quick
 - id: ai-engineering/evaluation-and-adaptation/llm-as-judge-and-ci-gates/qc-binary-vs-ten-point
   q: How do binary pass/fail rubrics differ from 1-to-10 Likert scales in LLM-as-judge CI gates?
-  a: Binary rubrics assign pass or fail per explicit criterion, whereas 1-to-10 scales assign graded numeric scores with intermediate values such as 6 and 7 between endpoints.
-  why: Binary verdicts map directly to pass/fail counts and threshold checks in CI gates, whereas numeric scales require mapping intermediate scores to a gate decision.
-  cite: huyen-ai-eng
+  a: A binary rubric gives pass or fail on one explicit criterion. A 1-to-10 scale gives a number, and someone has to say what separates a 6 from a 7.
+  why: A CI gate needs a yes or a no, so a numeric score also needs a cutoff that has to be chosen and defended.
+  cite: judge-cookbook
 - id: ai-engineering/evaluation-and-adaptation/llm-as-judge-and-ci-gates/qc-position-swap
   q: In a pairwise A/B judge evaluation, Prompt A wins in order `(A, B)` and Prompt B wins when swapped to `(B, A)`. How should you record that comparison?
   a: Record it as a tie (or inconsistent), not a win for either prompt.
-  why: A single verdict flip across swapped orders does not prove a genuine quality difference or isolate display order from ordinary judge variability; record it as a tie and run repeated comparisons to test for systematic position bias.
-  cite: berkeley-agents
+  why: The verdict followed the order or the judge's own noise. Neither says that one prompt is better.
+  cite: mt-bench
 - id: ai-engineering/evaluation-and-adaptation/llm-as-judge-and-ci-gates/qc-tnr-meaning
   q: A judge achieves `TPR = 1.0` and `TNR = 0.2` on your human calibration set. What is wrong with it?
-  a: It passes every human-approved output while incorrectly passing 80 percent of human-rejected outputs, making it poor at catching failures.
-  why: True-negative rate measures the share of human-rejected outputs the judge correctly flags; catching only 20 percent of bad outputs leaves most regressions undetected.
-  cite: huyen-ai-eng
+  a: 'It is too lenient: it passes every output that humans approved, and also 80 percent of the outputs that humans rejected.'
+  why: Overall agreement could hide this. On 100 outputs, 90 good and 10 bad, this judge would agree with the humans on 92.
+  cite: agreeableness
 ```

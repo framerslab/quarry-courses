@@ -38,7 +38,7 @@ quarry:
 
 ## In plain words
 
-AIBA's coaches manual and Boxing Canada's club coach manual each set out tactics against different kinds of opponent: the tall, the short or crouching, the heavy puncher, the counter puncher and the boxer of the other stance [src:aiba-coaches-manual-opponent-types] [src:boxing-canada-club-coach-ring-tactics]. Boxing Canada's manual says the coach should never teach a tactic whose demands are beyond the boxer's current skill level [src:boxing-canada-club-coach-teaching-tactics]. This lesson sets the tactics out as knowledge of what a coach may teach; trying them against a partner is done only in a club, with a qualified coach present. If you are under 18, boxing with a partner is for a club, with a coach and your parent's or guardian's permission, as the governing bodies require.
+AIBA's coaches manual and Boxing Canada's club coach manual each set out tactics against different kinds of opponent: the tall, the short or crouching, the heavy puncher, the counter puncher and the boxer of the other stance [src:aiba-coaches-manual-opponent-types] [src:boxing-canada-club-coach-ring-tactics]. This lesson sets the tactics out as knowledge of what a coach may teach; trying them against a partner is done only in a club, with a qualified coach present. If you are under 18, boxing with a partner is for a club, with a coach and your parent's or guardian's permission, as the governing bodies require.
 
 ## Picture
 
@@ -56,7 +56,7 @@ caption: Tactics against kinds of opponent as AIBA's coaches manual and Boxing C
 
 ## Why it works
 
-Boxing Canada's manual says a tactic depends on the boxer's repertoire of techniques and skill level, and that technical abilities support tactical actions [src:boxing-canada-club-coach-teaching-tactics]. It has the boxer first practice alone the moves that support a tactic, then, in simple drills with a partner or on pads, learn to recognize when the tactic fits and try the moves [src:boxing-canada-club-coach-teaching-tactics].
+Boxing Canada's manual says a tactic depends on the boxer's repertoire of techniques and skill level, and that technical abilities support tactical actions [src:boxing-canada-club-coach-teaching-tactics].
 
 ## The rule
 
@@ -88,7 +88,7 @@ id: boxing/going-further-in-a-club/tactics-against-different-opponents/example
 
 ## The trap
 
-The error to watch for is trying a tactic beyond your skills: Boxing Canada's manual says the coach should never teach a tactic whose demands are beyond the boxer's current skill level [src:boxing-canada-club-coach-teaching-tactics]. Put it right by asking your coach which tactic fits the techniques you have now.
+The error to watch for is trying a tactic beyond your skills: Boxing Canada's manual says the coach should never teach a tactic whose demands are beyond the boxer's current skill level [src:boxing-canada-club-coach-teaching-tactics]. Put it right by going back to the supporting moves alone, and let the coach say when to try the tactic.
 
 ## Quick checks
 

@@ -19,15 +19,15 @@ quarry:
   - id: psf-boolean-values
     publisher: Python Software Foundation
     title: Built-in Types (Python 3.13 documentation)
-    url: https://docs.python.org/3.13/library/stdtypes.html#boolean-operations-and-or-not
-    accessed: "2026-11-26"
+    url: https://docs.python.org/3.13/builtins/stdtypes.html#boolean-type-bool
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
-  - id: field-guide-programming-languages
-    publisher: University of Canterbury Computer Science Education Research Group
-    title: Programming Languages (Computer Science Field Guide)
-    url: https://www.csfieldguide.org.nz/en/chapters/programming-languages/
-    accessed: "2026-11-26"
-    license: CC BY-SA 4.0 International
+  - id: openstax-program
+    publisher: OpenStax
+    title: Introduction to Python Programming, 1.1 Background
+    url: https://openstax.org/books/introduction-python-programming/pages/1-1-background
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
 ---
 
 # Read a two-state predicate
@@ -38,7 +38,7 @@ A librarian looks at the four slots on a returns cart. Each slot is a place for 
 
 The slot information is the input. In this lesson, a predicate is a question that gives true or false for the stated input. For this cart, ask “Is at least one slot free?” At least one means one or more. There is one free slot, so the answer is true.
 
-Python’s two Boolean values are `True` and `False`. On paper, write them as true and false. Remember to read the question before choosing the answer. [src:psf-boolean-values]
+Python’s two Boolean values are `True` and `False`. On paper, write them as true and false. Read the question before you choose the answer. [src:psf-boolean-values]
 
 ## Picture
 
@@ -62,7 +62,7 @@ drawing:
 
 Every slot in the drawing is either occupied or free. Subtracting the number of occupied slots from the total gives the number of free slots. A single free slot is enough to answer true.
 
-A program gives a computer instructions to follow. The steps below give you instructions to follow on paper. [src:field-guide-programming-languages]
+A program gives a computer instructions to follow. [src:openstax-program] The steps below give you instructions to follow on paper.
 
 ## The rule
 

@@ -38,7 +38,7 @@ quarry:
 
 ## In plain words
 
-The inside slip moves the head to the inside of a straight punch, toward the opponent's lead shoulder, where the outside slip moves it to the outside [src:boxing-australia-manual-slips]. England Boxing's handbook calls it a more advanced move than the outside slip and not for beginners: it takes the defender inside the attacker's range and in reach of the opponent's free hand, so it has to be linked to a counter [src:england-boxing-handbook-slip]. The handbook has the outside slip learned first [src:england-boxing-handbook-slip]. This lesson gives the inside slip's shape alone, slowly and in the air at a mirror, after the outside slip of the lesson before it. Any work on it against a thrown punch, on pads or in sparring is done only in a club, with a qualified coach present.
+The inside slip moves the head to the inside of a straight punch, where the outside slip moves it to the outside [src:boxing-australia-manual-slips]. England Boxing's handbook calls it a more advanced move than the outside slip and not for beginners [src:england-boxing-handbook-slip]. This lesson gives the inside slip's shape alone, slowly and in the air at a mirror, after the outside slip of the lesson before it. Any work on it against a thrown punch, on pads or in sparring is done only in a club, with a qualified coach present.
 
 ## Picture
 
@@ -57,7 +57,7 @@ caption: The inside slip as Boxing Australia's coach manual describes it, with o
 
 ## Why it works
 
-England Boxing's handbook has the outside slip learned before the inside slip because it takes the defender outside the line of the punch [src:england-boxing-handbook-slip]. Coming inside the line of the punch leaves the defender within the attacker's range and in reach of the free hand, which is why the handbook links the inside slip to a counter [src:england-boxing-handbook-slip].
+Coming inside the line of the punch leaves the defender within the attacker's range and in reach of the free hand, which is why the handbook links the inside slip to a counter [src:england-boxing-handbook-slip].
 
 ## The rule
 
@@ -94,7 +94,7 @@ The error to watch for is a slip that goes too wide or too far, a common mistake
 ## Quick checks
 
 ```quarry-quick
-- q: In Boxing Australia's inside slip, what turns as the head moves inside the line of the punch?
+- q: In Boxing Australia's inside slip, which part of the body turns?
   a: The shoulders [src:boxing-australia-manual-slips].
   why: The manual turns the shoulders and moves the head inside the line of attack, with a slight bend at the waist [src:boxing-australia-manual-slips].
   cite: boxing-australia-manual-slips

@@ -34,17 +34,17 @@ quarry:
     url: https://docs.python.org/3.13/library/keyword.html
     accessed: "2026-12-06"
     license: Python Software Foundation License Version 2
-  - id: psf-syntax-error
-    publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Exceptions: SyntaxError'
-    url: https://docs.python.org/3.13/library/exceptions.html#SyntaxError
-    accessed: "2026-12-06"
-    license: Python Software Foundation License Version 2
+  - id: think-python-variable-names
+    publisher: Allen B. Downey
+    title: Think Python, 3rd Edition, 2.3 Variable names
+    url: https://allendowney.github.io/ThinkPython/chap02.html#variable-names
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
   - id: psf-print
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Functions: print'
-    url: https://docs.python.org/3.13/library/functions.html#print
-    accessed: "2026-12-06"
+    title: 'Python 3.13 Built-ins Reference, Built-in Functions: print'
+    url: https://docs.python.org/3.13/builtins/functions.html#print
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
   - id: psf-modules
     publisher: Python Software Foundation
@@ -60,10 +60,22 @@ quarry:
     license: Python Software Foundation License Version 2
   - id: psf-len
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Functions: len'
-    url: https://docs.python.org/3.13/library/functions.html#len
-    accessed: "2026-12-06"
+    title: 'Python 3.13 Built-ins Reference, Built-in Functions: len'
+    url: https://docs.python.org/3.13/builtins/functions.html#len
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
+  - id: think-python-debugging
+    publisher: Allen B. Downey
+    title: Think Python, 3rd Edition, 2.9 Debugging
+    url: https://allendowney.github.io/ThinkPython/chap02.html#debugging
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
+  - id: w3docs-variable-names
+    publisher: W3docs
+    title: 'Python Variable Names: Rules and Best Practices, Shadowing Built-ins'
+    url: https://www.w3docs.com/learn-python/variable-names#shadowing-built-ins
+    accessed: "2026-12-25"
+    license: All rights reserved
 ---
 
 # Keep clear of the keywords
@@ -72,14 +84,14 @@ quarry:
 
 A printed form may already fill some of its boxes, and the rest are left for you.
 
-Python reserves a list of **keywords**, such as `class`, `def`, `if`, `pass` and `True`, which cannot be used as ordinary names. [src:psf-keywords] The `keyword` module can check a word: `keyword.iskeyword("class")` is True, and `keyword.kwlist` lists every keyword. [src:psf-keyword-module] A few words, `match`, `case`, `type` and `_`, are **soft keywords**: they act as keywords only in certain statements and can still be used as names. [src:psf-soft-keywords]
+Python reserves a list of **keywords**, such as `class`, `def`, `if`, `pass` and `True`, which cannot be used as ordinary names. [src:psf-keywords] The `keyword` module can check a word: `keyword.iskeyword("class")` is True, and `keyword.kwlist` lists every keyword. [src:psf-keyword-module] [src:psf-keywords] A few words, `match`, `case`, `type` and `_`, are **soft keywords**: they act as keywords only in certain statements and can still be used as names. [src:psf-soft-keywords]
 
 Remember one sentence: a keyword is spelled exactly as listed and cannot be a name, while a soft keyword can. [src:psf-keywords] [src:psf-soft-keywords] To look it up, see sections 2.3.1 and 2.3.2 of the Python 3.13 language reference. [src:psf-keywords] [src:psf-soft-keywords]
 
 ## Picture
 
 ```quarry-visual
-caption: Which of four words are keywords [src:psf-keywords]
+caption: Which of four words are keywords
 alt: 'A table of four words. class is a keyword. Class, with a capital C, is not. match is a soft keyword. print is not a keyword: it is the name of a built-in function. The fourth row is marked. [src:psf-keywords] [src:psf-soft-keywords] [src:psf-print]'
 drawing:
   kind: value_rows
@@ -105,7 +117,7 @@ drawing:
 
 ## Why it works
 
-The keywords must be spelled exactly as listed, so `Class` with a capital is an ordinary name, while `class` is reserved. [src:psf-keywords] Using a keyword as a name, as in `pass = 3`, is a SyntaxError. [src:psf-keywords] [src:psf-syntax-error]
+The keywords must be spelled exactly as listed, so `Class` with a capital is an ordinary name, while `class` is reserved. [src:psf-keywords] Using a keyword as a name, as in `pass = 3`, is a SyntaxError. [src:psf-keywords] [src:think-python-variable-names]
 
 Soft keywords are reserved only where their statement needs them, so older code that already used `match` as a name keeps working. [src:psf-soft-keywords] `print` is not a keyword at all but a built-in function's name. [src:psf-print] [src:psf-keywords]
 
@@ -115,9 +127,9 @@ A keyword, such as `class` or `pass`, cannot be used as an ordinary name; `keywo
 
 ## How to do it
 
-1. When a name stops the file with a SyntaxError, check it against the keyword list. [src:psf-keywords]
+1. When a name stops the file with a SyntaxError, check it against the keyword list.
 2. Write `import keyword` to make the keyword module's names available as `keyword.` and a name [src:psf-modules], then test a word with `keyword.iskeyword("word")`. [src:psf-keyword-module]
-3. Choose another name, such as `class_name` or `passed`, when the one you wanted is a keyword. [src:psf-keywords]
+3. Choose another name, such as `class_name` or `passed`, when the one you wanted is a keyword.
 
 ## Worked example
 
@@ -133,7 +145,7 @@ A keyword, such as `class` or `pass`, cannot be used as an ordinary name; `keywo
   output: |
     True
     False
-  text: Predict both lines, then run the file. `class` is a keyword; `Class`, with a capital, is not. [src:psf-keyword-module] [src:psf-keywords]
+  text: Predict both lines, then run the file. `class` is a keyword; `Class`, with a capital, is not. [src:psf-keywords]
 - id: programming-in-python/readable-code/keep-clear-of-the-keywords/count-the-keywords
   title: Count the keywords
   code: |
@@ -143,7 +155,7 @@ A keyword, such as `class` or `pass`, cannot be used as an ordinary name; `keywo
     print(keyword.softkwlist)
   stdin: ""
   output: "35\n['_', 'case', 'match', 'type']\n"
-  text: 'Run the file. `len(keyword.kwlist)` gives the number of items in the keyword list [src:psf-len]: Python 3.13 has 35 keywords, and its soft keyword list holds four words. [src:psf-keyword-module] [src:psf-keywords] [src:psf-soft-keywords]'
+  text: 'Run the file. `len(keyword.kwlist)` gives the number of items in the keyword list [src:psf-len]: Python 3.13 has 35 keywords, and its soft keyword list holds four words. [src:psf-keywords] [src:psf-soft-keywords]'
 - id: programming-in-python/readable-code/keep-clear-of-the-keywords/a-keyword-as-a-name
   title: A keyword used as a name
   code: |
@@ -152,7 +164,7 @@ A keyword, such as `class` or `pass`, cannot be used as an ordinary name; `keywo
   stdin: ""
   output: ""
   exception: SyntaxError
-  text: Run the file. `pass` is a keyword, so `pass = 3` is not valid Python and the file stops with a SyntaxError before any line runs. [src:psf-keywords] [src:psf-syntax-error]
+  text: Run the file. `pass` is a keyword, so `pass = 3` is not valid Python and the file stops with a SyntaxError before any line runs. [src:psf-keywords] [src:think-python-debugging]
 - id: programming-in-python/readable-code/keep-clear-of-the-keywords/a-soft-keyword-as-a-name
   title: A soft keyword used as a name
   code: |
@@ -167,32 +179,32 @@ A keyword, such as `class` or `pass`, cannot be used as an ordinary name; `keywo
 ## Trace
 
 ```quarry-trace
-caption: Trace the ask the keyword module program [src:psf-keyword-module]
+caption: Trace the ask the keyword module program
 columns:
 - Line
-- Value
+- What Python works out
 - Output
 rows:
 - cells:
   - '`import keyword`'
-  - keyword = the module
+  - keyword names the module
   - —
-  text: The import makes the keyword module available. [src:psf-keyword-module]
+  text: The import makes the keyword module available. [src:psf-modules]
 - cells:
   - '`print(keyword.iskeyword("class"))`'
+  - iskeyword("class") is True
   - "True"
-  - "True"
-  text: class is in the keyword list. [src:psf-keyword-module] [src:psf-keywords]
+  text: class is in the keyword list. [src:psf-keywords]
 - cells:
   - '`print(keyword.iskeyword("Class"))`'
+  - iskeyword("Class") is False
   - "False"
-  - "False"
-  text: Keywords are spelled exactly, so Class is not one. [src:psf-keyword-module] [src:psf-keywords]
+  text: Keywords are spelled exactly, so Class is not one. [src:psf-keywords]
 ```
 
 ## The trap
 
-`print` and `int` are not keywords, so Python lets you assign to them [src:psf-keywords], but your name then hides the built-in function wherever your name is visible, because Python looks a name up in the current function, then among the names bound at the top level of the file, and only then among the built-in names. [src:psf-defining-functions]
+`print` and `int` are not keywords, so Python lets you assign to them [src:psf-keywords] [src:w3docs-variable-names], but your name then hides the built-in function wherever your name is visible, because Python looks a name up in the current function, then among the names bound at the top level of the file, and only then among the built-in names. [src:psf-defining-functions] [src:w3docs-variable-names]
 
 `True`, `False` and `None` are keywords, with capitals: `true` is an ordinary name. [src:psf-keywords]
 

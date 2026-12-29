@@ -19,32 +19,84 @@ quarry:
   - id: dpo-2023
     publisher: arXiv / Stanford University
     title: 'Direct Preference Optimization: Your Language Model is Secretly a Reward Model'
-    url: https://arxiv.org/abs/2305.18290
-    accessed: "2026-12-10"
-    license: arXiv perpetual non-exclusive license
+    url: https://arxiv.org/pdf/2305.18290
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+    section: "4 Direct Preference Optimization"
   - id: deepseekmath-2024
     publisher: arXiv / DeepSeek-AI
     title: 'DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models'
-    url: https://arxiv.org/abs/2402.03300
-    accessed: "2026-12-10"
-    license: arXiv perpetual non-exclusive license
+    url: https://arxiv.org/pdf/2402.03300
+    accessed: "2026-12-24"
+    license: arXiv non-exclusive distribution license 1.0
+    section: "4.1. Group Relative Policy Optimization"
   - id: deepseek-r1-2025
     publisher: arXiv / DeepSeek-AI
     title: 'DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning'
-    url: https://arxiv.org/abs/2501.12948
-    accessed: "2026-12-10"
-    license: arXiv perpetual non-exclusive license
+    url: https://arxiv.org/pdf/2501.12948
+    accessed: "2026-12-24"
+    license: arXiv non-exclusive distribution license 1.0
+    section: "2.2. Reward Design"
+  - id: zheng-ppo-secrets
+    publisher: arXiv
+    title: 'Secrets of RLHF in Large Language Models Part I: PPO'
+    url: https://arxiv.org/pdf/2307.04964
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+  - id: huang-ppo-details
+    publisher: arXiv
+    title: 'The N+ Implementation Details of RLHF with PPO: A Case Study on TL;DR Summarization'
+    url: https://arxiv.org/pdf/2403.17031
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+  - id: razin-displacement
+    publisher: arXiv
+    title: 'Unintentional Unalignment: Likelihood Displacement in Direct Preference Optimization'
+    url: https://arxiv.org/pdf/2410.08847
+    accessed: "2026-12-24"
+    license: arXiv non-exclusive distribution license 1.0
+  - id: rlhf-book-direct
+    publisher: Nathan Lambert / rlhfbook.com
+    title: 'RLHF and Post-Training Book, chapter 8: Direct-Alignment Algorithms'
+    url: https://rlhfbook.com/c/08-direct-alignment
+    accessed: "2026-12-24"
+    license: CC BY-NC-SA 4.0
+  - id: trl-dpo
+    publisher: Hugging Face
+    title: 'TRL Documentation: DPO Trainer'
+    url: https://huggingface.co/docs/trl/dpo_trainer
+    accessed: "2026-12-24"
+    license: Apache-2.0
+  - id: trl-grpo
+    publisher: Hugging Face
+    title: 'TRL Documentation: GRPO Trainer'
+    url: https://huggingface.co/docs/trl/grpo_trainer
+    accessed: "2026-12-24"
+    license: Apache-2.0
+  - id: d2l-baselines
+    publisher: Cambridge University Press / D2L.ai
+    title: 'Dive into Deep Learning, section 14.8: Baselines and Variance Reduction'
+    url: https://d2l.ai/chapter_reinforcement-learning/baselines.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: d2l-rl-sequences
+    publisher: Cambridge University Press / D2L.ai
+    title: 'Dive into Deep Learning, section 15.8: Reinforcement Learning for Sequence Generation'
+    url: https://d2l.ai/chapter_deep-reinforcement-learning/rl-sequences.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+    section: "15.8.3.3 Group Relative Policy Optimization"
 ---
 
 # Direct Preference Optimization and GRPO
 
 ## In plain words
 
-Standard PPO RLHF keeps four large models in memory and tunes sensitive RL hyperparameters. **Direct Preference Optimization (DPO)** derives a closed-form mapping from reward to policy directly from the KL-regularized RL objective. Maximizing `E[r(x, y)] - beta * KL(pi || pi_ref)` yields the analytical solution `pi*(y | x) = (1 / Z(x)) * pi_ref(y | x) * exp(r(x, y) / beta)`, where `Z(x)` is a prompt-level normalizing partition function. Rearranging gives `r(x, y) = beta * log(pi*(y | x) / pi_ref(y | x)) + beta * log Z(x)`. [src:dpo-2023]
+Standard PPO RLHF keeps four large models in memory and tunes sensitive RL hyperparameters. [src:zheng-ppo-secrets] **Direct Preference Optimization (DPO)** derives a closed-form mapping from reward to policy directly from the KL-regularized RL objective. Maximizing `E[r(x, y)] - beta * KL(pi || pi_ref)` yields the analytical solution `pi*(y | x) = (1 / Z(x)) * pi_ref(y | x) * exp(r(x, y) / beta)`, where `Z(x)` is a prompt-level normalizing partition function. Rearranging gives `r(x, y) = beta * log(pi*(y | x) / pi_ref(y | x)) + beta * log Z(x)`. [src:dpo-2023]
 
-Substituting this expression into the Bradley-Terry preference model cancels the intractable `beta * log Z(x)` term in the difference `r(x, y_w) - r(x, y_l)`. The resulting **DPO loss** optimizes the policy directly on static preference triples `(x, y_w, y_l)` without fitting a separate reward model or running online RL rollouts: `L_DPO = -log(sigmoid(beta * ((log pi_theta(y_w | x) - log pi_ref(y_w | x)) - (log pi_theta(y_l | x) - log pi_ref(y_l | x)))))`. Here `beta` controls KL stiffness: larger `beta` penalizes divergence from `pi_ref` more strongly and scales the implicit reward margin. [src:dpo-2023]
+Substituting this expression into the Bradley-Terry preference model cancels the intractable `beta * log Z(x)` term in the difference `r(x, y_w) - r(x, y_l)`. The resulting **DPO loss** optimizes the policy directly on static preference triples `(x, y_w, y_l)` without fitting a separate reward model or running online RL rollouts: `L_DPO = -log(sigmoid(beta * ((log pi_theta(y_w | x) - log pi_ref(y_w | x)) - (log pi_theta(y_l | x) - log pi_ref(y_l | x)))))`. [src:dpo-2023] Here `beta` controls KL stiffness: larger `beta` penalizes divergence from `pi_ref` more strongly and scales the implicit reward margin. [src:trl-dpo] [src:dpo-2023]
 
-For domains with objective automated checkers (mathematics proofs, code unit tests, exact-format answers), **Group Relative Policy Optimization (GRPO)** keeps online RL exploration while removing the separate learned value critic. For each prompt `x`, GRPO samples a group of `G` completions `{o_1, ..., o_G}` from `pi_old`, scores each with a **verifiable reward** `r_i` (such as `1` for correct and `0` for incorrect), and computes a group-standardized advantage `A_i = (r_i - mean(r)) / (std(r) + eps)`, updating `pi_theta` with a clipped PPO surrogate plus an explicit KL term toward `pi_ref`. [src:deepseekmath-2024] [src:deepseek-r1-2025]
+For tasks that a program can check (a mathematics problem with one right answer, code run against test cases, a required answer format), **Group Relative Policy Optimization (GRPO)** keeps sampling fresh answers from the model and needs no separate value critic. [src:deepseekmath-2024] [src:deepseek-r1-2025] For each prompt `x`, GRPO samples a group of `G` completions `{o_1, ..., o_G}` from `pi_old`, scores each with a **verifiable reward** `r_i` (such as `1` for correct and `0` for incorrect), and computes a group-standardized advantage `A_i = (r_i - mean(r)) / (std(r) + eps)`. Every token of completion `o_i` gets that same `A_i` in the clipped PPO surrogate that updates `pi_theta`, plus an explicit KL term toward `pi_ref`. [src:deepseekmath-2024] [src:d2l-rl-sequences] [src:d2l-baselines]
 
 ## Picture
 
@@ -67,19 +119,19 @@ drawing:
 
 ## Why it works
 
-DPO removes reward-model training, critic networks, and online sampling from preference tuning by casting the KL-constrained RL optimum as a supervised binary classification loss over log-probability ratios, trading away online exploration on fresh model generations. [src:dpo-2023] GRPO removes the memory cost of PPO's value model (often equal in size to the policy) by using the group mean across `G` sibling completions as the baseline and scaling centered rewards by the group standard deviation, supporting online RL against programmatic verifiers or reward models. [src:deepseekmath-2024]
+DPO removes reward-model training and online sampling from preference tuning by casting the KL-constrained RL optimum as a supervised binary classification loss over log-probability ratios, at the price of learning from stored answers of earlier or other models instead of the policy's own fresh ones. [src:dpo-2023] [src:rlhf-book-direct] GRPO removes the memory cost of PPO's value model (often equal in size to the policy) by using the group mean across `G` sibling completions as the baseline and scaling centered rewards by the group standard deviation, supporting online RL against programmatic verifiers or reward models. [src:deepseekmath-2024] [src:trl-grpo]
 
 ## The rule
 
-For offline preference pairs, minimize `L_DPO = -log(sigmoid(beta * (delta_w - delta_l)))` where `delta_y = log pi_theta(y | x) - log pi_ref(y | x)`. For online verifiable tasks with group size `G`, compute `A_i = (r_i - mean(r)) / (std(r) + eps)` and apply the clipped policy ratio with an explicit `beta * KL(pi_theta || pi_ref)` penalty. [src:dpo-2023] [src:deepseekmath-2024]
+For offline preference pairs, minimize `L_DPO = -log(sigmoid(beta * (delta_w - delta_l)))` where `delta_y = log pi_theta(y | x) - log pi_ref(y | x)`. [src:dpo-2023] For online verifiable tasks with group size `G`, compute `A_i = (r_i - mean(r)) / (std(r) + eps)` and apply the clipped policy ratio with an explicit `beta * KL(pi_theta || pi_ref)` penalty. [src:deepseekmath-2024] [src:d2l-rl-sequences] [src:deepseek-r1-2025]
 
 ## How to do it
 
-1. In DPO, precompute or evaluate `log pi_ref(y_w | x)` and `log pi_ref(y_l | x)` once using the frozen SFT checkpoint, summing token log-probabilities over assistant response tokens only. [src:dpo-2023]
-2. Tune `beta` (commonly `0.05` to `0.5` in DPO) and monitor both chosen log-probability `log pi_theta(y_w | x)` and rejected log-probability separately rather than only their margin. [src:dpo-2023]
+1. In DPO, precompute or evaluate `log pi_ref(y_w | x)` and `log pi_ref(y_l | x)` once using the frozen SFT checkpoint, summing token log-probabilities over assistant response tokens only. [src:rlhf-book-direct] [src:trl-dpo] [src:dpo-2023]
+2. Tune `beta` (the DPO paper used `0.1`, and `0.5` for summarization) and monitor both chosen log-probability `log pi_theta(y_w | x)` and rejected log-probability separately rather than only their margin. [src:dpo-2023] [src:trl-dpo]
 3. Define deterministic programmatic verifiers (exact symbolic answer matching, unit-test execution, or strict format checks) that assign scalar rewards solely from rule-based pass/fail evaluation rather than a learned reward model, while auditing parser and test-suite edge cases. [src:deepseek-r1-2025]
-4. In GRPO, choose group size `G` (for example `8` to `64` rollouts per prompt) large enough that prompts of medium difficulty produce both passing and failing samples within a group. [src:deepseekmath-2024]
-5. Compute the non-negative unbiased KL estimator `(pi_ref / pi_theta) - log(pi_ref / pi_theta) - 1` directly in the GRPO loss rather than folding KL into the scalar reward. [src:deepseekmath-2024]
+4. In GRPO, choose group size `G` (for example `8` to `64` rollouts per prompt) large enough that prompts of medium difficulty produce both passing and failing samples within a group. [src:trl-grpo] [src:deepseekmath-2024] [src:d2l-baselines]
+5. Give every token of completion `o_i` its group advantage `A_i` in the clipped PPO surrogate. Add `beta` times the non-negative KL estimator `(pi_ref / pi_theta) - log(pi_ref / pi_theta) - 1` to the GRPO loss rather than folding KL into the scalar reward. It is unbiased for tokens sampled from `pi_theta`; the rollouts come from `pi_old`, so it is an approximation once the two differ. [src:deepseekmath-2024]
 
 ## Worked example
 
@@ -113,13 +165,13 @@ For offline preference pairs, minimize `L_DPO = -log(sigmoid(beta * (delta_w - d
     DPO beta=0.5: margin=0.9500, loss=0.3270, grad_weight=0.2789
     GRPO mixed: mean=0.50, std=0.50, adv=[1.0, -1.0, 1.0, -1.0]
     GRPO all_pass: mean=1.00, std=0.00, adv=[0.0, 0.0, 0.0, 0.0]
-  text: Because `delta_w - delta_l = 1.5 - (-0.4) = 1.9`, raising `beta` from `0.1` to `0.5` scales the implicit reward margin fivefold from `0.1900` to `0.9500` and shrinks the DPO gradient weighting `sigmoid(-margin)` from `0.4526` to `0.2789`. In GRPO, the mixed group yields symmetric `+1.0` and `-1.0` advantages, whereas the all-pass group has zero reward variance and produces `0.0` advantage on every completion. [src:dpo-2023] [src:deepseekmath-2024]
+  text: Because `delta_w - delta_l = 1.5 - (-0.4) = 1.9`, raising `beta` from `0.1` to `0.5` scales the implicit reward margin fivefold from `0.1900` to `0.9500` and shrinks the DPO gradient weighting `sigmoid(-margin)` from `0.4526` to `0.2789` (the full gradient also carries the factor `beta`). In GRPO, the mixed group yields symmetric `+1.0` and `-1.0` advantages, whereas the all-pass group has zero reward variance and produces `0.0` advantage on every completion.
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Compare model footprint and update signals across PPO RLHF, DPO, and GRPO [src:dpo-2023] [src:deepseekmath-2024]
+caption: Compare model footprint and update signals across PPO RLHF, DPO, and GRPO
 columns:
 - Method
 - Models required in training
@@ -129,22 +181,22 @@ rows:
   - PPO RLHF
   - Policy, ref, reward model, value critic (4)
   - Online rollouts; learned value network supplies per-token baseline
-  text: Supports online exploration with learned preference models at high memory and tuning cost. [src:dpo-2023]
+  text: Supports online exploration with learned preference models at high memory and tuning cost. [src:huang-ppo-details] [src:zheng-ppo-secrets]
 - cells:
   - DPO
   - Policy and frozen ref (2)
   - Offline static preference pairs; implicit reward via log-probability ratio
-  text: Requires no separate reward network or online rollouts, bounded by static dataset coverage. [src:dpo-2023]
+  text: 'Each pair needs four sequence log-probabilities: chosen and rejected, each under the policy and under the reference. [src:dpo-2023]'
 - cells:
   - GRPO
   - Policy, frozen ref (when KL is used), and reward source (verifier or reward model)
   - Online group of G rollouts per prompt; group mean is baseline and group std scales centered rewards
-  text: Drops the value critic and pairs with either a programmatic verifier or a reward model to score each group of G completions. [src:deepseekmath-2024] [src:deepseek-r1-2025]
+  text: Pays for the missing critic with `G` generated completions per prompt in every batch of rollouts. [src:deepseekmath-2024] [src:trl-grpo]
 ```
 
 ## The trap
 
-Two distinct failure modes appear in DPO and GRPO. In DPO, the preference margin `delta_w - delta_l` can increase while *both* `log pi_theta(y_w | x)` and `log pi_theta(y_l | x)` fall (likelihood displacement), degrading generation quality unless absolute chosen likelihood is tracked. In GRPO, prompts where all `G` rollouts pass or all `G` fail have zero reward variance and `A_i = 0` for every completion, so the clipped policy-advantage term contributes zero reward-driven gradient (only the separate KL regularization term toward `pi_ref`, when `beta > 0`, can still contribute a gradient), spending rollout compute without reward signal. [src:dpo-2023] [src:deepseekmath-2024]
+Two distinct failure modes appear in DPO and GRPO. In DPO, the preference margin `delta_w - delta_l` can increase while *both* `log pi_theta(y_w | x)` and `log pi_theta(y_l | x)` fall (likelihood displacement), and the probability they lose goes to other answers, some of them unwanted. [src:razin-displacement] [src:rlhf-book-direct] In GRPO, prompts where all `G` rollouts pass or all `G` fail have zero reward variance and `A_i = 0` for every completion, so the clipped policy-advantage term contributes zero reward-driven gradient (only the separate KL regularization term toward `pi_ref`, when `beta > 0`, can still contribute a gradient), spending rollout compute without reward signal. [src:d2l-baselines] [src:d2l-rl-sequences] [src:trl-grpo]
 
 ## Quick checks
 
@@ -152,16 +204,16 @@ Two distinct failure modes appear in DPO and GRPO. In DPO, the preference margin
 - id: transformers-and-llms/post-training-sft-rlhf-and-dpo/direct-preference-optimization-and-grpo/partition-cancellation
   q: Why does DPO not need to evaluate the intractable partition function `Z(x)` when reparameterizing reward as `beta * log(pi*(y | x) / pi_ref(y | x)) + beta * log Z(x)`?
   a: Because `Z(x)` depends only on the prompt `x` and not on the response `y`, so `beta * log Z(x)` cancels out exactly in the Bradley-Terry difference `r(x, y_w) - r(x, y_l)`.
-  why: Pairwise differences remove any prompt-only additive constant.
+  why: Computing `Z(x)` would mean summing over every possible response to `x`, so this cancellation is what makes the loss computable.
   cite: dpo-2023
 - id: transformers-and-llms/post-training-sft-rlhf-and-dpo/direct-preference-optimization-and-grpo/grpo-no-critic
   q: How does GRPO estimate completion-level advantages (applied to each completion's tokens) without training a separate neural value critic?
   a: GRPO samples a group of `G` completions for the same prompt, scores each completion, and assigns the group-standardized z-score `(r_i - mean(r)) / (std(r) + eps)` as the advantage for every token in completion `i`.
-  why: Using empirical group statistics across sibling rollouts replaces a parameterized value baseline.
+  why: 'The group mean estimates the reward to expect for the prompt as a whole. PPO''s critic is finer: it estimates the return from each point of the reply.'
   cite: deepseekmath-2024
 - id: transformers-and-llms/post-training-sft-rlhf-and-dpo/direct-preference-optimization-and-grpo/grpo-zero-variance-group
   q: What gradient signal does a GRPO group of `G = 8` completions produce when every completion fails the verifier (`r_i = 0` for all `i`)?
   a: All eight advantages are zero (`A_i = 0`) because `r_i - mean(r) = 0`, so the clipped policy term produces zero reward-driven gradient; when `beta > 0`, the explicit KL penalty toward `pi_ref` can still contribute a gradient.
-  why: Group-relative normalization produces nonzero advantages only when rewards vary within the group, whereas the separate KL penalty depends on divergence between `pi_theta` and `pi_ref`.
-  cite: deepseek-r1-2025
+  why: With binary rewards, a prompt gives a reward signal only when some samples pass and others fail, so a prompt that is far too hard gives none.
+  cite: d2l-baselines
 ```

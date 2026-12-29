@@ -3,3 +3,6 @@ title: Data ingestion, cleaning, and reshaping
 kind: unit
 summary: Ingest datasets from CSV, JSON, Parquet, web APIs, and SQL databases into typed DataFrames, diagnose missing values and duplicate keys, clean messy strings with vectorized regular expressions, and reshape multi-table records into tidy long and wide forms.
 ordering: manual
+relationships:
+- targetSlug: reproducible-arrays-and-tables
+  type: extends

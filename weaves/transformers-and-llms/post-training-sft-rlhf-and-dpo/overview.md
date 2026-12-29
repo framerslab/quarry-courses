@@ -36,7 +36,7 @@ Trace how pretrained language models are adapted for multi-turn instruction foll
   plain: A deterministic serialization rule that wraps system, user, and assistant turns with role markers and end-of-turn special tokens before tokenization.
 - id: assistant-only-loss-masking
   term: assistant-only loss masking
-  plain: Assigning an ignore index such as -100 to prompt and system token targets so cross-entropy gradients update parameters only on assistant reply positions.
+  plain: Assigning an ignore index such as -100 to prompt and system token targets so cross-entropy is computed only on assistant reply targets.
 - id: kl-regularization-penalty
   term: KL regularization penalty
   plain: A weighted divergence term beta * KL(pi_theta || pi_ref) subtracted from the policy objective to penalize drift away from a frozen reference policy.

@@ -18,44 +18,111 @@ quarry:
   sources:
   - id: json-schema
     publisher: JSON Schema Organization
-    title: JSON Schema Specification (Draft 2020-12)
-    url: https://json-schema.org/specification
-    accessed: "2026-12-09"
-    license: AFL-2.1 / BSD-3-Clause
+    title: 'Understanding JSON Schema: object'
+    url: https://json-schema.org/understanding-json-schema/reference/object
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: json-schema-type
+    publisher: JSON Schema Organization
+    title: 'Understanding JSON Schema: Type-specific Keywords'
+    url: https://json-schema.org/understanding-json-schema/reference/type
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: json-schema-enum
+    publisher: JSON Schema Organization
+    title: 'Understanding JSON Schema: Enumerated values'
+    url: https://json-schema.org/understanding-json-schema/reference/enum
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: json-schema-about
+    publisher: JSON Schema Organization
+    title: 'Understanding JSON Schema: What is a schema?'
+    url: https://json-schema.org/understanding-json-schema/about
+    accessed: "2026-12-24"
+    license: All rights reserved
   - id: openai-pe
     publisher: OpenAI
-    title: 'OpenAI Developer Docs: Prompt Engineering & Structured Outputs'
-    url: https://developers.openai.com/api/docs/guides/prompt-engineering
-    accessed: "2026-12-09"
+    title: 'OpenAI Developer Docs: Structured model outputs'
+    url: https://developers.openai.com/api/docs/guides/structured-outputs
+    accessed: "2026-12-24"
     license: All rights reserved
   - id: anthropic-pe
     publisher: Anthropic
-    title: 'Anthropic Documentation: Prompt Engineering Overview'
-    url: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
-    accessed: "2026-12-09"
+    title: 'Claude Platform Docs: Structured outputs'
+    url: https://platform.claude.com/docs/en/build-with-claude/structured-outputs
+    accessed: "2026-12-24"
     license: All rights reserved
-  - id: huyen-ai-eng
-    publisher: O'Reilly Media
-    title: 'Chip Huyen: AI Engineering: Building Applications with Foundation Models'
-    url: https://www.oreilly.com/library/view/ai-engineering/9781098166298/
-    accessed: "2026-12-09"
+  - id: anthropic-schema-help
+    publisher: Anthropic
+    title: 'Claude Platform Docs: Troubleshooting structured outputs'
+    url: https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting
+    accessed: "2026-12-24"
     license: All rights reserved
+  - id: tgi-guidance
+    publisher: Hugging Face
+    title: 'Text Generation Inference documentation: Guidance'
+    url: https://huggingface.co/docs/text-generation-inference/conceptual/guidance
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: python-json
+    publisher: Python Software Foundation
+    title: 'Python documentation: json, JSON encoder and decoder'
+    url: https://docs.python.org/3/library/json.html
+    accessed: "2026-12-24"
+    license: Python Software Foundation License Version 2
+  - id: instructor-reask
+    publisher: Instructor
+    title: 'Instructor documentation: Validation and Reasking'
+    url: https://python.useinstructor.com/concepts/reask_validation/
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: instructor-enums
+    publisher: Instructor
+    title: 'Instructor documentation: Enums'
+    url: https://python.useinstructor.com/concepts/enums/
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: openai-agents-guide
+    publisher: OpenAI
+    title: A practical guide to building agents
+    url: https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf
+    accessed: "2026-12-24"
+    license: All rights reserved
+    section: Plan for human intervention
+  - id: anthropic-evals
+    publisher: Anthropic
+    title: Demystifying evals for AI agents
+    url: https://www.anthropic.com/research/demystifying-evals-for-ai-agents
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: aws-fallback
+    publisher: Amazon Web Services
+    title: 'AWS Well-Architected, Generative AI Lens: GENSEC02-BP01 Implement guardrails to mitigate harmful or incorrect model responses'
+    url: https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/gensec02-bp01.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: nova-structured
+    publisher: Amazon Web Services
+    title: 'Amazon Nova User Guide: Require structured output'
+    url: https://docs.aws.amazon.com/nova/latest/userguide/prompting-structured-output.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
 ---
 
 # Structured outputs and JSON schemas
 
 ## In plain words
 
-**Structured outputs** enforce a machine-readable **JSON Schema** on a foundation model's response so downstream code receives typed fields instead of free-form prose. Pairing schema-constrained decoding with client-side validation and bounded error-feedback retries separates syntax enforcement, domain checks, and fallback routing into explicit steps. [src:openai-pe] [src:json-schema]
+**Structured outputs** enforce a machine-readable **JSON Schema** on a foundation model's response so downstream code receives typed fields instead of free-form prose. Pairing schema-constrained decoding with client-side validation and bounded error-feedback retries separates syntax enforcement, domain checks, and fallback routing into explicit steps. [src:openai-pe] [src:instructor-reask] [src:openai-agents-guide]
 
-A JSON Schema acts as an agreed message contract between the model and downstream application code, specifying required keys and allowed types before any request runs. At serving time, **constrained decoding** compiles the schema into a finite-state grammar and masks invalid tokens before sampling, blocking missing braces, trailing commas, and unrequested keys when `additionalProperties` is set to `false` unless generation hits `max_tokens`. [src:huyen-ai-eng] [src:json-schema]
+A JSON Schema acts as an agreed message contract between the model and downstream application code, specifying required keys and allowed types before any request runs. [src:json-schema-about] [src:json-schema] At serving time, **constrained decoding** compiles the schema into a grammar and masks the tokens it does not allow before sampling. [src:tgi-guidance] With `additionalProperties` set to `false`, a completed reply has no unrequested keys. [src:json-schema] A refusal, or a reply that hits `max_tokens`, may not match the schema. [src:openai-pe] [src:anthropic-schema-help]
 
-Syntax validity alone does not prove semantic truth: a model can emit valid JSON containing a fabricated date or an out-of-range amount. Catch `json.JSONDecodeError` specifically when parsing model output so malformed replies enter a bounded repair retry instead of raising an unhandled exception, then run domain validators (enums, date checks, cross-field rules) and pass any concise error message back for at most one or two targeted retries before routing to a deterministic fallback or human review queue. [src:anthropic-pe] [src:huyen-ai-eng]
+Syntax validity alone does not prove semantic truth: a model can emit valid JSON containing a fabricated date or an out-of-range amount. [src:openai-pe] [src:anthropic-schema-help] The application therefore checks values, dates, and totals itself after parsing. Its error message can go back to the model for a small number of retries. [src:instructor-reask]
 
 ## Picture
 
 ```quarry-visual
-caption: Validation failures feed targeted diagnostics back into a bounded retry. [src:huyen-ai-eng]
+caption: Validation failures feed targeted diagnostics back into a bounded retry. [src:instructor-reask]
 alt: 'Sequence diagram between App, LLM, and SchemaVal. App sends Prompt plus JSON schema to LLM, receives a JSON candidate, asks SchemaVal to validate fields, receives Error: bad date, sends Retry with error back to LLM, receives Revised JSON, asks SchemaVal to validate the revised fields, and receives Valid payload.'
 drawing:
   kind: mermaid
@@ -81,19 +148,19 @@ drawing:
 
 ## Why it works
 
-Regex scraping over markdown prose breaks the moment a model adds a polite lead-in sentence or renames a bullet heading. [src:huyen-ai-eng] Declaring explicit `enum`, `required`, and nullable (`["string", "null"]`) fields permits `null` as a schema-valid value when an attribute is absent, whereas a non-nullable required string schema rejects `null` and accepts only a string value. [src:openai-pe] [src:anthropic-pe]
+When downstream code scrapes fields out of a free-form answer, a single missing field can break the next step. [src:anthropic-pe] A nullable type (`["string", "null"]`) gives the model a clear way to say that a value is absent. With a plain required string the model may invent a value, which passes the schema like a real one. A nullable field that also has an `enum` needs `null` in the enum list too. [src:json-schema-type] [src:json-schema-enum] [src:openai-pe]
 
 ## The rule
 
-Enforce strict JSON Schema decoding (`additionalProperties: false`), make uncertain extracted fields nullable, catch parse and domain validation errors separately, and cap repair retries to a small fixed count. [src:json-schema] [src:huyen-ai-eng]
+Decode against a strict JSON Schema (`additionalProperties: false`) and make uncertain fields nullable. [src:openai-pe] [src:anthropic-schema-help] Check for refusals and truncation, catch parse and domain errors separately, and cap repair retries at a small number. [src:openai-pe] [src:instructor-reask]
 
 ## How to do it
 
-1. Define a tight JSON Schema with `required` keys, `enum` lists for closed categories, and `additionalProperties: false`. [src:json-schema]
-2. Allow `null` (or an explicit `"unknown"` enum value) on any field that may be absent from the source text so the schema provides an explicit representation for missing values. [src:openai-pe]
-3. Enable the provider's native structured-output or grammar-constrained mode alongside low temperature. [src:anthropic-pe]
-4. Parse the raw response inside `try ... except json.JSONDecodeError`, then validate domain invariants such as date bounds or sum totals in application code. [src:huyen-ai-eng]
-5. On failure, append the exact validator error and retry up to 2 times; if retries exhaust, route to a deterministic fallback or human queue. [src:huyen-ai-eng]
+1. Define a tight JSON Schema with `required` keys, `enum` lists for closed categories, and `additionalProperties: false`. [src:json-schema] [src:json-schema-enum]
+2. Allow `null` on any field that may be absent from the source text, and list `null` in its `enum` if it has one. An explicit `"unknown"` enum value also works. [src:anthropic-schema-help] [src:json-schema-enum] [src:instructor-enums] [src:anthropic-evals]
+3. Turn on the provider's native structured-output or grammar-constrained mode, [src:anthropic-pe] with a low temperature where the model accepts one. [src:nova-structured]
+4. Check for a refusal or a cut-off reply first. Then parse the raw response inside `try ... except json.JSONDecodeError`, and validate domain rules such as date bounds or sum totals in application code. [src:python-json] [src:openai-pe]
+5. On a validation failure, append the exact validator error and retry up to 2 times; if retries exhaust, route to a fallback action or human queue. [src:instructor-reask] [src:openai-agents-guide] [src:aws-fallback]
 
 ## Worked example
 
@@ -139,13 +206,13 @@ Enforce strict JSON Schema decoding (`additionalProperties: false`), make uncert
   output: |
     (None, "currency must be one of ['EUR', 'GBP', 'USD']")
     ({'currency': 'USD', 'total_cents': 500, 'due_date': None}, None)
-  text: This client-side validator separates JSON syntax errors from missing or extra keys, currency type and enum mismatches, boolean-vs-integer type bugs, and nullable `due_date` checks, returning a short diagnostic string for a caller-managed bounded retry loop alongside provider-side schema decoding. [src:json-schema] [src:huyen-ai-eng]
+  text: The validator reports JSON syntax errors, missing or extra keys, and wrong values as short messages that a caller can send back in a bounded retry. It rejects `true` as an amount, because a Python `bool` is also an `int`. For `due_date` it checks only the type, so a string that is not a date would pass.
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Trace two failure classes caught by strict validation [src:huyen-ai-eng]
+caption: Trace two failures and one valid payload through the checks
 columns:
 - Model output
 - Layer caught
@@ -153,45 +220,45 @@ columns:
 - Outcome
 rows:
 - cells:
-  - Truncated JSON string
+  - Truncated JSON string, parsed without a look at the stop reason
   - '`json.JSONDecodeError`'
-  - Raise `max_tokens` or retry
+  - Raise `max_tokens`, then retry
   - Caught as parse error
-  text: Hitting `max_tokens` mid-object leaves unclosed braces even under constrained decoding. [src:openai-pe]
+  text: 'The stop reason that the API returns would have shown the cut before parsing. Constrained decoding does not prevent it: each token was allowed, but the reply ended before its closing brace. [src:openai-pe] [src:anthropic-schema-help]'
 - cells:
   - '`{"currency": "BTC", "total_cents": 500, "due_date": null}` (without decoding-time enum enforcement)'
   - Domain enum check
   - 'Allowed currencies: EUR, GBP, USD'
   - Rejected; sent to retry 1
-  text: When a response arrives without decoding-time currency enum enforcement (for example from a schema typing `currency` as an unconstrained string), the client validator rejects `BTC` and lists the allowed codes (`EUR`, `GBP`, `USD`); any replacement on retry still requires verification against the source document because an enum-valid code can misrepresent the source. [src:huyen-ai-eng]
+  text: The client check matters when the schema types `currency` as a plain string. An allowed code on the retry can still be wrong for this invoice, so compare it with the source document.
 - cells:
   - '`{"currency": "USD", "total_cents": 500, "due_date": null}`'
   - Passes nullable schema
   - None needed
   - Schema-valid null value
-  text: The nullable schema accepts `null` for `due_date` alongside the required `currency` and `total_cents` fields. [src:anthropic-pe]
+  text: The `null` says that the model reported no due date. It does not prove that the invoice has none.
 ```
 
 ## The trap
 
-Assuming constrained JSON decoding makes outputs factually accurate or immune to truncation. Constrained decoding enforces syntax against the grammar only until `max_tokens` cuts the stream off, and it cannot verify that a valid-looking date or number actually came from the input document. Always check finish reason (`stop` vs `length`) and verify grounding. [src:openai-pe] [src:huyen-ai-eng]
+Assuming constrained JSON decoding makes outputs factually accurate or immune to truncation. The grammar does not add the closing braces after `max_tokens` cuts the stream off, and it cannot verify that a valid-looking date or number came from the input document. Check for a refusal and for the API's stop reason (`finish_reason` in OpenAI's Chat Completions, `stop_reason` in Anthropic's Messages), then compare the values with the source. [src:openai-pe] [src:anthropic-pe]
 
 ## Quick checks
 
 ```quarry-quick
 - id: ai-engineering/models-and-prompting/structured-outputs-and-validation/qc-nullable-fields
   q: Why should optional extracted attributes like `cancel_date` allow `null` in your JSON Schema?
-  a: Allowing `null` makes `null` a schema-valid value for absent attributes; a non-nullable required string rejects `null` and requires a string value.
-  why: A nullable type (`["string", "null"]`) permits emitting `null` under constrained decoding instead of rejecting every non-string token, though verifying whether the attribute is truly absent still requires checking the source.
+  a: With `null` allowed, the model has a valid way to report an absent value; a required string field would force it to write some string.
+  why: A forced string can be an invented date that passes the schema. A `null` can be wrong too, so compare it with the source.
   cite: openai-pe
 - id: ai-engineering/models-and-prompting/structured-outputs-and-validation/qc-finish-reason
   q: Even with constrained decoding enabled, why can `json.loads()` raise `JSONDecodeError`?
-  a: 'The generation can hit `max_tokens` (`finish_reason: length`) before emitting the closing braces.'
-  why: Token masking enforces valid prefixes at each step, but stopping early due to an output token cap truncates the JSON object.
-  cite: huyen-ai-eng
+  a: The generation can hit its output token limit before it emits the closing braces.
+  why: Token masking keeps each step valid, but a reply cut off partway is an incomplete JSON object.
+  cite: openai-pe
 - id: ai-engineering/models-and-prompting/structured-outputs-and-validation/qc-retry-bound
   q: Why must validation-feedback retries be capped at a small fixed number (such as 2) instead of looping until valid?
   a: Unbounded retries can spin indefinitely on impossible inputs, multiplying latency and API spend.
-  why: Capping retries limits the total number of model calls per request (bounding total cost and latency relative to each call's timeout and token ceiling) and routes persistent failures to a fallback or review queue.
-  cite: huyen-ai-eng
+  why: The cap sets the largest number of calls that one request can make, and a failure that persists goes to a fallback or a review queue.
+  cite: instructor-reask
 ```

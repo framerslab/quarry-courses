@@ -34,6 +34,13 @@ quarry:
     url: https://en.wikipedia.org/wiki/Truth_table
     accessed: "2026-12-06"
     license: CC BY-SA 4.0
+  - id: wp-binary-number
+    publisher: Wikipedia contributors
+    title: 'Wikipedia: Binary number'
+    url: https://en.wikipedia.org/wiki/Binary_number#Addition
+    accessed: "2026-12-25"
+    license: CC BY-SA 4.0
+    section: Addition
 ---
 
 # Add two bits with a half adder
@@ -42,7 +49,7 @@ quarry:
 
 Adding 5 and 7 in columns writes 2 and carries 1 into the next column.
 
-Adding two bits gives 0, 1 or 2, and 2 in binary is 10: a 0 in this place and 1 carried to the next. [src:wp-adder] A **half adder** adds two bits, A and B, and has two outputs: a **sum** bit S and a **carry** bit C, where the value of the sum is 2C + S. [src:wp-adder] Its simplest design uses an **XOR gate** for S and an AND gate for C. [src:wp-adder] An XOR gate outputs 1 when one of its inputs is 1 but not both. [src:wp-xor-gate]
+Adding two bits gives 0, 1 or 2, and 2 in binary is 10: a 0 in this place and 1 carried to the next. [src:wp-binary-number] A **half adder** adds two bits, A and B, and has two outputs: a **sum** bit S and a **carry** bit C, where the value of the sum is 2C + S. [src:wp-adder] Its simplest design uses an **XOR gate** for S and an AND gate for C. [src:wp-adder] An XOR gate outputs 1 when one of its inputs is 1 but not both. [src:wp-xor-gate]
 
 Remember one sentence: the sum bit is A XOR B and the carry bit is A AND B. To look it up, see Wikipedia's article Adder (electronics), section Half adder. [src:wp-adder]
 
@@ -80,7 +87,7 @@ drawing:
 
 ## Why it works
 
-S is the bit for this place, and C stands for an overflow into the next place, worth twice as much, so the pair is worth 2C + S. [src:wp-adder] For 1 + 1 the two outputs read C = 1 and S = 0, which is 10, two. [src:wp-adder]
+S is the bit for this place, and C stands for an overflow into the next place, worth twice as much, so the pair is worth 2C + S. [src:wp-adder] [src:wp-binary-number] For 1 + 1 the two outputs read C = 1 and S = 0, which is 10, two. [src:wp-adder]
 
 XOR gives the right S because one 1 makes 1 in this place, while two 1s make 0 here [src:wp-xor-gate] and a carry. [src:wp-adder] AND gives the right C because only two 1s make a carry. [src:wp-truth-table] [src:wp-adder]
 
@@ -98,7 +105,7 @@ A half adder's sum is S = A XOR B and its carry is C = A AND B; the two outputs 
 ## Trace
 
 ```quarry-trace
-caption: Trace a half adder with A = 1 and B = 1 [src:wp-adder]
+caption: Trace a half adder with A = 1 and B = 1
 columns:
 - Gate
 - Inputs
@@ -113,12 +120,12 @@ rows:
   - AND
   - "1, 1"
   - C = 1
-  text: Both inputs are 1, so AND gives the carry 1. [src:wp-truth-table]
+  text: Both inputs are 1, so AND gives the carry 1. [src:wp-adder]
 - cells:
   - check
   - "2 × 1 + 0"
   - "2"
-  text: "2C + S is 2, which is 1 + 1. [src:wp-adder]"
+  text: "2C + S is 2, which is 1 + 1."
 ```
 
 ## The trap

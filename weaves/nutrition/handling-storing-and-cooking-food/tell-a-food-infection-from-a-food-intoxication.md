@@ -20,7 +20,7 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, The Major Types of Foodborne Illness'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/17-the-major-types-of-foodborne-illness/
-    accessed: "2026-12-07"
+    accessed: "2026-12-28"
     license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Food Infection; The Reproduction of Microorganisms; Food Intoxication
     attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
@@ -32,7 +32,7 @@ quarry:
 
 Human Nutrition: 2020 Edition says foodborne illnesses are either infectious or toxic in nature, and the difference depends on the agent that causes them. [src:hn-types] A **food infection** is caused by food contaminated by microorganisms such as bacteria, by parasites or by viruses. [src:hn-types] A **food intoxication** is caused by natural toxins or harmful chemicals, such as the toxins molds produce. [src:hn-types]
 
-The textbook names the conditions bacteria need to reproduce in food: a temperature between 40°F and 140°F, which it calls the danger zone, more than two hours there, water, oxygen for most of them, low acidity and nutrients. [src:hn-types]
+The textbook says that, to reproduce in food, microorganisms need water and nutrients, and that most grow best where acidity is low. [src:hn-types]
 
 ## Picture
 
@@ -73,7 +73,7 @@ Ask what the agent is: a microorganism, a parasite or a virus makes a food infec
 
 ## The trap
 
-A food intoxication needs no living germ in the food. [src:hn-types] The textbook says intoxications are caused by natural toxins or harmful chemicals, such as the toxins produced by molds. [src:hn-types]
+Not every foodborne illness is an infection. [src:hn-types] The textbook says intoxications are caused by natural toxins or harmful chemicals, such as the toxins produced by molds. [src:hn-types]
 
 ## Quick checks
 
@@ -84,8 +84,8 @@ A food intoxication needs no living germ in the food. [src:hn-types] The textboo
   why: The textbook names viruses among the causes of food infections.
   cite: hn-types
 - id: nutrition/handling-storing-and-cooking-food/tell-a-food-infection-from-a-food-intoxication/hours
-  q: By the textbook, for how long in the danger zone do bacteria need to reproduce in food?
-  a: More than two hours.
-  why: It lists time, more than two hours in the danger zone, among the conditions.
+  q: By the textbook, what do microorganisms need from a food in order to reproduce in it?
+  a: Water and nutrients.
+  why: The textbook lists water and nutrients among what microorganisms require, and says that most grow best where acidity is low.
   cite: hn-types
 ```

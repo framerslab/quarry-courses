@@ -28,11 +28,23 @@ quarry:
     url: https://docs.python.org/3.13/tutorial/inputoutput.html#methods-of-file-objects
     accessed: "2026-12-02"
     license: Python Software Foundation License Version 2
+  - id: uvm-reading-file
+    publisher: Clayton Cafiero, University of Vermont
+    title: 'An Introduction to Programming and Computer Science with Python: Reading from a file'
+    url: https://www.uvm.edu/~cbcafier/cs1210/book/13_file_io/reading_file.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
+  - id: atbs-files
+    publisher: Al Sweigart
+    title: 'Automate the Boring Stuff with Python, 3rd edition, chapter 10: Reading and Writing Files'
+    url: https://automatetheboringstuff.com/3e/chapter10.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 3.0
   - id: psf-open
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Functions: open'
-    url: https://docs.python.org/3.13/library/functions.html#open
-    accessed: "2026-12-02"
+    title: 'Python 3.13 Built-ins Reference, Built-in Functions: open'
+    url: https://docs.python.org/3.13/builtins/functions.html#open
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
 ---
 
@@ -77,7 +89,7 @@ drawing:
 
 ## Why it works
 
-A file object reads and writes strings in text mode. On a file newly opened to read, `f.read()` returns the whole file as one string, and a loop over the file gives one line at a time with its `\n` still at the end when the line has one, so `print(line, end="")` prints it without a second line break. [src:psf-file-methods] On a file opened with `"w"` or `"a"`, `f.write(s)` writes the string and returns the number of characters written. [src:psf-file-methods]
+A file object reads and writes strings in text mode. On a file newly opened to read, `f.read()` returns the whole file as one string, and a loop over the file gives one line at a time with its `\n` still at the end when the line has one, so `print(line, end="")` prints it without a second line break. [src:psf-file-methods] [src:uvm-reading-file] On a file opened with `"w"` or `"a"`, `f.write(s)` writes the string and returns the number of characters written. [src:psf-file-methods]
 
 Text written without closing the file might not all reach the disk, even when the program ends with no error. [src:psf-reading-writing-files] A with block closes the file at its end, and `f.closed` is True afterwards; a closed file object cannot be read or written again. [src:psf-reading-writing-files]
 
@@ -89,7 +101,7 @@ Text written without closing the file might not all reach the disk, even when th
 
 1. Decide whether the program reads, replaces or adds to the file, and pick `"r"`, `"w"` or `"a"`. [src:psf-open]
 2. Write `with open(name, mode, encoding="utf-8") as f:` and put every read or write of the file in the indented block. [src:psf-reading-writing-files]
-3. End each written line with `\n`. [src:psf-file-methods]
+3. End each written line with `\n`. [src:atbs-files]
 4. To read, open the file in a block of its own with `"r"`, the default, then read the whole file with `f.read()` or loop over `f` for one line at a time. [src:psf-open] [src:psf-file-methods]
 5. After the block ends, use the text you read: the closed file object can no longer read or write. [src:psf-reading-writing-files]
 
@@ -149,7 +161,7 @@ Text written without closing the file might not all reach the disk, even when th
 ## Trace
 
 ```quarry-trace
-caption: Trace what seeds.txt holds after each block of the add-then-replace program [src:psf-reading-writing-files]
+caption: Trace what seeds.txt holds after each block of the add-then-replace program
 columns:
 - Block
 - Mode
@@ -159,12 +171,12 @@ rows:
   - "1"
   - '"w"'
   - kale
-  text: The file is made and kale is written. [src:psf-reading-writing-files]
+  text: The file is made and kale is written.
 - cells:
   - "2"
   - '"a"'
   - kale, basil
-  text: basil is added at the end; kale is kept. [src:psf-reading-writing-files]
+  text: basil is added at the end; kale is kept.
 - cells:
   - "3"
   - '"r"'
@@ -179,14 +191,14 @@ rows:
   - "5"
   - '"r"'
   - leek
-  text: '`f.read()` returns `leek` with its line break. [src:psf-file-methods]'
+  text: '`f.read()` returns `leek` with its line break.'
 ```
 
 ## The trap
 
 Opening a file with `"w"` to add one line erases every line it held. Use `"a"` to add. [src:psf-reading-writing-files]
 
-`f.write("kale")` adds no line break of its own: `f.write("kale")` then `f.write("basil")` put `kalebasil` on one line. [src:psf-file-methods]
+`f.write("kale")` adds no line break of its own: `f.write("kale")` then `f.write("basil")` put `kalebasil` on one line. [src:atbs-files]
 
 ## Quick checks
 

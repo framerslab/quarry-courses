@@ -87,24 +87,18 @@ In Boxing Canada's manual, the feet never cross, and both feet are planted when 
 ## Worked example
 
 ```quarry-example
-title: Say the moves, then name the errors
-q: Without moving, say aloud how each of the four moves and the two circles goes for an orthodox boxer, then name three footwork errors from each body's list, and check each answer against the matching step below [src:boxing-canada-manual-footwork].
+title: Find the fault in the footwork
+q: Which point does each orthodox boxer described in the steps below miss [src:boxing-canada-manual-footwork]? Say it aloud, then check your answer in the step.
 steps:
-- do: Say aloud how an advance goes, foot by foot [src:boxing-canada-manual-footwork].
-  because: Boxing Canada's manual pushes off the ball of the rear foot, slides the lead foot forward and brings the rear foot up quickly, in short steps with no hop [src:boxing-canada-manual-footwork].
-- do: Say aloud how a retreat goes, and how far the rear foot slides [src:boxing-canada-manual-footwork-grid].
-  because: Boxing Canada pushes off the ball of the front foot, moves the rear foot back a little farther than in the forward move, then slides the front foot back [src:boxing-canada-manual-footwork-grid].
-- do: Say which foot leads when moving left and which when moving right [src:boxing-canada-manual-footwork].
-  because: Boxing Canada's manual leads with the left foot to go left and the right foot to go right, in a short shuffling pace [src:boxing-canada-manual-footwork].
-- do: Say how an orthodox boxer circles right and circles left [src:boxing-canada-manual-footwork-grid].
-  because: Boxing Canada's grid turns the right foot a little counterclockwise to circle right and the left foot a little clockwise to circle left, the other foot sliding back into the stance each time [src:boxing-canada-manual-footwork-grid].
-- do: Name three footwork errors from Boxing Canada's grid [src:boxing-canada-manual-footwork-grid].
-  because: The grid's list includes crossing the legs, hopping while moving, and losing the stance while moving [src:boxing-canada-manual-footwork-grid].
-- do: Name three footwork errors from England Boxing's handbook [src:england-boxing-handbook-footwork].
-  because: The handbook's list includes a rear heel rooted to the floor, feet coming together when an orthodox boxer moves right, and a big stride forward to reach an opponent [src:england-boxing-handbook-footwork].
-- do: Name the footwork problems among those England Boxing's handbook sees in shadow boxing [src:england-boxing-handbook-shadow-boxing].
-  because: Among the problems it lists are footwork all in one direction, constant circling one way, and static feet [src:england-boxing-handbook-shadow-boxing].
-a: Each move is said in its foot order, each circle turns the way the grid gives for an orthodox boxer, and three errors are named from each body's list [src:boxing-canada-manual-footwork-grid].
+- do: The first moves left by bringing the right foot across the left. The answer is the left foot, which leads, with no crossing [src:boxing-canada-manual-footwork].
+  because: Boxing Canada's manual leads with the left foot to go left, in a short shuffling pace, and its correction grid names crossing the legs as an error [src:boxing-canada-manual-footwork] [src:boxing-canada-manual-footwork-grid].
+- do: The second moves forward with both feet off the floor for an instant. The answer is the slide, with one foot always on the floor [src:boxing-canada-manual-footwork].
+  because: The manual keeps one foot on the floor at all times and does not hop [src:boxing-canada-manual-footwork].
+- do: The third moves back by sliding the front foot first. The answer is the rear foot, which goes back first [src:boxing-canada-manual-footwork].
+  because: The manual pushes off the ball of the front foot, moves the rear foot back and then slides the front foot back into the stance [src:boxing-canada-manual-footwork].
+- do: The fourth circles right by turning the right foot clockwise. The answer is a small counterclockwise turn [src:boxing-canada-manual-footwork-grid].
+  because: The grid has an orthodox boxer turn the right foot a little counterclockwise to circle right, and then slide the left foot back into the stance [src:boxing-canada-manual-footwork-grid].
+a: The first crosses the feet, the second hops, the third starts with the wrong foot, and the fourth turns the foot the wrong way [src:boxing-canada-manual-footwork] [src:boxing-canada-manual-footwork-grid].
 id: boxing/stance-and-footwork/four-moves-and-circling/example
 ```
 

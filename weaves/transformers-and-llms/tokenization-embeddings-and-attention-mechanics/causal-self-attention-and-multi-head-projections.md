@@ -19,42 +19,42 @@ quarry:
   - id: vaswani-2017
     publisher: NeurIPS / arXiv
     title: Attention Is All You Need
-    url: https://arxiv.org/abs/1706.03762
-    accessed: "2026-12-10"
-    license: All rights reserved
+    url: https://arxiv.org/pdf/1706.03762
+    accessed: "2026-12-24"
+    license: arXiv non-exclusive distribution license 1.0
   - id: d2l
     publisher: Cambridge University Press / D2L.ai
-    title: 'Dive into Deep Learning: Multi-Head Self-Attention'
-    url: https://d2l.ai/
-    accessed: "2026-12-10"
+    title: 'Dive into Deep Learning, section 10.2: Attention Scoring and Masking'
+    url: https://d2l.ai/chapter_attention/attention-scoring.html
+    accessed: "2026-12-24"
     license: CC BY-SA 4.0
-  - id: cs224n
-    publisher: Stanford University
-    title: 'CS224n: Transformers and Self-Attention Lecture Notes'
-    url: https://web.stanford.edu/class/cs224n/
-    accessed: "2026-12-10"
+  - id: d2l-multihead
+    publisher: Cambridge University Press / D2L.ai
+    title: 'Dive into Deep Learning, section 10.3: Self-Attention and Multiple Heads'
+    url: https://d2l.ai/chapter_attention/multihead-attention.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: jurafsky-slp3
+    publisher: Daniel Jurafsky and James H. Martin, Stanford University
+    title: 'Speech and Language Processing (3rd ed. draft), chapter 7: Transformers and Pretraining'
+    url: https://web.stanford.edu/~jurafsky/slp3/7.pdf
+    accessed: "2026-12-24"
     license: All rights reserved
   - id: cs336
     publisher: Stanford University
-    title: 'CS336: Language Modeling from Scratch'
-    url: https://cs336.stanford.edu/
-    accessed: "2026-12-10"
-    license: All rights reserved
-  - id: stats-se-qkv
-    publisher: Stack Exchange (stats.stackexchange.com)
-    title: What Exactly Are Keys, Queries, and Values in Attention Mechanisms
-    url: https://stats.stackexchange.com/questions/421935/what-exactly-are-keys-queries-and-values-in-attention-mechanisms
-    accessed: "2026-12-10"
-    license: CC BY-SA 4.0
+    title: 'CS336: Language Modeling from Scratch, Assignment 1 (basics): Building a Transformer LM'
+    url: https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf
+    accessed: "2026-12-24"
+    license: MIT
 ---
 
 # Causal self-attention and multi-head projections
 
 ## In plain words
 
-Given token representations `X` of shape `(T, d_model)`, self-attention builds three linear projections: **queries** `Q = X W_Q`, **keys** `K = X W_K`, and **values** `V = X W_V`. Each query row `q_i` measures compatibility against every key row `k_j` via the scaled inner product `(q_i . k_j) / sqrt(d_k)`. Softmax across keys converts each row of scores into a convex weight distribution `alpha_(i,j)` that sums to 1, and multiplying by `V` returns the weighted sum `sum_j alpha_(i,j) v_j`. [src:vaswani-2017] [src:d2l]
+Given token representations `X` of shape `(T, d_model)`, self-attention builds three linear projections: **queries** `Q = X W_Q`, **keys** `K = X W_K`, and **values** `V = X W_V`. Each query row `q_i` measures compatibility against every key row `k_j` via the scaled inner product `(q_i . k_j) / sqrt(d_k)`. Softmax across keys converts each row of scores into a convex weight distribution `alpha_(i,j)` that sums to 1, and multiplying by `V` returns the weighted sum `sum_j alpha_(i,j) v_j`. [src:jurafsky-slp3] [src:d2l]
 
-In autoregressive language models, position `i` predicts token `i + 1` and may read only positions `j <= i`. A **causal mask** `M` places `0` on and below the main diagonal (`j <= i`) and `-inf` strictly above it (`j > i`). Adding `M` to the pre-softmax logits `(Q K^T) / sqrt(d_k) + M` forces `exp(-inf) = 0`, yielding exact zero attention weight on every future token while allowing all `T` positions to compute in parallel during training. [src:vaswani-2017] [src:cs224n]
+In autoregressive language models, position `i` predicts token `i + 1` and may read only positions `j <= i`. A **causal mask** `M` places `0` on and below the main diagonal (`j <= i`) and `-inf` strictly above it (`j > i`). Adding `M` to the pre-softmax logits `(Q K^T) / sqrt(d_k) + M` forces `exp(-inf) = 0`, yielding exact zero attention weight on every future token while allowing all `T` positions to compute in parallel during training. [src:jurafsky-slp3]
 
 Rather than running one wide attention matrix, **Multi-Head Attention (MHA)** partitions `d_model` into `h` parallel heads of width `d_k = d_v = d_model / h`. Each head computes scaled dot-product attention in its own subspace with independent `(W_Q^(r), W_K^(r), W_V^(r))` slices, allowing simultaneous tracking of distinct syntactic, positional, or semantic relations. The `h` head outputs of shape `(T, d_v)` concatenate back to `(T, d_model)` and pass through output projection `W_O` of shape `(d_model, d_model)`. [src:vaswani-2017] [src:cs336]
 
@@ -90,19 +90,19 @@ drawing:
 
 ## Why it works
 
-If components of `q` and `k` have zero mean and unit variance, their unscaled inner product `q . k` has variance `d_k` and standard deviation `sqrt(d_k)`. As `d_k` grows (such as 64 or 128), large raw logits push softmax into flat saturation regions where gradients approach zero; dividing by `sqrt(d_k)` restores unit logit variance. [src:vaswani-2017] [src:stats-se-qkv]
+If the components of `q` and `k` are independent with zero mean and unit variance, their unscaled inner product `q . k` has variance `d_k` and standard deviation `sqrt(d_k)`. As `d_k` grows (such as 64 or 128), large raw logits push softmax into flat saturation regions where gradients approach zero; dividing by `sqrt(d_k)` restores unit logit variance. [src:vaswani-2017] [src:d2l]
 
 ## The rule
 
-Apply the `-inf` upper-triangular causal mask after dividing by `sqrt(d_k)` and strictly before softmax, subtract each row's maximum logit before exponentiating so shifted logits lie in `[-inf, 0]` (masked entries remain at `-inf` while finite entries lie in `(-inf, 0]`, and exponentiation maps `-inf` to `0`), and verify `h * d_k = h * d_v = d_model` with total MHA projection weights (excluding biases) equal to `4 * d_model^2`. [src:vaswani-2017] [src:cs336]
+Apply the `-inf` upper-triangular causal mask after dividing by `sqrt(d_k)` and strictly before softmax, subtract each row's maximum logit before exponentiating so shifted logits lie in `[-inf, 0]` (masked entries remain at `-inf` while finite entries lie in `(-inf, 0]`, and exponentiation maps `-inf` to `0`), and verify `h * d_k = h * d_v = d_model` with total MHA projection weights (excluding biases) equal to `4 * d_model^2`. [src:cs336] [src:d2l-multihead]
 
 ## How to do it
 
-1. Project `X` of shape `(T, d_model)` into `Q`, `K`, and `V` via `(d_model, d_model)` matrices, reshape each `(T, d_model)` tensor to `(T, h, d_k)` first, and then transpose axes `(0, 1)` to `(h, T, d_k)`. [src:cs336]
-2. Compute raw compatibility scores `(Q @ K^T) / sqrt(d_k)` of shape `(h, T, T)`. [src:vaswani-2017]
-3. Construct an upper-triangular mask with `-inf` for indices `j > i` and `0` for `j <= i`, and add it to the score tensor. [src:d2l]
-4. Subtract the row maximum along the key axis, exponentiate, and normalize rows to sum to 1 to obtain causal attention weights. [src:cs224n]
-5. Multiply weights by `V`, transpose and reshape from `(h, T, d_k)` to `(T, d_model)`, and multiply by `W_O`. [src:vaswani-2017]
+1. Project `X` of shape `(T, d_model)` into `Q`, `K`, and `V` via `(d_model, d_model)` matrices, reshape each `(T, d_model)` tensor to `(T, h, d_k)` first, and then transpose axes `(0, 1)` to `(h, T, d_k)`. [src:d2l-multihead]
+2. Compute raw compatibility scores `(Q @ K^T) / sqrt(d_k)` of shape `(h, T, T)`. [src:vaswani-2017] [src:d2l-multihead]
+3. Construct an upper-triangular mask with `-inf` for indices `j > i` and `0` for `j <= i`, and add it to the score tensor. [src:jurafsky-slp3]
+4. Subtract the row maximum along the key axis, exponentiate, and normalize rows to sum to 1 to obtain causal attention weights. [src:cs336]
+5. Multiply weights by `V`, transpose and reshape from `(h, T, d_k)` to `(T, d_model)`, and multiply by `W_O`. [src:d2l-multihead]
 
 ## Worked example
 
@@ -155,13 +155,13 @@ Apply the `-inf` upper-triangular causal mask after dividing by `sqrt(d_k)` and 
     upper-triangle max weight: 0.0
     output shape: (4, 4)
     row 3 output: [-0.231, 0.2547, -0.2883, -0.3477]
-  text: Position `t=0` places weight `1.0` on itself, each subsequent row distributes probability strictly across `0..t`, upper-triangle entries equal exact `0.0`, and concatenating both heads through `W_O` preserves shape `(4, 4)`. [src:vaswani-2017] [src:d2l]
+  text: Position `t=0` places weight `1.0` on itself, each subsequent row distributes probability strictly across `0..t`, upper-triangle entries equal exact `0.0`, and concatenating both heads through `W_O` preserves shape `(4, 4)`.
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Track tensor shapes through a causal multi-head attention layer [src:cs336] [src:vaswani-2017]
+caption: Track tensor shapes through a causal multi-head attention layer
 columns:
 - Operation
 - Output shape
@@ -171,27 +171,27 @@ rows:
   - Q, K, V projections
   - (T, d_model) each
   - "6 * T * d_model^2"
-  text: Three dense matrix multiplications map input tokens into query, key, and value spaces. [src:cs336]
+  text: Each of the three matrix products takes `2 * T * d_model^2` FLOPs. [src:cs336]
 - cells:
   - Score matmul Q K^T
   - (h, T, T)
   - "2 * T^2 * d_model"
-  text: Scales quadratically in sequence length T; the weight-value matmul also costs `2 * T^2 * d_model` FLOPs, so the two attention matmuls together cost `4 * T^2 * d_model` FLOPs and exceed the `8 * T * d_model^2` projection cost of the four dense projections when `T > 2 * d_model` under dense computation accounting. [src:vaswani-2017]
+  text: Scales quadratically in sequence length T; the weight-value matmul also costs `2 * T^2 * d_model` FLOPs, so the two attention matmuls together cost `4 * T^2 * d_model` FLOPs and exceed the `8 * T * d_model^2` projection cost of the four dense projections when `T > 2 * d_model` under dense computation accounting. [src:d2l-multihead]
 - cells:
   - Mask + Softmax + Weight*V
   - (h, T, d_k)
   - "2 * T^2 * d_model"
-  text: Applies the lower-triangular probability weights to combine value vectors per head. [src:d2l]
+  text: At common head widths such as 64 or 128, the softmax costs little beside the product with `V`. [src:d2l]
 - cells:
   - Concat + Output projection W_O
   - (T, d_model)
   - "2 * T * d_model^2"
-  text: Mixes information across all h heads back into the shared residual stream dimension. [src:vaswani-2017]
+  text: Mixes information across all h heads back into the shared residual stream dimension. [src:d2l-multihead]
 ```
 
 ## The trap
 
-Zeroing future entries *after* softmax (or setting future logits to `0` instead of `-inf` before softmax) leaks future token probability mass into the denominator, violating causality and inflating training scores that collapse during autoregressive decoding. [src:cs224n] [src:d2l]
+Future tokens have to be excluded before the softmax normalizes. Zeroing their entries *after* softmax, or setting their logits to `0` instead of `-inf`, leaves them in the denominator, so training leaks information about later tokens that the model will not have when it generates text. [src:d2l] [src:cs336]
 
 ## Quick checks
 
@@ -204,7 +204,7 @@ Zeroing future entries *after* softmax (or setting future logits to `0` instead 
 - id: transformers-and-llms/tokenization-embeddings-and-attention-mechanics/causal-self-attention-and-multi-head-projections/zero-mask-bug
   q: What happens if an implementation sets upper-triangular mask entries to `0.0` instead of `-inf` before softmax?
   a: Adding `0.0` leaves each future score `s_(i,j)` unchanged (and even replacing future scores with `0.0` yields `exp(0.0) = 1.0`), so `exp(s_(i,j)) > 0` assigns strictly positive softmax probability to every future position and leaks future tokens into current hidden states.
-  why: Because `exp(z) > 0` for every finite logit `z`, only setting disallowed entries to `-inf` maps them through `exp` to exact `0` in softmax.
+  why: In exact arithmetic `exp(z) > 0` for every finite logit `z`, so `-inf` is the value that is sure to give exact `0`.
   cite: d2l
 - id: transformers-and-llms/tokenization-embeddings-and-attention-mechanics/causal-self-attention-and-multi-head-projections/mha-weight-count
   q: How many projection weight parameters (ignoring biases) sit inside one standard MHA block with `d_model = 2048` and `h = 16` heads?

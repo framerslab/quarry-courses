@@ -20,7 +20,7 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Water’s Importance to Vitality'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/3-waters-importance-to-vitality/
-    accessed: "2026-12-07"
+    accessed: "2026-12-28"
     license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Water As a Transportation Vehicle; Water As a Medium for Chemical Reactions; Water As a Lubricant/Shock Absorber; Water As a Temperature Regulator
     attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
@@ -78,7 +78,7 @@ Name water’s job from what it does: carrying substances is transport, hosting 
 
 ## The trap
 
-Water regulates temperature by storing heat, a property the textbook calls heat capacity. [src:hawaii-water]
+Carrying things is not water’s only job. Water also regulates temperature by storing heat, a property the textbook calls heat capacity. [src:hawaii-water]
 
 ## Quick checks
 

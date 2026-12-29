@@ -20,14 +20,14 @@ quarry:
     publisher: U.S. Department of Health and Human Services and U.S. Department of Agriculture
     title: Dietary Guidelines for Americans, 2025–2030
     url: https://realfood.gov/documents/DGA.pdf
-    accessed: "2026-12-07"
+    accessed: "2026-12-28"
     license: A work of the U.S. federal government, cited for facts in the course's own words.
     section: 'Special Populations & Considerations: Middle Childhood (5–10 Years); Adolescence (11–18 Years); Older Adults'
   - id: dga-2020
     publisher: U.S. Department of Agriculture and U.S. Department of Health and Human Services
     title: Dietary Guidelines for Americans, 2020–2025
     url: https://www.dietaryguidelines.gov/sites/default/files/2021-03/Dietary_Guidelines_for_Americans-2020-2025.pdf
-    accessed: "2026-12-07"
+    accessed: "2026-12-28"
     license: A work of the U.S. federal government, cited for facts in the course's own words.
     section: 'Chapter 3: Children and Adolescents (Healthy Dietary Patterns; Children Ages 2 Through 8; Children and Adolescents Ages 9 Through 13; Adolescents Ages 14 Through 18); Chapter 4: Adults (Healthy Dietary Patterns); Chapter 6: Older Adults (Introduction; Healthy Dietary Patterns; Protein; Vitamin B12; Beverages)'
 ---
@@ -36,9 +36,9 @@ quarry:
 
 ## In plain words
 
-The Dietary Guidelines for Americans, 2025–2030 call **adolescence**, ages 11 to 18, a rapid growth period with increased needs for energy, protein, calcium and iron, especially for girls due to menstruation. [src:dga-2025] For middle childhood, ages 5 to 10, they say no amount of added sugars is recommended. [src:dga-2025]
+The Dietary Guidelines for Americans, 2025–2030 call **adolescence**, ages 11 to 18, a rapid growth period, with a need for more energy, protein, calcium and iron. [src:dga-2025] Straight after iron they add “especially for girls due to menstruation,” in the Guidelines’ words. [src:dga-2025] For middle childhood, ages 5 to 10, they say no amount of added sugars is recommended. [src:dga-2025]
 
-The 2020–2025 edition says children and adolescents are exposed to new food choices as they transition to school age, and that adolescents gain ever-greater independence in their food choices as they mature. [src:dga-2020]
+The 2020–2025 edition says children are exposed to new food choices as they move to school age and through adolescence, and that adolescents gain ever-greater independence in their food choices as they mature. [src:dga-2020]
 
 ## Picture
 
@@ -83,15 +83,15 @@ Name the stage, then what the 2025–2030 Guidelines say for it: no added sugars
 
 ## The trap
 
-The rise in adolescence is not the same for everyone. [src:dga-2025] The 2025–2030 Guidelines say the increased needs apply especially to girls, and give menstruation as the reason. [src:dga-2025]
+A common slip is to take the Guidelines’ words on girls as said of protein or calcium. They stand straight after iron, the last of the four needs on the list. [src:dga-2025] For energy, the 2020–2025 edition gives adolescent females, ages 14 through 18, a need of about 1,800 to 2,400 calories a day, and males about 2,000 to 3,200. [src:dga-2020]
 
 ## Quick checks
 
 ```quarry-quick
 - id: nutrition/nutrition-from-childhood-to-older-age/name-what-changes-in-childhood-and-adolescence/four-needs
-  q: Which four needs do the 2025–2030 Guidelines say increase in adolescence?
-  a: Energy, protein, calcium and iron.
-  why: The Guidelines call adolescence a rapid growth period with increased needs for energy, protein, calcium and iron.
+  q: A made-up child is 11. By the 2025–2030 Guidelines, is the child in middle childhood or in adolescence?
+  a: Adolescence.
+  why: The Guidelines give middle childhood as ages 5 to 10 and adolescence as ages 11 to 18.
   cite: dga-2025
 - id: nutrition/nutrition-from-childhood-to-older-age/name-what-changes-in-childhood-and-adolescence/middle-childhood
   q: How much added sugar do the 2025–2030 Guidelines recommend in middle childhood?

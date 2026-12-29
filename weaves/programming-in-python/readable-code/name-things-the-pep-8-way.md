@@ -34,12 +34,6 @@ quarry:
     url: https://docs.python.org/3.13/reference/lexical_analysis.html#identifiers
     accessed: "2026-12-06"
     license: Python Software Foundation License Version 2
-  - id: psf-intro-comments
-    publisher: Python Software Foundation
-    title: Python 3.13 Tutorial, 3. An Informal Introduction to Python
-    url: https://docs.python.org/3.13/tutorial/introduction.html#an-informal-introduction-to-python
-    accessed: "2026-12-06"
-    license: Python Software Foundation License Version 2
   - id: psf-defining-functions
     publisher: Python Software Foundation
     title: Python 3.13 Tutorial, 4.8 Defining Functions
@@ -48,10 +42,23 @@ quarry:
     license: Python Software Foundation License Version 2
   - id: psf-print
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Functions: print'
-    url: https://docs.python.org/3.13/library/functions.html#print
-    accessed: "2026-12-06"
+    title: Python 3.13 Tutorial, 3.2 First Steps Towards Programming
+    url: https://docs.python.org/3.13/tutorial/introduction.html#first-steps-towards-programming
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
+  - id: uvm-constants
+    publisher: Clayton Cafiero, University of Vermont
+    title: 'CS 1210 Textbook: Constants'
+    url: https://www.uvm.edu/~cbcafier/cs1210/book/06_style/constants.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
+  - id: automate-python-basics
+    publisher: Al Sweigart
+    title: 'Automate the Boring Stuff with Python, 3rd Edition, Chapter 1: Python Basics'
+    url: https://automatetheboringstuff.com/3e/chapter1.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 3.0
+    section: Code Style Opinions and PEP 8
 ---
 
 # Name things the PEP 8 way
@@ -60,14 +67,14 @@ quarry:
 
 A seed store may write every drawer's label in one pattern: the crop, then the variety.
 
-**PEP 8** is the style guide for Python code that most projects follow. [src:psf-coding-style] It writes function names in lowercase, with words separated by underscores, and variable names the same way, as in `packets_left`. [src:pep8] Class names use **CapWords**, each word starting with a capital, as in `SeedPacket`. [src:pep8] A **constant**, a name the program means to keep at one value, is written in capitals with underscores, as in `MAX_PACKETS`, and PEP 8 says constants are usually defined at module level, outside any function. [src:pep8]
+**PEP 8** is the style guide for Python code that most projects follow. [src:psf-coding-style] It writes function names in lowercase, with words separated by underscores, and variable names the same way, as in `packets_left`. [src:pep8] Class names use **CapWords**, each word starting with a capital, as in `SeedPacket`. [src:pep8] A **constant**, a name the program means to keep at one value, is written in capitals with underscores, as in `MAX_PACKETS`, and PEP 8 says constants are usually defined at module level, outside any function. [src:pep8] [src:uvm-constants]
 
 Remember one sentence: lowercase_with_underscores for functions and variables, CapWords for classes, CAPITALS for constants. [src:pep8] To look it up, see the section Naming Conventions of PEP 8. [src:pep8]
 
 ## Picture
 
 ```quarry-visual
-caption: How PEP 8 writes four kinds of names [src:pep8]
+caption: How PEP 8 writes four kinds of names
 alt: A table of four kinds of names and the style PEP 8 gives each. A function is written packets_left. A variable is written seeds_used. A class is written SeedPacket. A constant is written MAX_PACKETS. The fourth row is marked. [src:pep8]
 drawing:
   kind: value_rows
@@ -93,7 +100,7 @@ drawing:
 
 ## Why it works
 
-Python accepts `PacketsLeft` as a function name; the conventions do not change what a program does. [src:psf-identifiers] [src:pep8] PEP 8 gives classes and constants styles of their own, while functions and variables share one. [src:pep8] The tutorial says that "making it easy for others to read your code is always a good idea", in its words, and it names PEP 8 as the style guide most projects adhere to. [src:psf-coding-style]
+Python accepts `PacketsLeft` as a function name; the conventions do not change what a program does. [src:psf-identifiers] [src:automate-python-basics] PEP 8 gives classes and constants styles of their own, while functions and variables share one. [src:pep8] "Making it easy for others to read your code is always a good idea", says the Python Software Foundation's Python 3.13 tutorial, [src:psf-coding-style] and it names PEP 8 as the style guide most projects adhere to. [src:psf-coding-style]
 
 PEP 8 also says never to use the letters `l`, `O` or `I` as single-character variable names, because in some fonts they look like the digits one and zero. [src:pep8]
 
@@ -104,7 +111,7 @@ PEP 8 writes function and variable names in lowercase with underscores, class na
 ## How to do it
 
 1. Name a function or a variable with lowercase words joined by `_`, such as `packets_left`. [src:pep8]
-2. Expect a CapWords name, such as `SeedPacket`, to be a class name in code that follows PEP 8; Python itself does not check the style. [src:pep8]
+2. Expect a CapWords name, such as `SeedPacket`, to be a class name in code that follows PEP 8; [src:pep8] Python itself does not check the style. [src:automate-python-basics]
 3. Write the name of a value the program keeps fixed in capitals, such as `MAX_PACKETS = 20`, usually at module level, outside any function. [src:pep8]
 
 ## Worked example
@@ -129,7 +136,7 @@ PEP 8 writes function and variable names in lowercase with underscores, class na
 ## Trace
 
 ```quarry-trace
-caption: Trace the names in PEP 8 style program [src:pep8]
+caption: Trace the names in PEP 8 style program
 columns:
 - Line
 - Names
@@ -139,12 +146,17 @@ rows:
   - '`MAX_PACKETS = 20`'
   - MAX_PACKETS = 20
   - —
-  text: The capitals mark a constant to the reader; Python treats it as any name. [src:pep8] [src:psf-identifiers]
+  text: The capitals mark a constant to the reader; Python treats it as any name. [src:uvm-constants]
 - cells:
   - '`def packets_left(used):`'
   - packets_left = the function
   - —
-  text: The def binds the function to packets_left, a lowercase name with an underscore. [src:pep8]
+  text: The def binds the function to packets_left, a lowercase name with an underscore. [src:psf-defining-functions]
+- cells:
+  - '`    return MAX_PACKETS - used`'
+  - waits for a call
+  - —
+  text: The body of the function runs only when the function is called. [src:psf-defining-functions]
 - cells:
   - '`print(packets_left(8))`'
   - used = 8 in the call
@@ -154,9 +166,9 @@ rows:
 
 ## The trap
 
-Capitals do not make a value constant: Python lets a later line assign `MAX_PACKETS = 30`. [src:psf-intro-comments] [src:psf-identifiers] The capitals are a promise to the reader, not a rule Python checks. [src:pep8]
+Capitals do not make a value constant: Python lets a later line assign `MAX_PACKETS = 30`. [src:uvm-constants] The capitals are a promise to the reader, not a rule Python checks. [src:uvm-constants]
 
-CapWords is for classes; a function written `PacketsLeft` still runs, because it is a valid name [src:psf-identifiers], but it looks like a class name in the style PEP 8 sets. [src:pep8]
+CapWords is for classes; [src:pep8] a function written `PacketsLeft` still runs, because it is a valid name [src:psf-identifiers] [src:automate-python-basics], but it looks like a class name in the style PEP 8 sets. [src:pep8]
 
 ## Quick checks
 
@@ -167,8 +179,8 @@ CapWords is for classes; a function written `PacketsLeft` still runs, because it
   why: PEP 8 writes function names in lowercase with underscores; CapWords is for classes and capitals for constants.
   cite: pep8
 - id: programming-in-python/readable-code/name-things-the-pep-8-way/does-style-change-output
-  q: A program renames its function `PacketsLeft` to `packets_left` everywhere it appears. Does its output change?
+  q: A program defines a function `PacketsLeft`, calls it once and prints the number it returns. No other name in it is `packets_left`. The function is renamed `packets_left` in its def line and in the call. Does the output change?
   a: No.
   why: Both are valid names, and the conventions change how the code reads, not what it does.
-  cite: pep8
+  cite: automate-python-basics
 ```

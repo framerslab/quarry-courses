@@ -22,18 +22,18 @@ quarry:
     url: https://en.wikipedia.org/wiki/Processor_register
     accessed: "2026-12-07"
     license: CC BY-SA 4.0
-  - id: wp-flip-flop
+  - id: wp-hardware-register
     publisher: Wikipedia contributors
-    title: 'Wikipedia: Flip-flop (electronics)'
-    url: https://en.wikipedia.org/wiki/Flip-flop_(electronics)
-    accessed: "2026-12-07"
+    title: 'Wikipedia: Hardware register'
+    url: https://en.wikipedia.org/wiki/Hardware_register
+    accessed: "2026-12-25"
     license: CC BY-SA 4.0
-  - id: wp-clock-signal
-    publisher: Wikipedia contributors
-    title: 'Wikipedia: Clock signal'
-    url: https://en.wikipedia.org/wiki/Clock_signal
-    accessed: "2026-12-07"
-    license: CC BY-SA 4.0
+  - id: uvm-registers
+    publisher: Clayton Cafiero, University of Vermont
+    title: 'CS 2210 Computer Organization: Registers'
+    url: https://www.uvm.edu/~cbcafier/cs2210/content/05_cpu_alu/registers.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
 ---
 
 # Group flip-flops into a register
@@ -42,15 +42,15 @@ quarry:
 
 A row of light switches can show a number in binary, one switch for each bit.
 
-A **register** is a set of flip-flops that stores several bits, and it is named by the number of bits it holds, such as an 8-bit or a 32-bit register. [src:wp-processor-register] The flip-flops of a register share one clock, so at a rising edge every one of them takes its own D input at the same moment. [src:wp-flip-flop] [src:wp-clock-signal] A **processor register** is a register in the processor, its fastest storage. [src:wp-processor-register]
+A **register** is a set of flip-flops that stores several bits, and it is named by the number of bits it holds, such as an 8-bit or a 32-bit register. [src:wp-processor-register] The flip-flops of a register share one clock, so at a rising edge every one of them takes its own D input at the same moment. [src:uvm-registers] A **processor register** is a register in the processor, its fastest storage. [src:wp-processor-register]
 
-Remember one sentence: an n-bit register is n flip-flops on one clock. To look it up, see the opening of Wikipedia's article Processor register. [src:wp-processor-register]
+Remember one sentence: an n-bit register is n flip-flops on one clock. To look it up, see Wikipedia's article Hardware register, its opening and its section Signals. [src:wp-hardware-register]
 
 ## Picture
 
 ```quarry-visual
-caption: A 4-bit register loading 1011 at a rising edge [src:wp-processor-register]
-alt: A table of the four flip-flops of a 4-bit register at a rising edge of the clock. Bit 3 takes 1, bit 2 takes 0, bit 1 takes 1, and bit 0 takes 1, so the register holds 1011, which is 11. All four rows are marked. [src:wp-processor-register]
+caption: A 4-bit register loading 1011 at a rising edge
+alt: A table of the four flip-flops of a 4-bit register at a rising edge of the clock. Bit 3 takes 1, bit 2 takes 0, bit 1 takes 1, and bit 0 takes 1, so the register holds 1011, which is 11. All four rows are marked.
 drawing:
   kind: value_rows
   params:
@@ -76,7 +76,7 @@ drawing:
     - 2
     - 3
     - 4
-  alt: A table of the four flip-flops of a 4-bit register at a rising edge of the clock. Bit 3 takes 1, bit 2 takes 0, bit 1 takes 1, and bit 0 takes 1, so the register holds 1011, which is 11. All four rows are marked. [src:wp-processor-register]
+  alt: A table of the four flip-flops of a 4-bit register at a rising edge of the clock. Bit 3 takes 1, bit 2 takes 0, bit 1 takes 1, and bit 0 takes 1, so the register holds 1011, which is 11. All four rows are marked.
 ```
 
 ![A table of the four flip-flops of a 4-bit register at a rising edge of the clock. Bit 3 takes 1, bit 2 takes 0, bit 1 takes 1, and bit 0 takes 1, so the register holds 1011, which is 11. All four rows are marked.](./assets/diagrams/group-flip-flops-into-a-register-picture-1.svg)
@@ -85,11 +85,11 @@ drawing:
 
 Almost all computers load data from the larger main memory, the many numbered locations of the next lesson, into registers, work on it there with instructions such as arithmetic, and store the results in registers or back in memory. [src:wp-processor-register] Registers are at the top of the memory hierarchy, the fastest way to reach data, so keeping values that are used often in registers can matter to how fast a program runs. [src:wp-processor-register]
 
-Because the flip-flops share the clock, the bits of a register always change together, so the register never holds half of an old value and half of a new one after an edge. [src:wp-flip-flop] An n-bit register holds one of 2 to the power n values, as the unit Information in bits showed for any n bits, so an 8-bit register holds one of 256.
+Because the flip-flops share the clock, the bits of a register always change together, so the register never holds half of an old value and half of a new one after an edge. [src:uvm-registers] An n-bit register holds one of 2 to the power n values, as the unit Information in bits showed for any n bits, so an 8-bit register holds one of 256.
 
 ## The rule
 
-A register of n bits is n flip-flops sharing one clock; at each rising edge it takes all n of its D inputs at once and holds them until the next rising edge. [src:wp-processor-register] [src:wp-flip-flop]
+A register of n bits is n flip-flops sharing one clock; at each rising edge it takes all n of its D inputs at once and holds them until the next rising edge. [src:wp-hardware-register] [src:uvm-registers]
 
 ## How to do it
 
@@ -101,7 +101,7 @@ A register of n bits is n flip-flops sharing one clock; at each rising edge it t
 ## Trace
 
 ```quarry-trace
-caption: Trace a 4-bit register over two rising edges [src:wp-flip-flop]
+caption: Trace a 4-bit register over two rising edges
 columns:
 - Moment
 - D inputs
@@ -111,22 +111,22 @@ rows:
   - "1st rising edge"
   - "0110"
   - "0110"
-  text: At a rising edge every flip-flop takes its D input, so the register holds 0110, which is 6. [src:wp-flip-flop]
+  text: At a rising edge every flip-flop takes its D input, so the register holds 0110, which is 6.
 - cells:
   - between edges
   - "1011"
   - "0110"
-  text: D changes to 1011 but there is no edge, so the register still holds 0110. [src:wp-flip-flop]
+  text: D changes to 1011 but there is no edge, so the register still holds 0110.
 - cells:
   - "2nd rising edge"
   - "1011"
   - "1011"
-  text: At the next edge all four bits change together, to 1011, which is 11. [src:wp-flip-flop]
+  text: At the next edge the register takes all four D inputs together, so it holds 1011, which is 11.
 ```
 
 ## The trap
 
-A register does not take a new value bit by bit as its inputs change: between edges its inputs can change many times and it keeps its old value until the next rising edge. [src:wp-flip-flop]
+A register does not take a new value bit by bit as its inputs change: between edges its inputs can change many times and it keeps its old value until the next rising edge. [src:uvm-registers]
 
 A register is not the computer's main memory: a processor has only a small amount of register storage, and data comes into registers from the larger main memory. [src:wp-processor-register]
 
@@ -137,7 +137,7 @@ A register is not the computer's main memory: a processor has only a small amoun
   q: How many flip-flops does an 8-bit register need, and how many different values can it hold?
   a: "8 flip-flops, and 256 values."
   why: Each flip-flop holds one bit, and 8 bits have 2 to the power 8, which is 256, patterns.
-  cite: wp-processor-register
+  cite: wp-hardware-register
 - id: computer-science-foundations/memory-from-gates/group-flip-flops-into-a-register/read-the-register
   q: A 4-bit register holds 1001. Which number is that?
   a: "9."

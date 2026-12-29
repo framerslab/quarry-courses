@@ -16,12 +16,13 @@ quarry:
     url: https://github.com/framerslab/quarry-courses
     licenseUrl: https://creativecommons.org/licenses/by/4.0/
   sources:
-  - id: psf-modules
-    publisher: Python Software Foundation
-    title: Python 3.13 Tutorial, 6 Modules
-    url: https://docs.python.org/3.13/tutorial/modules.html#modules
-    accessed: "2026-12-05"
-    license: Python Software Foundation License Version 2
+  - id: thinkcs-modules
+    publisher: Peter Wentworth, Jeffrey Elkner, Allen B. Downey and Chris Meyers, Open Book Project
+    title: 'How to Think Like a Computer Scientist: Learning with Python 3, 12 Modules'
+    url: https://openbookproject.net/thinkcs/python/english3e/modules.html
+    accessed: "2026-12-25"
+    license: GNU Free Documentation License, Version 1.3
+    section: "12.7 Attributes and the dot operator, 12.10 Glossary"
   - id: psf-more-on-modules
     publisher: Python Software Foundation
     title: Python 3.13 Tutorial, 6.1 More on Modules
@@ -40,23 +41,23 @@ quarry:
     url: https://docs.python.org/3.13/library/math.html#math.sqrt
     accessed: "2026-12-05"
     license: Python Software Foundation License Version 2
-  - id: psf-math-pi
-    publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, math: math.pi'
-    url: https://docs.python.org/3.13/library/math.html#math.pi
-    accessed: "2026-12-05"
-    license: Python Software Foundation License Version 2
   - id: psf-math-floor
     publisher: Python Software Foundation
     title: 'Python 3.13 Library Reference, math: math.floor'
     url: https://docs.python.org/3.13/library/math.html#math.floor
     accessed: "2026-12-05"
     license: Python Software Foundation License Version 2
-  - id: psf-name-error
+  - id: psf-handling-exceptions
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Exceptions: NameError'
-    url: https://docs.python.org/3.13/library/exceptions.html#NameError
-    accessed: "2026-12-05"
+    title: Python 3.13 Tutorial, 8.3 Handling Exceptions
+    url: https://docs.python.org/3.13/tutorial/errors.html#handling-exceptions
+    accessed: "2026-12-25"
+    license: Python Software Foundation License Version 2
+  - id: psf-naming-and-binding
+    publisher: Python Software Foundation
+    title: Python 3.13 Language Reference, 4.2 Naming and binding
+    url: https://docs.python.org/3.13/reference/executionmodel.html#naming-and-binding
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
 ---
 
@@ -66,14 +67,14 @@ quarry:
 
 A letter reaches the right Sam because the address names the house as well as the person.
 
-A **qualified name** is a name written with the name its module was imported as and a dot before it, such as `math.sqrt`, or `m.sqrt` after `import math as m`: it says where the name comes from. [src:psf-modules] [src:psf-more-on-modules] Two other forms of import change how names are written. `from math import sqrt` binds `sqrt` itself, so you write `sqrt(81)`, and it does not bind the name `math`. [src:psf-more-on-modules] `import math as m` binds the module to the shorter name `m`, so you write `m.sqrt(81)`. [src:psf-more-on-modules] [src:psf-import-statement]
+A **qualified name** is a name written with the name its module was imported as and a dot before it, such as `math.sqrt`, or `m.sqrt` after `import math as m`: it says where the name comes from. [src:thinkcs-modules] [src:psf-more-on-modules] Two other forms of import change how names are written. `from math import sqrt` binds `sqrt` itself, so you write `sqrt(81)`, and it does not bind the name `math`. [src:psf-more-on-modules] `import math as m` binds the module to the shorter name `m`, so you write `m.sqrt(81)`. [src:psf-more-on-modules] [src:psf-import-statement]
 
 Remember one sentence: each import line decides how the names it brings in are written. To look it up, see section 6.1 of the Python 3.13 tutorial, More on Modules. [src:psf-more-on-modules]
 
 ## Picture
 
 ```quarry-visual
-caption: Three forms of import, the name each binds, and how each lets you write the square root of 16 [src:psf-more-on-modules]
+caption: Three forms of import, the name each binds, and how each lets you write the square root of 16
 alt: A table of three forms of import. import math binds math, and you write math.sqrt of 16. from math import sqrt binds sqrt, and you write sqrt of 16 with no module name. import math as m binds m, and you write m.sqrt of 16. The second row is marked. [src:psf-more-on-modules]
 drawing:
   kind: value_rows
@@ -101,19 +102,19 @@ drawing:
 
 ## Why it works
 
-`from math import sqrt, pi` binds the listed names in your program and does not bind `math`, so in a file where no statement binds `math`, `math.pi` raises a NameError. [src:psf-more-on-modules] [src:psf-name-error] `import math as m` imports the module in the same way as `import math`; the only difference is the name it is bound to. [src:psf-more-on-modules]
+`from math import sqrt, pi` binds the listed names in your program and does not bind `math`, so in a file where no statement binds `math`, `math.pi` raises a NameError. [src:psf-more-on-modules] [src:psf-naming-and-binding] `import math as m` imports the module in the same way as `import math`; the only difference is the name it is bound to. [src:psf-more-on-modules]
 
-The qualified form keeps the source of each name in view: a reader who meets `math.floor` knows it is the math module's floor and not a function of the program. [src:psf-modules]
+The qualified form keeps the source of each name in view: a reader who meets `math.floor` knows it is the math module's floor and not a function of the program. [src:thinkcs-modules]
 
 ## The rule
 
-`import math` binds `math`, and you write `math.sqrt`; `from math import sqrt` binds `sqrt` only, and you write `sqrt`; `import math as m` binds the module to `m`, and you write `m.sqrt`. [src:psf-more-on-modules] [src:psf-import-statement] A name that Python cannot find, because nothing bound it, raises a NameError. [src:psf-name-error]
+`import math` binds `math`, and you write `math.sqrt`; `from math import sqrt` binds `sqrt` only, and you write `sqrt`; `import math as m` binds the module to `m`, and you write `m.sqrt`. [src:psf-more-on-modules] [src:psf-import-statement] A name that Python cannot find, because nothing bound it, raises a NameError. [src:psf-naming-and-binding]
 
 ## How to do it
 
-1. Read the import lines at the top of the file first. [src:psf-more-on-modules]
+1. Read the import lines at the top of the file first.
 2. For each name that comes from a module, find the import line that binds it: the module's name or its `as` name before a dot, or a name listed after `import` in a `from` line. [src:psf-import-statement]
-3. Write each name the way its import line allows, and keep the qualified form when the source of a name should stay clear. [src:psf-modules]
+3. Write each name the way its import line allows, and keep the qualified form when the source of a name should stay clear. [src:thinkcs-modules]
 
 ## Worked example
 
@@ -137,7 +138,7 @@ The qualified form keeps the source of each name in view: a reader who meets `ma
     print(m.floor(2.9))
   stdin: ""
   output: "5.0\n2\n"
-  text: Run the file. `m` is the math module under another name, so `m.sqrt` and `m.floor` are math's functions. [src:psf-more-on-modules] [src:psf-math-floor]
+  text: Run the file. `m` is the math module under another name, so `m.sqrt` and `m.floor` are math's functions. [src:psf-more-on-modules] [src:psf-math-sqrt] [src:psf-math-floor]
 - id: programming-in-python/organize-a-small-program/read-a-qualified-name/math-was-not-bound
   title: math was not bound
   code: |
@@ -148,13 +149,13 @@ The qualified form keeps the source of each name in view: a reader who meets `ma
   stdin: ""
   output: "4.0\n"
   exception: NameError
-  text: Predict what happens, then run the file. The first print works; the second stops the program, because the `from` line bound `sqrt` and never `math`. [src:psf-more-on-modules] [src:psf-name-error]
+  text: Predict what happens, then run the file. The first print works; the second stops the program, because the `from` line bound `sqrt` and never `math`. [src:psf-more-on-modules] [src:psf-naming-and-binding] [src:psf-handling-exceptions]
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Trace the math was not bound program [src:psf-more-on-modules]
+caption: Trace the math was not bound program
 columns:
 - Line
 - Bound names
@@ -174,14 +175,14 @@ rows:
   - '`print(math.pi)`'
   - sqrt
   - —
-  text: math was never bound, so the program stops at this line with a NameError; this line prints nothing. [src:psf-name-error]
+  text: math was never bound, so the program stops at this line with a NameError; this line prints nothing. [src:psf-naming-and-binding] [src:psf-handling-exceptions]
 ```
 
 ## The trap
 
-In a file where nothing binds the name `math`, `from math import sqrt` lets `sqrt(16)` work, while `math.sqrt(16)` raises a NameError. [src:psf-more-on-modules] [src:psf-name-error]
+In a file where nothing binds the name `math`, `from math import sqrt` lets `sqrt(16)` work, while `math.sqrt(16)` raises a NameError. [src:psf-more-on-modules] [src:psf-naming-and-binding]
 
-`from math import *` brings in every public name of the module at once; the tutorial calls it frowned upon, because the names it adds are unknown and can hide names you have defined. [src:psf-more-on-modules]
+`from math import *` brings in every public name of the module at once; the tutorial calls it frowned upon, because it often makes code hard to read, and warns that the names it adds are unknown and can hide names you have defined. [src:psf-more-on-modules] [src:psf-import-statement]
 
 ## Quick checks
 

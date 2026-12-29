@@ -70,11 +70,35 @@ quarry:
     url: https://docs.python.org/3.13/library/math.html#math.ceil
     accessed: "2026-12-05"
     license: Python Software Foundation License Version 2
-  - id: psf-name-error
+  - id: psf-glossary-module
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Exceptions: NameError'
-    url: https://docs.python.org/3.13/library/exceptions.html#NameError
-    accessed: "2026-12-05"
+    title: 'Python 3.13 Glossary: module'
+    url: https://docs.python.org/3.13/glossary.html#term-module
+    accessed: "2026-12-25"
+    license: Python Software Foundation License Version 2
+  - id: uvm-math-module
+    publisher: Clayton Cafiero, University of Vermont
+    title: 'CS 1210 Textbook: Introduction to the math module: pi and sqrt()'
+    url: https://www.uvm.edu/~cbcafier/cs1210/book/05_functions/intro_to_math_module.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
+  - id: think-python-return-values
+    publisher: Allen B. Downey, Green Tea Press
+    title: Think Python, 2nd Edition, 6.1 Return values
+    url: https://greenteapress.com/thinkpython2/html/thinkpython2007.html#sec70
+    accessed: "2026-12-25"
+    license: CC BY-NC 3.0
+  - id: psf-handling-exceptions
+    publisher: Python Software Foundation
+    title: Python 3.13 Tutorial, 8.3 Handling Exceptions
+    url: https://docs.python.org/3.13/tutorial/errors.html#handling-exceptions
+    accessed: "2026-12-25"
+    license: Python Software Foundation License Version 2
+  - id: psf-naming-and-binding
+    publisher: Python Software Foundation
+    title: Python 3.13 Language Reference, 4.2 Naming and binding
+    url: https://docs.python.org/3.13/reference/executionmodel.html#naming-and-binding
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
 ---
 
@@ -84,15 +108,15 @@ quarry:
 
 A cook takes a measuring jug from the kitchen drawer instead of making one, and calls it by its name.
 
-A **module** is a unit of Python code that a program can import; a module you write yourself is a file of Python definitions and statements. [src:psf-modules] [src:psf-import-statement] Python comes with a library of standard modules, such as `math`, ready to import. [src:psf-standard-modules] [src:psf-math-module] The line `import math` makes the module available under its name, and its functions and values are then written with the module's name, a dot and their own name: `math.sqrt(49)` gives the square root of 49, and `math.pi` is the number pi. [src:psf-modules] [src:psf-math-sqrt] [src:psf-math-pi]
+A **module** is a unit of Python code that a program can import; a module you write yourself is a file of Python definitions and statements. [src:psf-modules] [src:psf-glossary-module] Python comes with a library of standard modules, such as `math`, ready to import. [src:psf-standard-modules] [src:psf-math-module] The line `import math` makes the module available under its name, and its functions and values are then written with the module's name, a dot and their own name: `math.sqrt(49)` gives the square root of 49, and `math.pi` is the number pi. [src:uvm-math-module] [src:psf-math-sqrt] [src:psf-math-pi]
 
-Remember one sentence: import the module once, then write its name before each thing you use from it. To look it up, see chapter 6 of the Python 3.13 tutorial, on modules, and the math page of the library reference. [src:psf-modules] [src:psf-math-sqrt]
+Remember one sentence: import the module once, then write its name before each thing you use from it. [src:uvm-math-module] To look it up, see chapter 6 of the Python 3.13 tutorial, on modules, and the math page of the library reference. [src:psf-modules] [src:psf-math-module]
 
 ## Picture
 
 ```quarry-visual
-caption: Three calls to the math module and their values [src:psf-math-sqrt] [src:psf-math-floor] [src:psf-math-ceil]
-alt: A table of three calls after import math. math.sqrt of 49 gives 7.0. math.floor of 7.8 gives 7. math.ceil of 7.2 gives 8. The first row is marked. [src:psf-math-sqrt] [src:psf-math-floor] [src:psf-math-ceil]
+caption: Three calls to the math module, a square root, a rounding down and a rounding up, and their values
+alt: A table of three calls after import math. math.sqrt of 49 gives 7.0. [src:psf-math-sqrt] [src:psf-math-module] math.floor of 7.8, which rounds down, gives 7. [src:psf-math-floor] math.ceil of 7.2, which rounds up, gives 8. [src:psf-math-ceil] The first row is marked.
 drawing:
   kind: value_rows
   params:
@@ -108,26 +132,26 @@ drawing:
       - "8"
     focus:
     - 1
-  alt: A table of three calls after import math. math.sqrt of 49 gives 7.0. math.floor of 7.8 gives 7. math.ceil of 7.2 gives 8. The first row is marked. [src:psf-math-sqrt] [src:psf-math-floor] [src:psf-math-ceil]
+  alt: A table of three calls after import math. math.sqrt of 49 gives 7.0. [src:psf-math-sqrt] [src:psf-math-module] math.floor of 7.8, which rounds down, gives 7. [src:psf-math-floor] math.ceil of 7.2, which rounds up, gives 8. [src:psf-math-ceil] The first row is marked.
 ```
 
-![A table of three calls after import math. math.sqrt of 49 gives 7.0. math.floor of 7.8 gives 7. math.ceil of 7.2 gives 8. The first row is marked.](./assets/diagrams/import-a-standard-module-picture-1.svg)
+![A table of three calls after import math. math.sqrt of 49 gives 7.0. math.floor of 7.8, which rounds down, gives 7. math.ceil of 7.2, which rounds up, gives 8. The first row is marked.](./assets/diagrams/import-a-standard-module-picture-1.svg)
 
 ## Why it works
 
 `import math` finds the module, loads it the first time it is imported, and binds the name `math` in your program; the names defined inside it, such as `sqrt`, are not added on their own, so they are reached through `math.`. [src:psf-import-statement] [src:psf-modules] It is customary to put the import lines at the top of the file. [src:psf-more-on-modules]
 
-`math.sqrt(49)` returns the square root of 49 [src:psf-math-sqrt] as a float, as the math functions do unless their entry says otherwise, so it shows as `7.0`, not `7`. [src:psf-math-module] `math.floor` gives the largest whole number not above its argument and `math.ceil` the smallest not below it, so 7.8 goes down to 7 and 7.2 goes up to 8. [src:psf-math-floor] [src:psf-math-ceil]
+`math.sqrt(49)` returns the square root of 49 [src:psf-math-sqrt] as a float, as the math functions do unless their entry says otherwise, so it shows as `7.0`, not `7`. [src:psf-math-module] [src:uvm-math-module] `math.floor` gives the largest whole number not above its argument and `math.ceil` the smallest not below it, so 7.8 goes down to 7 and 7.2 goes up to 8. [src:psf-math-floor] [src:psf-math-ceil]
 
 ## The rule
 
-`import math` binds the name `math`; then `math.sqrt(x)` returns the square root of x, `math.pi` is pi, `math.floor(x)` rounds down and `math.ceil(x)` rounds up to a whole number. [src:psf-import-statement] [src:psf-math-sqrt] [src:psf-math-pi] [src:psf-math-floor] [src:psf-math-ceil] Using `math` when no line has bound it raises a NameError. [src:psf-name-error]
+`import math` binds the name `math`; [src:psf-import-statement] then `math.sqrt(x)` returns the square root of x, `math.pi` is pi, [src:psf-math-sqrt] [src:psf-math-pi] `math.floor(x)` rounds down and `math.ceil(x)` rounds up to a whole number. [src:psf-math-floor] [src:psf-math-ceil] Using `math` when no line has bound it raises a NameError. [src:psf-naming-and-binding]
 
 ## How to do it
 
 1. Write `import math` at the top of the file. [src:psf-more-on-modules]
 2. Write each function or value from it with the module's name first, such as `math.sqrt(49)`. [src:psf-modules]
-3. If the run stops with a NameError for `math`, look for the missing import line. [src:psf-name-error]
+3. If the run stops with a NameError for `math`, look for the missing import line. [src:psf-naming-and-binding]
 
 ## Worked example
 
@@ -155,7 +179,7 @@ drawing:
     print(math.floor(area))
   stdin: ""
   output: "12.566370614359172\n12\n"
-  text: Run the file. A round bed of radius 2 has the area pi times 2 times 2, with pi taken from `math.pi` [src:psf-math-pi]; `math.floor` rounds the area down to a whole number. [src:psf-math-floor]
+  text: Run the file. A round bed of radius 2 has the area pi times 2 times 2, with pi taken from `math.pi` [src:psf-math-pi] [src:think-python-return-values]; `math.floor` rounds the area down to a whole number. [src:psf-math-floor]
 - id: programming-in-python/organize-a-small-program/import-a-standard-module/no-import
   title: The import left out
   code: |
@@ -163,13 +187,13 @@ drawing:
   stdin: ""
   output: ""
   exception: NameError
-  text: Run the file. With no `import math` line the name `math` is not defined, so the first line stops the program with a NameError. [src:psf-name-error] [src:psf-import-statement]
+  text: Run the file. With no `import math` line the name `math` is not defined, so the first line stops the program with a NameError. [src:psf-naming-and-binding] [src:psf-handling-exceptions]
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Trace the four things from math program [src:psf-math-sqrt]
+caption: Trace the four things from math program
 columns:
 - Line
 - Output
@@ -198,7 +222,7 @@ rows:
 
 ## The trap
 
-`import math` does not make `sqrt` available on its own: `sqrt(49)` after it raises a NameError, because only the name `math` was bound. [src:psf-import-statement] [src:psf-name-error]
+`import math` does not make `sqrt` available on its own: `sqrt(49)` after it raises a NameError, because only the name `math` was bound. [src:psf-modules] [src:psf-naming-and-binding]
 
 `math.floor` always rounds down and `math.ceil` always rounds up, whatever the decimal part: `math.ceil(7.01)` is 8 and `math.floor(7.99)` is 7. [src:psf-math-floor] [src:psf-math-ceil]
 

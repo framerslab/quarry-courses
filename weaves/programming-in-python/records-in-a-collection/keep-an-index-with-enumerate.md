@@ -18,9 +18,9 @@ quarry:
   sources:
   - id: psf-enumerate
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Functions: enumerate'
-    url: https://docs.python.org/3.13/library/functions.html#enumerate
-    accessed: "2026-12-05"
+    title: 'Python 3.13 Built-ins Reference, Built-in Functions: enumerate'
+    url: https://docs.python.org/3.13/builtins/functions.html#enumerate
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
   - id: psf-looping
     publisher: Python Software Foundation
@@ -28,12 +28,12 @@ quarry:
     url: https://docs.python.org/3.13/tutorial/datastructures.html#looping-techniques
     accessed: "2026-12-05"
     license: Python Software Foundation License Version 2
-  - id: psf-tuples
-    publisher: Python Software Foundation
-    title: Python 3.13 Tutorial, 5.3 Tuples and Sequences
-    url: https://docs.python.org/3.13/tutorial/datastructures.html#tuples-and-sequences
-    accessed: "2026-12-05"
-    license: Python Software Foundation License Version 2
+  - id: think-python-tuples
+    publisher: Allen B. Downey, Green Tea Press
+    title: 'Think Python 2e, chapter 12: Tuples'
+    url: https://greenteapress.com/thinkpython2/html/thinkpython2013.html
+    accessed: "2026-12-25"
+    license: CC BY-NC 3.0
 ---
 
 # Keep an index with enumerate
@@ -42,15 +42,15 @@ quarry:
 
 A numbered ticket roll gives each person in the queue a number as they arrive.
 
-`enumerate(crops)` gives each item of the list together with its position: `(0, "kale")`, then `(1, "pea")`, and so on. [src:psf-enumerate] [src:psf-looping] A loop with two names, `for i, name in enumerate(crops):`, unpacks each pair. [src:psf-looping] With `start=1`, the count starts at 1 instead of 0, which suits a list numbered for people. [src:psf-enumerate]
+`enumerate(crops)` gives each item of the list together with its position: `(0, "kale")`, then `(1, "pea")`, and so on. [src:psf-enumerate] [src:psf-looping] A loop with two names, `for i, name in enumerate(crops):`, unpacks each pair. [src:think-python-tuples] With `start=1`, the count starts at 1 instead of 0, which suits a list numbered for people. [src:psf-enumerate]
 
-Remember one sentence: enumerate pairs a count with each item. To look it up, see enumerate in the Built-in Functions page of the Python 3.13 library reference. [src:psf-enumerate]
+Remember one sentence: enumerate pairs a count with each item. To look it up, see enumerate in the Built-in Functions page of the Python 3.13 built-ins reference. [src:psf-enumerate]
 
 ## Picture
 
 ```quarry-visual
-caption: The pairs enumerate(crops) gives for crops = ["kale", "pea", "leek"] [src:psf-enumerate]
-alt: A table of the three passes of a loop over enumerate of kale, pea and leek. Pass 1 gives i 0 and name kale. Pass 2 gives i 1 and name pea. Pass 3 gives i 2 and name leek. The first row is marked. [src:psf-enumerate]
+caption: The pairs enumerate(crops) gives for crops = ["kale", "pea", "leek"]
+alt: A table of the three passes of a loop over enumerate of kale, pea and leek. Pass 1 gives i 0 and name kale. Pass 2 gives i 1 and name pea. Pass 3 gives i 2 and name leek. The first row is marked.
 drawing:
   kind: value_rows
   params:
@@ -70,14 +70,14 @@ drawing:
       - '''leek'''
     focus:
     - 1
-  alt: A table of the three passes of a loop over enumerate of kale, pea and leek. Pass 1 gives i 0 and name kale. Pass 2 gives i 1 and name pea. Pass 3 gives i 2 and name leek. The first row is marked. [src:psf-enumerate]
+  alt: A table of the three passes of a loop over enumerate of kale, pea and leek. Pass 1 gives i 0 and name kale. Pass 2 gives i 1 and name pea. Pass 3 gives i 2 and name leek. The first row is marked.
 ```
 
 ![A table of the three passes of a loop over enumerate of kale, pea and leek. Pass 1 gives i 0 and name kale. Pass 2 gives i 1 and name pea. Pass 3 gives i 2 and name leek. The first row is marked.](./assets/diagrams/keep-an-index-with-enumerate-picture-1.svg)
 
 ## Why it works
 
-Each item that enumerate gives is a tuple of a count and an item, so the loop unpacks it as it would any pair. [src:psf-enumerate] [src:psf-tuples] The count starts at 0 by default, matching the list's own indexes, so `crops[i]` is the same item as `name`. [src:psf-enumerate]
+Each item that enumerate gives is a tuple of a count and an item, so the loop unpacks it as it would any pair. [src:psf-enumerate] [src:think-python-tuples] The count starts at 0 by default, matching the list's own indexes, so `crops[i]` is the same item as `name`. [src:psf-enumerate] [src:psf-looping]
 
 A separate count name that starts at the start value and gains 1 after each item gives the same numbers as enumerate. [src:psf-enumerate]
 
@@ -117,7 +117,7 @@ A separate count name that starts at the start value and gains 1 after each item
 ## Trace
 
 ```quarry-trace
-caption: Trace the number a list for people program [src:psf-enumerate]
+caption: Trace the number a list for people program
 columns:
 - Pass
 - "n"
@@ -148,7 +148,7 @@ rows:
 
 When `start` is left out, the first count is 0: a list numbered for people then begins at 0. [src:psf-enumerate]
 
-The count comes first and the item second: `for name, i in enumerate(crops):` puts the numbers in `name`. [src:psf-enumerate]
+The count comes first and the item second: `for name, i in enumerate(crops):` puts the numbers in `name`. [src:psf-enumerate] [src:think-python-tuples]
 
 ## Quick checks
 

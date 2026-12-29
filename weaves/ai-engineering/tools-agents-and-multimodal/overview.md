@@ -41,11 +41,11 @@ Connect foundation models to live systems and non-text inputs: declare strict to
   plain: A control gate that pauses an agent before irreversible or high-impact actions (such as payments, deletions, or external emails) until a person approves.
 - id: idempotency-key
   term: idempotency key
-  plain: A unique request identifier attached to a tool call so a receiving system that tracks and deduplicates keys can recognize timeout retries and avoid repeating the side effect.
+  plain: A unique identifier sent with a request, so a receiving system that keeps track of keys can recognize a retry and avoid repeating the side effect.
 - id: vision-language-model
   term: vision-language model (VLM)
-  plain: A multimodal foundation model that encodes image patches alongside text tokens into a shared representation for visual reasoning and extraction.
+  plain: A foundation model that takes images and text together and can answer questions about what an image shows.
 - id: layout-aware-ocr
   term: layout-aware OCR
-  plain: Document parsing that detects columns, headings, tables, and figure regions before extracting text, designed to preserve multi-column reading order and table structure depending on the document and parser.
+  plain: Document parsing that finds columns, headings, tables, and figures before it extracts text, to keep the reading order and the table structure.
 ```

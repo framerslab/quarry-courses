@@ -22,12 +22,12 @@ quarry:
     url: https://docs.python.org/3.13/reference/lexical_analysis.html#identifiers
     accessed: "2026-12-06"
     license: Python Software Foundation License Version 2
-  - id: psf-syntax-error
-    publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Exceptions: SyntaxError'
-    url: https://docs.python.org/3.13/library/exceptions.html#SyntaxError
-    accessed: "2026-12-06"
-    license: Python Software Foundation License Version 2
+  - id: think-python-debugging
+    publisher: Allen B. Downey
+    title: Think Python, 3rd Edition, 2.9 Debugging
+    url: https://allendowney.github.io/ThinkPython/chap02.html#debugging
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
   - id: psf-operator-precedence
     publisher: Python Software Foundation
     title: Python 3.13 Language Reference, 6.17 Operator precedence
@@ -36,10 +36,16 @@ quarry:
     license: Python Software Foundation License Version 2
   - id: psf-print
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Functions: print'
-    url: https://docs.python.org/3.13/library/functions.html#print
-    accessed: "2026-12-06"
+    title: Python 3.13 Tutorial, 3.2 First Steps Towards Programming
+    url: https://docs.python.org/3.13/tutorial/introduction.html#first-steps-towards-programming
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
+  - id: w3docs-variable-names
+    publisher: W3docs
+    title: 'Python Variable Names: Rules and Best Practices, Allowed characters'
+    url: https://www.w3docs.com/learn-python/variable-names#allowed-characters
+    accessed: "2026-12-25"
+    license: All rights reserved
 ---
 
 # Choose a valid name
@@ -48,14 +54,14 @@ quarry:
 
 A label on a seed drawer has to follow the drawer's rules, or the drawer cannot be found again.
 
-A name, which the language reference calls an **identifier**, may use the letters A to Z and a to z, the underscore `_` and the digits 0 to 9, but it may not start with a digit. [src:psf-identifiers] A name can be as long as you like, and case is significant: `bed_2` and `Bed_2` are two different names. [src:psf-identifiers] A line that uses a name breaking these rules, such as `2nd_bed`, is not valid Python, and the program stops with a SyntaxError before any line runs. [src:psf-identifiers] [src:psf-syntax-error]
+A name, which the language reference calls an **identifier**, may use the letters A to Z and a to z, the underscore `_` and the digits 0 to 9, but it may not start with a digit. [src:psf-identifiers] A name can be as long as you like, and case is significant: `bed_2` and `Bed_2` are two different names. [src:psf-identifiers] A line that uses a name breaking these rules, such as `2nd_bed`, is not valid Python, and the program stops with a SyntaxError before any line runs. [src:psf-identifiers] [src:think-python-debugging]
 
 Remember one sentence: letters, digits and underscores, never a digit first, and capitals count. [src:psf-identifiers] To look it up, see section 2.3 of the Python 3.13 language reference, Identifiers and keywords. [src:psf-identifiers]
 
 ## Picture
 
 ```quarry-visual
-caption: Which of four names Python accepts [src:psf-identifiers]
+caption: Which of four names Python accepts
 alt: A table of four names. bed_2 is valid. _count, which starts with an underscore, is valid. 2nd_bed is not valid, because it starts with a digit. bed-2 is not a name, because a hyphen is not allowed in one. The third row is marked. [src:psf-identifiers]
 drawing:
   kind: value_rows
@@ -81,13 +87,13 @@ drawing:
 
 ## Why it works
 
-Within the ASCII characters, a name may contain the letters, the underscore and the digits, and only the first character may not be a digit. [src:psf-identifiers] `bed-2` is not one name: the hyphen is the minus sign, so Python reads it as `bed` minus `2`. [src:psf-identifiers] [src:psf-operator-precedence]
+Within the ASCII characters, a name may contain the letters, the underscore and the digits, and only the first character may not be a digit. [src:psf-identifiers] `bed-2` is not one name: the hyphen is the minus sign, so Python reads it as `bed` minus `2`. [src:psf-identifiers] [src:psf-operator-precedence] [src:w3docs-variable-names]
 
 Because case is significant, a name typed with a different capital is a different name, not a second spelling of the same one. [src:psf-identifiers]
 
 ## The rule
 
-A name uses letters, digits and underscores, does not start with a digit, and is case-sensitive; a name that breaks the rules is a SyntaxError. [src:psf-identifiers] [src:psf-syntax-error]
+A name uses letters, digits and underscores, does not start with a digit, and is case-sensitive; a name that breaks the rules is a SyntaxError. [src:psf-identifiers] [src:think-python-debugging]
 
 ## How to do it
 
@@ -113,13 +119,13 @@ A name uses letters, digits and underscores, does not start with a digit, and is
   stdin: ""
   output: ""
   exception: SyntaxError
-  text: 'Run the file. `2nd_bed` starts with a digit, so the file is not valid Python: nothing prints, and the SyntaxError is reported before any line runs. [src:psf-identifiers] [src:psf-syntax-error]'
+  text: 'Run the file. `2nd_bed` starts with a digit, so the file is not valid Python: nothing prints, and the SyntaxError is reported before any line runs. [src:psf-identifiers] [src:think-python-debugging]'
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Trace the two cases program [src:psf-identifiers]
+caption: Trace the two cases program
 columns:
 - Line
 - Names
@@ -146,7 +152,7 @@ rows:
 
 An underscore can start a name, so `_count` is valid, but a digit cannot. [src:psf-identifiers]
 
-The error from a bad name comes before anything runs: lines above `2nd_bed = 5` in the same file do not print either. [src:psf-syntax-error]
+The error from a bad name comes before anything runs: lines above `2nd_bed = 5` in the same file do not print either. [src:think-python-debugging]
 
 ## Quick checks
 

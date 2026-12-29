@@ -28,23 +28,35 @@ quarry:
     url: https://docs.python.org/3.13/tutorial/datastructures.html#looping-techniques
     accessed: "2026-12-05"
     license: Python Software Foundation License Version 2
-  - id: psf-more-on-lists
+  - id: think-python-tuples
+    publisher: Allen B. Downey, Green Tea Press
+    title: 'Think Python 2e, chapter 12: Tuples'
+    url: https://greenteapress.com/thinkpython2/html/thinkpython2013.html
+    accessed: "2026-12-25"
+    license: CC BY-NC 3.0
+  - id: psf-for-statements
     publisher: Python Software Foundation
-    title: Python 3.13 Tutorial, 5.1 More on Lists
-    url: https://docs.python.org/3.13/tutorial/datastructures.html#more-on-lists
-    accessed: "2026-12-05"
+    title: Python 3.13 Tutorial, 4.2 for Statements
+    url: https://docs.python.org/3.13/tutorial/controlflow.html#for-statements
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
+  - id: atbs-lists
+    publisher: Al Sweigart
+    title: 'Automate the Boring Stuff with Python, 3rd edition, chapter 6: Lists'
+    url: https://automatetheboringstuff.com/3e/chapter6.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 3.0
   - id: psf-print
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Functions: print'
-    url: https://docs.python.org/3.13/library/functions.html#print
-    accessed: "2026-12-05"
+    title: Python 3.13 Tutorial, 3.2 First Steps Towards Programming
+    url: https://docs.python.org/3.13/tutorial/introduction.html#first-steps-towards-programming
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
   - id: psf-len
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Functions: len'
-    url: https://docs.python.org/3.13/library/functions.html#len
-    accessed: "2026-12-05"
+    title: 'Python 3.13 Built-ins Reference, Built-in Functions: len'
+    url: https://docs.python.org/3.13/builtins/functions.html#len
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
   - id: psf-augmented-assignment
     publisher: Python Software Foundation
@@ -66,15 +78,15 @@ quarry:
 
 A seed tray holds a row of packets, each with its own name and count.
 
-A list can hold tuples, one **record** per item: `seeds = [("kale", 3), ("pea", 12)]`. [src:psf-tuples] [src:psf-more-on-lists] A for loop with two names, `for name, packets in seeds:`, unpacks each record as it comes, so the body can use both fields. [src:psf-tuples] [src:psf-looping] One field of one record is reached with two indexes: `seeds[1][0]` is the first field of the second record, `"pea"`. [src:psf-tuples]
+A list can hold tuples, one **record** per item: `seeds = [("kale", 3), ("pea", 12)]`. [src:think-python-tuples] A for loop with two names, `for name, packets in seeds:`, unpacks each record as it comes, so the body can use both fields. [src:think-python-tuples] One field of one record is reached with two indexes: `seeds[1][0]` is the first field of the second record, `"pea"`. [src:psf-tuples] [src:atbs-lists]
 
 Remember one sentence: one tuple per record, one loop that unpacks them. To look it up, see sections 5.3 and 5.6 of the Python 3.13 tutorial. [src:psf-tuples] [src:psf-looping]
 
 ## Picture
 
 ```quarry-visual
-caption: Reaching into the second record of seeds [src:psf-tuples]
-alt: A table of three expressions on the list seeds of kale 3, pea 12 and leek 5. seeds index 1 is the tuple pea, 12. seeds index 1, index 0 is the string pea. seeds index 1, index 1 is 12. The second row is marked. [src:psf-tuples]
+caption: Reaching into the second record of seeds
+alt: A table of three expressions on the list seeds of kale 3, pea 12 and leek 5. seeds index 1 is the tuple pea, 12. seeds index 1, index 0 is the string pea. seeds index 1, index 1 is 12. The second row is marked.
 drawing:
   kind: value_rows
   params:
@@ -90,26 +102,26 @@ drawing:
       - "12"
     focus:
     - 2
-  alt: A table of three expressions on the list seeds of kale 3, pea 12 and leek 5. seeds index 1 is the tuple pea, 12. seeds index 1, index 0 is the string pea. seeds index 1, index 1 is 12. The second row is marked. [src:psf-tuples]
+  alt: A table of three expressions on the list seeds of kale 3, pea 12 and leek 5. seeds index 1 is the tuple pea, 12. seeds index 1, index 0 is the string pea. seeds index 1, index 1 is 12. The second row is marked.
 ```
 
 ![A table of three expressions on the list seeds of kale 3, pea 12 and leek 5. seeds index 1 is the tuple pea, 12. seeds index 1, index 0 is the string pea. seeds index 1, index 1 is 12. The second row is marked.](./assets/diagrams/read-a-list-of-records-picture-1.svg)
 
 ## Why it works
 
-The loop takes the records one at a time, in order, and the two names on the `for` line unpack each one, as an assignment would. [src:psf-looping] [src:psf-tuples] The first index picks the record from the list and the second picks the field from the tuple, read from left to right. [src:psf-tuples]
+The loop takes the records one at a time, in order, and the two names on the `for` line unpack each one, as an assignment would. [src:psf-for-statements] [src:think-python-tuples] The first index picks the record from the list and the second picks the field from the tuple, read from left to right. [src:psf-tuples] [src:atbs-lists]
 
 Keeping each record as one tuple keeps its name and its count together: sorting or moving the record moves both fields at once.
 
 ## The rule
 
-In `for a, b in records:`, each record is unpacked into a and b in turn; `records[i][j]` is field j of record i, both counted from 0. [src:psf-looping] [src:psf-tuples]
+In `for a, b in records:`, each record is unpacked into a and b in turn; [src:think-python-tuples] `records[i][j]` is field j of record i, both counted from 0. [src:psf-tuples] [src:atbs-lists]
 
 ## How to do it
 
-1. Write each record as a tuple with its fields in the same order, and put the records in a list. [src:psf-tuples]
-2. Loop with one name for each field: `for name, packets in seeds:`. [src:psf-looping]
-3. To reach one field outside the loop, index the record first and the field second: `seeds[1][0]`. [src:psf-tuples]
+1. Write each record as a tuple with its fields in the same order, and put the records in a list.
+2. Loop with one name for each field: `for name, packets in seeds:`. [src:think-python-tuples]
+3. To reach one field outside the loop, index the record first and the field second: `seeds[1][0]`. [src:psf-tuples] [src:atbs-lists]
 
 ## Worked example
 
@@ -129,7 +141,7 @@ In `for a, b in records:`, each record is unpacked into a and b in turn; `record
     leek 5
     pea
     3
-  text: Predict the five lines, then run the file. The loop unpacks each record into two names; `print` puts one space between the name and the count; `seeds[1][0]` is the second record's name, and `len` counts the records. [src:psf-looping] [src:psf-tuples] [src:psf-print] [src:psf-len]
+  text: Predict the five lines, then run the file. The loop unpacks each record into two names; [src:think-python-tuples] `print` puts one space between the name and the count; [src:psf-print] `seeds[1][0]` is the second record's name, [src:atbs-lists] and `len` counts the records. [src:psf-len]
 - id: programming-in-python/records-in-a-collection/read-a-list-of-records/total-the-counts
   title: Total the counts
   code: |
@@ -140,13 +152,13 @@ In `for a, b in records:`, each record is unpacked into a and b in turn; `record
     print(total)
   stdin: ""
   output: "20\n"
-  text: Run the file. Each pass takes one record [src:psf-looping], and `+=` adds its count to the total, giving 3, then 15, then 20. [src:psf-augmented-assignment]
+  text: Run the file. Each pass takes one record [src:think-python-tuples], and `+=` adds its count to the total [src:psf-augmented-assignment], giving 3, then 15, then 20.
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Trace the total the counts program [src:psf-looping]
+caption: Trace the total the counts program
 columns:
 - Pass
 - name
@@ -164,26 +176,26 @@ rows:
   - kale
   - "3"
   - "3"
-  text: The first record is unpacked [src:psf-looping], and `+=` adds its count. [src:psf-augmented-assignment]
+  text: The first record is unpacked, and `+=` adds its count.
 - cells:
   - "2"
   - pea
   - "12"
   - "15"
-  text: The second pass unpacks pea [src:psf-looping], and `+=` adds 12. [src:psf-augmented-assignment]
+  text: The second pass unpacks pea, and `+=` adds 12.
 - cells:
   - "3"
   - leek
   - "5"
   - "20"
-  text: The last pass unpacks leek and `+=` adds 5 [src:psf-augmented-assignment]; the loop ends after the last record. [src:psf-looping]
+  text: The last pass unpacks leek and `+=` adds 5; the loop ends after the last record.
 ```
 
 ## The trap
 
-The two indexes go list first, then tuple: `seeds[0][1]` is the first record's count, 3, while `seeds[1][0]` is the second record's name. [src:psf-tuples]
+The two indexes go list first, then tuple: `seeds[0][1]` is the first record's count, 3, while `seeds[1][0]` is the second record's name. [src:psf-tuples] [src:atbs-lists]
 
-A loop with one name, `for seed in seeds:`, gives the whole tuple each pass; unpack it, or index it, to reach a field. [src:psf-looping] [src:psf-tuples]
+A loop with one name, `for seed in seeds:`, gives the whole tuple each pass; unpack it, or index it, to reach a field. [src:psf-for-statements] [src:psf-tuples]
 
 ## Quick checks
 

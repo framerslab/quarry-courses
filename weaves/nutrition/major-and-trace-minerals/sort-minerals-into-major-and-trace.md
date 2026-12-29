@@ -24,6 +24,14 @@ quarry:
     license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
     section: What are Nutrients?; Micronutrients (Minerals)
     attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
+  - id: hawaii-trace-intro
+    publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
+    title: 'Human Nutrition: 2020 Edition, Chapter 11, Trace Minerals, Introduction'
+    url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/11-introduction/
+    accessed: "2026-12-28"
+    license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
+    section: Introduction (opening text)
+    attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
 ---
 
 # Sort minerals into major and trace
@@ -32,7 +40,7 @@ quarry:
 
 The textbook Human Nutrition says minerals are solid inorganic substances that form crystals, and that they are classified by how much of them the body needs. [src:hawaii-nutrients] It describes **macrominerals**, the major minerals, as required in hundreds of milligrams; its examples are calcium, magnesium, potassium, sodium and phosphorus. [src:hawaii-nutrients]
 
-It describes **trace minerals** as required in a few milligrams or less. [src:hawaii-nutrients] Its examples are molybdenum, selenium, zinc, iron and iodine. [src:hawaii-nutrients]
+It describes **trace minerals** as required in a few milligrams or less. [src:hawaii-nutrients] Its examples are molybdenum, selenium, zinc, iron and iodine. [src:hawaii-nutrients] Its chapter on trace minerals is more exact: it classes them as minerals required in the diet each day in amounts of 100 milligrams or less. [src:hawaii-trace-intro]
 
 ## Picture
 

@@ -62,7 +62,7 @@ caption: The uppercut to the body as Boxing Australia's coach manual and AIBA's 
 
 ## Why it works
 
-Boxing Australia's manual uses the bent knees and the move off the center line to let the legs and hips drive the punch upward, adds a fast twist of the hips, and pivots on the lead foot to turn that rotation into the punch [src:boxing-australia-manual-rip]. AIBA's manual brings the arm back quickly along the path it went out on [src:aiba-coaches-manual-lead-uppercut-body] [src:aiba-coaches-manual-rear-uppercut-body]. England Boxing's handbook says novices do not hit punch bags until they have had some basic coaching in punching technique, which is why this lesson throws the punch into the air [src:england-boxing-handbook-punch-bags].
+Boxing Australia's manual uses the bent knees and the move off the center line to let the legs and hips drive the punch upward, adds a fast twist of the hips, and pivots on the lead foot to turn that rotation into the punch [src:boxing-australia-manual-rip]. AIBA's manual brings the arm back quickly along the path it went out on [src:aiba-coaches-manual-lead-uppercut-body] [src:aiba-coaches-manual-rear-uppercut-body].
 
 ## The rule
 
@@ -71,7 +71,7 @@ Boxing Australia's manual throws the rip with a slight bend of the knees, a move
 ## How to do it
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
-2. Stand in your guard facing a mirror, and throw each uppercut slowly into the air, with no bag [src:england-boxing-handbook-punch-bags].
+2. Stand in your guard facing a mirror, and throw each uppercut slowly into the air, with no bag. Leave bags for a club, after some basic coaching in punching technique [src:england-boxing-handbook-punch-bags].
 3. Bend your knees slightly and move off the center line [src:boxing-australia-manual-rip].
 4. Turn the lead palm up, keep the elbow bent, and send the fist up on a diagonal toward the pictured opponent's body as your hips twist [src:aiba-coaches-manual-lead-uppercut-body] [src:boxing-australia-manual-rip].
 5. Keep your rear arm up and firm, and your chin behind your shoulder [src:aiba-coaches-manual-lead-uppercut-body] [src:boxing-australia-manual-rip].

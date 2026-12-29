@@ -28,7 +28,7 @@ quarry:
 
 ## In plain words
 
-The manual has partners learn kick defense by taking turns throwing slow, controlled kicks at each other's legs and ribs, both wearing hard shin and instep pads [src:tc-kicks]. It follows that with one fighter in boxing gloves and the other holding focus mitts and throwing slow, controlled kicks [src:tc-kicks]. Unit 3's lessons on the rules give the gear an amateur bout requires. In this course kicking pads, a bag or a person is club work: with a coach, with the pads the club gives, at the speed the coach sets.
+The manual has partners learn kick defense by taking turns throwing slow, controlled kicks at each other's legs and ribs, both wearing hard shin and instep pads [src:tc-kicks]. It follows that with one fighter in boxing gloves and the other holding focus mitts and throwing slow, controlled kicks [src:tc-kicks]. Focus mitts are padded targets that the holder wears on the hands. Unit 3's lessons on the rules give the gear an amateur bout requires. In this course kicking pads, a bag or a person is club work: with a coach, with the pads the club gives, at the speed the coach sets.
 
 ## Picture
 
@@ -37,13 +37,13 @@ kind: note
 params:
   lines:
   - 'Partners: slow, controlled kicks, hard shin and instep pads [src:tc-kicks]'
-  - 'Then: one in boxing gloves, one holding focus mitts [src:tc-kicks]'
+  - 'Then: the same pads, one in boxing gloves, one holding focus mitts [src:tc-kicks]'
 caption: Kick work with a partner in the manual [src:tc-kicks].
 ```
 
 ## Why it works
 
-The manual's kick drills with a partner are slow and controlled and use hard shin and instep pads [src:tc-kicks].
+In these drills the manual has fighters learn to read an opponent's body language, and to evade, catch and check kicks [src:tc-kicks].
 
 ## The rule
 
@@ -60,14 +60,14 @@ Partner kick drills are slow and controlled, with both fighters in hard shin and
 ## Worked example
 
 ```quarry-example
-title: Alone or in a club
+title: The manual's two partner drills
 q: The manual describes two partner kick drills. Say aloud what the fighters wear or hold in each, then check below [src:tc-kicks].
 steps:
 - do: 'First drill: both fighters in hard shin and instep pads, taking turns with slow, controlled kicks at the legs and ribs [src:tc-kicks].'
   because: That is how the manual has partners learn to defend kicks [src:tc-kicks].
-- do: 'Second drill: one fighter in boxing gloves; the other holds focus mitts and throws slow, controlled kicks [src:tc-kicks].'
+- do: 'Second drill: the same pads on both, with one fighter in boxing gloves; the other holds focus mitts and throws slow, controlled kicks [src:tc-kicks].'
   because: The manual's note follows the first drill with this one [src:tc-kicks].
-a: 'First: shin and instep pads on both. Second: boxing gloves on one, focus mitts on the other [src:tc-kicks].'
+a: 'First: shin and instep pads on both. Second: the same pads, with boxing gloves on one and focus mitts on the other [src:tc-kicks].'
 id: mma/kicks/kicks-in-a-club/example
 ```
 

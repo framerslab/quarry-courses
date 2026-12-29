@@ -28,18 +28,25 @@ quarry:
     url: https://en.wikipedia.org/wiki/Public-key_cryptography
     accessed: "2026-12-06"
     license: CC BY-SA 4.0
-  - id: wp-key-cryptography
+  - id: sa-wireless-networks
+    publisher: Systems Approach LLC
+    title: 'Computer Networks: A Systems Approach: 2.7 Wireless Networks'
+    url: https://book.systemsapproach.org/direct/wireless.html
+    accessed: "2026-12-25"
+    license: CC BY 4.0
+    section: Security of Wireless Links
+  - id: wp-key-exchange
     publisher: Wikipedia contributors
-    title: 'Wikipedia: Key (cryptography)'
-    url: https://en.wikipedia.org/wiki/Key_(cryptography)
-    accessed: "2026-12-06"
+    title: 'Wikipedia: Key exchange'
+    url: https://en.wikipedia.org/wiki/Key_exchange
+    accessed: "2026-12-25"
     license: CC BY-SA 4.0
-  - id: fg-key-distribution
-    publisher: University of Canterbury Computer Science Education Research Group
-    title: 'Computer Science Field Guide: Coding - Encryption, The key distribution problem'
-    url: https://www.csfieldguide.org.nz/en/chapters/coding-encryption/the-key-distribution-problem/
-    accessed: "2026-12-06"
-    license: CC BY-SA 4.0
+  - id: diffie-hellman-1976
+    publisher: IEEE Transactions on Information Theory
+    title: 'Whitfield Diffie and Martin E. Hellman: New Directions in Cryptography'
+    url: https://ee.stanford.edu/~hellman/publications/24.pdf
+    accessed: "2026-12-25"
+    license: All rights reserved
 ---
 
 # Share a key or publish one
@@ -55,8 +62,8 @@ Remember one sentence: encrypt with the receiver's public key, and only the rece
 ## Picture
 
 ```quarry-visual
-caption: Which key does what in symmetric and public key encryption [src:wp-key-cryptography]
-alt: A table comparing symmetric and public key encryption. Symmetric encryption encrypts and decrypts with one shared key, which both sides keep secret. Public key encryption encrypts with the receiver's public key and decrypts with the receiver's private key, and only the private key is kept secret, by the receiver. The last row, what is kept secret, is marked. [src:wp-key-cryptography]
+caption: Which key does what in symmetric and public key encryption
+alt: A table comparing symmetric and public key encryption. Symmetric encryption encrypts and decrypts with one shared key, which both sides keep secret. Public key encryption encrypts with the receiver's public key and decrypts with the receiver's private key, and only the private key is kept secret, by the receiver. The last row, what is kept secret, is marked. [src:wp-public-key]
 drawing:
   kind: value_rows
   params:
@@ -76,16 +83,16 @@ drawing:
       - private key
     focus:
     - 3
-  alt: A table comparing symmetric and public key encryption. Symmetric encryption encrypts and decrypts with one shared key, which both sides keep secret. Public key encryption encrypts with the receiver's public key and decrypts with the receiver's private key, and only the private key is kept secret, by the receiver. The last row, what is kept secret, is marked. [src:wp-key-cryptography]
+  alt: A table comparing symmetric and public key encryption. Symmetric encryption encrypts and decrypts with one shared key, which both sides keep secret. Public key encryption encrypts with the receiver's public key and decrypts with the receiver's private key, and only the private key is kept secret, by the receiver. The last row, what is kept secret, is marked. [src:wp-public-key]
 ```
 
 ![A table comparing symmetric and public key encryption. Symmetric encryption encrypts and decrypts with one shared key, which both sides keep secret. Public key encryption encrypts with the receiver's public key and decrypts with the receiver's private key, and only the private key is kept secret, by the receiver. The last row, what is kept secret, is marked.](./assets/diagrams/share-a-key-or-publish-one-picture-1.svg)
 
 ## Why it works
 
-Data sent over a wireless network can be picked up by any receiver in reach, so a shared key cannot be sent along with the message: anyone listening would get it and could decrypt everything sent with it. [src:fg-key-distribution] That is the key distribution problem, and before public key encryption, keys were sent physically, at great cost. [src:fg-key-distribution] With public key encryption the public key can be published openly, and the security depends only on keeping the private key secret. [src:wp-public-key]
+Data sent over a wireless network can be picked up by any receiver in reach, so a shared key cannot be sent along with the message: anyone listening would get it and could decrypt everything sent with it. [src:sa-wireless-networks] [src:wp-key-exchange] That is the key distribution problem, and before public key encryption, keys were sent physically, at great cost. [src:diffie-hellman-1976] With public key encryption the public key can be published openly, and the security depends only on keeping the private key secret. [src:wp-public-key]
 
-Public key systems are slower than symmetric ones, so a connection often uses public key encryption once to send a new symmetric key, and the faster symmetric encryption for the rest. [src:fg-key-distribution] Third parties called certificate authorities certify who owns a public key, so a sender can trust that a key really belongs to the receiver. [src:wp-public-key]
+Public key systems are slower than symmetric ones, so a connection often uses public key encryption once to send a new symmetric key, and the faster symmetric encryption for the rest. [src:wp-public-key] Third parties called certificate authorities certify who owns a public key, so a sender can trust that a key really belongs to the receiver. [src:wp-public-key]
 
 ## The rule
 
@@ -101,7 +108,7 @@ In symmetric key encryption one key both encrypts and decrypts, and every side t
 ## Trace
 
 ```quarry-trace
-caption: Trace a message Bob sends to Alice with public key encryption [src:wp-public-key]
+caption: Trace a message Bob sends to Alice with public key encryption
 columns:
 - Who
 - Does
@@ -121,7 +128,7 @@ rows:
   - Eve
   - copies the ciphertext
   - —
-  text: Eve has the public key too, but it does not decrypt the message, so she cannot read it. [src:fg-key-distribution]
+  text: Eve has the public key too, but it does not decrypt the message, so she cannot read it. [src:wp-public-key]
 - cells:
   - Alice
   - decrypts the message
@@ -133,7 +140,7 @@ rows:
 
 Bob encrypts with Alice's public key, not his own: a message encrypted with Bob's public key could be decrypted only with Bob's private key, which Alice does not have. [src:wp-public-key]
 
-A public key is not a secret to protect, and publishing it is the point; the key that must never be sent or shown is the private key. [src:wp-key-cryptography]
+A public key is not a secret to protect, and publishing it is the point; the key that must never be sent or shown is the private key. [src:wp-public-key]
 
 ## Quick checks
 
@@ -147,5 +154,5 @@ A public key is not a secret to protect, and publishing it is the point; the key
   q: Why does a connection often send a symmetric key with public key encryption instead of using public key encryption for everything?
   a: Public key encryption is slower, so it is used once to send a symmetric key, and the faster symmetric encryption is used for the rest.
   why: The public key step solves the key distribution problem, and the symmetric key does the bulk of the work.
-  cite: fg-key-distribution
+  cite: wp-public-key
 ```

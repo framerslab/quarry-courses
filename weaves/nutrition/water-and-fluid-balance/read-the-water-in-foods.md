@@ -20,7 +20,7 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Regulation of Water Balance'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/3-regulation-of-water-balance/
-    accessed: "2026-12-07"
+    accessed: "2026-12-28"
     license: CC BY-NC-SA 4.0. See https://creativecommons.org/licenses/by-nc-sa/4.0/
     section: Regulation of Daily Water Input; Dietary Recommendations (Table 3.1); Thirst Mechanism; Regulation of Daily Water Output; The Kidneys Detect Blood Volume; The Hypothalamus Detects Blood Osmolality; The Adrenal Glands Detect Blood Osmolality
     attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY-NC-SA 4.0'
@@ -32,7 +32,7 @@ quarry:
 
 The textbook Human Nutrition prints a table of the water in foods, by percent. [src:hawaii-balance] Watermelon, strawberries and lettuce hold 90 to 99 percent water. [src:hawaii-balance] Apples and carrots hold 80 to 89 percent, and bread holds 30 to 39 percent. [src:hawaii-balance] Oils and sugars hold none. [src:hawaii-balance]
 
-The textbook says that in America about 20 percent of the water in the diet comes from solid foods. [src:hawaii-balance]
+The textbook says that in America about 20 percent of the water in the diet comes from solid foods. [src:hawaii-balance] For an average day it also gives about 700 milliliters from solid foods and about 1.5 liters from drinks. [src:hawaii-balance] Together they make 2.2 liters, the average intake the textbook gives. [src:hawaii-balance] Worked out from these figures, the share from solid foods is 0.7 ÷ 2.2, or about 32 percent, which differs from the 20 percent above.
 
 ## Picture
 

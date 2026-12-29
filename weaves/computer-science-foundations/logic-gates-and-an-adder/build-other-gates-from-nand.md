@@ -34,6 +34,19 @@ quarry:
     url: https://en.wikipedia.org/wiki/Truth_table
     accessed: "2026-12-06"
     license: CC BY-SA 4.0
+  - id: molloy-one-gate
+    publisher: Derek Molloy, Dublin City University
+    title: 'Digital and Analogue Electronics, Demo 4.2: One Gate to Rule Them All'
+    url: https://book.derekmolloy.ie/digital-analogue-electronics/04-logic-boolean/demo-gate-universality/
+    accessed: "2026-12-25"
+    license: All rights reserved
+  - id: wp-boolean-algebra
+    publisher: Wikipedia contributors
+    title: 'Wikipedia: Boolean algebra'
+    url: https://en.wikipedia.org/wiki/Boolean_algebra#Monotone_laws
+    accessed: "2026-12-25"
+    license: CC BY-SA 4.0
+    section: Monotone laws
 ---
 
 # Build other gates from NAND
@@ -74,7 +87,7 @@ drawing:
 
 ## Why it works
 
-A NAND gate outputs 0 only when both of its inputs are 1. [src:wp-truth-table] With its inputs joined, the two inputs are always equal, so only the rows 00 and 11 can occur: 00 gives 1 and 11 gives 0, which is NOT. [src:wp-nand-logic] For AND, a first NAND gate gives N = A NAND B, and N NAND N is NOT N, which turns NAND back into AND. [src:wp-nand-logic]
+A NAND gate outputs 0 only when both of its inputs are 1. [src:wp-truth-table] With its inputs joined, the two inputs are always equal, so only the rows 00 and 11 can occur: 00 gives 1 and 11 gives 0, which is NOT. [src:molloy-one-gate] For AND, a first NAND gate gives N = A NAND B, and N NAND N is NOT N, which turns NAND back into AND. [src:wp-nand-logic]
 
 De Morgan's theorem is most often used to make logic gates out of NAND gates alone, or NOR gates alone, for economic reasons. [src:wp-logic-gate]
 
@@ -92,7 +105,7 @@ NOT A = A NAND A, and A AND B = N NAND N, where N = A NAND B. [src:wp-nand-logic
 ## Trace
 
 ```quarry-trace
-caption: Trace AND built from two NAND gates for every input pair [src:wp-nand-logic]
+caption: Trace AND built from two NAND gates for every input pair
 columns:
 - A
 - B
@@ -127,7 +140,7 @@ rows:
 
 ## The trap
 
-Joining the inputs of an AND gate does not make NOT: A AND A is A again. The inverting comes from the NOT inside NAND. [src:wp-nand-logic]
+Joining the inputs of an AND gate does not make NOT: A AND A is A again. [src:molloy-one-gate] [src:wp-boolean-algebra] The inverting comes from the NOT inside NAND. [src:wp-nand-logic]
 
 NAND is not a NOT on each input: (NOT A) AND (NOT B) outputs 1 only for 00, while A NAND B outputs 1 for 00, 01 and 10. [src:wp-truth-table]
 

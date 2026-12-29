@@ -70,30 +70,28 @@ England Boxing's handbook gives the orthodox stance a left lead hand and the sou
 ## How to do it
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
-2. Name the lead hand of each stance: the left for orthodox, the right for southpaw.
-3. For a right-handed boxer, name the left hand as the lead and the right hand as the rear, as Boxing Canada's manual does [src:boxing-canada-manual-stance].
-4. Name the southpaw's front foot: the right foot.
-5. Name the southpaw's punching hands: the right hand for the jab, the left hand, the rear hand, for power punches.
-6. Turn each footwork direction around for a southpaw: where England Boxing's handbook flags feet coming together when an orthodox boxer moves right, it flags the same error when a southpaw moves left [src:england-boxing-handbook-footwork].
-7. Name the way Boxing Canada's manual says left-handed boxers mostly move around the ring: to the right [src:boxing-canada-manual-southpaw].
+2. Stand at a mirror in the orthodox stance, with the left foot forward, the left hand leading and the right hand as the rear hand [src:england-boxing-handbook-stance] [src:boxing-canada-manual-stance].
+3. Change to the southpaw stance, with the right foot forward, the right hand leading and the left hand as the rear hand [src:boxing-canada-manual-southpaw].
+4. In the southpaw stance, throw a slow jab into the air with the right hand, then a slow straight punch with the left, the rear hand [src:boxing-canada-manual-southpaw].
+5. Take short steps to the left and check in the mirror that your feet do not come together, the error England Boxing's handbook names for a southpaw moving left [src:england-boxing-handbook-footwork].
+6. Take short steps to the right, the way Boxing Canada's manual says left-handed boxers mostly move around the ring [src:boxing-canada-manual-southpaw].
+7. Go back to the orthodox stance and take short steps to the right, where the handbook names the same error for an orthodox boxer [src:england-boxing-handbook-footwork].
 
 ## Worked example
 
 ```quarry-example
-title: 'Say it aloud: two stances, one mirror'
-q: Without moving, say aloud which hand leads in each stance, which foot a southpaw puts forward, and which hands a southpaw jabs and throws power punches with [src:boxing-canada-manual-southpaw]. Then say aloud in which direction a southpaw's feet coming together is named as an error, and which way left-handed boxers mostly move around the ring, and check each answer against the steps below [src:england-boxing-handbook-footwork].
+title: Read the stance
+q: Each step below shows one part of a boxer. Work out the stance, or the part that is asked for, then check the answer in the step [src:boxing-canada-manual-southpaw].
 steps:
-- do: 'Say: orthodox leads with the left hand, southpaw with the right hand [src:england-boxing-handbook-stance].'
-  because: England Boxing's handbook names orthodox for right-handed boxers with a left lead hand, and southpaw for left-handed boxers with a right lead hand [src:england-boxing-handbook-stance].
-- do: 'Say: a southpaw puts the right foot forward [src:boxing-canada-manual-southpaw].'
-  because: Boxing Canada's manual sets the southpaw's right foot forward in the basic stance [src:boxing-canada-manual-southpaw].
-- do: 'Say: a southpaw jabs with the right hand and throws power punches with the left hand, the rear hand [src:boxing-canada-manual-southpaw].'
-  because: Boxing Canada's manual gives the southpaw's jab to the right hand and the power punches to the left, which it calls the southpaw's rear hand [src:boxing-canada-manual-southpaw].
-- do: 'Say: for a southpaw, feet coming together is named as an error when moving left [src:england-boxing-handbook-footwork].'
+- do: A boxer has the right foot forward and jabs with the right hand. Which stance is it? The answer is southpaw [src:boxing-canada-manual-southpaw].
+  because: Boxing Canada's manual puts a southpaw's right foot forward and gives the jab to the right hand [src:boxing-canada-manual-southpaw].
+- do: A boxer's left hand is the lead hand and the right hand is the rear hand. Which stance is it? The answer is orthodox [src:england-boxing-handbook-stance].
+  because: England Boxing's handbook gives the orthodox stance a left lead hand [src:england-boxing-handbook-stance], and Boxing Canada's manual calls the right hand the rear hand of a right-handed boxer [src:boxing-canada-manual-stance].
+- do: A right-handed boxer and a left-handed boxer face each other. Which two feet nearly meet? The answer is the lead feet, the left of one and the right of the other [src:boxing-canada-manual-southpaw].
+  because: Boxing Canada's manual says their lead feet are almost on top of each other [src:boxing-canada-manual-southpaw].
+- do: A southpaw's feet come together when moving left. Which way does an orthodox boxer move when the handbook names the same error? The answer is to the right [src:england-boxing-handbook-footwork].
   because: England Boxing's handbook names this footwork error when moving right for an orthodox boxer and when moving left for a southpaw [src:england-boxing-handbook-footwork].
-- do: 'Say: left-handed boxers mostly move around the ring to the right [src:boxing-canada-manual-southpaw].'
-  because: Boxing Canada's manual says that in most cases left-handed boxers move to the right, circling away from the orthodox boxer's right hand [src:boxing-canada-manual-southpaw].
-a: 'Each spoken answer matches its step: left lead hand for orthodox, right foot forward and right lead hand for southpaw, right-hand jab and left-hand power punches for southpaw [src:boxing-canada-manual-southpaw]. The southpaw''s feet-together error comes when moving left, and left-handed boxers mostly move to the right [src:england-boxing-handbook-footwork].'
+a: Southpaw, orthodox, the two lead feet, and to the right [src:boxing-canada-manual-southpaw] [src:england-boxing-handbook-stance] [src:england-boxing-handbook-footwork].
 id: boxing/stance-and-footwork/orthodox-and-southpaw/example
 ```
 

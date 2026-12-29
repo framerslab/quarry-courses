@@ -19,9 +19,21 @@ quarry:
   - id: psf-python-313-or
     publisher: Python Software Foundation
     title: 'Built-in Types: Boolean Operations (Python 3.13)'
-    url: https://docs.python.org/3.13/library/stdtypes.html#boolean-operations-and-or-not
-    accessed: "2026-11-26"
+    url: https://docs.python.org/3.13/builtins/stdtypes.html#boolean-operations-and-or-not
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
+  - id: openstax-truth-tables
+    publisher: OpenStax
+    title: Contemporary Mathematics, 2.3 Constructing Truth Tables
+    url: https://openstax.org/books/contemporary-mathematics/pages/2-3-constructing-truth-tables
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
+  - id: uw-boolean-logic
+    publisher: University of Washington
+    title: 'CSE 390B, Winter 2022: Boolean Logic and Functions'
+    url: https://courses.cs.washington.edu/courses/cse390b/22wi/readings/boolean_logic.html
+    accessed: "2026-12-25"
+    license: All rights reserved
 ---
 
 # Fill an OR table
@@ -30,9 +42,9 @@ quarry:
 
 Imagine an apartment resident who can report a broken light by phone, by email, or by both. In this example, any of those choices counts as a report.
 
-Let **A** mean “phoned” and **B** mean “emailed.” These are the **inputs**, the facts you start with. Write **true** if the resident used that method and **false** if they didn't. True and false are the two **Boolean** values. [src:psf-python-313-or]
+Let **A** mean “phoned” and **B** mean “emailed.” As in the AND table, these are the **inputs**, the facts you start with. Write **true** if the resident used that method and **false** if they didn't. They are the same two **Boolean** values as in that table. [src:uw-boolean-logic]
 
-Read **A OR B** as “Did the resident phone, email, or do both?” Write the answer under **Reported**. Remember that one report is enough and both reports count. That's what **inclusive** means in **inclusive OR**. [src:psf-python-313-or]
+Read **A OR B** as “Did the resident phone, email, or do both?” Write the answer under **Reported**. Here one report is enough and both reports count. That's what **inclusive** means in **inclusive OR**. [src:openstax-truth-tables]
 
 ## Picture
 
@@ -72,7 +84,7 @@ If the resident phoned, you already have a report, whatever B says. If the resid
 
 ## The rule
 
-For two Boolean inputs, **A OR B** gives true if at least one input is true. It gives false if both are false. [src:psf-python-313-or]
+For two Boolean inputs, **A OR B** gives true if at least one input is true. It gives false if both are false. [src:psf-python-313-or] [src:openstax-truth-tables]
 
 Assume both input values are known and refer to the same light. The paper model answers whether the resident made a report. Delivery, reading the report, and repairing the light are outside the model.
 
@@ -81,7 +93,7 @@ Assume both input values are known and refer to the same light. The paper model 
 1. Draw the table on paper with A on the left, B in the middle, and Reported on the right.
 2. Write the input pairs from top to bottom. Write false and false, false and true, true and false, then true and true. Start with all four Reported spaces blank.
 3. Start at the top. Read A first. If A is true, write true in Reported. If A is false, read B and copy it into Reported.
-4. Move down one row at a time. Stop when every Reported space has a value. [src:psf-python-313-or]
+4. Move down one row at a time. Stop when every Reported space has a value.
 
 ## Trace
 
@@ -116,15 +128,15 @@ rows:
 
 ## The trap
 
-Suppose the resident phones and then emails. Does the email cancel the phone report? The phone report still counts after the email, so keep Reported true in the marked last row, where both inputs are true. [src:psf-python-313-or]
+Suppose the resident phones and then emails. Does the email cancel the phone report? The phone report still counts after the email, so keep Reported true in the marked last row, where both inputs are true.
 
 ## Quick checks
 
 ```quarry-quick
 - id: computer-science-foundations/reason-with-true-and-false/fill-an-or-table/light-report-both-true
-  q: The resident phoned and emailed about the same light. What goes in Reported?
-  a: "true"
-  why: Both inputs are true, so the row has at least one true input.
+  q: In one row, Reported is false. What do you know about the phone and the email?
+  a: The resident did neither. Both inputs are false.
+  why: One true input would make Reported true. Only two false inputs give false.
   cite: psf-python-313-or
 - id: computer-science-foundations/reason-with-true-and-false/fill-an-or-table/stencil-right-drawer
   q: A class looks in two supply drawers for a stencil. Their stencil is a sheet with a star-shaped hole for tracing a star. A means the left drawer has it. B means the right drawer has it. If A is false and B is true, what is A OR B?

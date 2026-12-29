@@ -84,7 +84,7 @@ caption: Lines 1 to 3 come from England Boxing's join page (2026) [src:england-b
 
 ## Why it works
 
-England Boxing's join page (2026) lets members of an Associate Gym train but not spar or compete, while a full club can deliver sparring and entry to competitions [src:england-boxing-join]. USA Boxing's membership page (2026) says boxers must be members to take part in club training, sparring sessions and competitions, and keeps Adult Fitness strictly non-contact [src:usa-boxing-membership]. Boxing Canada's membership page (2026) gives Recreational membership no sparring and asks an annual medical form for its Sparring membership [src:boxing-canada-membership].
+All three bodies set sparring apart from training, and each asks for something different first. England Boxing's join page (2026) looks at the club, whose head coach has to hold Level 2 [src:england-boxing-join]. USA Boxing's membership page (2026) looks at the boxer, with a yearly physical exam for every athlete [src:usa-boxing-membership]. Boxing Canada's membership page (2026) ties an annual medical form to the kind of membership [src:boxing-canada-membership]. A club's name on a body's list says the club belongs to it, and leaves open whether you can spar there.
 
 ## The rule
 
@@ -102,7 +102,7 @@ England Boxing's join page (2026) has a person register on The Locker, declare a
 ## Worked example
 
 ```quarry-example
-title: Five people, five pages
+title: Five people, three pages
 q: 'Without moving, say aloud what each body''s page says about each of the five people below, then check each answer against the steps [src:england-boxing-join]. One: someone at an England Boxing club whose head coach holds Level 1 wants to spar [src:england-boxing-join]. Two: a USA Boxing Adult Fitness member wants to spar [src:usa-boxing-membership]. Three: a Boxing Canada Recreational member wants to spar [src:boxing-canada-membership]. Four: a person of 43 wants to box with USA Boxing [src:usa-boxing-membership]. Five: a person with kickboxing bouts behind them is registering with England Boxing [src:england-boxing-join].'
 steps:
 - do: For the person at the Level 1 club, say that England Boxing's join page (2026) calls such a club an Associate Gym, whose members take part in training but cannot spar or compete [src:england-boxing-join].

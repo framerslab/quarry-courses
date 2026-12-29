@@ -45,9 +45,9 @@ This unit covers kicks as the US Army's combatives manual, TC 3-25.150, gives th
     kind: note
     params:
       lines:
-      - Knee lifts straight up, back straight [src:tc-push-kick]
-      - Hips thrust forward, the leg straightens at the knee [src:tc-push-kick]
-      - 'Contact: the bottom of the foot [src:tc-push-kick]'
+      - Also called the teep [src:tc-push-kick]
+      - Thrown with either leg [src:tc-push-kick]
+      - Often followed by a jab and a cross [src:tc-push-kick]
     caption: The push kick in TC 3-25.150 [src:tc-push-kick].
   id: mma/kicks/term/push-kick
 - term: round kick

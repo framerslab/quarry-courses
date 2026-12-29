@@ -16,23 +16,83 @@ quarry:
     url: https://github.com/framerslab/quarry-courses
     licenseUrl: https://creativecommons.org/licenses/by/4.0/
   sources:
-  - id: berkeley-agents
-    publisher: University of California, Berkeley
-    title: 'UC Berkeley: Large Language Model Agents MOOC'
-    url: https://llmagents-learning.org/f24
-    accessed: "2026-12-09"
-    license: All rights reserved
   - id: huyen-ai-eng
-    publisher: O'Reilly Media
-    title: 'Chip Huyen: AI Engineering: Building Applications with Foundation Models'
-    url: https://www.oreilly.com/library/view/ai-engineering/9781098166298/
-    accessed: "2026-12-09"
+    publisher: Chip Huyen
+    title: Agents (adapted from the Agents section of AI Engineering, 2025)
+    url: https://huyenchip.com/2025/01/07/agents.html
+    accessed: "2026-12-24"
     license: All rights reserved
   - id: owasp-llm
     publisher: OWASP Foundation
-    title: OWASP Top 10 for Large Language Model Applications
-    url: https://genai.owasp.org/llm-top-10/
-    accessed: "2026-12-09"
+    title: OWASP Top 10 for LLM Applications, LLM06:2025 Excessive Agency
+    url: https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: anthropic-agents
+    publisher: Anthropic
+    title: Building effective AI agents
+    url: https://www.anthropic.com/research/building-effective-agents
+    accessed: "2026-12-25"
+    license: All rights reserved
+  - id: openai-function-calling
+    publisher: OpenAI
+    title: 'OpenAI Developer Docs: Function calling'
+    url: https://developers.openai.com/api/docs/guides/function-calling
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: owasp-agent-security
+    publisher: OWASP Foundation
+    title: 'OWASP Cheat Sheet Series: AI Agent Security Cheat Sheet'
+    url: https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: azure-function-calling
+    publisher: Microsoft
+    title: 'Microsoft Foundry documentation: How to use function calling with Microsoft Foundry Models'
+    url: https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/function-calling
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: openhands-stuck
+    publisher: OpenHands
+    title: 'OpenHands Docs: Stuck Detector'
+    url: https://docs.openhands.dev/sdk/guides/agent-stuck-detector
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: aws-agent-fallback
+    publisher: Amazon Web Services
+    title: 'AWS Well-Architected Framework, Generative AI Lens: GENREL03-BP01 Use logic to manage prompt flows and gracefully recover from failure'
+    url: https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genrel03-bp01.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: openai-agents-hitl
+    publisher: OpenAI
+    title: 'OpenAI Agents SDK documentation: Human-in-the-loop'
+    url: https://openai.github.io/openai-agents-python/human_in_the_loop/
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: langchain-memory
+    publisher: LangChain
+    title: 'LangChain documentation: Memory overview'
+    url: https://docs.langchain.com/oss/python/concepts/memory
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: claude-context-windows
+    publisher: Anthropic
+    title: 'Claude Platform Docs: Context windows'
+    url: https://platform.claude.com/docs/en/build-with-claude/context-windows
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: langchain-middleware
+    publisher: LangChain
+    title: 'LangChain documentation: Prebuilt middleware'
+    url: https://docs.langchain.com/oss/python/langchain/middleware/built-in
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: owasp-system-prompt
+    publisher: OWASP Foundation
+    title: OWASP Top 10 for LLM Applications, LLM07:2025 System Prompt Leakage
+    url: https://genai.owasp.org/llmrisk/llm072025-system-prompt-leakage/
+    accessed: "2026-12-24"
     license: CC BY-SA 4.0
 ---
 
@@ -40,17 +100,17 @@ quarry:
 
 ## In plain words
 
-An **AI agent** pairs a foundation model with a runtime control loop (commonly the **ReAct**, or Reason-Act-Observe, pattern) so the system can plan multi-step work, invoke tools, inspect observations, and decide whether another step is needed. Production agent runtimes enforce hard step, token, and wall-clock time bounds, detect repeated failing or identical empty-result calls to exit with a deterministic fallback, and require **human-in-the-loop approval** before executing state-changing actions. [src:berkeley-agents] [src:huyen-ai-eng]
+An **AI agent** pairs a foundation model with a runtime control loop (commonly the **ReAct**, or Reason-Act-Observe, pattern) that lets it plan, call a tool, read the observation, and decide whether another step is needed. [src:huyen-ai-eng] [src:anthropic-agents] Production agent runtimes should enforce hard step, token, and wall-clock time bounds, [src:openai-function-calling] [src:owasp-agent-security] detect repeated failing or identical empty-result calls to exit with a deterministic fallback, [src:openhands-stuck] [src:aws-agent-fallback] and ask for **human-in-the-loop approval** before high-impact actions. [src:owasp-llm] [src:azure-function-calling]
 
-An agent control loop wraps repeated tool-calling turns inside a stateful runtime that tracks observations, enforces step limits, and pauses before state-mutating actions. Short-term working state holds the current scratchpad and tool results, while long-term memory persists structured facts or summaries in an external database across sessions. Every loop turn appends prior tool outputs into the conversation history, so long traces quickly grow toward the model's context window unless summarized or pruned. [src:huyen-ai-eng] [src:berkeley-agents]
+Short-term working state holds the message history and other data of the current session, while long-term memory persists structured facts in a store that later sessions can read. [src:langchain-memory] Each turn adds its tool output to the message history, so a long run can fill the model's context window unless older parts are summarized or pruned. [src:claude-context-windows] [src:langchain-middleware]
 
-Not every task needs an autonomous loop: when the workflow steps are known up front, a fixed pipeline (a deterministic chain or router) executes a fixed sequence of calls with bounded prompt turns instead of looping dynamically. Reserve open-ended agent loops for tasks where the sequence of tool calls genuinely depends on intermediate observations, and gate irreversible writes behind explicit user confirmation. [src:owasp-llm] [src:huyen-ai-eng]
+Not every task needs an autonomous loop: when the workflow steps are known up front, a fixed pipeline (a deterministic chain or router) runs a set sequence of calls instead of looping. [src:anthropic-agents] Use an agent loop when the path cannot be written down in advance and the model has to choose each step from what it has seen so far. [src:anthropic-agents]
 
 ## Picture
 
 ```quarry-visual
-caption: Each turn checks step, token, and time budgets and blocks repeats of previously failed or empty calls with a deterministic fallback before pausing write tools for human approval or executing read tools. [src:berkeley-agents]
-alt: State diagram starting at Plan, transitioning via next tool call to CheckBudget; over step, token, or time cap goes to Fallback and exits; within budget goes to CheckRepeat, where a repeated failed or empty call goes to Fallback and exits, a new write tool goes to Approve (approved to Act or rejected to exit), and a new read tool goes directly to Act; Act transitions via tool result (recording failed or empty results) to Observe, which loops back to Plan for more steps or exits when done.
+caption: The budget and repeat checks run before every tool call, and again after a person approves a write, because the wait may have used up the time.
+alt: State diagram starting at Plan, which sends the next tool call to CheckBudget. Over the step, token, or time cap it goes to Fallback and exits; within budget it goes to CheckRepeat. There a repeated failed or empty call goes to Fallback, a write without approval goes to Approve, and a read or an approved write goes to Act. Approve returns to CheckBudget when approved and exits when rejected. Act passes the tool result to Observe, which returns to Plan for more steps or exits when done.
 drawing:
   kind: mermaid
   params:
@@ -61,35 +121,35 @@ drawing:
         CheckBudget --> Fallback : over step/token/time cap
         CheckBudget --> CheckRepeat : within budget
         CheckRepeat --> Fallback : repeated failed/empty call
-        CheckRepeat --> Approve : new call, write tool
-        CheckRepeat --> Act : new call, read tool
-        Approve --> Act : approved
+        CheckRepeat --> Approve : write without approval
+        CheckRepeat --> Act : read or approved write
+        Approve --> CheckBudget : approved, check again
         Approve --> [*] : rejected
         Act --> Observe : tool result (record if failed/empty)
         Observe --> Plan : more steps
         Observe --> [*] : done
         Fallback --> [*] : deterministic fallback
     title: Bounded ReAct agent state machine
-  alt: State diagram starting at Plan, transitioning via next tool call to CheckBudget; over step, token, or time cap goes to Fallback and exits; within budget goes to CheckRepeat, where a repeated failed or empty call goes to Fallback and exits, a new write tool goes to Approve (approved to Act or rejected to exit), and a new read tool goes directly to Act; Act transitions via tool result (recording failed or empty results) to Observe, which loops back to Plan for more steps or exits when done.
+  alt: State diagram starting at Plan, which sends the next tool call to CheckBudget. Over the step, token, or time cap it goes to Fallback and exits; within budget it goes to CheckRepeat. There a repeated failed or empty call goes to Fallback, a write without approval goes to Approve, and a read or an approved write goes to Act. Approve returns to CheckBudget when approved and exits when rejected. Act passes the tool result to Observe, which returns to Plan for more steps or exits when done.
 ```
 
-![State diagram starting at Plan, transitioning via next tool call to CheckBudget; over step, token, or time cap goes to Fallback and exits; within budget goes to CheckRepeat, where a repeated failed or empty call goes to Fallback and exits, a new write tool goes to Approve (approved to Act or rejected to exit), and a new read tool goes directly to Act; Act transitions via tool result (recording failed or empty results) to Observe, which loops back to Plan for more steps or exits when done.](./assets/diagrams/react-loops-state-and-approvals-picture-1.svg)
+![State diagram starting at Plan, which sends the next tool call to CheckBudget. Over the step, token, or time cap it goes to Fallback and exits; within budget it goes to CheckRepeat. There a repeated failed or empty call goes to Fallback, a write without approval goes to Approve, and a read or an approved write goes to Act. Approve returns to CheckBudget when approved and exits when rejected. Act passes the tool result to Observe, which returns to Plan for more steps or exits when done.](./assets/diagrams/react-loops-state-and-approvals-picture-1.svg)
 
 ## Why it works
 
-Without explicit stopping criteria, an agent that hits a repeating tool error can burn through tens of thousands of tokens in a tight loop while accomplishing nothing. [src:huyen-ai-eng] Pausing for human approval before external writes, refunds, or deletions places an explicit operator check in front of state-changing actions so model errors or indirect prompt injections do not execute them autonomously. [src:owasp-llm] [src:berkeley-agents]
+Without a stopping rule, an agent can repeat a failing call and run up API costs while accomplishing nothing. [src:openhands-stuck] [src:owasp-agent-security] A pause before refunds, deletions, or external messages puts a person between a model error, or an injected instruction, and an effect that is hard to undo. [src:owasp-llm] [src:owasp-agent-security]
 
 ## The rule
 
-Use a deterministic workflow whenever steps are fixed; when an agent loop is needed, enforce hard caps on `max_steps`, total tokens, and wall-clock time, detect repeated identical failing or empty-result calls to exit with a deterministic fallback, and require explicit human approval before executing write actions. [src:huyen-ai-eng] [src:owasp-llm]
+Use a fixed workflow when the steps are known. [src:anthropic-agents] For an agent loop, cap steps, total tokens, and wall-clock time in code. [src:openai-function-calling] [src:owasp-agent-security] Stop with a fallback on repeated failing or empty calls. [src:openhands-stuck] [src:aws-agent-fallback] Require human approval before write actions. [src:owasp-llm] [src:azure-function-calling]
 
 ## How to do it
 
-1. Classify every declared tool as `read` (auto-executed within budget) or `write` (paused for explicit human confirmation before execution). [src:owasp-llm]
-2. Configure hard loop limits (`max_steps`, `max_total_tokens`, and `timeout_seconds`) outside the model prompt inside application code. [src:huyen-ai-eng]
-3. Track failed (`ok: False`) or empty `(tool, args)` calls across the run and break early with a deterministic fallback or escalate to the user before executing any repeat of a previously failed or empty call. [src:berkeley-agents]
-4. Serialize loop state (`step`, `tokens_used`, `seen_calls`, `pending_approval`) when pausing so the runtime can reload the saved checkpoint, verify an explicit approval decision, execute the approved write action, and continue remaining steps within the same budget. [src:berkeley-agents]
-5. Compact older verbose tool outputs into short structured summaries once working memory crosses a token threshold. [src:huyen-ai-eng]
+1. Classify every declared tool as `read` (auto-executed within budget) or `write` (paused for explicit human confirmation before execution). [src:huyen-ai-eng] [src:owasp-agent-security]
+2. Configure hard loop limits (`max_steps`, `max_total_tokens`, and `timeout_seconds`) in application code, not in the prompt. [src:openai-function-calling] [src:owasp-agent-security] [src:owasp-system-prompt]
+3. Record each `(tool, args)` call that failed or came back empty. When the model asks for the same call again, stop with a fallback or ask the user. [src:openhands-stuck] [src:aws-agent-fallback] [src:anthropic-agents]
+4. When pausing, save the loop state (`step`, `tokens_used`, `pending_approval`, and the calls made so far). On an explicit approval, reload it, check the budget again, run the approved call, and go on with the remaining steps. [src:openai-agents-hitl] [src:owasp-agent-security]
+5. Compact older verbose tool outputs into short structured summaries once working memory crosses a token threshold. [src:langchain-middleware]
 
 ## Worked example
 
@@ -109,7 +169,9 @@ Use a deterministic workflow whenever steps are fixed; when an agent loop is nee
     max_steps, max_tokens, timeout_ms = 4, 6000, 10000
 
     def is_failed_or_empty(result) -> bool:
-        return not result or (isinstance(result, dict) and result.get("ok") is False)
+        if isinstance(result, dict):
+            return not result or result.get("ok") is False or result.get("results") == []
+        return not result
 
     def is_valid_approval(decision, pending) -> bool:
         return (
@@ -193,13 +255,13 @@ Use a deterministic workflow whenever steps are fixed; when an agent loop is nee
     step 3: write_blocked (issue_refund, reviewer=ops-oncall)
     step 3: issue_refund [approved by ops-oncall] -> {'ok': True, 'refunded': True} (tokens=3600, elapsed_ms=3500)
     step 4: check_refund_status -> {'ok': True, 'refund_status': 'posted'} (tokens=4200, elapsed_ms=3900)
-  text: 'This simulated controller runs a fixed four-step plan with preset turn token costs and millisecond durations (a live runtime reads actual API token usage and monotonic wall-clock time). It enforces step, simulated token, and simulated elapsed-time limits, tracks a `failed_or_empty_calls` set across the run (persisted in checkpoints) so it stops with a deterministic fallback before repeating any previously failed (`ok: False`) or empty `(tool, args)` call even if another call occurred in between, and pauses before the write tool `issue_refund` without charging that step''s 900 tokens or 800 ms yet (saving `tokens_used: 2700` and `elapsed_ms: 2700` in the checkpoint). Because the controller never self-approves writes, resuming requires an injected `approval_gate` callback that returns an explicit operator decision with `approved: True`, a truthy `reviewer` value, and `tool` and `args` matching the pending request. Since this self-contained example reads no live stdin, the test harness at the bottom replays the saved checkpoint against two stubbed external operator decision tables: first a denial (`approved: False`) that blocks the write, and then an explicit matching operator approval (`approved: True`) that executes `issue_refund` (charging +900 tokens and +800 ms) and continues to `check_refund_status` under the same budget; in production, that decision arrives from an out-of-band human approval UI or webhook. [src:owasp-llm] [src:berkeley-agents]'
+  text: 'The controller runs a preset four-step plan with made-up token counts and durations; a live runtime reads the real usage and a clock. It keeps failed or empty calls in a set and stops before repeating one. Its check for an empty answer relies on a convention that search tools return their hits under `results`. Before `issue_refund` it pauses with 2,700 tokens and 2,700 ms in the checkpoint, since the refund''s own 900 tokens and 800 ms are not spent yet. To resume, it needs a decision that says `approved: True`, names a reviewer, and matches the pending tool and arguments. The end of the script replays the same checkpoint twice to show a denial and an approval. In production the decision comes from a person through a separate interface, and a request is closed after its first decision. The simulation does not count the time spent waiting for that decision.'
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: 'Trace simulated agent controller state (budget: 4 steps, 6,000 tokens, 10,000 ms) [src:berkeley-agents]'
+caption: 'Trace simulated agent controller state (budget: 4 steps, 6,000 tokens, 10,000 ms)'
 columns:
 - Step
 - Tool
@@ -210,25 +272,25 @@ rows:
   - "1"
   - '`lookup_order`'
   - Read
-  - Execute (+1,200 tokens, +1,200 ms; running total 1,200 / 6,000 tokens, 1,200 / 10,000 ms) [src:berkeley-agents]
-  text: 'Simulated read-only lookup runs automatically and returns `{''ok'': True, ''status'': ''delivered''}` within budget. [src:berkeley-agents]'
+  - Execute (+1,200 tokens, +1,200 ms; running total 1,200 / 6,000 tokens, 1,200 / 10,000 ms)
+  text: A read changes nothing, so it runs without a pause.
 - cells:
   - "2"
   - '`check_policy`'
   - Read
-  - Execute (+1,500 tokens, +1,500 ms; running total 2,700 / 6,000 tokens, 2,700 / 10,000 ms) [src:berkeley-agents]
-  text: 'Simulated policy check adds 1,500 tokens and 1,500 ms, returning `{''ok'': True, ''eligible'': True}` while staying under the 6,000-token and 10,000-ms caps. [src:berkeley-agents]'
+  - Execute (+1,500 tokens, +1,500 ms; running total 2,700 / 6,000 tokens, 2,700 / 10,000 ms)
+  text: 'Its answer, `eligible: True`, is what makes the refund worth proposing. The controller does not judge that; it only counts the cost.'
 - cells:
   - "3"
   - '`issue_refund`'
   - Write
-  - Pause and checkpoint at 2,700 / 6,000 tokens, 2,700 / 10,000 ms; charge +900 tokens, +800 ms on approved execution (3,600 / 6,000 tokens, 3,500 / 10,000 ms) [src:owasp-llm]
-  text: State-mutating action cannot fire autonomously; runtime saves `seen_calls`, `pending_approval`, and the 2,700-token and 2,700-ms running totals until an operator approves, then charges the step's 900 tokens and 800 ms upon execution. [src:owasp-llm]
+  - Pause and checkpoint at 2,700 / 6,000 tokens, 2,700 / 10,000 ms; charge +900 tokens, +800 ms on approved execution (3,600 / 6,000 tokens, 3,500 / 10,000 ms)
+  text: The checkpoint lets the runtime stop while a person decides, and go on later from the same totals.
 ```
 
 ## The trap
 
-Relying solely on a system prompt instruction telling the model to stop after 3 steps and ask before refunding instead of enforcing limits in code. Prompts express instructions the model can ignore; placing step caps, token budgets, and write-approval gates in runtime controller code checks every tool call outside the model. [src:owasp-llm] [src:huyen-ai-eng]
+Relying solely on a system prompt instruction telling the model to stop after 3 steps and ask before refunding instead of enforcing limits in code. Prompts express instructions the model can ignore; caps and approval gates in the controller's code run whatever the model writes. [src:owasp-system-prompt] [src:openai-function-calling] [src:owasp-agent-security]
 
 ## Quick checks
 
@@ -236,16 +298,16 @@ Relying solely on a system prompt instruction telling the model to stop after 3 
 - id: ai-engineering/tools-agents-and-multimodal/react-loops-state-and-approvals/qc-workflow-vs-agent
   q: 'Your support pipeline always executes the same three steps: classify ticket, fetch account tier, draft reply. Should you build a fixed workflow or an open-ended agent loop?'
   a: A fixed deterministic workflow.
-  why: A fixed workflow executes the exact three steps in coded order without extra planning turns or dynamic tool selection when the control flow does not vary.
-  cite: huyen-ai-eng
+  why: The order never changes, so a planning turn before each step would add cost and one more place to go wrong.
+  cite: anthropic-agents
 - id: ai-engineering/tools-agents-and-multimodal/react-loops-state-and-approvals/qc-code-vs-prompt-cap
   q: Where must `max_steps` and human-approval checks be enforced for an agent?
   a: In deterministic application code inside the agent runtime controller, not only in the system prompt.
-  why: Models can ignore or lose track of prompt instructions across long loops or adversarial inputs, whereas runtime controller code checks every step and tool call before execution.
-  cite: owasp-llm
+  why: A model can ignore a prompt instruction or lose track of it in a long run. The controller's code runs before each call in any case.
+  cite: owasp-system-prompt
 - id: ai-engineering/tools-agents-and-multimodal/react-loops-state-and-approvals/qc-loop-stuck
   q: An agent calls `search_docs(query="refund")` three times in a row and gets empty results each time. What runtime guard stops this waste?
-  a: Duplicate-call detection combined with a low `max_steps` cap that breaks the loop and returns a deterministic fallback or escalates to the user.
-  why: Detecting repeated identical tool calls halts further token spend when repeated empty observations make no progress.
-  cite: berkeley-agents
+  a: 'A check for repeated calls: the controller records the first empty call, refuses the same call the next time, and returns a fallback or asks the user. A step cap stops what this check misses.'
+  why: Each repeat used up a step and added another empty result to the history, and the agent learned nothing new from it.
+  cite: openhands-stuck
 ```

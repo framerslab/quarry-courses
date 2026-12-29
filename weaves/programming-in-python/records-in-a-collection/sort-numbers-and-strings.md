@@ -18,15 +18,15 @@ quarry:
   sources:
   - id: psf-sorted
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Functions: sorted'
-    url: https://docs.python.org/3.13/library/functions.html#sorted
-    accessed: "2026-12-05"
+    title: 'Python 3.13 Built-ins Reference, Built-in Functions: sorted'
+    url: https://docs.python.org/3.13/builtins/functions.html#sorted
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
   - id: psf-list-sort
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Types: list.sort'
-    url: https://docs.python.org/3.13/library/stdtypes.html#list.sort
-    accessed: "2026-12-05"
+    title: 'Python 3.13 Built-ins Reference, Built-in Types: list.sort'
+    url: https://docs.python.org/3.13/builtins/stdtypes.html#list.sort
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
   - id: psf-comparisons
     publisher: Python Software Foundation
@@ -40,11 +40,29 @@ quarry:
     url: https://docs.python.org/3.13/tutorial/datastructures.html#more-on-lists
     accessed: "2026-12-05"
     license: Python Software Foundation License Version 2
-  - id: psf-print
+  - id: psf-sorting-howto
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Functions: print'
-    url: https://docs.python.org/3.13/library/functions.html#print
-    accessed: "2026-12-05"
+    title: Python 3.13 HOWTO, Sorting Techniques
+    url: https://docs.python.org/3.13/howto/sorting.html
+    accessed: "2026-12-25"
+    license: Python Software Foundation License Version 2
+  - id: atbs-lists
+    publisher: Al Sweigart
+    title: 'Automate the Boring Stuff with Python, 3rd edition, chapter 6: Lists'
+    url: https://automatetheboringstuff.com/3e/chapter6.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 3.0
+  - id: uvm-comparison-operators
+    publisher: Clayton Cafiero, University of Vermont
+    title: 'An Introduction to Programming and Computer Science with Python: Comparison operators'
+    url: https://www.uvm.edu/~cbcafier/cs1210/book/08_branching/comparison_operators.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
+  - id: psf-shared-list-faq
+    publisher: Python Software Foundation
+    title: 'Python 3.13 Programming FAQ: Why did changing list ''y'' also change list ''x''?'
+    url: https://docs.python.org/3.13/faq/programming.html#why-did-changing-list-y-also-change-list-x
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
 ---
 
@@ -54,15 +72,15 @@ quarry:
 
 A clerk can hand you a sorted copy of a list, or reorder the list on the desk itself.
 
-`sorted(counts)` returns a new list in ascending order and leaves `counts` as it was. [src:psf-sorted] `counts.sort()` reorders the list itself and returns `None`. [src:psf-list-sort] [src:psf-more-on-lists] Both take `reverse=True` for descending order. [src:psf-sorted] [src:psf-list-sort] Strings are compared by the code points of their characters, so the capital letters A to Z come before the lower-case letters a to z: `"Kale"` sorts before `"leek"`. [src:psf-comparisons]
+`sorted(counts)` returns a new list in ascending order and leaves `counts` as it was. [src:psf-sorted] [src:psf-sorting-howto] `counts.sort()` reorders the list itself and returns `None`. [src:psf-list-sort] [src:psf-more-on-lists] Both take `reverse=True` for descending order. [src:psf-sorting-howto] Strings are compared by the code points of their characters, so the capital letters A to Z come before the lower-case letters a to z: `"Kale"` sorts before `"leek"`. [src:psf-comparisons] [src:atbs-lists]
 
-Remember one sentence: sorted gives a new list, sort changes the list. To look it up, see sorted in the Built-in Functions page and list.sort in the Built-in Types page of the Python 3.13 library reference. [src:psf-sorted] [src:psf-list-sort]
+Remember one sentence: sorted gives a new list, sort changes the list. To look it up, see sorted in the Built-in Functions page and list.sort in the Built-in Types page of the Python 3.13 built-ins reference. [src:psf-sorted] [src:psf-list-sort]
 
 ## Picture
 
 ```quarry-visual
-caption: sorted and sort on counts = [12, 3, 5] [src:psf-sorted] [src:psf-list-sort]
-alt: A table of two calls on the list 12, 3, 5. sorted of counts returns the new list 3, 5, 12 and leaves counts as 12, 3, 5. counts.sort returns None and leaves counts as 3, 5, 12. The first row is marked. [src:psf-sorted] [src:psf-list-sort]
+caption: sorted and sort on counts = [12, 3, 5]
+alt: A table of two calls on the list 12, 3, 5. sorted of counts returns the new list 3, 5, 12 and leaves counts as 12, 3, 5. counts.sort returns None and leaves counts as 3, 5, 12. The first row is marked.
 drawing:
   kind: value_rows
   params:
@@ -79,20 +97,20 @@ drawing:
       - '[3, 5, 12]'
     focus:
     - 1
-  alt: A table of two calls on the list 12, 3, 5. sorted of counts returns the new list 3, 5, 12 and leaves counts as 12, 3, 5. counts.sort returns None and leaves counts as 3, 5, 12. The first row is marked. [src:psf-sorted] [src:psf-list-sort]
+  alt: A table of two calls on the list 12, 3, 5. sorted of counts returns the new list 3, 5, 12 and leaves counts as 12, 3, 5. counts.sort returns None and leaves counts as 3, 5, 12. The first row is marked.
 ```
 
 ![A table of two calls on the list 12, 3, 5. sorted of counts returns the new list 3, 5, 12 and leaves counts as 12, 3, 5. counts.sort returns None and leaves counts as 3, 5, 12. The first row is marked.](./assets/diagrams/sort-numbers-and-strings-picture-1.svg)
 
 ## Why it works
 
-`sort` works on the list in place and does not return the sorted list; it returns `None`. [src:psf-list-sort] [src:psf-more-on-lists] `sorted` builds a new list from the items it is given and returns it; the items must be ones Python can compare with each other, such as numbers with numbers or strings with strings. [src:psf-sorted] [src:psf-comparisons]
+`sort` works on the list in place and does not return the sorted list; it returns `None`. [src:psf-list-sort] [src:psf-more-on-lists] `sorted` builds a new list from the items it is given and returns it; [src:psf-sorted] the items must be ones Python can compare with each other, such as numbers with numbers or strings with strings. [src:psf-more-on-lists] [src:atbs-lists]
 
-Two strings are compared character by character, and each character by its code point; the code point of `K` is smaller than that of `l`. [src:psf-comparisons] Tuples are compared item by item in the same way, so a list of records sorts by its first field, then by the second where the first fields are equal. [src:psf-comparisons]
+Two strings are compared character by character, and each character by its code point; the code point of `K` is smaller than that of `l`. [src:psf-comparisons] [src:uvm-comparison-operators] Tuples are compared item by item in the same way, so a list of records sorts by its first field, then by the second where the first fields are equal. [src:psf-sorting-howto]
 
 ## The rule
 
-`sorted(seq)` returns a new sorted list and leaves `seq` unchanged; `lst.sort()` sorts `lst` in place and returns `None`; `reverse=True` gives descending order. [src:psf-sorted] [src:psf-list-sort] Strings and tuples are compared item by item, characters by their code points. [src:psf-comparisons]
+`sorted(seq)` returns a new sorted list and leaves `seq` unchanged; `lst.sort()` sorts `lst` in place and returns `None`; `reverse=True` gives descending order. [src:psf-sorted] [src:psf-sorting-howto] Strings and tuples are compared item by item, characters by their code points. [src:psf-comparisons]
 
 ## How to do it
 
@@ -127,7 +145,7 @@ Two strings are compared character by character, and each character by its code 
   output: |
     ['Kale', 'leek', 'pea']
     ['pea', 'leek', 'Kale']
-  text: Run the file. The capital K comes before the lower-case letters a to z, and `reverse=True` reverses the order. [src:psf-comparisons] [src:psf-sorted]
+  text: Run the file. The capital K comes before the lower-case letters a to z, and `reverse=True` reverses the order. [src:atbs-lists] [src:psf-sorted]
 - id: programming-in-python/records-in-a-collection/sort-numbers-and-strings/sort-returns-none
   title: sort returns None
   code: |
@@ -145,7 +163,7 @@ Two strings are compared character by character, and each character by its code 
 ## Trace
 
 ```quarry-trace
-caption: Trace the a sorted copy, then a sorted list program [src:psf-sorted]
+caption: Trace the a sorted copy, then a sorted list program
 columns:
 - Line
 - counts
@@ -180,9 +198,9 @@ rows:
 
 ## The trap
 
-`counts = counts.sort()` sorts the list and then binds `counts` to the `None` that sort returns, so the name no longer reaches the sorted list. [src:psf-list-sort] [src:psf-more-on-lists]
+`counts = counts.sort()` sorts the list and then binds `counts` to the `None` that sort returns, so the name no longer reaches the sorted list. [src:psf-list-sort] [src:psf-shared-list-faq]
 
-Typed names in mixed case do not sort alphabetically by letter alone: `"Pea"` sorts before `"kale"`. [src:psf-comparisons]
+Typed names in mixed case do not sort alphabetically by letter alone: `"Pea"` sorts before `"kale"`. [src:atbs-lists]
 
 ## Quick checks
 

@@ -65,22 +65,18 @@ Boxing Canada's manual has beginners use pendulum steps sparingly, because they 
 ## Worked example
 
 ```quarry-example
-title: Say the pendulum steps aloud
-q: 'Without moving, say aloud your answer to each of these: what pendulum steps are, how far each shift goes, which foot pushes off to go forward and which to go back, why Boxing Canada''s manual has beginners use them sparingly, how the manual has them learned, and how their energy use compares with the basic footwork; then check each answer against the steps below [src:boxing-canada-manual-pendulum].'
+title: Find what each pendulum step misses
+q: Which point of Boxing Canada's pendulum steps does each boxer described below miss [src:boxing-canada-manual-pendulum]? Say it aloud, then check your answer in the step.
 steps:
-- do: 'Say what pendulum steps are: small, controlled hops forward and back, as though skipping [src:boxing-canada-manual-pendulum].'
-  because: Boxing Canada's manual describes them as constant movement forward and back in small, controlled hops [src:boxing-canada-manual-pendulum].
-- do: 'Say how far each shift goes: about one inch, or 3 cm or so [src:boxing-canada-manual-pendulum].'
-  because: The manual keeps each shift forward or back small [src:boxing-canada-manual-pendulum].
-- do: 'Say which foot pushes off: the ball of the rear foot to go forward, and the ball of the front foot to go back [src:boxing-canada-manual-pendulum].'
-  because: The manual shifts the weight back and forth on the balls of the feet [src:boxing-canada-manual-pendulum].
-- do: 'Say why beginners use them sparingly: they need good timing and coordination [src:boxing-canada-manual-pendulum].'
-  because: The manual calls pendulum steps a more advanced footwork skill [src:boxing-canada-manual-pendulum].
-- do: 'Say how the manual has them learned: slowly at first, in the boxing stance, feeling the weight shift from the front foot to the rear foot and back [src:boxing-canada-manual-pendulum].'
-  because: These are the manual's teaching tips for pendulum steps [src:boxing-canada-manual-pendulum].
-- do: 'Say how their energy use compares with the basic footwork: a boxer uses more energy with pendulum steps [src:boxing-canada-manual-pendulum].'
-  because: The manual says a boxer uses more energy with pendulum steps than with the basic footwork [src:boxing-canada-manual-pendulum].
-a: 'Each answer you said matches the step it belongs to: small, controlled hops of about one inch on the balls of the feet, the rear foot pushing to go forward and the front foot pushing to go back, used sparingly by beginners, learned slowly in the stance, and costing more energy than the basic footwork [src:boxing-canada-manual-pendulum].'
+- do: The first hops forward a full foot length at a time. The answer is the size, about one inch for each shift [src:boxing-canada-manual-pendulum].
+  because: The manual keeps each shift forward or back small and controlled, at about one inch, or 3 cm or so [src:boxing-canada-manual-pendulum].
+- do: The second stops after each hop. The answer is the constant movement, forward and back without a pause [src:boxing-canada-manual-pendulum].
+  because: The manual describes the steps as constant movement forward and back, as though skipping [src:boxing-canada-manual-pendulum].
+- do: The third pushes off with the feet flat on the floor. The answer is the balls of the feet [src:boxing-canada-manual-pendulum].
+  because: The manual shifts the weight on the balls of the feet [src:boxing-canada-manual-pendulum].
+- do: The fourth is a beginner who uses pendulum steps for whole rounds. The answer is to use them sparingly [src:boxing-canada-manual-pendulum].
+  because: The manual calls them a more advanced skill that needs good timing and coordination, and says they use more energy than the basic footwork [src:boxing-canada-manual-pendulum].
+a: The first hops too far, the second pauses, the third is off the balls of the feet, and the fourth uses the steps too much for a beginner [src:boxing-canada-manual-pendulum].
 id: boxing/stance-and-footwork/pendulum-steps/example
 ```
 

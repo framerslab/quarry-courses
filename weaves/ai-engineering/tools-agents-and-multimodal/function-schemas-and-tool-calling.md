@@ -18,44 +18,92 @@ quarry:
   sources:
   - id: openai-pe
     publisher: OpenAI
-    title: 'OpenAI Developer Docs: Function Calling and Tool Use'
-    url: https://developers.openai.com/api/docs/guides/prompt-engineering
-    accessed: "2026-12-09"
+    title: 'OpenAI Developer Docs: Function calling'
+    url: https://developers.openai.com/api/docs/guides/function-calling
+    accessed: "2026-12-24"
     license: All rights reserved
   - id: owasp-llm
     publisher: OWASP Foundation
-    title: OWASP Top 10 for Large Language Model Applications
-    url: https://genai.owasp.org/llm-top-10/
-    accessed: "2026-12-09"
+    title: OWASP Top 10 for LLM Applications, LLM06:2025 Excessive Agency
+    url: https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+    accessed: "2026-12-24"
     license: CC BY-SA 4.0
   - id: huyen-ai-eng
-    publisher: O'Reilly Media
-    title: 'Chip Huyen: AI Engineering: Building Applications with Foundation Models'
-    url: https://www.oreilly.com/library/view/ai-engineering/9781098166298/
-    accessed: "2026-12-09"
+    publisher: Chip Huyen
+    title: Agents (adapted from the Agents section of AI Engineering, 2025)
+    url: https://huyenchip.com/2025/01/07/agents.html
+    accessed: "2026-12-24"
     license: All rights reserved
-  - id: berkeley-agents
-    publisher: University of California, Berkeley
-    title: 'UC Berkeley: Large Language Model Agents MOOC'
-    url: https://llmagents-learning.org/f24
-    accessed: "2026-12-09"
+  - id: claude-tool-use
+    publisher: Anthropic
+    title: 'Claude Platform Docs: How tool use works'
+    url: https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works
+    accessed: "2026-12-24"
     license: All rights reserved
+  - id: claude-strict-tools
+    publisher: Anthropic
+    title: 'Claude Platform Docs: Strict tool use'
+    url: https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: claude-tool-definitions
+    publisher: Anthropic
+    title: 'Claude Platform Docs: Define tools'
+    url: https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: claude-tool-results
+    publisher: Anthropic
+    title: 'Claude Platform Docs: Handle tool calls'
+    url: https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: owasp-agent-security
+    publisher: OWASP Foundation
+    title: 'OWASP Cheat Sheet Series: AI Agent Security Cheat Sheet'
+    url: https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: langgraph-agents
+    publisher: LangChain
+    title: 'LangGraph documentation: Workflows and agents'
+    url: https://docs.langchain.com/oss/python/langgraph/workflows-agents
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: azure-function-calling
+    publisher: Microsoft
+    title: 'Microsoft Foundry documentation: How to use function calling with Microsoft Foundry Models'
+    url: https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/function-calling
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: owasp-input-validation
+    publisher: OWASP Foundation
+    title: 'OWASP Cheat Sheet Series: Input Validation Cheat Sheet'
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: aws-idempotency
+    publisher: Amazon Web Services
+    title: 'AWS Well-Architected Framework: REL04-BP04 Make mutating operations idempotent'
+    url: https://docs.aws.amazon.com/wellarchitected/latest/framework/rel04-bp04.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
 ---
 
 # Function schemas and tool calling
 
 ## In plain words
 
-**Tool calling** lets a foundation model ask your application to run a specific function (such as querying an order database or running a calculator) by emitting a structured tool name and JSON argument object. The model never executes code directly; your runtime validates the arguments, enforces permissions, runs the function, and returns the observation. [src:openai-pe] [src:huyen-ai-eng]
+**Tool calling** lets a foundation model ask your application to run a specific function (such as querying an order database or running a calculator) by emitting a structured tool name and JSON argument object. The model never executes code directly; your runtime validates the arguments, enforces permissions, runs the function, and returns the observation. [src:claude-tool-use] [src:owasp-agent-security]
 
-Each tool definition publishes a strict JSON Schema for its parameter object so the model emits typed arguments validated before any backend function runs. Every tool schema attached to a request is serialized into the prompt input tokens and included in the candidate list the model scores; limiting the attached catalog per turn (typically under 10 to 20 well-separated tools with clear parameter descriptions and tight enums) sends fewer tool schema tokens and exposes fewer candidate tool names on that turn. [src:openai-pe] [src:berkeley-agents] [src:huyen-ai-eng]
+Each tool definition carries a JSON Schema for its parameters. In strict mode the provider holds the model's arguments to that schema, and your code checks the values and the caller's permissions before any backend function runs. [src:openai-pe] [src:claude-strict-tools] Every tool schema attached to a request is serialized into the prompt input tokens and gives the model one more tool to choose between; limiting the attached catalog per turn (OpenAI suggests aiming for fewer than 20 functions, with clear parameter descriptions and tight enums) sends fewer tokens and leaves the model fewer tools to confuse. [src:openai-pe] [src:claude-tool-definitions]
 
-Application code dispatches a requested tool call by looking up the function name in an explicit allowlisted dictionary rather than evaluating arbitrary names. Returning concise, structured error payloads (such as `{"ok": false, "error": "order_id not found"}`) supplies diagnostic fields the model can use to retry with corrected arguments or ask the user a clarifying question. [src:owasp-llm] [src:huyen-ai-eng]
+Application code dispatches a requested tool call by looking up the function name in an explicit allowlisted dictionary rather than evaluating arbitrary names. [src:langgraph-agents] [src:owasp-agent-security] Returning concise, structured error payloads (such as `{"ok": false, "error": "order_id not found"}`) supplies diagnostic fields the model can use to retry with corrected arguments or tell the user what happened. [src:claude-tool-results]
 
 ## Picture
 
 ```quarry-visual
-caption: Application code sits between model tool requests and every backend system. [src:openai-pe]
+caption: Application code sits between model tool requests and every backend system. [src:claude-tool-use]
 alt: Sequence diagram between App, LLM, and Tool. App sends Prompt plus tool defs to LLM; LLM replies call get_order(id); App validates and executes Tool; Tool returns JSON result; App sends Tool observation to LLM; LLM returns Grounded answer.
 drawing:
   kind: mermaid
@@ -79,19 +127,19 @@ drawing:
 
 ## Why it works
 
-Language models choose *which* query to run and summarize results, while deterministic code handles exact arithmetic, live database reads, and authenticated API writes. [src:huyen-ai-eng] Separating tool proposal (model) from tool execution (your validated allowlist) keeps authorization checks, timeouts, and idempotency keys in deterministic application code rather than delegating execution to model output, matching the boundary pattern discussed under OWASP Excessive Agency. [src:owasp-llm] [src:berkeley-agents]
+The model chooses which query to run and puts the result into words, while deterministic code does the exact arithmetic, the live database reads, and the authenticated API writes. [src:claude-tool-use] [src:huyen-ai-eng] A prompt injection can change what the model asks for. The checks still run, because they are in your code. [src:owasp-llm] [src:owasp-agent-security]
 
 ## The rule
 
-Expose only narrow, least-privilege tools with strict JSON Schemas, dispatch via an explicit allowlist dictionary, validate types and caller permissions before execution, and return compact structured JSON observations. [src:owasp-llm] [src:openai-pe]
+Expose narrow, least-privilege tools with strict JSON Schemas. [src:owasp-llm] [src:openai-pe] Dispatch through an explicit allowlist, and validate arguments and caller permissions before execution. [src:owasp-agent-security] [src:azure-function-calling] Return compact, structured JSON observations. [src:claude-tool-definitions]
 
 ## How to do it
 
 1. Give each tool one crisp purpose, a descriptive snake_case name, and a JSON Schema specifying required keys, types, enums, and `additionalProperties: false`. [src:openai-pe]
-2. Register callable tools in an explicit `TOOLS = {"get_order": get_order}` allowlist dictionary so unknown names are rejected cleanly. [src:owasp-llm]
-3. Validate argument types, ranges, and authenticated user permissions in code before touching any database or external API. [src:owasp-llm]
-4. Attach idempotency keys and explicit request timeouts to write and external network tools so retried requests carry a deduplication key and stalled calls abort after a fixed deadline. [src:huyen-ai-eng] [src:owasp-llm]
-5. Return compact, relevant JSON fields (not raw 50 KB API dumps) so tool observations do not flood the context window. [src:huyen-ai-eng]
+2. Register callable tools in an explicit `TOOLS = {"get_order": get_order}` allowlist dictionary so unknown names are rejected. [src:langgraph-agents] [src:owasp-agent-security]
+3. Validate argument types, ranges, and authenticated user permissions in code before touching any database or external API. [src:azure-function-calling] [src:owasp-input-validation] [src:owasp-llm]
+4. Give each call to a write or network tool an overall deadline. Make one idempotency key for each write and send the same key with every retry of it, so the receiving system can recognize the retry. A read timeout alone is not a deadline: it can start again each time data arrives. [src:aws-idempotency] [src:openai-pe]
+5. Return compact, relevant JSON fields (not raw 50 KB API dumps) so tool observations do not flood the context window. [src:claude-tool-definitions]
 
 ## Worked example
 
@@ -157,13 +205,13 @@ Expose only narrow, least-privilege tools with strict JSON Schemas, dispatch via
     {"ok": false, "error": "unknown tool: delete_db"}
     {"ok": false, "error": "order_id must be a non-empty string"}
     {"ok": false, "error": "order not available"}
-  text: 'The dispatcher checks the allowlist, enforces `ORDER_SCHEMA` (`required`, `additionalProperties: False`, and string typing), and verifies caller ownership before invoking `get_order`, returning a single uniform error for missing or unauthorized orders and compact JSON payloads for valid calls. [src:owasp-llm] [src:openai-pe]'
+  text: The dispatcher checks the allowlist, the schema, and the caller's ownership before it runs `get_order`. A missing order and another user's order give the same error, so a caller cannot find out which order IDs exist.
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Trace three tool dispatch requests through runtime validation [src:owasp-llm]
+caption: Trace three tool dispatch requests through runtime validation
 columns:
 - Requested tool
 - Arguments
@@ -175,24 +223,24 @@ rows:
   - '`{"order_id": "ORD-104"}`'
   - In allowlist + string ID + caller owns order
   - '`ok: True` + status'
-  text: Valid, authorized request passes schema and caller ownership checks and returns minimal fields for synthesis.
+  text: The payload leaves out the owner field, which the answer does not need.
 - cells:
   - '`delete_db`'
   - '`{}`'
   - Not in `TOOLS` map
   - '`ok: False` unknown tool'
-  text: Unregistered or hallucinated names never execute. [src:owasp-llm]
+  text: The model may invent a tool name or be talked into one. A name outside the map has nothing to run.
 - cells:
   - '`get_order`'
   - '`{"order_id": 104}`'
   - Type mismatch (`int`)
   - '`ok: False` type error'
-  text: The structured error returns the schema validation failure with the field name and expected type in the tool response payload.
+  text: The error names the field and what it must be, so the model can correct the call.
 ```
 
 ## The trap
 
-Exposing overly broad tools (such as `run_sql(query)` or `http_fetch(any_url)`) expands the blast radius of prompt injection or model mistakes into arbitrary data exfiltration or unintended writes. Replace generic admin tools with narrow, parameterized read/write actions scoped to the signed-in user's permissions. [src:owasp-llm] [src:huyen-ai-eng]
+Exposing overly broad tools (such as `run_sql(query)` or `http_fetch(any_url)`) lets a prompt injection or a model mistake reach data and writes that the task never needed. Replace generic admin tools with narrow, parameterized read/write actions scoped to the signed-in user's permissions. [src:owasp-llm]
 
 ## Quick checks
 
@@ -204,12 +252,12 @@ Exposing overly broad tools (such as `run_sql(query)` or `http_fetch(any_url)`) 
   cite: openai-pe
 - id: ai-engineering/tools-agents-and-multimodal/function-schemas-and-tool-calling/qc-tool-bloat
   q: Why should you attach a small, task-specific set of tool definitions on each turn instead of passing 80 overlapping tools at once?
-  a: Every attached schema is serialized into prompt input tokens and added to the candidate list the model scores, so a large overlapping catalog adds schema token overhead and exposes unnecessary competing tool names.
-  why: Routing a smaller, task-specific subset of well-separated tool definitions per turn sends fewer schema tokens into that request and limits candidate tool names to the active step.
-  cite: huyen-ai-eng
+  a: Every attached schema adds input tokens, and overlapping tools give the model more ways to pick the wrong one.
+  why: OpenAI's soft suggestion is fewer than 20 functions at the start of a turn. A larger catalog can be split, so that each step sees the tools it needs.
+  cite: openai-pe
 - id: ai-engineering/tools-agents-and-multimodal/function-schemas-and-tool-calling/qc-excessive-agency
-  q: How does replacing `run_sql(sql_string)` with `get_user_orders(user_id)` mitigate OWASP Excessive Agency?
-  a: It restricts the model to one fixed read query scoped to a single user rather than arbitrary table reads, joins, or drops.
-  why: A parameterized handler accepts only fixed query inputs and executes one coded query scoped to the caller, rejecting arbitrary statements regardless of prompt content.
+  q: How does replacing `run_sql(sql_string)` with `get_my_orders()`, which takes the user from the signed-in session, reduce OWASP Excessive Agency?
+  a: The model can trigger one fixed read of the caller's own orders, and no other table, join, or write.
+  why: The statement is written in code and the user comes from the session, so nothing in the prompt can change either of them.
   cite: owasp-llm
 ```

@@ -33,7 +33,7 @@ Convert raw UTF-8 strings into integer token IDs and dense embedding vectors, de
 ```quarry-vocab
 - id: subword-tokenization
   term: subword tokenization
-  plain: A deterministic mapping between UTF-8 text and integer IDs drawn from a fixed vocabulary of frequent byte sequences and character pieces.
+  plain: A mapping that turns UTF-8 text into integer IDs from a fixed vocabulary of frequent byte sequences and character pieces, and turns IDs back into text.
 - id: causal-mask
   term: causal mask
   plain: An upper-triangular matrix that adds negative infinity to attention scores for positions j > i so softmax assigns zero weight to future tokens.
@@ -42,7 +42,7 @@ Convert raw UTF-8 strings into integer token IDs and dense embedding vectors, de
   plain: An attention operator that computes softmax((Q K^T) / sqrt(d_k)) V, dividing raw inner products by the square root of head width d_k.
 - id: rotary-position-embedding
   term: Rotary Position Embedding (RoPE)
-  plain: A positional scheme that rotates paired coordinates of query and key vectors by angles proportional to token index so inner products depend on relative offset (m - n).
+  plain: A positional scheme that rotates paired coordinates of query and key vectors by angles proportional to token index so positions enter their inner products only through the relative offset (m - n).
 - id: residual-stream
   term: residual stream
   plain: The additive vector pathway x_(l+1) = x_l + F(Norm(x_l)) carried through every transformer block from input embeddings to the output unembedding matrix.

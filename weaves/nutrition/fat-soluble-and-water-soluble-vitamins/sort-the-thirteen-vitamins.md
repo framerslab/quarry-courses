@@ -20,7 +20,7 @@ quarry:
     publisher: MedlinePlus Medical Encyclopedia, U.S. National Library of Medicine (A.D.A.M.)
     title: Vitamins
     url: https://medlineplus.gov/ency/article/002399.htm
-    accessed: "2026-12-02"
+    accessed: "2026-12-28"
     license: A.D.A.M. Medical Encyclopedia content, copyrighted and licensed to MedlinePlus; linked and cited for facts in the course's own words, with nothing reproduced. See https://medlineplus.gov/about/using/usingcontent/
     section: Vitamins (the 13 vitamins and their two groups)
   - id: hawaii-nutrients
@@ -73,7 +73,7 @@ drawing:
 
 The two groups add up to the whole list: 4 fat-soluble and 9 water-soluble vitamins make 13. [src:nlm-vitamins]
 
-A B vitamin goes by a name and a number, and either one names it. Thiamin is B1, and folate is B9. [src:nlm-vitamins]
+A B vitamin goes by a name and a number, and either one names it. Thiamin is B1, and folate is B9. [src:nlm-vitamins] The two listed above by number alone have names as well: MedlinePlus gives pyridoxine for B6 and cyanocobalamin for B12. [src:nlm-vitamins]
 
 ## The rule
 

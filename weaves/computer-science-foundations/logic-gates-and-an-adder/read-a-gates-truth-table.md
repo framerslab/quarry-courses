@@ -40,6 +40,18 @@ quarry:
     url: https://en.wikipedia.org/wiki/Adder_(electronics)
     accessed: "2026-12-06"
     license: CC BY-SA 4.0
+  - id: uvm-logic-gates
+    publisher: Surya Malik and Clayton Cafiero, University of Vermont
+    title: 'CS 2210 Computer Organization: Logic Gates'
+    url: https://www.uvm.edu/~cbcafier/cs2210/content/04_logic_gates/logic_gates_2.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
+  - id: wp-or-gate
+    publisher: Wikipedia contributors
+    title: 'Wikipedia: OR gate'
+    url: https://en.wikipedia.org/wiki/OR_gate
+    accessed: "2026-12-25"
+    license: CC BY-SA 4.0
 ---
 
 # Read a gate's truth table
@@ -48,9 +60,9 @@ quarry:
 
 A light that turns on only when two switches are both up behaves like a rule about true and false.
 
-A **logic gate** is a device that performs a Boolean function: it takes one or more binary inputs and produces a single binary output. [src:wp-logic-gate] A gate works on bits, with 1 for true and 0 for false. [src:wp-logic-gate] [src:wp-xor-gate] An **AND gate** outputs 1 only when both of its inputs are 1, an **OR gate** outputs 1 when at least one input is 1, and a **NOT gate**, also called an inverter, outputs the opposite of its one input. [src:wp-truth-table] [src:wp-logic-gate] These are the AND, OR and NOT of the unit Reason with true and false, written with 1 and 0. [src:wp-logic-gate] [src:wp-truth-table]
+A **logic gate** is a device that performs a Boolean function: it takes one or more binary inputs and produces a single binary output. [src:wp-logic-gate] A gate works on bits, with 1 for true and 0 for false. [src:uvm-logic-gates] An **AND gate** outputs 1 only when both of its inputs are 1, an **OR gate** outputs 1 when at least one input is 1, and a **NOT gate**, also called an inverter, outputs the opposite of its one input. [src:wp-truth-table] [src:wp-logic-gate] These are the AND, OR and NOT of the unit Reason with true and false, written with 1 and 0.
 
-Remember one sentence: a gate's truth table gives one output for every combination of its inputs. To look it up, see Wikipedia's article Logic gate, section Truth tables. [src:wp-logic-gate]
+Remember one sentence: a gate's truth table gives one output for every combination of its inputs. [src:uvm-logic-gates] To look it up, see Wikipedia's article Logic gate, section Truth tables. [src:wp-logic-gate]
 
 ## Picture
 
@@ -88,7 +100,7 @@ drawing:
 
 A truth table sets out the value of a logical expression for each combination of values of its variables. [src:wp-truth-table] Two inputs that are each 0 or 1 give four combinations, 00, 01, 10 and 11, so a gate with two inputs has a truth table of four rows, and a NOT gate, with one input, has two. [src:wp-truth-table]
 
-A physical gate is a device, and transistors called MOSFETs are the most common way to make one. [src:wp-logic-gate] The truth table describes the Boolean function a gate performs, whatever the gate is made of. [src:wp-logic-gate]
+A physical gate is a device, and transistors called MOSFETs are the most common way to make one. [src:wp-logic-gate] The truth table describes the Boolean function a gate performs, whatever the gate is made of. [src:uvm-logic-gates] [src:wp-logic-gate]
 
 ## The rule
 
@@ -104,7 +116,7 @@ AND outputs 1 only when both inputs are 1; OR outputs 1 when at least one input 
 ## Trace
 
 ```quarry-trace
-caption: Trace an OR gate through its four input pairs [src:wp-truth-table]
+caption: Trace an OR gate through its four input pairs
 columns:
 - A
 - B
@@ -134,9 +146,9 @@ rows:
 
 ## The trap
 
-An OR gate given 1 and 1 outputs 1. [src:wp-truth-table] It is the inclusive OR, true when at least one input is true. [src:wp-truth-table] XOR, a different gate that the fourth lesson uses, outputs 0 for two 1s where OR outputs 1. [src:wp-xor-gate]
+An OR gate given 1 and 1 outputs 1. [src:wp-truth-table] It is the inclusive OR, true when at least one input is true. [src:wp-or-gate] XOR, a different gate that the fourth lesson uses, outputs 0 for two 1s where OR outputs 1. [src:wp-xor-gate]
 
-A gate does not count its inputs: 1 and 1 into an OR gate give 1, not 2. [src:wp-truth-table] A circuit that adds bits joins several gates, as the half adder and the full adder of the last two lessons do. [src:wp-adder]
+A gate does not count its inputs: 1 and 1 into an OR gate give 1, not 2. [src:wp-logic-gate] A circuit that adds bits joins several gates, as the half adder and the full adder of the last two lessons do. [src:wp-adder]
 
 ## Quick checks
 

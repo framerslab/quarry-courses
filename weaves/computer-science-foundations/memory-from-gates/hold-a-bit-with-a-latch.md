@@ -34,6 +34,12 @@ quarry:
     url: https://en.wikipedia.org/wiki/Flip-flop_(electronics)
     accessed: "2026-12-07"
     license: CC BY-SA 4.0
+  - id: uvm-latch-and-flip-flop
+    publisher: Clayton Cafiero, University of Vermont
+    title: 'CS 2210 Computer Organization: Latch and flip flop'
+    url: https://www.uvm.edu/~cbcafier/cs2210/content/04_logic_gates/latch_and_flip_flop.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
 ---
 
 # Hold a bit with a latch
@@ -49,7 +55,7 @@ Remember one sentence: S = 1 sets, R = 1 resets, and both 0 holds the bit. To lo
 ## Picture
 
 ```quarry-visual
-caption: What an SR latch does for each pair of inputs [src:wp-flip-flop]
+caption: What an SR latch does for each pair of inputs
 alt: A table of the inputs S and R of an SR latch with its output Q after them. S = 1 and R = 0 make Q 1. S = 0 and R = 0 leave Q as it was. S = 0 and R = 1 make Q 0. S = 1 and R = 1 is not allowed. The second row, where the latch holds its bit, is marked. [src:wp-flip-flop]
 drawing:
   kind: value_rows
@@ -98,7 +104,7 @@ In an SR latch, S = 1 with R = 0 sets Q to 1, R = 1 with S = 0 resets Q to 0, S 
 ## Trace
 
 ```quarry-trace
-caption: Trace an SR latch through four pairs of inputs, starting with Q = 0 [src:wp-flip-flop]
+caption: Trace an SR latch through four pairs of inputs, starting with Q = 0
 columns:
 - S, R
 - Q before
@@ -128,7 +134,7 @@ rows:
 
 ## The trap
 
-The same inputs can give different outputs: S = 0 and R = 0 give Q = 1 in the second row of the trace and Q = 0 in the fourth, because the latch remembers what came before. [src:wp-memory-cell] A truth table of the inputs alone cannot describe it; the table needs Q before as well. [src:wp-flip-flop]
+The same inputs can give different outputs: S = 0 and R = 0 give Q = 1 in the second row of the trace and Q = 0 in the fourth, because the latch remembers what came before. [src:uvm-latch-and-flip-flop] A truth table of the inputs alone cannot describe it; the table needs Q before as well. [src:uvm-latch-and-flip-flop]
 
 A NOR gate is not an OR gate: given 0 and 0 it outputs 1, and given a 1 on either input it outputs 0. [src:wp-nor-gate]
 

@@ -19,8 +19,8 @@ quarry:
   - id: fg-process
     publisher: University of Canterbury Computer Science Education Research Group
     title: 'Computer Science Field Guide: Programming Languages, 3.4 How does the computer process your program?'
-    url: https://www.csfieldguide.org.nz/en/chapters/programming-languages/how-does-the-computer-process-your-program/
-    accessed: "2026-12-05"
+    url: https://github.com/uccser/cs-field-guide/blob/develop/csfieldguide/chapters/content/en/programming-languages/sections/how-does-the-computer-process-your-program.md
+    accessed: "2026-12-25"
     license: CC BY-SA 4.0
   - id: wp-compiler
     publisher: Wikipedia contributors
@@ -28,6 +28,12 @@ quarry:
     url: https://en.wikipedia.org/wiki/Compiler
     accessed: "2026-12-05"
     license: CC BY-SA 4.0
+  - id: think-java-compiling
+    publisher: Allen Downey and Chris Mayfield
+    title: 'Think Java, 2nd edition: 1.4 Compiling Java Programs'
+    url: https://chrismayfield.github.io/ThinkJava2/ch01.html#compiling-java-programs
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
 ---
 
 # Compile a program before it runs
@@ -71,13 +77,13 @@ drawing:
 
 ## Why it works
 
-This unit's compiler works on the program as a whole, so the machine code exists before the first instruction runs. [src:fg-process] The data is then given to that machine code program, which produces the result; the program is not translated again for each run. [src:fg-process]
+This unit's compiler works on the program as a whole, so the machine code exists before the first instruction runs. [src:think-java-compiling] The data is then given to that machine code program, which produces the result; [src:fg-process] the program is not translated again for each run. [src:think-java-compiling]
 
 In this unit the compiler places the instructions in cells from 0 in the order of the lines, three for each line with arithmetic and one HALT at the end, and the Pocket computer starts each run at cell 0. These placement rules are this unit's own. With a = 5 and b = 3 it leaves 8 in c and 16 in d.
 
 ## The rule
 
-This unit's compiler translates the whole line program into Pocket computer machine code before it runs: the compiled lines fill cells from 0 in order, and HALT follows the last line. The machine code then runs on the data and can run again without being translated again. [src:fg-process]
+This unit's compiler translates the whole line program into Pocket computer machine code before it runs: the compiled lines fill cells from 0 in order, and HALT follows the last line. The machine code then runs on the data and can run again without being translated again. [src:think-java-compiling]
 
 ## How to do it
 
@@ -142,9 +148,9 @@ rows:
 
 ## The trap
 
-Running the compiled program again does not compile it again: the seven instructions stay in cells 0 to 6, and only the data cells change. [src:fg-process]
+Running the compiled program again does not compile it again [src:think-java-compiling]: the seven instructions stay in cells 0 to 6, and only the data cells change.
 
-The compiler does not run the program: it only writes the instructions. Nothing in c or d changes until the Pocket computer runs them. [src:fg-process]
+The compiler does not run the program: it only writes the instructions. [src:fg-process] Nothing in c or d changes until the Pocket computer runs them.
 
 ## Quick checks
 

@@ -130,9 +130,9 @@ The error to watch for is going too low: Boxing Australia's manual keeps the hea
   why: The manual moves the upper body the way the hook travels while the knees bend, then the other way as the punch passes above the head [src:aiba-coaches-manual-rotation].
   cite: aiba-coaches-manual-rotation
   id: boxing/defense/quick/in-aiba-s-rotation-what-does-the
-- q: How low does Boxing Australia's manual let the head go in its duck?
-  a: Not below the opponent's waistline [src:boxing-australia-manual-roll].
-  why: The manual's duck has the boxer make sure the head is not below the opponent's waistline [src:boxing-australia-manual-roll].
-  cite: boxing-australia-manual-roll
+- q: What does England Boxing's 2026 rule book say about ducking below the opponent's belt?
+  a: It lists it among the fouls [src:england-boxing-rules-2026-fouls].
+  why: The rule book names ducking below the belt of the opponent as a foul, so a roll that goes too low breaks a rule of the sport [src:england-boxing-rules-2026-fouls].
+  cite: england-boxing-rules-2026-fouls
   id: boxing/defense/quick/how-low-does-boxing-australia-s-manual
 ```

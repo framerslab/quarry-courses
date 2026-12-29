@@ -57,7 +57,7 @@ caption: The elbow block as England Boxing's handbook and Boxing Canada's manual
 
 ## Why it works
 
-England Boxing's handbook calls the elbow block a standard way of dealing with body punches, learned early in a boxer's career [src:england-boxing-handbook-elbow-block]. In the handbook, a front hand to the body is met by the rear elbow [src:england-boxing-handbook-elbow-block]. Boxing Canada's manual keeps the hands high as the body pivots, with the center of gravity well inside the base [src:boxing-canada-manual-elbow-block-jab].
+In England Boxing's handbook, a front hand to the body is met by the rear elbow [src:england-boxing-handbook-elbow-block]. Boxing Canada's manual keeps the hands high as the body pivots, with the center of gravity well inside the base [src:boxing-canada-manual-elbow-block-jab].
 
 ## The rule
 

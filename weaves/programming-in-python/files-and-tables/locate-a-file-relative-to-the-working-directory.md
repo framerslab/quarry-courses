@@ -18,9 +18,9 @@ quarry:
   sources:
   - id: psf-open
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Functions: open'
-    url: https://docs.python.org/3.13/library/functions.html#open
-    accessed: "2026-12-02"
+    title: 'Python 3.13 Built-ins Reference, Built-in Functions: open'
+    url: https://docs.python.org/3.13/builtins/functions.html#open
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
   - id: psf-pathlib-operators
     publisher: Python Software Foundation
@@ -46,11 +46,23 @@ quarry:
     url: https://docs.python.org/3.13/library/pathlib.html#pathlib.Path.mkdir
     accessed: "2026-12-02"
     license: Python Software Foundation License Version 2
-  - id: psf-file-not-found-error
+  - id: think-python-files
+    publisher: Allen B. Downey, Green Tea Press
+    title: 'Think Python 2e, chapter 14: Files'
+    url: https://greenteapress.com/thinkpython2/html/thinkpython2015.html
+    accessed: "2026-12-25"
+    license: CC BY-NC 3.0
+  - id: pydis-relative-path
+    publisher: Python Discord
+    title: Relative path
+    url: https://www.pythondiscord.com/pages/tags/relative-path/
+    accessed: "2026-12-25"
+    license: All rights reserved
+  - id: psf-pathlib-basic-use
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Exceptions: FileNotFoundError'
-    url: https://docs.python.org/3.13/library/exceptions.html#FileNotFoundError
-    accessed: "2026-12-02"
+    title: 'Python 3.13 Library Reference, pathlib: Basic use'
+    url: https://docs.python.org/3.13/library/pathlib.html#basic-use
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
   - id: psf-modules
     publisher: Python Software Foundation
@@ -60,9 +72,9 @@ quarry:
     license: Python Software Foundation License Version 2
   - id: psf-exceptions-tutorial
     publisher: Python Software Foundation
-    title: Python 3.13 Tutorial, 8.2 Exceptions
-    url: https://docs.python.org/3.13/tutorial/errors.html#exceptions
-    accessed: "2026-12-02"
+    title: Python 3.13 Tutorial, 8.3 Handling Exceptions
+    url: https://docs.python.org/3.13/tutorial/errors.html#handling-exceptions
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
 ---
 
@@ -72,15 +84,15 @@ quarry:
 
 Directions that say "second door on the left" work only from the hall where they start.
 
-A file name in a program works the same way. A **relative path**, such as `data/seeds.txt`, is looked up from the **working directory**: the folder the program runs in, which is not always the folder that holds the script. [src:psf-open] The `pathlib` module builds paths as objects. Its line `from pathlib import Path` imports the name `Path` from that module, [src:psf-modules] `/` joins one part of a path to the next, and a path gives its last part, its suffix and its parent folder. [src:psf-pathlib-operators] [src:psf-pathlib-properties]
+A file name in a program works the same way. A **relative path**, such as `data/seeds.txt`, is looked up from the **working directory**: the folder the program runs in, which is not always the folder that holds the script. [src:psf-open] [src:pydis-relative-path] The `pathlib` module builds paths as objects. Its line `from pathlib import Path` imports the name `Path` from that module, [src:psf-pathlib-basic-use] [src:psf-modules] `/` joins one part of a path to the next, and a path gives its last part, its suffix and its parent folder. [src:psf-pathlib-operators] [src:psf-pathlib-properties]
 
-Remember one sentence: a relative path starts from the folder the program runs in. To look it up, see open() among the built-in functions of the Python 3.13 library reference. [src:psf-open]
+Remember one sentence: a relative path starts from the folder the program runs in. To look it up, see open() among the built-in functions of the Python 3.13 built-ins reference. [src:psf-open]
 
 ## Picture
 
 ```quarry-visual
-caption: The parts of the relative path data/seeds.txt [src:psf-pathlib-properties]
-alt: A table of the parts of the path data/seeds.txt. Its name is seeds.txt, its suffix is .txt and its parent is data. The whole path is marked. [src:psf-pathlib-properties]
+caption: The parts of the relative path data/seeds.txt
+alt: A table of the parts of the path data/seeds.txt. Its name is seeds.txt, its suffix is .txt and its parent is data. The whole path is marked.
 drawing:
   kind: value_rows
   params:
@@ -98,18 +110,18 @@ drawing:
       - data
     focus:
     - 1
-  alt: A table of the parts of the path data/seeds.txt. Its name is seeds.txt, its suffix is .txt and its parent is data. The whole path is marked. [src:psf-pathlib-properties]
+  alt: A table of the parts of the path data/seeds.txt. Its name is seeds.txt, its suffix is .txt and its parent is data. The whole path is marked.
 ```
 
 ![A table of the parts of the path data/seeds.txt. Its name is seeds.txt, its suffix is .txt and its parent is data. The whole path is marked.](./assets/diagrams/locate-a-file-relative-to-the-working-directory-picture-1.svg)
 
 ## Why it works
 
-`open()` takes a path that is absolute or relative to the current working directory. [src:psf-open] So the same program can find `data/seeds.txt` when it runs from one folder and fail from another, with no change to its code. [src:psf-open] [src:psf-file-not-found-error]
+`open()` takes a path that is absolute or relative to the current working directory. [src:psf-open] So the same program can find `data/seeds.txt` when it runs from one folder and fail from another, with no change to its code. [src:pydis-relative-path]
 
 Joining parts with `/` builds a path object from its parts; printed, the path shows the separator the system uses: a slash here, and a backslash on Windows. [src:psf-pathlib-operators] For a path of more than one part whose name has an ending, such as `data/seeds.txt`, `.name` is the last part, `.suffix` is the ending from the last dot of the name, and `.parent` is the path without its last part. [src:psf-pathlib-properties]
 
-`.exists()` answers True when a file or folder is at the path, and `.mkdir()` makes a folder; it raises FileExistsError when the folder is already there. [src:psf-pathlib-exists] [src:psf-pathlib-mkdir] Opening a path to read when nothing is there raises a FileNotFoundError, which stops the program when nothing handles it. [src:psf-file-not-found-error] [src:psf-exceptions-tutorial]
+`.exists()` answers True when a file or folder is at the path, and `.mkdir()` makes a folder; it raises FileExistsError when the folder is already there. [src:psf-pathlib-exists] [src:psf-pathlib-mkdir] Opening a path to read when nothing is there raises a FileNotFoundError, which stops the program when nothing handles it. [src:think-python-files] [src:psf-exceptions-tutorial]
 
 ## The rule
 
@@ -157,7 +169,7 @@ A relative path is looked up from the working directory, the folder the program 
     False
     True
     False
-  text: Save the file in an empty folder and run it there once. No `data` folder exists at first, `.mkdir()` makes it, and the folder still holds no `seeds.txt`. [src:psf-pathlib-exists] [src:psf-pathlib-mkdir]
+  text: Save the file in an empty folder and run it there once. No `data` folder exists at first, `.mkdir()` makes it, and the folder still holds no `seeds.txt`.
 - id: programming-in-python/files-and-tables/locate-a-file-relative-to-the-working-directory/nothing-there
   title: Open a file that is not there
   code: |
@@ -170,13 +182,13 @@ A relative path is looked up from the working directory, the folder the program 
   output: |
     False
   exception: FileNotFoundError
-  text: 'Run the file in an empty folder. `encoding="utf-8"` names an option of `open()`: the encoding, the rule that turns the file''s bytes into text. [src:psf-open] `print(seeds.exists())` prints False, then opening the path to read stops the program with a FileNotFoundError. [src:psf-pathlib-exists] [src:psf-file-not-found-error] Called with a path and an encoding alone, `open()` opens the file to read text; the next lesson covers the modes. [src:psf-open]'
+  text: 'Run the file in an empty folder. `encoding="utf-8"` names an option of `open()`: the encoding, the rule that turns the file''s bytes into text. [src:psf-open] `print(seeds.exists())` prints False, then opening the path to read stops the program with a FileNotFoundError. [src:psf-pathlib-exists] [src:think-python-files] Called with a path and an encoding alone, `open()` opens the file to read text; the next lesson covers the modes. [src:psf-open]'
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Trace the check, make, check again program in an empty folder [src:psf-pathlib-exists]
+caption: Trace the check, make, check again program in an empty folder
 columns:
 - Line
 - Folder holds
@@ -186,12 +198,12 @@ rows:
   - '`print(folder.exists())`'
   - nothing
   - "False"
-  text: Nothing named `data` is in the working directory yet. [src:psf-pathlib-exists]
+  text: Nothing named `data` is in the working directory yet.
 - cells:
   - '`folder.mkdir()`'
   - data
   - —
-  text: The folder is made; this line prints nothing. [src:psf-pathlib-mkdir]
+  text: The folder is made; this line prints nothing.
 - cells:
   - '`print(folder.exists())`'
   - data
@@ -206,7 +218,7 @@ rows:
 
 ## The trap
 
-Running a script from another folder changes where its relative paths point. A program that finds its file from one folder can stop with a FileNotFoundError from another. [src:psf-open] [src:psf-file-not-found-error]
+Running a script from another folder changes where its relative paths point. A program that finds its file from one folder can stop with a FileNotFoundError from another. [src:pydis-relative-path] [src:think-python-files]
 
 Running the folder-making program a second time stops at `.mkdir()` with a FileExistsError, because the folder is already there. [src:psf-pathlib-mkdir]
 

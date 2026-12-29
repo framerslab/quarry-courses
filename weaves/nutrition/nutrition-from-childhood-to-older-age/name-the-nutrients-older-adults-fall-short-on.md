@@ -20,7 +20,7 @@ quarry:
     publisher: U.S. Department of Agriculture and U.S. Department of Health and Human Services
     title: Dietary Guidelines for Americans, 2020–2025
     url: https://www.dietaryguidelines.gov/sites/default/files/2021-03/Dietary_Guidelines_for_Americans-2020-2025.pdf
-    accessed: "2026-12-07"
+    accessed: "2026-12-28"
     license: A work of the U.S. federal government, cited for facts in the course's own words.
     section: 'Chapter 3: Children and Adolescents (Healthy Dietary Patterns; Children Ages 2 Through 8; Children and Adolescents Ages 9 Through 13; Adolescents Ages 14 Through 18); Chapter 4: Adults (Healthy Dietary Patterns); Chapter 6: Older Adults (Introduction; Healthy Dietary Patterns; Protein; Vitamin B12; Beverages)'
   - id: dga-2025
@@ -36,14 +36,14 @@ quarry:
 
 ## In plain words
 
-The Dietary Guidelines for Americans, 2020–2025 say the nutrients of public concern for everyone, calcium, vitamin D, potassium and dietary fiber, apply to older adults, ages 60 and older, and that several additional nutrients are more likely to be underconsumed in this stage, including dietary protein and vitamin B12. [src:dga-2020] They say about 50 percent of women and 30 percent of men 71 and older fall short of protein foods recommendations. [src:dga-2020]
+The Dietary Guidelines for Americans, 2020–2025 say the nutrients of public concern for the general U.S. population, calcium, vitamin D, potassium and dietary fiber, apply to older adults, ages 60 and older, and that several additional nutrients are more likely to be underconsumed in this stage, including dietary protein and vitamin B12. [src:dga-2020] Among people 71 and older, they say, about 50 percent of women and 30 percent of men do not meet the protein foods recommendations. [src:dga-2020]
 
 They say the ability to absorb **vitamin B12** can decrease with age, and that the use of certain medications can decrease its absorption. [src:dga-2020] The 2025–2030 edition says some older adults need fewer calories but still require equal or greater amounts of key nutrients such as protein, vitamin B12, vitamin D and calcium. [src:dga-2025]
 
 ## Picture
 
 ```quarry-visual
-caption: Out of 100 people aged 71 and older, about how many fall short of protein foods recommendations [src:dga-2020]
+caption: Of 100 women and of 100 men aged 71 and older, about 50 and about 30 fall short of protein foods recommendations [src:dga-2020]
 alt: A table in two columns, group and number out of 100, with two rows.
 text: 'A table of about how many of 100 people aged 71 and older fall short of protein foods recommendations, as the Guidelines give the shares: about 50 of 100 women and about 30 of 100 men. [src:dga-2020]'
 drawing:
@@ -73,13 +73,13 @@ Name the additional nutrients the 2020–2025 Guidelines single out for older ad
 
 ## How to do it
 
-1. Start from the stage: older adults, ages 60 and older. [src:dga-2020]
-2. Name the additional nutrients the Guidelines single out for this stage: protein and vitamin B12. [src:dga-2020]
-3. Give both reasons for vitamin B12: the ability to absorb it can decrease with age, and certain medications can decrease its absorption. [src:dga-2020]
+1. Start from a made-up group: 200 men aged 71 and older. [src:dga-2020]
+2. Read the share the Guidelines give for men that age: about 30 percent fall short of protein foods recommendations. [src:dga-2020]
+3. Work out the number: 30 percent of 200 is about 60 men. [src:dga-2020]
 
 ## The trap
 
-Eating less overall does not lower every need. [src:dga-2025] The 2025–2030 Guidelines say some older adults need fewer calories but still require equal or greater amounts of protein, vitamin B12, vitamin D and calcium. [src:dga-2025]
+The shares of 50 and 30 percent count the people who fall short, not how much protein they lack. [src:dga-2020] They are for ages 71 and older, not for everyone aged 60 and older. [src:dga-2020]
 
 ## Quick checks
 

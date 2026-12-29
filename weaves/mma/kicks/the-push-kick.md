@@ -43,7 +43,7 @@ quarry:
 
 ## In plain words
 
-The US Army's combatives manual says kicks do not use the hands and have more range than punches [src:tc-kicks]. Its push kick, also called the teep, is a pushing-type kick thrown with either leg, and is often followed by a jab and a cross in a combination [src:tc-push-kick]. The fighter lifts the knee of the kicking leg straight up while keeping the back straight, thrusts the hips forward at the same time, straightens the leg at the knee, and lands with the bottom of the foot [src:tc-push-kick]. In this course the push kick is thrown slowly in the air, low, after a check of the space: clear room in front of you, nothing behind or beside you, and a floor that does not slip. The manual's own training areas are free of obstructions [src:tc-training-areas]. The U.S. Department of Health and Human Services' activity guidelines name choosing a safe environment among the ways people protect themselves when active [src:hhs-guidelines-safe-activity].
+The US Army's combatives manual says kicks do not use the hands and have more range than punches [src:tc-kicks]. Its push kick, also called the teep, is a pushing-type kick thrown with either leg, and is often followed by a jab and a cross in a combination [src:tc-push-kick]. The fighter lifts the knee of the kicking leg straight up while keeping the back straight, thrusts the hips forward at the same time, straightens the leg at the knee, and lands with the bottom of the foot [src:tc-push-kick]. In this course the push kick is thrown slowly in the air, low, after a check of the space: clear room in front of you, nothing behind or beside you, and a floor that does not slip. The manual's own training areas are free of obstructions [src:tc-training-areas]. The U.S. Department of Health and Human Services' activity guidelines ask people to make sensible choices about where, when and how to be active [src:hhs-guidelines-safe-activity].
 
 ## Picture
 
@@ -59,7 +59,7 @@ caption: The push kick in TC 3-25.150 [src:tc-push-kick].
 
 ## Why it works
 
-The manual's push kick comes from a knee lifted straight up and the hips moving forward, with the back kept straight [src:tc-push-kick]. It can be thrown with either leg [src:tc-push-kick].
+The manual gives the push kick two uses: to make range, and to beat an opponent's leg kick [src:tc-push-kick]. Its power, the manual says, comes from the thrust of the hips [src:tc-push-kick].
 
 ## The rule
 
@@ -69,9 +69,9 @@ Lift the knee straight up with the back straight, thrust the hips forward and st
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
 2. Check the space: clear room in front of you, nothing behind or beside you, a floor that does not slip.
-3. Set your fighting stance side-on to a mirror [src:tc-push-kick].
+3. Set your fighting stance side-on to a mirror.
 4. Lift the knee of the front leg straight up with your back straight and, at the same time, push the hips forward as you straighten the leg slowly at the knee, low, the bottom of the foot leading [src:tc-push-kick].
-5. Bring the foot back down into your stance, and repeat slowly a few times [src:tc-push-kick].
+5. Bring the foot back down into your stance, and repeat slowly a few times.
 
 ## Worked example
 

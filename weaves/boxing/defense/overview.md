@@ -166,7 +166,7 @@ This unit covers boxing defenses in their solo form, practiced alone and slowly 
 - term: slip
   plain: A turn at the waist, with a slight bend of the knee, that moves the head and shoulders out of the line of a straight punch; England Boxing's handbook has the outside slip, to the outside of the punch, learned before the inside slip [src:england-boxing-handbook-slip].
   like: Like turning your head and shoulders aside to let someone pass in a narrow hall.
-  example: England Boxing's handbook has the outside slip learned before the inside slip, which it calls a more advanced move and not for beginners [src:england-boxing-handbook-slip].
+  example: In Boxing Australia's inside slip, the shoulders turn and the head moves to the inside of the punch, with a slight bend at the waist [src:boxing-australia-manual-slips].
   visual:
     kind: note
     params:
@@ -177,17 +177,16 @@ This unit covers boxing defenses in their solo form, practiced alone and slowly 
     caption: The outside slip as England Boxing's handbook describes it [src:england-boxing-handbook-slip].
   id: boxing/defense/term/slip
 - term: catch
-  plain: Taking an incoming jab in the open palm of the rear hand, with the forearm firm and without reaching for the punch; Boxing Canada's manual describes its block guard as catching the jab this way [src:boxing-canada-manual-defense-jab].
-  like: Like catching a ball in a firm, open hand held close to your face.
-  example: The lesson on the block guard and the outside parry practices the catch against a pictured jab [src:boxing-canada-manual-defense-jab].
+  plain: Taking the jab in the open palm of the rear hand, where a parry sends it aside; Boxing Canada's block guard is made with a catch [src:boxing-canada-manual-defense-jab].
+  like: Like stopping a rolling ball with a flat hand, instead of steering it past you.
+  example: In Boxing Canada's manual the block guard catches the jab, and the outside parry sends it over the front shoulder [src:boxing-canada-manual-defense-jab].
   visual:
     kind: note
     params:
       lines:
-      - Open palm of the rear hand [src:boxing-canada-manual-defense-jab]
-      - Forearm firm behind it [src:boxing-canada-manual-defense-jab]
-      - Hand held close, without reaching for the jab [src:boxing-canada-manual-defense-jab]
-    caption: The catch, as Boxing Canada's manual describes its block guard [src:boxing-canada-manual-defense-jab].
+      - 'Catch: the open palm takes the jab [src:boxing-canada-manual-defense-jab]'
+      - 'Parry: the palm and the forearm carry the jab across [src:boxing-canada-manual-defense-jab]'
+    caption: The catch beside the parry, as Boxing Canada's manual describes its two defenses against the jab [src:boxing-canada-manual-defense-jab].
   id: boxing/defense/term/catch
 - term: shoulder roll
   plain: Turning the body away from a straight rear-hand punch as the lead shoulder rises to the chin, so that the punch glances off the shoulder [src:expertboxing-shoulder-roll] [src:fightcamp-shoulder-roll].

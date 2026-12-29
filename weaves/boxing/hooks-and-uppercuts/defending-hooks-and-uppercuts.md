@@ -103,7 +103,7 @@ id: boxing/hooks-and-uppercuts/defending-hooks-and-uppercuts/example
 
 ## The trap
 
-The error to watch for is a hand that drops: in Boxing Canada's lead hand block the rear hand always stays high, and the lead hand comes down only far enough to catch the uppercut [src:boxing-canada-club-coach-uppercut-defenses]. In AIBA's rear arm block the lead arm stays up while the rear forearm takes the hook [src:aiba-coaches-manual-rear-arm-block]. Put it right by moving only the blocking arm, keeping the other hand high, and going back to your stance after each block.
+The error to watch for is a hand that drops: in Boxing Canada's lead hand block the rear hand always stays high, and the lead hand comes down only far enough to catch the uppercut [src:boxing-canada-club-coach-uppercut-defenses]. In AIBA's rear arm block the lead arm stays up while the rear forearm takes the hook [src:aiba-coaches-manual-rear-arm-block]. Put it right by moving only one of your two arms, the blocking one, keeping the other hand high, and going back to your stance after each block.
 
 ## Quick checks
 

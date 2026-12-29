@@ -19,44 +19,58 @@ quarry:
   - id: vaswani-2017
     publisher: NeurIPS / arXiv
     title: Attention Is All You Need
-    url: https://arxiv.org/abs/1706.03762
-    accessed: "2026-12-10"
-    license: All rights reserved
+    url: https://arxiv.org/pdf/1706.03762
+    accessed: "2026-12-24"
+    license: arXiv non-exclusive distribution license 1.0
   - id: su-rope
     publisher: Neurocomputing / arXiv
     title: 'RoFormer: Enhanced Transformer with Rotary Position Embedding'
-    url: https://arxiv.org/abs/2104.09864
-    accessed: "2026-12-10"
-    license: All rights reserved
+    url: https://arxiv.org/pdf/2104.09864
+    accessed: "2026-12-24"
+    license: CC BY-NC-ND 4.0
   - id: press-alibi
     publisher: ICLR / arXiv
     title: 'Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation'
-    url: https://arxiv.org/abs/2108.12409
-    accessed: "2026-12-10"
-    license: All rights reserved
+    url: https://arxiv.org/pdf/2108.12409
+    accessed: "2026-12-24"
+    license: arXiv non-exclusive distribution license 1.0
   - id: d2l
     publisher: Cambridge University Press / D2L.ai
-    title: 'Dive into Deep Learning: Positional Encoding'
-    url: https://d2l.ai/
-    accessed: "2026-12-10"
+    title: 'Dive into Deep Learning, section 10.4: Positional Information'
+    url: https://d2l.ai/chapter_attention/positional-information.html
+    accessed: "2026-12-24"
     license: CC BY-SA 4.0
   - id: cs336
     publisher: Stanford University
-    title: 'CS336: Language Modeling from Scratch'
-    url: https://cs336.stanford.edu/
-    accessed: "2026-12-10"
-    license: All rights reserved
+    title: 'CS336: Language Modeling from Scratch, Assignment 1 (basics): Building a Transformer LM'
+    url: https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf
+    accessed: "2026-12-24"
+    license: MIT
+  - id: llama-3
+    publisher: arXiv
+    title: The Llama 3 Herd of Models
+    url: https://arxiv.org/pdf/2407.21783
+    accessed: "2026-12-24"
+    license: arXiv non-exclusive distribution license 1.0
+    section: "3.2 Model Architecture"
+  - id: leyline-rope-pairing
+    publisher: arXiv
+    title: 'Leyline: KV Cache Directives for Agentic Inference'
+    url: https://arxiv.org/pdf/2606.01065
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+    section: RoPE pairing convention
 ---
 
 # RoPE, ALiBi, and positional schemes
 
 ## In plain words
 
-Unmasked self-attention treats its input as a set: permuting the rows of `X` produces the exact same permutation of outputs. Even with a causal mask, attention has no intrinsic coordinate system distinguishing distance 1 from distance 100 unless explicit **positional encodings** enter the computation. [src:vaswani-2017] [src:d2l]
+Unmasked self-attention treats its input as a set: permuting the rows of `X` produces the exact same permutation of outputs. [src:d2l] A causal mask breaks that symmetry, because each position reads only itself and the positions before it, yet the original Transformer and modern open-weights models also inject explicit **positional encodings** so that the model can use token order. [src:d2l] [src:vaswani-2017]
 
-Early transformers added absolute position vectors directly to input embeddings `X + P`: either learned lookup tables bounded by a fixed `max_seq_len`, or **sinusoidal encodings** using geometric angular frequencies `theta_k = base^(-2k / d_model)` (`base = 10000`) with `sin(pos * theta_k)` on even channels and `cos(pos * theta_k)` on odd channels. Because `theta_k` decreases geometrically with index `k`, lower-index channel pairs oscillate or rotate through larger angles per position step than higher-index pairs. Because additive embeddings mix content and absolute index once at layer 0, modern decoders shifted to relative schemes applied inside every attention layer. [src:vaswani-2017] [src:cs336]
+Early transformers added absolute position vectors directly to input embeddings `X + P`: either learned lookup tables bounded by a fixed `max_seq_len`, or **sinusoidal encodings** using geometric angular frequencies `theta_k = base^(-2k / d_model)` (`base = 10000`) with `sin(pos * theta_k)` on even channels and `cos(pos * theta_k)` on odd channels. Because `theta_k` decreases geometrically with index `k`, lower-index channel pairs oscillate or rotate through larger angles per position step than higher-index pairs. [src:d2l] Because additive embeddings mix content and absolute index once at layer 0, many modern decoders shifted to relative schemes applied inside every attention layer. [src:d2l] [src:press-alibi]
 
-**Rotary Position Embedding (RoPE)** groups each query and key head vector of width `d_k` into `d_k / 2` two-dimensional coordinate pairs and rotates pair `k` at position `m` by angle `m * theta_k` via a 2x2 orthogonal rotation matrix `R(m * theta_k)`. Because `R(m * theta_k)^T R(n * theta_k) = R((n - m) * theta_k)`, the inner product `(R_m q)^T (R_n k)` depends strictly on the relative offset `(m - n)` while preserving Euclidean vector norms. **Attention with Linear Biases (ALiBi)** omits position vectors from embeddings and `Q`/`K` altogether, instead adding a head-specific non-positive linear distance bias `-m_h * (i - j)` (equivalently subtracting `m_h * (i - j)`) directly to pre-softmax scaled attention scores `q_i . k_j / sqrt(d_k)` where slopes `m_h > 0` follow a geometric progression across heads. [src:su-rope] [src:press-alibi]
+**Rotary Position Embedding (RoPE)** groups each query and key head vector of width `d_k` into `d_k / 2` two-dimensional coordinate pairs and rotates pair `k` at position `m` by angle `m * theta_k` via a 2x2 orthogonal rotation matrix `R(m * theta_k)`. Because `R(m * theta_k)^T R(n * theta_k) = R((n - m) * theta_k)`, the inner product `(R_m q)^T (R_n k)` depends on the two positions only through the relative offset `(m - n)`, and each rotation preserves the length of its vector. [src:su-rope] [src:d2l] **Attention with Linear Biases (ALiBi)** omits position vectors from embeddings and `Q`/`K` altogether, instead adding a head-specific non-positive linear distance bias `-m_h * (i - j)` (equivalently subtracting `m_h * (i - j)`) directly to pre-softmax scaled attention scores `q_i . k_j / sqrt(d_k)` where slopes `m_h > 0` follow a geometric progression across heads. [src:press-alibi] [src:d2l]
 
 ## Picture
 
@@ -85,19 +99,19 @@ drawing:
 
 ## Why it works
 
-Learned absolute position tables cannot index positions at or beyond their allocated table capacity `max_seq_len` without extending or interpolating the table, and additive signals mix with content once at layer 0. Rotating `Q` and `K` via orthogonal matrices or adding linear distance biases to scaled logits injects relative distance at every attention layer with zero learned position parameters. [src:su-rope] [src:press-alibi]
+Learned absolute position tables have no row for a position at or beyond their capacity `max_seq_len`, and additive signals mix with content once at layer 0. [src:d2l] [src:press-alibi] Rotating `Q` and `K` via orthogonal matrices or adding linear distance biases to scaled logits injects relative distance at every attention layer with zero learned position parameters. [src:su-rope] [src:press-alibi] [src:cs336]
 
 ## The rule
 
-Apply RoPE to `Q` and `K` only (never to `V`), use identical frequency base `base` and pairing convention (adjacent `(2k, 2k+1)` vs split-half `(k, k + d_k/2)`) between training and KV-cache inference, and apply ALiBi biases before masking and softmax. [src:su-rope] [src:press-alibi] [src:cs336]
+Apply RoPE to `Q` and `K` and leave `V` unrotated, use the same pairing convention (adjacent `(2k, 2k+1)` vs split-half `(k, k + d_k/2)`) in training and in KV-cache inference, keep the trained frequency base `base` unless a context-extension method such as NTK-aware scaling raises it, and apply ALiBi biases before masking and softmax. [src:cs336] [src:leyline-rope-pairing] [src:d2l]
 
 ## How to do it
 
-1. Compute inverse frequencies `inv_freq[k] = base^(-2k / d_k)` for `k = 0, ..., d_k/2 - 1` (commonly `base = 10000` or `500000` for extended context). [src:su-rope]
+1. Compute inverse frequencies `inv_freq[k] = base^(-2k / d_k)` for `k = 0, ..., d_k/2 - 1` (commonly `base = 10000` or `500000` for extended context). [src:d2l] [src:llama-3]
 2. For each sequence position `m`, form angle vector `m * inv_freq` and cache its cosine and sine tables. [src:cs336]
-3. Rotate each 2D coordinate pair `(x_even, x_odd)` of `Q` and `K` to `(x_even cos - x_odd sin, x_even sin + x_odd cos)`. [src:su-rope]
-4. Verify invariance by testing that `(R_m q) . (R_n k)` matches `(R_(m+c) q) . (R_(n+c) k)` to floating-point precision for any integer shift `c`. [src:su-rope]
-5. For ALiBi instead of RoPE, assign geometric slopes `m_h = 2^(-8h / n_heads)` for `h = 1, ..., n_heads` and add `-m_h * (i - j)` to causal logits for `j <= i`. [src:press-alibi]
+3. Rotate each 2D coordinate pair `(x_even, x_odd)` of `Q` and `K` to `(x_even cos - x_odd sin, x_even sin + x_odd cos)`. [src:d2l]
+4. Verify invariance by testing that `(R_m q) . (R_n k)` matches `(R_(m+c) q) . (R_(n+c) k)` to floating-point precision for any integer shift `c`. [src:d2l]
+5. For ALiBi instead of RoPE, assign geometric slopes `m_h = 2^(-8h / n_heads)` for `h = 1, ..., n_heads` (the schedule for head counts that are a power of two) and add `-m_h * (i - j)` to causal logits for `j <= i`. [src:press-alibi]
 
 ## Worked example
 
@@ -144,13 +158,13 @@ Apply RoPE to `Q` and `K` only (never to `V`), use identical frequency base `bas
     RoPE dot(m=2, n=6)   = 0.535484
     ALiBi slopes: [0.25, 0.0625, 0.0156, 0.0039]
     Head 0 bias at distances 0..3: [0.0, -0.25, -0.5, -0.75]
-  text: Shifting both indices by `+8` from `(2, 5)` to `(10, 13)` leaves the rotated inner product unchanged at `-0.173768` within `1.11e-16`, whereas changing the offset to `-4` at `(2, 6)` changes the dot product to `0.535484`. For 4 heads, ALiBi assigns geometric slopes `[0.25, 0.0625, 0.0156, 0.0039]`. [src:su-rope] [src:press-alibi]
+  text: Shifting both indices by `+8` from `(2, 5)` to `(10, 13)` leaves the rotated inner product unchanged at `-0.173768` up to floating-point rounding (`1.11e-16` in this run), whereas changing the offset to `-4` at `(2, 6)` changes the dot product to `0.535484`. For 4 heads, ALiBi assigns geometric slopes `[0.25, 0.0625, 0.0156, 0.0039]`.
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Compare positional encoding schemes across parameters, location, and length behavior [src:vaswani-2017] [src:su-rope] [src:press-alibi]
+caption: Compare positional encoding schemes across parameters, location, and length behavior
 columns:
 - Scheme
 - Injection point
@@ -160,27 +174,27 @@ rows:
   - Learned absolute
   - Added to X at layer 0
   - None built-in; fixed table up to max_seq_len
-  text: Used by GPT-2 and BERT; extending context later requires resizing or interpolating the position embedding table before fine-tuning. [src:d2l]
+  text: Used by GPT-2 and BERT; the table holds one trained row per position up to a fixed maximum length, so it cannot reach past that length. [src:d2l]
 - cells:
   - Sinusoidal
   - Added to X at layer 0
   - Linear shift identities across sin/cos pairs
-  text: Fixed geometric wavelengths allow evaluating embeddings at any index `m` on the fly without storing a lookup table. [src:vaswani-2017]
+  text: Fixed geometric wavelengths give a position vector at any index `m`, with nothing to learn. [src:d2l]
 - cells:
   - RoPE
   - Rotates Q and K per layer
   - Orthogonal rotation R_m^T R_n = R_(n-m)
-  text: Applied inside every attention block directly to `Q` and `K` before dot products, leaving value vectors `V` unrotated. [src:su-rope]
+  text: Applied inside every attention block directly to `Q` and `K` before dot products, leaving value vectors `V` unrotated. [src:d2l] [src:press-alibi]
 - cells:
   - ALiBi
   - Added to scaled Q K^T logits
   - Linear bias -m_h * (i - j) per head
-  text: Zero learned parameters; steep-slope heads attend locally while shallow-slope heads span farther. [src:press-alibi]
+  text: With slope `0.25`, a token 3 positions back loses `0.75` from its score; with slope `0.0039` it loses about `0.012`. [src:press-alibi]
 ```
 
 ## The trap
 
-Rotating `V` alongside `Q` and `K` corrupts value semantics with position-dependent phase shifts, and mixing adjacent-pair indexing `(2k, 2k+1)` with split-half indexing `(k, k + d_k/2)` between model checkpoints and inference kernels silently scrambles every dot product. [src:su-rope] [src:cs336]
+Do not rotate `V` in standard RoPE: leaving it unrotated is what keeps a layer's output the same when every position shifts by the same amount. [src:d2l] Mixing adjacent-pair indexing `(2k, 2k+1)` with split-half indexing `(k, k + d_k/2)` between model checkpoints and inference kernels corrupts the rotated vectors. When a cached key is moved to a new position, the error is zero at shift 0, so a test there misses it, and it can be large from a shift of one token on. [src:leyline-rope-pairing]
 
 ## Quick checks
 
@@ -188,7 +202,7 @@ Rotating `V` alongside `Q` and `K` corrupts value semantics with position-depend
 - id: transformers-and-llms/tokenization-embeddings-and-attention-mechanics/rope-alibi-and-positional-schemes/rope-norm-preservation
   q: Does applying RoPE change the Euclidean norm `||q||_2` of a query vector?
   a: No; each 2x2 block is an orthogonal rotation matrix, so `||R_m q||_2 = ||q||_2` exactly.
-  why: Orthogonal transformations satisfy `R^T R = I`, preserving vector lengths and dot-product variance.
+  why: Orthogonal matrices satisfy `R^T R = I`, so `(R q) . (R q) = q^T R^T R q = q . q`.
   cite: su-rope
 - id: transformers-and-llms/tokenization-embeddings-and-attention-mechanics/rope-alibi-and-positional-schemes/rope-relative-offset
   q: Under RoPE, why does `(R_12 q)^T (R_17 k)` equal `(R_2 q)^T (R_7 k)`?
@@ -197,7 +211,7 @@ Rotating `V` alongside `Q` and `K` corrupts value semantics with position-depend
   cite: su-rope
 - id: transformers-and-llms/tokenization-embeddings-and-attention-mechanics/rope-alibi-and-positional-schemes/alibi-head-diversity
   q: Why does ALiBi assign a different geometric slope `m_h` to each attention head rather than one shared slope?
-  a: Steep slopes penalize distant tokens heavily so those heads concentrate weight on nearby positions, while shallow slopes decay slowly so other heads can attend across longer spans.
-  why: Varying slopes `2^(-8h / n_heads)` partitions context horizons across heads without adding parameters.
+  a: Steep slopes penalize distant tokens heavily, which biases those heads toward nearby positions. Shallow slopes penalize distance lightly, so other heads can give distant tokens weight when their content matches.
+  why: The slopes `2^(-8h / n_heads)` are fixed rather than learned, so this spread of distance penalties adds no parameters.
   cite: press-alibi
 ```

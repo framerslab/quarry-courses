@@ -19,8 +19,8 @@ quarry:
   - id: fg-process
     publisher: University of Canterbury Computer Science Education Research Group
     title: 'Computer Science Field Guide: Programming Languages, 3.4 How does the computer process your program?'
-    url: https://www.csfieldguide.org.nz/en/chapters/programming-languages/how-does-the-computer-process-your-program/
-    accessed: "2026-12-05"
+    url: https://github.com/uccser/cs-field-guide/blob/develop/csfieldguide/chapters/content/en/programming-languages/sections/how-does-the-computer-process-your-program.md
+    accessed: "2026-12-25"
     license: CC BY-SA 4.0
   - id: wp-interpreter
     publisher: Wikipedia contributors

@@ -120,20 +120,20 @@ rows:
 ## Worked example
 
 ```quarry-example
-title: Place five pieces of kit in the table
-q: 'Say aloud, for each of five pieces of kit, which row of the table it belongs to and whose text names it there: bag gloves, a head guard, 14-ounce sparring gloves, a gum shield, and 12-ounce gloves for a competition boxer over 65 kilograms under England Boxing''s 2026 rule book; then check each answer against the steps below [src:boxing-canada-manual-gloves-and-mouth-guards] [src:england-boxing-handbook-sparring] [src:england-boxing-rules-2026-dress].'
+title: Whose text says so
+q: 'For each of five pieces of kit, say aloud whose text names it and for what, then check each answer against the steps below: bag gloves, a head guard in sparring, 14-ounce sparring gloves, a gum shield in competition, and the gloves of a boxer of 70 kilograms at an England Boxing club tournament [src:boxing-canada-manual-gloves-and-mouth-guards] [src:england-boxing-handbook-sparring] [src:england-boxing-rules-2026-dress].'
 steps:
-- do: Bag gloves belong to the bag work row, where Boxing Canada's 2016 manual names them [src:boxing-canada-manual-gloves-and-mouth-guards].
-  because: Boxing Canada's 2016 manual names bag gloves as the gloves used to train on bags [src:boxing-canada-manual-gloves-and-mouth-guards].
-- do: A head guard belongs to the sparring row, where England Boxing's handbook names it, and to the competition row, where England Boxing's 2026 rule book names it [src:england-boxing-handbook-sparring] [src:england-boxing-rules-2026-dress].
-  because: England Boxing's handbook says boxers must wear head guards for sparring [src:england-boxing-handbook-sparring]. England Boxing's 2026 rule book makes head guards mandatory in competition for every category but senior males [src:england-boxing-rules-2026-dress].
-- do: "14-ounce sparring gloves belong to the sparring row, where Boxing Canada's 2016 manual names them [src:boxing-canada-manual-gloves-and-mouth-guards]."
-  because: Boxing Canada's 2016 manual gives 14-ounce sparring gloves as its general rule for younger and beginner boxers [src:boxing-canada-manual-gloves-and-mouth-guards].
-- do: A gum shield belongs to the sparring row, where England Boxing's handbook names it, and to the competition row, where England Boxing's 2026 rule book names it [src:england-boxing-handbook-sparring] [src:england-boxing-rules-2026-dress].
-  because: England Boxing's handbook says boxers must wear gum shields for sparring [src:england-boxing-handbook-sparring]. England Boxing's 2026 rule book makes gum shields mandatory for all competing boxers [src:england-boxing-rules-2026-dress].
-- do: "12-ounce gloves for an England Boxing boxer over 65 kilograms belong to the competition row, where England Boxing's 2026 rule book names them [src:england-boxing-rules-2026-dress]."
-  because: England Boxing's 2026 rule book has boxers over 65 kilograms wear 12-ounce gloves in club tournaments and championships [src:england-boxing-rules-2026-dress].
-a: Each answer names a row and the text that lists the piece there, with the year of a rule book or manual, and the head guard and the gum shield each sit in both the sparring and the competition rows [src:england-boxing-handbook-sparring] [src:england-boxing-rules-2026-dress].
+- do: For bag gloves, name Boxing Canada's 2016 manual and training on bags [src:boxing-canada-manual-gloves-and-mouth-guards].
+  because: The manual names bag gloves as the gloves used to train on bags [src:boxing-canada-manual-gloves-and-mouth-guards].
+- do: For a head guard in sparring, name England Boxing's handbook [src:england-boxing-handbook-sparring].
+  because: The handbook says boxers must wear head guards for sparring [src:england-boxing-handbook-sparring]. England Boxing's 2026 rule book is about competition, where senior males box without them [src:england-boxing-rules-2026-dress].
+- do: For 14-ounce sparring gloves, name Boxing Canada's 2016 manual and younger or beginner boxers [src:boxing-canada-manual-gloves-and-mouth-guards].
+  because: The manual gives 14 ounces as its general rule for those boxers, and 16 or 18 ounces generally for taller, heavier ones [src:boxing-canada-manual-gloves-and-mouth-guards].
+- do: For a gum shield in competition, name England Boxing's 2026 rule book [src:england-boxing-rules-2026-dress].
+  because: The rule book lists a gum shield in the dress of a competing boxer [src:england-boxing-rules-2026-dress].
+- do: For the gloves of a boxer of 70 kilograms at an England Boxing club tournament, name 12 ounces and England Boxing's 2026 rule book [src:england-boxing-rules-2026-dress].
+  because: The rule book has boxers over 65 kilograms wear 12-ounce gloves in club tournaments and championships [src:england-boxing-rules-2026-dress].
+a: Boxing Canada's 2016 manual for the bag gloves and the 14-ounce sparring gloves [src:boxing-canada-manual-gloves-and-mouth-guards], England Boxing's handbook for the head guard in sparring [src:england-boxing-handbook-sparring], and England Boxing's 2026 rule book for the gum shield and the 12-ounce gloves in competition [src:england-boxing-rules-2026-dress].
 id: boxing/sparring-readiness/equipment-by-stage/example
 ```
 
@@ -145,9 +145,9 @@ Taking one body's glove weight for every body's is a common slip: England Boxing
 
 ```quarry-remind
 - skill: Kit and space
-  text: The Kit and space lesson's lines on clothing and shoes meet the solo row, where Boxing Canada's 2016 manual asks for clean athletic clothing and footwear that fit well [src:boxing-canada-manual-equipment]. The same 2016 manual counts a mouth guard as a must for sparring [src:boxing-canada-manual-gloves-and-mouth-guards].
+  text: Kit and space had you check the floor and the light as well as your clothes and shoes. Check all four again before the solo row's work.
 - skill: Wrap your hands
-  text: The wrapping steps of the Wrap your hands lesson come back in the bag row, where Boxing Canada's 2016 manual says hands should be bandaged [src:boxing-canada-manual-gloves-and-mouth-guards]. England Boxing's 2026 rule book sets competition wraps of stretchy cotton, 2.5 to 4.5 meters long and 5.7 centimeters wide [src:england-boxing-rules-2026-dress].
+  text: That lesson set the order of the wrap, with the wrist first, the passes between the fingers and the thumb next, then the knuckles, and the wrist again to end. The same order goes under the bag gloves of the bag row.
 ```
 
 ## Quick checks
@@ -158,9 +158,9 @@ Taking one body's glove weight for every body's is a common slip: England Boxing
   why: Boxing Canada's 2016 manual says sparring gloves can weigh 14, 16 or 18 ounces, with 14 as its general rule for younger and beginner boxers and 16 and 18 generally used by taller, heavier boxers. [src:boxing-canada-manual-gloves-and-mouth-guards]
   cite: boxing-canada-manual-gloves-and-mouth-guards
   id: boxing/sparring-readiness/quick/which-sparring-glove-weight-does-boxing
-- q: In the competition row, which boxers does England Boxing's 2026 rule book have compete without head guards?
-  a: All male senior boxers, under England Boxing's 2026 rule book. [src:england-boxing-rules-2026-dress]
-  why: England Boxing's 2026 rule book has all male senior boxers box without head guards, makes head guards mandatory for every other category and makes gum shields mandatory for all boxers. [src:england-boxing-rules-2026-dress]
+- q: In the competition row, two boxers of 64 and 67 kilograms meet in an England Boxing club tournament. Which gloves does the 2026 rule book have them wear?
+  a: Both wear 12-ounce gloves, under England Boxing's 2026 rule book. [src:england-boxing-rules-2026-dress]
+  why: England Boxing's 2026 rule book has a boxer of 65 kilograms or under wear 10-ounce gloves, but when one of the two weighs over 65 kilograms, both wear 12-ounce gloves. [src:england-boxing-rules-2026-dress]
   cite: england-boxing-rules-2026-dress
   id: boxing/sparring-readiness/quick/in-the-competition-row-which-boxers
 - q: Under whose control and supervision does England Boxing's handbook put the use of punch bags, the bag row's work?

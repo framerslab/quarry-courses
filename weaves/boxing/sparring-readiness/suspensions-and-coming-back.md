@@ -77,16 +77,16 @@ England Boxing's 2026 rule book applies the same medical suspensions when a spar
 
 ## The rule
 
-Under both 2026 rule books, England Boxing's and USA Boxing's, a boxer with a medical restriction must not train or spar while it lasts [src:england-boxing-rules-2026-suspensions]. England Boxing's 2026 rule book returns a boxer to boxing through England Boxing's concussion protocol for the boxer's age [src:england-boxing-rules-2026-suspensions].
+Under both 2026 rule books, England Boxing's and USA Boxing's, a boxer with a medical restriction must not train or spar while it lasts [src:england-boxing-rules-2026-suspensions] [src:usa-boxing-rules-2026-restrictions]. England Boxing's 2026 rule book returns a boxer to boxing through England Boxing's concussion protocol for the boxer's age [src:england-boxing-rules-2026-suspensions].
 
 ## How to do it
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
 2. After any blow to the head in a club, tell the coach, since England Boxing's 2026 rule book applies its medical suspensions to a sparring session stopped for blows to the head, and USA Boxing's 2026 rule book applies its measures in training too [src:england-boxing-rules-2026-suspensions] [src:usa-boxing-rules-2026-restrictions].
-3. Follow the suspension the ringside doctor sets and then the governing body's concussion protocol, as England Boxing's 2026 rule book and its Sparring Resource both have it [src:england-boxing-rules-2026-suspensions] [src:england-boxing-sparring-resource].
-4. Do not train or spar while a medical restriction lasts, as England Boxing's 2026 rule book and USA Boxing's 2026 rule book both say [src:england-boxing-rules-2026-suspensions] [src:usa-boxing-rules-2026-restrictions].
-5. Read again the Knocks to the head lesson's lines on what to do after a knock, beside the UK guidelines' 2024 update, which rule out competition and training in the first 24 hours after a suspected concussion [src:uk-concussion-guideline-first-day].
-6. After a knockout, see a doctor as soon as possible, as Boxing Canada's 2016 manual says [src:boxing-canada-manual-head-injuries].
+3. After a knockout, see a doctor as soon as possible, as Boxing Canada's 2016 manual says [src:boxing-canada-manual-head-injuries].
+4. Read again the Knocks to the head lesson's lines on what to do after a knock, beside the UK guidelines' 2024 update, which rule out competition and training in the first 24 hours after a suspected concussion [src:uk-concussion-guideline-first-day].
+5. Do not train or spar while a medical restriction lasts, as England Boxing's 2026 rule book and USA Boxing's 2026 rule book both say [src:england-boxing-rules-2026-suspensions] [src:usa-boxing-rules-2026-restrictions].
+6. Follow the suspension the ringside doctor sets and then the governing body's concussion protocol, as England Boxing's 2026 rule book and its Sparring Resource both have it [src:england-boxing-rules-2026-suspensions] [src:england-boxing-sparring-resource].
 
 ## Worked example
 
@@ -102,7 +102,7 @@ steps:
   because: The UK guidelines' 2024 update say no one goes back to competition, training or PE lessons in the 24 hours after a suspected concussion [src:uk-concussion-guideline-first-day].
 - do: For the third knockout with concussion in 12 months in England, say that England Boxing's 2026 rule book bars the boxer from boxing and sparring for one year after the third [src:england-boxing-rules-2026-suspensions].
   because: England Boxing's 2026 rule book sets one year when, within 12 months, a boxer has three knockouts or three stoppages for heavy blows to the head and is diagnosed with concussion [src:england-boxing-rules-2026-suspensions].
-a: 'Each case is named with its document and year, and each answer matches its step: the stopped England spar and the third knockout under England Boxing''s 2026 rule book, the contest knockout under USA Boxing''s 2026 rule book, and the suspected concussion under the UK guidelines'' 2024 update [src:uk-concussion-guideline-first-day].'
+a: 'Each case is named with its document and year, and each answer matches its step: the stopped England spar and the third knockout under England Boxing''s 2026 rule book [src:england-boxing-rules-2026-suspensions], the contest knockout under USA Boxing''s 2026 rule book [src:usa-boxing-rules-2026-restrictions], and the suspected concussion under the UK guidelines'' 2024 update [src:uk-concussion-guideline-first-day].'
 id: boxing/sparring-readiness/suspensions-and-coming-back/example
 ```
 
@@ -114,7 +114,7 @@ Treating a sparring session stopped for blows to the head as outside the suspens
 
 ```quarry-remind
 - skill: Knocks to the head
-  text: Bring back the signs and the lines on what to do after a knock to the head from Knocks to the head, and set them beside Boxing Canada's 2016 manual, which says a boxer who is knocked out needs to see a doctor as soon as possible [src:boxing-canada-manual-head-injuries].
+  text: Knocks to the head gave the markers of the UK guidelines' 2024 update, among them rest for the first 24 to 48 hours and no return to competition before day 21 [src:uk-concussion-guideline-return]. Set day 21 beside the 30 days in England Boxing's and USA Boxing's 2026 rule books, which are longer [src:england-boxing-rules-2026-suspensions] [src:usa-boxing-rules-2026-restrictions].
 ```
 
 ## Quick checks

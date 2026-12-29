@@ -19,15 +19,21 @@ quarry:
   - id: psf-python-313-boolean
     publisher: Python Software Foundation
     title: Python 3.13 documentation, Built-in Types
-    url: https://docs.python.org/3.13/library/stdtypes.html#boolean-operations-and-or-not
-    accessed: "2026-11-26"
+    url: https://docs.python.org/3.13/builtins/stdtypes.html#boolean-operations-and-or-not
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
   - id: psf-python-313-bool-type
     publisher: Python Software Foundation
     title: Python 3.13 documentation, Built-in Types — Boolean Type
-    url: https://docs.python.org/3.13/library/stdtypes.html#boolean-type-bool
-    accessed: "2026-11-26"
+    url: https://docs.python.org/3.13/builtins/stdtypes.html#boolean-type-bool
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
+  - id: openstax-truth-tables
+    publisher: OpenStax
+    title: Contemporary Mathematics, 2.3 Constructing Truth Tables
+    url: https://openstax.org/books/contemporary-mathematics/pages/2-3-constructing-truth-tables
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
 ---
 
 # Fill an AND table
@@ -36,7 +42,7 @@ quarry:
 
 Imagine a pottery studio pickup desk. The clerk hands over a piece only when the visitor has the receipt and their name matches the name on the tag. Each thing the clerk checks is a condition. Call the conditions A (receipt present) and B (name matches).
 
-The answer to each check is an input. On paper, write `true` for yes and `false` for no. These are the two Boolean values. Read A AND B as “Are both checks true?” Remember that both checks have to pass for the clerk to hand over the piece. [src:psf-python-313-bool-type] [src:psf-python-313-boolean]
+The answer to each check is an input. As on the returns cart, write the two Boolean values on paper: `true` for yes and `false` for no. [src:psf-python-313-bool-type] Read A AND B as “Are both checks true?” [src:openstax-truth-tables]
 
 ## Picture
 
@@ -72,20 +78,20 @@ drawing:
 
 ## Why it works
 
-With A `false`, B can be `false` or `true`. With A `true`, B has the same two choices. Listing both choices for each value of A gives four rows and covers every pair. [src:psf-python-313-bool-type]
+With A `false`, B can be `false` or `true`. With A `true`, B has the same two choices. Listing both choices for each value of A gives four rows and covers every pair. [src:openstax-truth-tables]
 
-The visitor can give their name even without a receipt, so the clerk can check B either way. The table assumes both answers are known and stay fixed for that row. If the tag is unreadable, the name check is undecided and the table has no row for it. [src:psf-python-313-bool-type]
+The visitor can give their name even without a receipt, so the clerk can check B either way. The table assumes both answers are known and stay fixed for that row. If the tag is unreadable, the name check is undecided and the table has no row for it.
 
 ## The rule
 
-A AND B gives `true` only when A and B are both `true`. If either input is `false`, the result is `false`. [src:psf-python-313-boolean]
+A AND B gives `true` only when A and B are both `true`. If either input is `false`, the result is `false`. [src:psf-python-313-boolean] [src:openstax-truth-tables]
 
 ## How to do it
 
 1. Draw three columns. Label them A (receipt present), B (name matches) and A AND B (result). Make four rows beneath the labels.
 2. From top to bottom, write `false/false`, `false/true`, `true/false`, `true/true`. In each pair, put the first value under A and the second under B. Use only `true` and `false` for the inputs. Leave the four result spaces blank.
 3. Start at the top and work down. Tick each input that is `true`. Write `true` in the result column if the row has two ticks. Write `false` if it has fewer.
-4. Stop when every row has a result. [src:psf-python-313-boolean]
+4. Stop when every row has a result.
 
 ## Trace
 
@@ -120,7 +126,7 @@ rows:
 
 ## The trap
 
-Suppose a visitor has a receipt and gives a name that differs from the tag. Only A gets a tick. That row gives `false`, so the piece stays at the desk. [src:psf-python-313-boolean]
+Suppose a visitor has a receipt and gives a name that differs from the tag. Only A gets a tick. That row gives `false`, so the piece stays at the desk.
 
 ## Quick checks
 

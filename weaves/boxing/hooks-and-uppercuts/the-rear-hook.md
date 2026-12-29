@@ -57,7 +57,7 @@ caption: The rear hook as Boxing Australia's coach manual and AIBA's coaches man
 
 ## Why it works
 
-Boxing Australia's manual drives the rear hook with a fast turn of the hips from a good base, out through the closed fist [src:boxing-australia-manual-rear-hook]. AIBA's manual keeps the eyes on the opponent, looking above the arm and not below it, and brings the arm back quickly along the shortest path after the punch [src:aiba-coaches-manual-rear-hook]. England Boxing's handbook says novices do not hit punch bags until they have had some basic coaching in punching technique, which is why this lesson throws the punch into the air [src:england-boxing-handbook-punch-bags].
+Boxing Australia's manual drives the rear hook with a fast turn of the hips from a good base, out through the closed fist [src:boxing-australia-manual-rear-hook]. AIBA's manual keeps the eyes on the opponent, looking above the arm and not below it, and brings the arm back quickly along the shortest path after the punch [src:aiba-coaches-manual-rear-hook].
 
 ## The rule
 
@@ -67,9 +67,9 @@ Boxing Australia's manual throws the rear hook from the guard with a small move 
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
 2. Stand in your guard facing a mirror, and throw the rear hand from where it sits, never drawing it back first [src:boxing-australia-manual-rear-hook].
-3. Throw it slowly into the air, with no bag [src:england-boxing-handbook-punch-bags].
-4. Make a small move off the center line, then turn your back hip slightly and your back toe a quarter as the punch goes [src:boxing-australia-manual-rear-hook].
-5. Swing the rear arm round with the elbow bent close to a right angle, never straightening it, and the knuckles pointing at the pictured opponent [src:aiba-coaches-manual-rear-hook].
+3. Throw it slowly into the air, with no bag. Leave bags for a club, after some basic coaching in punching technique [src:england-boxing-handbook-punch-bags].
+4. Make a small move off the center line to load the punch. Turn your back hip slightly and your back toe a quarter, and let a turn of the hips drive the punch [src:boxing-australia-manual-rear-hook].
+5. Swing the rear arm round with the elbow bent close to a right angle, never straightening it, and the knuckles pointing at the pictured opponent [src:aiba-coaches-manual-rear-hook]. Turn the wrist over right before the punch lands [src:boxing-australia-manual-rear-hook].
 6. Keep your chin behind your shoulder and your eyes on the pictured opponent, above your arm [src:boxing-australia-manual-rear-hook] [src:aiba-coaches-manual-rear-hook].
 7. Bring the hand back to your guard along the shortest path [src:boxing-australia-manual-rear-hook] [src:aiba-coaches-manual-rear-hook].
 
@@ -107,7 +107,7 @@ The error to watch for is the rear hand drawn back before the hook, which Boxing
 ```quarry-quick
 - q: In Boxing Australia's rear hook, how far does the back toe turn?
   a: A quarter turn [src:boxing-australia-manual-rear-hook].
-  why: The manual loads the rear hook with a slight turn of the back hip and a quarter turn of the back toe [src:boxing-australia-manual-rear-hook].
+  why: The manual gives the rear hook a slight turn of the back hip and a quarter turn of the back toe, before the fast turn of the hips [src:boxing-australia-manual-rear-hook].
   cite: boxing-australia-manual-rear-hook
   id: boxing/hooks-and-uppercuts/quick/in-boxing-australia-s-rear-hook-how
 - q: In AIBA's rear hook, how is the elbow kept?
@@ -115,9 +115,9 @@ The error to watch for is the rear hand drawn back before the hook, which Boxing
   why: The manual swings the rear arm without straightening it, the elbow bent close to 90 degrees [src:aiba-coaches-manual-rear-hook].
   cite: aiba-coaches-manual-rear-hook
   id: boxing/hooks-and-uppercuts/quick/in-aiba-s-rear-hook-how-is
-- q: Which error does Boxing Australia's manual name for a rear hook thrown after drawing the hand back?
-  a: Telegraphing the punch [src:boxing-australia-manual-rear-hook].
-  why: The manual says the punch is thrown from where the hand is, not drawn back [src:boxing-australia-manual-rear-hook].
+- q: Which part of the glove hits in the error Boxing Australia's manual names when the wrist is not turned over before a rear hook lands?
+  a: The inside of the glove [src:boxing-australia-manual-rear-hook].
+  why: The manual names hitting with the inside of the glove as an error, from not turning the wrist over right before the punch lands [src:boxing-australia-manual-rear-hook].
   cite: boxing-australia-manual-rear-hook
   id: boxing/hooks-and-uppercuts/quick/which-error-does-boxing-australia-s-manual
 ```

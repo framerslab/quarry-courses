@@ -91,7 +91,7 @@ Multi-factor authentication needs evidence of at least two different kinds among
 ## Trace
 
 ```quarry-trace
-caption: Trace whether three sign-ins use more than one kind of factor [src:wp-multi-factor-authentication]
+caption: Trace whether three sign-ins use more than one kind of factor
 columns:
 - Sign-in asks for
 - Kinds
@@ -116,7 +116,7 @@ rows:
 
 ## The trap
 
-Two pieces of evidence of the same kind are still one factor: a password and a PIN are both something you know, so someone who learned both gets in. [src:wp-multi-factor-authentication]
+Two pieces of evidence of the same kind are still one factor: a password and a PIN are both something you know [src:wp-multi-factor-authentication], so someone who learned both gets in.
 
 Multi-factor authentication can still be got round: phishing is one of the ways attackers bypass it, for example by relaying what a person types on a fake page to the real site. [src:wp-multi-factor-authentication] [src:wp-phishing]
 

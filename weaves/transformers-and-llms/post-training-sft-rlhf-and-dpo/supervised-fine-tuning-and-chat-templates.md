@@ -19,43 +19,94 @@ quarry:
   - id: flan-2021
     publisher: arXiv / Google Research
     title: Finetuned Language Models Are Zero-Shot Learners
-    url: https://arxiv.org/abs/2109.01652
-    accessed: "2026-12-10"
-    license: arXiv perpetual non-exclusive license
-  - id: instructgpt-2022
-    publisher: arXiv / OpenAI
-    title: Training language models to follow instructions with human feedback
-    url: https://arxiv.org/abs/2203.02155
-    accessed: "2026-12-10"
-    license: arXiv perpetual non-exclusive license
+    url: https://arxiv.org/pdf/2109.01652
+    accessed: "2026-12-24"
+    license: arXiv non-exclusive distribution license 1.0
   - id: lima-2023
     publisher: arXiv / Meta AI
     title: 'LIMA: Less Is More for Alignment'
-    url: https://arxiv.org/abs/2305.11206
-    accessed: "2026-12-10"
-    license: arXiv perpetual non-exclusive license
+    url: https://arxiv.org/pdf/2305.11206
+    accessed: "2026-12-24"
+    license: CC BY 4.0
   - id: hf-chat-templates
     publisher: Hugging Face
     title: 'Transformers Documentation: Chat Templates'
     url: https://huggingface.co/docs/transformers/main/chat_templating
     accessed: "2026-12-10"
     license: Apache-2.0
+  - id: hf-chat-templates-4-34
+    publisher: Hugging Face
+    title: 'Transformers 4.34.1 Documentation: Templates for Chat Models'
+    url: https://huggingface.co/docs/transformers/v4.34.1/chat_templating
+    accessed: "2026-12-24"
+    license: Apache-2.0
+    section: What template should I use?
+  - id: rlhf-book-instruction
+    publisher: Nathan Lambert / rlhfbook.com
+    title: 'RLHF and Post-Training Book, chapter 4: Instruction Fine-Tuning'
+    url: https://rlhfbook.com/c/04-instruction-tuning
+    accessed: "2026-12-24"
+    license: CC BY-NC-SA 4.0
+  - id: trl-sft
+    publisher: Hugging Face
+    title: 'TRL Documentation: SFT Trainer'
+    url: https://huggingface.co/docs/trl/sft_trainer
+    accessed: "2026-12-24"
+    license: Apache-2.0
+  - id: trl-chat-templates
+    publisher: Hugging Face
+    title: 'TRL Documentation: Chat Templates'
+    url: https://huggingface.co/docs/trl/chat_templates
+    accessed: "2026-12-24"
+    license: Apache-2.0
+  - id: krell-packing
+    publisher: arXiv
+    title: 'Efficient Sequence Packing without Cross-contamination: Accelerating Large Language Models without Impacting Performance'
+    url: https://arxiv.org/pdf/2107.02027
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: kundu-packing
+    publisher: arXiv
+    title: Enhancing Training Efficiency Using Packing with Flash Attention
+    url: https://arxiv.org/pdf/2407.09105
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: d2l-positions
+    publisher: Cambridge University Press / D2L.ai
+    title: 'Dive into Deep Learning, section 10.4: Positional Information'
+    url: https://d2l.ai/chapter_attention/positional-information.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+    section: "10.4.3 Rotary Position Embeddings"
+  - id: d2l-masking
+    publisher: Cambridge University Press / D2L.ai
+    title: 'Dive into Deep Learning, section 10.2: Attention Scoring and Masking'
+    url: https://d2l.ai/chapter_attention/attention-scoring.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+    section: "10.2.2 Masking"
+  - id: huang-ppo-details
+    publisher: arXiv
+    title: 'The N+ Implementation Details of RLHF with PPO: A Case Study on TL;DR Summarization'
+    url: https://arxiv.org/pdf/2403.17031
+    accessed: "2026-12-24"
+    license: CC BY 4.0
 ---
 
 # Supervised fine-tuning and chat templates
 
 ## In plain words
 
-A base language model trained on raw web text predicts document continuations rather than conversational replies: given a question, it may append a second question or a numbered quiz instead of an answer. **Supervised fine-tuning (SFT)** adapts that base model on curated `(prompt, response)` dialogues using the same autoregressive cross-entropy objective, formatted through a **chat template** that inserts explicit role headers and boundary special tokens (such as `<|im_start|>user`, `<|im_end|>`, and `<|im_start|>assistant`). [src:flan-2021] [src:hf-chat-templates]
+A base language model trained on raw text predicts document continuations rather than conversational replies: given a question, it may append more questions of the same kind instead of an answer. [src:rlhf-book-instruction] [src:hf-chat-templates] **Supervised fine-tuning (SFT)** adapts that base model on curated `(prompt, response)` dialogues using the same autoregressive cross-entropy objective, formatted through a **chat template** that inserts explicit role headers and boundary special tokens (such as `<|im_start|>user`, `<|im_end|>`, and `<|im_start|>assistant`). [src:rlhf-book-instruction] [src:trl-sft] [src:lima-2023]
 
-During SFT, the training batch contains both prompt tokens and assistant reply tokens in one sequence, like a script where two actors share one page. A common SFT configuration applies **assistant-only loss masking**, setting target labels to an ignore index (`-100` in standard cross-entropy) on system and user prompt positions so the loss averages exclusively over assistant response tokens and the closing end-of-turn token (whereas unmasked SFT includes prompt targets in the cross-entropy average). [src:instructgpt-2022] [src:hf-chat-templates]
+During SFT, the training batch contains both prompt tokens and assistant reply tokens in one sequence, like a script where two actors share one page. A common SFT configuration applies **assistant-only loss masking**, setting target labels to an ignore index (`-100` by default in TRL) on system and user prompt positions so the loss averages exclusively over assistant response tokens and the closing end-of-turn token (whereas unmasked SFT includes prompt targets in the cross-entropy average). [src:rlhf-book-instruction] [src:trl-sft] [src:trl-chat-templates]
 
-Because dialogues vary widely in length, batching short and long turns with right-padding wastes matrix-multiply FLOPs on pad tokens. **Sequence packing** concatenates multiple dialogues end-to-end inside one fixed context block, paired with a block-diagonal causal attention mask so tokens from separate conversations cannot attend to one another, and per-document reset positional indices when the positional encoding needs local positions to reproduce standalone behavior. In the LIMA experiments, Zhou et al. fine-tuned a 65B pretrained base model on 1,000 curated prompt-response pairs and proposed the Superficial Alignment Hypothesis: most factual knowledge and capabilities are acquired during pretraining, while SFT primarily adapts output format and interaction style, with data diversity and curation quality varying outcomes more than scaling example count alone alongside FLAN's multi-task instruction formatting. [src:flan-2021] [src:lima-2023]
+When dialogues vary widely in length, padding the short ones spends GPU computation on pad tokens. **Sequence packing** puts several dialogues end to end into one block, which saves slots when padding would leave many of them empty. Padding only to the longest dialogue of a batch already wastes little when all of them are about equally long. A packed block needs a block-diagonal causal attention mask so tokens from separate conversations cannot attend to one another. [src:kundu-packing] [src:krell-packing] Positions restart at each conversation when the model adds an absolute position to each token; a rotary encoding, which reads only the distance between two tokens, gives the same result without the restart. [src:krell-packing] [src:d2l-positions] In the LIMA experiments, Zhou et al. fine-tuned a 65B pretrained base model on 1,000 curated prompt-response pairs and proposed the Superficial Alignment Hypothesis: a model learns almost all its knowledge and capabilities in pretraining, while alignment teaches it which format to use with people. In their ablations, more diverse prompts and better answers helped, while more examples alone might not. [src:lima-2023] FLAN's earlier recipe was multi-task: many kinds of task, each phrased as an instruction. [src:flan-2021]
 
 ## Picture
 
 ```quarry-visual
-caption: Chat templates serialize turns with role boundaries before assistant-only masking filters the loss. [src:hf-chat-templates]
+caption: Chat templates serialize turns with role boundaries before assistant-only masking filters the loss. [src:trl-sft]
 alt: A left-to-right linear flowchart showing multi-turn dialogue passing to chat-template tokens, then prompt-label masking, and then assistant-only cross-entropy loss.
 drawing:
   kind: mermaid
@@ -73,19 +124,19 @@ drawing:
 
 ## Why it works
 
-Role delimiters mark speaker turns and supply an explicit stop token at the end of an assistant reply; when assistant-only loss masking is enabled, excluding prompt targets restricts cross-entropy gradients to assistant reply positions and the turn-ending token rather than user prompts. [src:instructgpt-2022] Right-padding spends matrix-multiply FLOPs on pad slots in proportion to the pad-token fraction of each batch, whereas unmasked concatenation allows causal attention to leak across unrelated conversations. [src:flan-2021]
+Under assistant-only masking the prompt tokens add no loss term of their own, yet gradients flow back through them, because the reply is predicted from them. [src:rlhf-book-instruction] [src:trl-chat-templates] Pad slots only cost computation: in a data set where half of all tokens are padding, skipping them halves the slots to process and can come close to doubling the speed. [src:krell-packing]
 
 ## The rule
 
-Serialize SFT training and inference turns through the same chat template; when using assistant-only loss masking, compute next-token cross-entropy over assistant response tokens plus the turn-ending special token (`L = -(1 / |A|) * sum over t in A of log P(x_t | x_(1..t-1))`) while masking prompt targets with `-100`, and enforce block-diagonal causal attention masks whenever independent dialogues are packed into one sequence (resetting position IDs when standalone-equivalent positional indices are required). [src:hf-chat-templates] [src:instructgpt-2022] [src:flan-2021]
+Serialize SFT training and inference turns through the same chat template. [src:hf-chat-templates-4-34] With assistant-only loss masking, set prompt targets to `-100` and average next-token cross-entropy over the reply and its turn-ending token, `L = -(1 / |A|) * sum over t in A of log P(x_t | x_(1..t-1))`. [src:trl-sft] [src:trl-chat-templates] Use a block-diagonal causal mask when packing independent dialogues. [src:krell-packing] [src:kundu-packing]
 
 ## How to do it
 
-1. Register reserved role and turn-boundary tokens in the tokenizer and verify round-trip encoding before running SFT. [src:hf-chat-templates]
+1. Register reserved role and turn-boundary tokens in the tokenizer, resize the model's embedding table if that adds new IDs, and verify round-trip encoding before running SFT.
 2. Audit SFT examples for contradictory styles, truncated answers, and duplicated boilerplate, prioritizing diverse high-signal instruction formats over sheer sample count. [src:lima-2023]
-3. When applying assistant-only loss masking, construct `labels` as a copy of `input_ids` and overwrite system, user, and assistant-header positions with `-100`, keeping the assistant body and final `<|im_end|>` token active. [src:instructgpt-2022]
-4. Pack multiple variable-length conversations into fixed-length blocks with block-diagonal causal attention masks so separate dialogues cannot cross-attend, and reset per-document position IDs when the positional encoding requires local indices to match separate runs. [src:flan-2021]
-5. Inspect decoded sample batches after tokenization and masking to verify that active labels align one-to-one with intended assistant tokens. [src:hf-chat-templates]
+3. When applying assistant-only loss masking, construct `labels` as a copy of `input_ids` and overwrite system, user, and assistant-header positions with `-100`, keeping the assistant body and final `<|im_end|>` token active. [src:trl-sft] [src:trl-chat-templates]
+4. Fill each fixed-length block with whole conversations until the next one would not fit, and record where each one starts. Build the block-diagonal mask, and the position reset if your encoding needs one, from those starts. If prompt targets stay unmasked, leave the first token of each later conversation out of the loss, so that the one before is not trained to predict it. [src:krell-packing] [src:kundu-packing] [src:d2l-positions]
+5. Inspect decoded sample batches after tokenization and masking to verify that active labels align one-to-one with intended assistant tokens.
 
 ## Worked example
 
@@ -115,13 +166,13 @@ Serialize SFT training and inference turns through the same chat template; when 
   output: |
     Unmasked mean NLL=1.4714 | Assistant-only NLL=0.3667 (active=3/7)
     Token utilization: padded=0.3125 (15/48) | packed=0.9375 (15/16)
-  text: Masking out the 4 high-loss prompt tokens (`2.4, 3.1, 2.8, 0.9`) shifts the scalar loss from `1.4714` to `0.3667`, concentrating gradient updates on the 3 assistant tokens. Packing the three short dialogues `[5, 6, 4]` into one 16-token block raises non-pad token density from `31.25%` (`15/48`) to `93.75%` (`15/16`). [src:instructgpt-2022] [src:flan-2021]
+  text: Masking out the 4 high-loss prompt tokens (`2.4, 3.1, 2.8, 0.9`) shifts the scalar loss from `1.4714` to `0.3667`, because only the 3 assistant targets add loss terms. If each dialogue is padded to a fixed length of 16 tokens, the three need three blocks. Packed into one block, they raise the share of real tokens from `31.25%` (`15/48`) to `93.75%` (`15/16`).
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Compare batching and loss-masking choices in supervised fine-tuning [src:instructgpt-2022]
+caption: Compare batching and loss-masking choices in supervised fine-tuning
 columns:
 - Configuration
 - Mechanism
@@ -129,24 +180,24 @@ columns:
 rows:
 - cells:
   - Right-padding
-  - Append pad tokens to longest row in batch
+  - Append pad tokens to shorter rows until they match the longest row in the batch
   - Simple attention mask, but wastes FLOPs on pad slots when lengths vary
-  text: Exclude padded targets from the loss and prevent valid queries from attending to pad keys (with causal right-padding, the causal mask already blocks valid queries from attending to trailing pad keys). [src:hf-chat-templates]
+  text: Exclude padded targets from the loss and prevent valid queries from attending to pad keys (with causal right-padding, the causal mask already blocks valid queries from attending to trailing pad keys). [src:trl-sft] [src:d2l-masking]
 - cells:
   - Sequence packing
   - Concatenate dialogues into fixed block length
-  - Reduces pad-token slots; requires block-diagonal attention to keep packed dialogues independent (an ordinary causal mask allows cross-dialogue attention) and optional per-document position resets depending on positional encoding
-  text: Without document boundaries in the attention mask, later conversations attend into earlier ones; resetting positions depends on the positional encoding and whether packed runs must match separate runs. [src:flan-2021]
+  - Saves pad slots when dialogues are much shorter than the padded length; needs a block-diagonal mask, and a position reset for absolute positions
+  text: When a block takes whole dialogues only, a few slots at its end usually stay empty. [src:krell-packing]
 - cells:
   - Assistant-only masking
   - Set prompt labels to -100 before cross-entropy
   - Focuses updates on assistant outputs; prompt tokens supply causal context
-  text: Leaving the closing end-of-turn token unmasked teaches the model when to stop. [src:instructgpt-2022]
+  text: Leaving the closing end-of-turn token unmasked teaches the model when to stop. [src:huang-ppo-details] [src:trl-chat-templates]
 ```
 
 ## The trap
 
-Masking out the assistant's closing end-of-turn special token (`<|im_end|>` or `[EOS]`) along with padding removes all training signal for stopping generation, causing the fine-tuned model to ramble past the end of its reply or hallucinate subsequent user turns. Mismatching the chat template between training and serving causes similar distribution drift. [src:hf-chat-templates]
+Masking out the assistant's closing end-of-turn special token (`<|im_end|>` or `[EOS]`) along with padding removes every target that asks the model to stop at the end of a reply, so the fine-tuned model often runs on past the end of its reply. [src:huang-ppo-details] Serving with a chat template that turns a conversation into other tokens than training did can also make the model perform worse. [src:hf-chat-templates-4-34]
 
 ## Quick checks
 
@@ -154,16 +205,16 @@ Masking out the assistant's closing end-of-turn special token (`<|im_end|>` or `
 - id: transformers-and-llms/post-training-sft-rlhf-and-dpo/supervised-fine-tuning-and-chat-templates/prompt-masking-role
   q: When prompt tokens receive label `-100` during SFT, do those prompt tokens enter the transformer forward pass?
   a: Yes. Prompt tokens remain in `input_ids` and build the causal key-value context for assistant tokens; `-100` excludes only the prompt positions from contributing terms to the cross-entropy loss.
-  why: Loss masking filters target positions at the objective without removing conditioning context.
-  cite: instructgpt-2022
+  why: If the prompt were cut from the input instead, the model would learn replies without the question they answer.
+  cite: trl-sft
 - id: transformers-and-llms/post-training-sft-rlhf-and-dpo/supervised-fine-tuning-and-chat-templates/packing-attention-mask
   q: What extra attention and positional bookkeeping does sequence packing require beyond concatenating token IDs?
   a: Packing requires tracking dialogue boundaries with a block-diagonal causal attention mask so tokens cannot attend across separate dialogues, plus resetting per-document position IDs when the positional encoding needs local positions to reproduce standalone behavior.
-  why: Attention isolation prevents cross-conversation leakage, while position resets preserve local positional indices when packed runs must match separate runs.
-  cite: flan-2021
+  why: Without the mask, a token of the second dialogue could read the first one, which it never sees when it runs alone.
+  cite: krell-packing
 - id: transformers-and-llms/post-training-sft-rlhf-and-dpo/supervised-fine-tuning-and-chat-templates/lima-data-signal
   q: In the LIMA study, what hypothesis did Zhou et al. propose from fine-tuning a 65B pretrained base model on 1,000 curated prompt-response pairs?
-  a: 'They proposed the Superficial Alignment Hypothesis: most factual knowledge is learned during pretraining while SFT primarily aligns output format and interaction style, with data quality and diversity affecting outcomes more than increasing example count alone.'
-  why: LIMA's ablations varied curation quality, diversity, and example count to separate pretraining knowledge from post-training format adaptation.
+  a: 'They proposed the Superficial Alignment Hypothesis: a model learns almost all its knowledge in pretraining, and alignment teaches it which format to use with people.'
+  why: LIMA's ablations varied answer quality, prompt diversity, and the number of examples; quality and diversity helped, and more examples alone might not.
   cite: lima-2023
 ```

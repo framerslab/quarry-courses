@@ -20,7 +20,7 @@ quarry:
     publisher: University of Hawai‘i at Mānoa Food Science and Human Nutrition Program
     title: 'Human Nutrition: 2020 Edition, Understanding Dietary Reference Intakes'
     url: https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/12-understanding-daily-reference-intakes/
-    accessed: "2026-12-06"
+    accessed: "2026-12-28"
     license: CC BY 4.0. See https://creativecommons.org/licenses/by/4.0/
     attribution: 'University of Hawai‘i at Mānoa Food Science and Human Nutrition Program, Human Nutrition: 2020 Edition, CC BY 4.0'
     section: 'Dietary Reference Intakes: A Brief Overview; Determining Dietary Reference Intakes; Understanding the Difference; Table 12.1 Acceptable Macronutrient Distribution Ranges; Tips for Using the Dietary Reference Intakes to Plan Your Diet'
@@ -28,7 +28,7 @@ quarry:
     publisher: USDA National Agricultural Library, Food and Nutrition Information Center
     title: Food and Nutrition Information Center (FNIC)
     url: https://www.nal.usda.gov/programs/fnic
-    accessed: "2026-12-06"
+    accessed: "2026-12-28"
     license: A work of the U.S. federal government, cited for facts in the course's own words.
     section: How many calories are in one gram of fat, carbohydrate, or protein?
 ---
@@ -37,16 +37,16 @@ quarry:
 
 ## In plain words
 
-The textbook Human Nutrition calls the **Acceptable Macronutrient Distribution Range** (AMDR) the calculated range of how much energy from carbohydrates, fats and protein is recommended for a healthy diet. [src:hawaii-dri] Its Table 12.1 gives the ranges for adults, the group it lists as over 19, as a percent of calories: protein 10 to 35, carbohydrates 45 to 65 and fat 20 to 35. [src:hawaii-dri]
+In the textbook Human Nutrition, the **Acceptable Macronutrient Distribution Range** (AMDR) is how much energy a healthy diet is recommended to get from carbohydrates, fats and protein, given as a calculated range. [src:hawaii-dri] Its Table 12.1 gives the ranges for adults, marked as over 19, in percent: protein 10 to 35, carbohydrates 45 to 65 and fat 20 to 35. [src:hawaii-dri]
 
-The ranges are a percent of total energy intake, so a nutrient's grams are turned into calories first. [src:hawaii-dri] The USDA's Food and Nutrition Information Center says carbohydrates and protein each provide 4 calories per gram and fat provides 9. [src:usda-fnic]
+Each range is a share of energy. [src:hawaii-dri] So a nutrient's grams are turned into calories first. The USDA's Food and Nutrition Information Center says carbohydrates and protein each provide 4 calories per gram and fat provides 9. [src:usda-fnic]
 
 ## Picture
 
 ```quarry-visual
-caption: The adult ranges of Table 12.1, as a percent of calories [src:hawaii-dri]
+caption: The ranges of Table 12.1 for adults over 19, in percent [src:hawaii-dri]
 alt: A table in two columns, nutrient and adult range in percent, with three rows.
-text: 'A table of the adult ranges in the textbook''s Table 12.1, as a percent of calories: protein 10 to 35, carbohydrates 45 to 65, and fat 20 to 35. [src:hawaii-dri]'
+text: 'A table of the ranges for adults over 19 in the textbook''s Table 12.1, in percent: protein 10 to 35, carbohydrates 45 to 65, and fat 20 to 35. [src:hawaii-dri]'
 drawing:
   kind: value_rows
   params:
@@ -68,16 +68,16 @@ drawing:
 
 ## Why it works
 
-The textbook says Table 12.1 gives ranges for three age groups, children 1 to 3, children and adolescents 4 to 18, and adults, because different subgroups in a population often have different requirements. [src:hawaii-dri]
+Table 12.1 gives ranges for three age groups: children 1 to 3, children and adolescents 4 to 18, and adults over 19. [src:hawaii-dri] The textbook says different subgroups in a population often have different requirements. [src:hawaii-dri]
 
 ## The rule
 
-Turn the grams into calories, at 4 calories per gram for carbohydrate and protein and 9 for fat, divide by the day's calories, and say whether the percent is below, inside or above Table 12.1's range. [src:usda-fnic] [src:hawaii-dri]
+Turn the grams into calories, at 4 calories per gram for carbohydrate and protein and 9 for fat. [src:usda-fnic] Divide by the day's calories. Say whether the percent is below, inside or above Table 12.1's range. [src:hawaii-dri]
 
 ## How to do it
 
 1. A made-up adult's 2,000-calorie day has 250 grams of carbohydrate: 250 × 4 = 1,000 calories. [src:usda-fnic]
-2. The AMDR is a percent of total energy intake, so divide by the made-up day's 2,000 calories: 1,000 ÷ 2,000 = 0.50, or 50 percent. [src:hawaii-dri]
+2. Divide by the made-up day's 2,000 calories: 1,000 ÷ 2,000 = 0.50, or 50 percent.
 3. Compare: 50 is between 45 and 65, inside the adult range for carbohydrates. [src:hawaii-dri]
 
 ## The trap
