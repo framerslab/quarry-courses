@@ -33,7 +33,7 @@ Guard APIs with DTO allowlists and SSRF egress checks, verify routes with real-d
 ```quarry-vocab
 - id: ssrf
   term: SSRF
-  plain: 'Server-Side Request Forgery: tricking a backend into making HTTP requests to internal private networks or cloud metadata IP addresses.'
+  plain: 'Server-Side Request Forgery: tricking a backend into sending a request to a destination that the attacker picks, such as a private network address or a cloud metadata service.'
 - id: mass-assignment
   term: Mass assignment
   plain: Binding raw request JSON directly onto a database model so callers overwrite restricted fields such as role, verified, or balance.

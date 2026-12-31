@@ -37,13 +37,13 @@ Build web pages whose markup communicates structure and meaning to browsers, sea
   plain: An HTML element whose tag name describes the role of its content, such as nav for navigation or main for primary content, rather than a generic container.
 - id: html-and-css/semantic-html-and-forms/term/landmark
   term: Landmark
-  plain: A major page region such as header, nav, main, aside, or footer that assistive technology exposes so keyboard and screen reader users can jump directly across sections.
+  plain: A major region of a page, such as the navigation or the main content, that assistive technology exposes so that screen reader users can jump to it.
 - id: html-and-css/semantic-html-and-forms/term/dom
   term: DOM
   plain: 'The Document Object Model: the tree of element and text nodes a browser builds in memory when it parses an HTML document.'
 - id: html-and-css/semantic-html-and-forms/term/alt-text
   term: Alternative text
-  plain: The value of an image element's alt attribute, shown when the image fails to load and announced by screen readers in place of visual pixels.
+  plain: 'The value of an image''s alt attribute, which stands in for the picture when it cannot be seen: a screen reader announces it, and a browser can show it when the image fails to load.'
 - id: html-and-css/semantic-html-and-forms/term/accessible-name
   term: Accessible name
   plain: The short label exposed in the browser accessibility tree for a control, link, image, or table so assistive technology can identify it.

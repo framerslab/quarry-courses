@@ -26,7 +26,7 @@ quarry:
 
 ## The story
 
-Choose between relational and document storage, evolve JSON and Protobuf schemas across rolling deploys, hash passwords with Argon2id, manage HttpOnly sessions, rotate JWT refresh tokens, implement OAuth 2.0 PKCE, and enforce server-side authorization checks against BOLA.
+Choose between relational and document storage, evolve JSON and Protobuf schemas across rolling deploys, hash passwords with Argon2id, manage HttpOnly sessions, rotate refresh tokens, implement OAuth 2.0 PKCE, and enforce server-side authorization checks against BOLA.
 
 ## Vocabulary
 

@@ -26,29 +26,78 @@ quarry:
     title: 'HTML Living Standard: Images and alt text requirements'
     url: https://html.spec.whatwg.org/multipage/images.html
     accessed: "2026-12-09"
-  - id: w3c-wcag-22
-    publisher: W3C WAI
-    title: Web Content Accessibility Guidelines (WCAG) 2.2 Quick Reference
-    url: https://www.w3.org/WAI/WCAG22/quickref/
-    accessed: "2026-12-09"
+  - id: webdev-links
+    publisher: Google
+    title: 'Learn HTML: Links'
+    url: https://web.dev/learn/html/links
+    accessed: "2026-12-25"
+    license: CC BY 4.0
+  - id: webdev-images
+    publisher: Google
+    title: 'Learn HTML: Images'
+    url: https://web.dev/learn/html/images
+    accessed: "2026-12-25"
+    license: CC BY 4.0
+  - id: webdev-cls
+    publisher: Google
+    title: Optimize Cumulative Layout Shift
+    url: https://web.dev/articles/optimize-cls
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+  - id: mdn-a
+    publisher: Mozilla
+    title: 'MDN Web Docs: <a> HTML anchor element'
+    url: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a
+    accessed: "2026-12-24"
+    license: CC BY-SA 2.5
+  - id: mdn-nav
+    publisher: Mozilla
+    title: 'MDN Web Docs: <nav> HTML navigation section element'
+    url: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/nav
+    accessed: "2026-12-24"
+    license: CC BY-SA 2.5
+  - id: mdn-img
+    publisher: Mozilla
+    title: 'MDN Web Docs: <img> HTML image embed element'
+    url: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img
+    accessed: "2026-12-24"
+    license: CC BY-SA 2.5
+  - id: webaim-links
+    publisher: WebAIM
+    title: 'Links and Hypertext: Introduction to Links and Hypertext'
+    url: https://webaim.org/techniques/hypertext/
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: wai-image-tips
+    publisher: W3C Web Accessibility Initiative (WAI)
+    title: 'Images Tutorial: Tips and Tricks'
+    url: https://www.w3.org/WAI/tutorials/images/tips/
+    accessed: "2026-12-24"
+    license: W3C Software and Document License
+  - id: wcag-f65
+    publisher: W3C Web Accessibility Initiative (WAI)
+    title: 'WCAG 2.2 Technique F65: Failure of Success Criterion 1.1.1 due to omitting the alt attribute or text alternative on img elements, area elements, and input elements of type "image"'
+    url: https://www.w3.org/WAI/WCAG22/Techniques/failures/F65
+    accessed: "2026-12-24"
+    license: W3C Software and Document License
 ---
 
 # Links, lists and image alt text
 
 ## In plain words
 
-Hyperlinks connect pages and in-page anchors, lists express ordered, unordered, or term-definition relationships, and image elements carry alternative text that stands in for visual information. Choosing descriptive link text, the right list type, and accurate alt attributes makes navigation and media understandable even when images fail to load or a screen reader reads the page aloud. [src:whatwg-grouping] [src:whatwg-images]
+Hyperlinks connect pages and in-page anchors, lists express ordered, unordered, or term-definition relationships, and image elements carry alternative text that stands in for visual information. [src:webdev-links] [src:whatwg-grouping] [src:mdn-img] Choosing descriptive link text and accurate alt attributes makes navigation and media understandable even when images fail to load or a screen reader reads the page aloud. [src:mdn-a] [src:mdn-img]
 
-Navigation links belong inside the nav landmark as an unordered list (ul with li items) when item order is flexible, whereas sequential instructions belong in an ordered list (ol). Pairs of names and explanations, such as a glossary or metadata readout, fit a description list (dl containing dt terms and dd descriptions). Every hyperlink uses the a element with an href destination; a relative path such as /tides/ stays on the same site, an id fragment such as #summary jumps within the page, and external links opened in a new tab pair target _blank with rel noopener. [src:whatwg-grouping] [src:w3c-wcag-22]
+Links in a nav landmark can stand on their own when there are only one or two; a longer set whose order is flexible reads better as an unordered list (ul with li items). Sequential instructions belong in an ordered list (ol). Pairs of names and explanations, such as a glossary or metadata readout, fit a description list (dl containing dt terms and dd descriptions). [src:mdn-nav] [src:whatwg-grouping] An a element with an href destination makes a hyperlink; a relative path such as /tides/ stays on the same site, an id fragment such as #summary jumps within the page, and external links opened in a new tab pair target _blank with rel noopener. [src:webdev-links] [src:mdn-a]
 
-Every img element carries a src address, explicit intrinsic width and height attributes to prevent layout shift while downloading, and an alt attribute. Write a concise description of the information the image conveys when the picture matters, or set alt to an empty string when the image is purely decorative so assistive technology skips it cleanly. [src:whatwg-images] [src:w3c-wcag-22]
+Give each img element a src address, an alt attribute, and width and height attributes with its natural size so the browser can hold its place while it downloads. Write a concise description of the information the image conveys when the picture matters, or set alt to an empty string when the image is purely decorative so assistive technology skips it cleanly. [src:mdn-img] [src:wai-image-tips]
 
 ## Picture
 
 ```quarry-visual
 caption: Informative and functional images get descriptive alt text; purely decorative images get empty alt. [src:whatwg-images]
 alt: Left-to-right flowchart starting at Image, branching at Conveys info or serves a function diamond to Yes -> Write alt for info or action and Available to assistive technology, or No -> Empty alt for decoration and Skipped by SR.
-text: For an ordinary img element, nonempty alt supplies an accessible name and alt="" normally hides a decorative image from assistive technology, whereas omitting alt can expose an unnamed image or trigger a fallback announcement. [src:whatwg-images] [src:w3c-wcag-22]
+text: For an ordinary img element, nonempty alt supplies an accessible name and alt="" normally hides a decorative image from assistive technology, whereas omitting alt can expose an unnamed image or trigger a fallback announcement. [src:webdev-images] [src:wai-image-tips] [src:wcag-f65]
 drawing:
   kind: mermaid
   params:
@@ -67,18 +116,18 @@ drawing:
 
 ## Why it works
 
-Screen reader users often browse a page by pulling up a list of all links or jumping between list items. Links labeled Read more or Click here lose all context out of their paragraph, while an img element missing its alt attribute causes many screen readers to announce a cryptic image filename instead of skipping decoration. Setting intrinsic width and height also lets the browser reserve the exact aspect ratio before pixels arrive, avoiding jarring page jumps. [src:whatwg-images] [src:w3c-wcag-22]
+Screen reader users often browse a page by jumping from link to link or by pulling up a list of all links. Links labeled Read more or Click here lose all context out of their paragraph, while an img element missing its alt attribute causes some screen readers to announce a cryptic image filename instead of skipping decoration. Setting intrinsic width and height also lets the browser reserve the exact aspect ratio before pixels arrive, avoiding jarring page jumps. [src:webaim-links] [src:mdn-img]
 
 ## The rule
 
-Use ul for unordered groups, ol for ordered steps, and dl for term-description pairs; write link text that communicates the link's purpose; and reserve image space with accurate width and height attributes or an equivalent layout rule such as CSS aspect-ratio, plus alt text that conveys the image's information, describes the destination or action for a functional image (such as the sole content of a link), or is empty for decoration. [src:whatwg-grouping] [src:whatwg-images] [src:w3c-wcag-22]
+Use ul for unordered groups, ol for ordered steps, and dl for term-description pairs; [src:whatwg-grouping] write link text that communicates the link's purpose; [src:webdev-links] and reserve image space with accurate width and height attributes, plus alt text that conveys the image's information, describes the destination or action for a functional image (such as the sole content of a link), or is empty for decoration. [src:webdev-cls] [src:whatwg-images]
 
 ## How to do it
 
-1. Choose ul for navigation and item groups, ol for numbered sequences, and dl with dt and dd for key-value descriptions. [src:whatwg-grouping]
-2. Write descriptive anchor text inside each a element so the destination makes sense even when read on its own. [src:w3c-wcag-22]
-3. Add width and height attributes matching the image's natural pixels to reserve layout space before download finishes. [src:whatwg-images]
-4. Write concise alt text stating what an informative image communicates, or set alt to an empty string for purely decorative flourishes. [src:whatwg-images]
+1. Ask whether changing the order would change the meaning: use ol if it would and ul if it would not. In a recipe, for example, the steps go in an ol and the ingredients in a ul. [src:whatwg-grouping]
+2. Write descriptive anchor text inside each a element so the destination makes sense even when read on its own. [src:mdn-a]
+3. Put the image file's pixel size in width and height, and let CSS such as max-width: 100% with height: auto shrink the image on a narrow screen. [src:webdev-cls]
+4. Test an alt text by reading the page aloud without the picture: when a fact or the purpose of a link goes missing, put it in alt; when nothing does, set alt to an empty string. [src:wai-image-tips]
 
 ## Worked example
 
@@ -111,43 +160,43 @@ Use ul for unordered groups, ol for ordered steps, and dl for term-description p
     Links: "Setup steps" (#steps), "Key terms" (#terms)
     Lists: unordered (2 items), ordered (2 steps), description (1 pair)
     Images: graphic named "Tide curve peaking at 2.4 meters at 07:15 UTC"; wave-divider ignored by assistive tech
-  text: The navigation list uses ul, the steps use ol, the definition uses dl, the informative tide chart states its key data in alt, and the decorative divider uses empty alt. [src:whatwg-grouping] [src:whatwg-images]
+  text: The navigation list uses ul, the steps use ol, the definition uses dl, the informative tide chart states its key data in alt, and the decorative divider uses empty alt.
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Compare how browsers and screen readers handle four link and image patterns. [src:whatwg-images]
+caption: Compare how browsers and screen readers handle four link and image patterns.
 columns:
 - Element setup
 - Visual render
-- Screen reader announcement
+- Typical screen reader announcement
 rows:
 - cells:
   - img with descriptive alt
-  - Shows photo; alt if broken
-  - Announces graphic and alt text
-  text: Conveys the meaning of an informative diagram or photograph. [src:whatwg-images]
+  - Shows photo; can show alt if broken
+  - The alt text, often with the word graphic or image
+  text: The alt text stands in for the picture, so it has to carry the fact the picture shows. [src:whatwg-images]
 - cells:
   - img with empty alt
-  - Shows decorative graphic
+  - Shows the image
   - Skipped silently
-  text: Marks the graphic as presentational with no information loss. [src:whatwg-images]
+  text: Right for a decorative picture. On a picture that carries a fact, an empty alt would hide that fact from listeners. [src:whatwg-images]
 - cells:
   - img with alt omitted
   - Shows image
   - May read raw filename
-  text: Generally nonconforming HTML (aside from limited spec exceptions) and may cause assistive technology to announce raw filenames like img-4821.jpg. [src:whatwg-images]
+  text: Generally nonconforming HTML (aside from limited spec exceptions) and may cause assistive technology to announce raw filenames like img-4821.jpg. [src:whatwg-images] [src:wcag-f65]
 - cells:
-  - a reading Tide forecast
+  - a with an href, reading Tide forecast
   - Underlined link
   - 'Link: Tide forecast'
-  text: Identifies the destination clearly without surrounding text. [src:w3c-wcag-22]
+  text: The words make sense in a list of links, where the sentence around them is missing. [src:mdn-a]
 ```
 
 ## The trap
 
-Omitting the alt attribute is NOT the same as setting alt to an empty string. When alt is missing, screen readers assume the image might matter and often read the file URL aloud. Also avoid starting alt text with Image of or Picture of, because assistive technology already announces the graphic role. [src:whatwg-images] [src:w3c-wcag-22]
+Omitting the alt attribute is NOT the same as setting alt to an empty string. When alt is missing, some screen readers announce the image's file name instead. [src:mdn-img] Also avoid starting alt text with Image of or Picture of, because assistive technology already announces the graphic role. [src:wai-image-tips]
 
 ## Quick checks
 

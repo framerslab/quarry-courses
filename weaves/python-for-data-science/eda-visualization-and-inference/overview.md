@@ -45,5 +45,5 @@ Explore single-variable and two-variable distributions with Matplotlib and Seabo
   plain: Drawing many resamples of size n with replacement from the observed sample to approximate the sampling distribution and confidence interval of a statistic.
 - id: python-for-data-science/eda-visualization-and-inference/term/permutation-test
   term: permutation test
-  plain: A nonparametric hypothesis test that repeatedly shuffles group labels without replacement to measure how extreme an observed A/B difference is under the null.
+  plain: A nonparametric hypothesis test that repeatedly shuffles group labels without replacement to measure how extreme an observed A/B difference is when the treatment has no effect.
 ```

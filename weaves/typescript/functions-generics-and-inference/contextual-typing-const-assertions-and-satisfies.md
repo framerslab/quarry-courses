@@ -31,22 +31,73 @@ quarry:
     title: 'TypeScript 4.9 Release Notes: The satisfies Operator'
     url: https://www.typescriptlang.org/docs/handbook/release-notes/typescript-4-9.html
     accessed: "2026-12-10"
+  - id: ts-type-inference
+    publisher: Microsoft
+    title: 'TypeScript Documentation: Type Inference'
+    url: https://www.typescriptlang.org/docs/handbook/type-inference.html#contextual-typing
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+    section: Contextual Typing
+  - id: tt-annotations
+    publisher: Total TypeScript
+    title: 'Total TypeScript Essentials, chapter 11: Annotations and Assertions'
+    url: https://www.totaltypescript.com/books/total-typescript-essentials/annotations-and-assertions
+    accessed: "2026-12-24"
+    license: CC BY-NC-SA 4.0
+  - id: tt-mutability
+    publisher: Total TypeScript
+    title: 'Total TypeScript Essentials, chapter 7: Mutability'
+    url: https://www.totaltypescript.com/books/total-typescript-essentials/mutability#deep-immutability-with-as-const
+    accessed: "2026-12-24"
+    license: CC BY-NC-SA 4.0
+    section: Deep Immutability with as const
+  - id: ts-satisfies-pull
+    publisher: Microsoft
+    title: 'TypeScript pull request 46827: Operator to ensure an expression is contextually typed by, and satisfies, some type'
+    url: https://github.com/microsoft/TypeScript/pull/46827
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: ts-literal-widening
+    publisher: Microsoft
+    title: 'TypeScript pull request 10676: Always use literal types'
+    url: https://github.com/microsoft/TypeScript/pull/10676
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: ts-index-signature-access
+    publisher: Microsoft
+    title: 'TSConfig Reference: noPropertyAccessFromIndexSignature'
+    url: https://www.typescriptlang.org/tsconfig/noPropertyAccessFromIndexSignature.html
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+  - id: deep-dive-assertion
+    publisher: TypeScript Deep Dive
+    title: 'TypeScript Deep Dive: Type Assertion'
+    url: https://basarat.gitbook.io/typescript/type-system/type-assertion
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+  - id: ts-lookup-types
+    publisher: Microsoft
+    title: 'TypeScript 2.1 Release Notes: keyof and Lookup Types'
+    url: https://www.typescriptlang.org/docs/handbook/release-notes/typescript-2-1.html#keyof-and-lookup-types
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+    section: keyof and Lookup Types
 ---
 
 # Contextual typing, as const, and satisfies
 
 ## In plain words
 
-TypeScript infers types in two directions: bottom-up from values (often widening mutable object properties like `{ method: "GET" }` from `"GET"` to `string`) and top-down through contextual typing when a callback or literal appears where a known type is expected. Widening, `as const`, and `satisfies` control whether inferred types stay at literal values or widen to general types. [src:ts-everyday] [src:ts-34-const] [src:ts-49-satisfies]
+TypeScript infers types in two directions: bottom-up from values (often widening mutable object properties like `{ method: "GET" }` from `"GET"` to `string`) and top-down through contextual typing when a callback or literal appears where a known type is expected. [src:ts-type-inference] [src:ts-everyday] Widening, `as const`, and `satisfies` control whether inferred types stay at literal values or widen to general types. [src:ts-34-const] [src:tt-annotations]
 
-Appending `as const` to a literal expression preserves literal types at compile time: string and number properties keep their exact literal types instead of widening, literal object properties become `readonly` at compile time, and array literals become `readonly` tuples, with no runtime freezing effect. [src:ts-34-const]
+Appending `as const` to a literal expression preserves literal types at compile time: string and number properties keep their exact literal types instead of widening, literal object properties become `readonly` at compile time, and array literals become `readonly` tuples, with no runtime freezing effect. [src:ts-34-const] [src:tt-mutability]
 
-The `satisfies` operator (`expr satisfies TargetType`) checks compatibility with `TargetType` and can influence inference through contextual typing while keeping the expression's narrower inferred type; literal types may widen depending on the contextual type (for example, `({ path: "/health" } satisfies { path: string }).path` has type `string`). Unlike a `: TargetType` annotation (which supplies the declared `TargetType`) or an `as TargetType` assertion (which overrides the inferred type), `as const satisfies TargetType` checks compatibility with `TargetType` while keeping literal keys and compile-time `readonly` literal properties. [src:ts-49-satisfies]
+The `satisfies` operator (`expr satisfies TargetType`) checks compatibility with `TargetType` and can influence inference through contextual typing while keeping the expression's narrower inferred type; literal types may widen depending on the contextual type (for example, `({ path: "/health" } satisfies { path: string }).path` has type `string`). [src:ts-49-satisfies] [src:ts-satisfies-pull] [src:ts-literal-widening] Unlike a `: TargetType` annotation (which supplies the declared `TargetType`) or an `as TargetType` assertion (which overrides the inferred type), `as const satisfies TargetType` checks compatibility with `TargetType` while keeping literal keys and compile-time `readonly` literal properties. [src:tt-annotations] [src:ts-34-const]
 
 ## Picture
 
 ```quarry-visual
-caption: An annotation supplies the declared type, as const preserves literal types and gives literal properties and tuples compile-time readonly types without freezing at runtime, and satisfies checks compatibility and can influence inference through contextual typing (literal types may widen depending on the contextual type). [src:ts-34-const] [src:ts-49-satisfies]
+caption: An annotation supplies the declared type, as const preserves literal types and gives literal properties and tuples compile-time readonly types without freezing at runtime, [src:tt-annotations] [src:ts-34-const] [src:tt-mutability] and satisfies checks compatibility and can influence inference through contextual typing (literal types may widen depending on the contextual type). [src:ts-49-satisfies] [src:ts-satisfies-pull] [src:ts-literal-widening]
 alt: 'Flowchart branching from Object literal into three paths: Colon annotation supplies the declared Type, as const preserves literal types with compile-time readonly properties, and satisfies Type checks compatibility and can influence inference through contextual typing, where literal types may widen depending on the contextual type.'
 drawing:
   kind: mermaid
@@ -71,14 +122,14 @@ drawing:
 
 ## The rule
 
-Rely on contextual typing for inline callbacks, add `as const` when literals and tuples must not widen at compile time, and use `satisfies` to check compatibility without replacing the expression's inferred type with the target type (the target can still influence inference through contextual typing, including whether literals widen). [src:ts-everyday] [src:ts-34-const] [src:ts-49-satisfies]
+Rely on contextual typing for inline callbacks, add `as const` when literals and tuples must not widen at compile time, [src:ts-everyday] [src:ts-34-const] and use `satisfies` to check compatibility without replacing the expression's inferred type with the target type (the target can still influence inference through contextual typing, including whether literals widen). [src:ts-49-satisfies] [src:ts-satisfies-pull] [src:ts-literal-widening]
 
 ## How to do it
 
 1. Omit parameter annotations on inline callbacks such as `names.map((name) => ...)` when TypeScript already knows the array's element type contextually. [src:ts-everyday]
 2. Append `as const` to lookup tables and constant arrays so their literal properties and elements retain exact literal and compile-time readonly tuple types. [src:ts-34-const]
-3. Chain `as const satisfies TargetType` on config maps to check compatibility against `TargetType` while keeping specific property keys. [src:ts-49-satisfies]
-4. Use `satisfies TargetType` instead of `as TargetType` to check compatibility against `TargetType` without replacing the expression's inferred type with `TargetType` (the target can still influence inference through contextual typing, including whether literals widen). [src:ts-49-satisfies]
+3. Chain `as const satisfies TargetType` on config maps to check compatibility against `TargetType` while keeping specific property keys. [src:tt-annotations]
+4. Replace `as TargetType` on a literal with `satisfies TargetType`, then fix each missing or mismatched field the compiler reports. [src:tt-annotations] [src:ts-49-satisfies]
 
 ## Worked example
 
@@ -99,7 +150,7 @@ Rely on contextual typing for inline callbacks, add `as const` when literals and
   stdin: ""
   output: |
     GET /health | POST /login
-  text: '`as const` keeps the exact keys `"health"` and `"login"` plus literal `method` values, while `satisfies RouteMap` checks every entry against the allowed HTTP methods. Because `names` is `readonly ["health", "login"]`, contextual typing infers `name` as `"health" | "login"`, which TypeScript accepts as an index into `routes`. [src:ts-34-const] [src:ts-49-satisfies] [src:ts-everyday]'
+  text: '`as const` keeps the exact keys `"health"` and `"login"` plus literal `method` values, while `satisfies RouteMap` checks every entry against the allowed HTTP methods. [src:ts-34-const] [src:ts-49-satisfies] Because `names` is `readonly ["health", "login"]`, contextual typing infers `name` as `"health" | "login"`, which TypeScript accepts as an index into `routes`. [src:ts-34-const] [src:ts-everyday] [src:ts-lookup-types]'
 ```
 
 ## Trace
@@ -115,7 +166,7 @@ rows:
   - routes
   - '{ readonly health: ...; readonly login: ... }'
   - as const preserves literal types and compile-time readonly properties; satisfies RouteMap checks compatibility
-  text: Preserves literal types and makes literal properties readonly at compile time (the object remains mutable at runtime unless separately frozen), while satisfies RouteMap checks compatibility without widening keys to string. [src:ts-34-const] [src:ts-49-satisfies]
+  text: Preserves literal types and makes literal properties readonly at compile time (the object remains mutable at runtime unless separately frozen), while satisfies RouteMap checks compatibility without widening keys to string. [src:ts-34-const] [src:tt-mutability] [src:tt-annotations]
 - cells:
   - names
   - readonly ["health", "login"]
@@ -125,17 +176,17 @@ rows:
   - (name) => ...
   - 'name: "health" | "login"'
   - Contextual typing from names.map infers the literal union
-  text: Allows routes[name] without casts or undefined checks. [src:ts-everyday]
+  text: Allows routes[name] without casts or undefined checks.
 - cells:
   - console.log(summaries.join(" | "))
   - void
   - Prints GET /health | POST /login
-  text: Joins both formatted route summaries into one output line. [src:ts-everyday]
+  text: Joins both formatted route summaries into one output line.
 ```
 
 ## The trap
 
-Annotating `const routes: RouteMap = { health: ... }` supplies `Record<string, ...>` as the declared type, dropping the known keys `"health"` and `"login"` so `routes.health` loses its literal precision and `routes.typo` might not error under index signatures. Conversely, `as RouteMap` is a type assertion that can override missing fields; use `satisfies` to check compatibility against `RouteMap`. [src:ts-49-satisfies]
+Annotating `const routes: RouteMap = { health: ... }` supplies `Record<string, ...>` as the declared type, dropping the known keys `"health"` and `"login"` so `routes.health` loses its literal precision and `routes.typo` might not error under index signatures. [src:tt-annotations] [src:ts-index-signature-access] Conversely, `as RouteMap` is a type assertion that can override missing fields; use `satisfies` to check compatibility against `RouteMap`. [src:deep-dive-assertion] [src:ts-49-satisfies]
 
 ## Quick checks
 

@@ -43,7 +43,7 @@ Move through directories, set file permissions, control quoting and exit codes, 
   plain: 'The integer status returned when a command ends: zero signals success, and any nonzero value signals failure.'
 - id: standard-streams
   term: standard streams
-  plain: 'The three default data channels of every Unix process: standard input (stdin), standard output (stdout), and standard error (stderr).'
+  plain: 'The three data channels a Unix program normally starts with: standard input (stdin), standard output (stdout), and standard error (stderr).'
 - id: pipe
   term: pipe
   plain: The vertical bar operator | that feeds the standard output of one command directly into the standard input of the next.

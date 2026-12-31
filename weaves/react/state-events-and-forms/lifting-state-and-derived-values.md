@@ -31,6 +31,13 @@ quarry:
     title: 'React Docs: Preserving and Resetting State'
     url: https://react.dev/learn/preserving-and-resetting-state
     accessed: "2026-12-09"
+  - id: react-no-effect
+    publisher: React (a Series of LF Projects, LLC)
+    title: 'React Docs: You Might Not Need an Effect'
+    url: https://react.dev/learn/you-might-not-need-an-effect#resetting-all-state-when-a-prop-changes
+    accessed: "2026-12-23"
+    license: CC BY 4.0
+    section: Resetting all state when a prop changes
 ---
 
 # Lifting state and derived values
@@ -39,9 +46,9 @@ quarry:
 
 When two sibling components need to stay synchronized, such as a search input and a filtered results table or two accordion panels where only one stays open at a time, remove the independent state from both children and lift a single source of truth into their closest common parent. The parent passes the state down as props and passes event callbacks down so children can request changes upward. [src:react-sharing-state]
 
-Before calling `useState`, apply three minimalism checks to keep state structure clean: never mirror a prop into state (`const [color, setColor] = useState(props.color)` freezes out later prop updates), never store values you can calculate directly from existing props or state during render (such as `fullName`, `filteredItems`, or `cartTotal`), and never duplicate an entire item object when storing its `selectedId` lets you look up the live record from the list. [src:react-state-structure]
+Before calling `useState`, apply three minimalism checks to keep state structure clean: do not mirror a prop into state unless you want to ignore its later updates (`const [color, setColor] = useState(props.color)` freezes them out), never store values you can calculate directly from existing props or state during render (such as `fullName`, `filteredItems`, or `cartTotal`), and never duplicate an entire item object when storing its `selectedId` lets you look up the live record from the list. [src:react-state-structure]
 
-When you intentionally want a child component to reset all of its internal state when a parent selection changes (for instance switching from editing User A to editing User B), pass `key={user.id}` on the child component. Changing `key` tells React to unmount the old component instance and mount a fresh one with clean initial state, removing the need for manual reset effects. [src:react-state-position]
+When you intentionally want a child component to reset all of its internal state when a parent selection changes (for instance switching from editing User A to editing User B), pass `key={user.id}` on the child component. Changing `key` tells React to unmount the old component instance and mount a fresh one with clean initial state, removing the need for manual reset effects. [src:react-state-position] [src:react-no-effect]
 
 ## Picture
 
@@ -141,10 +148,10 @@ Copying a prop into state (`const [draft, setDraft] = useState(props.initialTitl
 - id: react/state-events-and-forms/lifting-state-and-derived-values/qc-prop-mirror
   q: A `<StatusBanner level={level} />` initializes `const [badgeLevel, setBadgeLevel] = useState(level)` and renders `badgeLevel`. When the parent changes `level` from `"info"` to `"error"`, `<StatusBanner>` keeps displaying `"info"`. Why, and how do you fix it?
   a: The `useState(level)` initializer is used only on initial mount, so later `level` prop changes do not update `badgeLevel`; remove the redundant `useState` hook and render the `level` prop directly.
-  why: Mirroring a prop into `useState` freezes out subsequent prop updates from the parent; values driven by props should be read directly during render.
+  why: Reading the prop during render leaves one source of truth, so no second copy has to be kept in step with the parent.
   cite: react-state-structure
 - id: react/state-events-and-forms/lifting-state-and-derived-values/qc-derived-vs-state
-  q: A task tracker stores `tasks` in `useState` and also tracks `remainingCount` in a second `useState`. After a teammate adds a `clearCompleted` handler that updates `tasks` without updating `remainingCount`, the badge displays the wrong count. How do you compute `remainingCount` so it stays in sync with `tasks`?
+  q: A task tracker stores `tasks` in `useState` and also tracks `remainingCount` in a second `useState`. After a teammate adds a `completeTask` handler that marks a task done in `tasks` without updating `remainingCount`, the badge displays the wrong count. How do you compute `remainingCount` so it stays in sync with `tasks`?
   a: Remove the `remainingCount` `useState` hook and derive it during render directly from `tasks` (for example, `const remainingCount = tasks.filter((t) => !t.done).length`).
   why: Any value computable from existing state during render recalculates automatically on every `tasks` update without requiring every event handler to keep a second state variable synchronized.
   cite: react-state-structure

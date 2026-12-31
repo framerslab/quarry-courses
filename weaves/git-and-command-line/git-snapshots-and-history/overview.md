@@ -37,11 +37,11 @@ Configure Git and SSH keys, record project snapshots across the working tree and
   plain: The index file between your working tree and repository where you assemble the exact changes for the next commit.
 - id: commit
   term: commit
-  plain: An immutable snapshot of the staged project tree linked to its parent commit, author metadata, timestamp, and message.
+  plain: An immutable snapshot of the staged project tree stored with its author, timestamp, and message, and linked to any parent commits.
 - id: ssh-key-pair
   term: SSH key pair
   plain: A public key uploaded to a Git host and a matching private key stored locally on disk for SSH key-based authentication.
 - id: gitignore
   term: ".gitignore"
-  plain: A repository file listing path patterns that Git excludes from untracked listings and wildcard staging, applying only to files not already tracked in the index.
+  plain: A repository file listing path patterns that Git excludes from untracked listings and from `git add .`, applying only to files not already tracked in the index.
 ```

@@ -32,7 +32,7 @@ Define tables with keys and integrity constraints, normalize flat spreadsheets i
 ```quarry-vocab
 - id: sql/schema-design-and-data-modification/term/primary-key
   term: Primary key
-  plain: A column or set of columns whose value is non-NULL and unique for every row in a table.
+  plain: A column or set of columns that identifies each row, so its value must be present and different in every row of the table.
 - id: sql/schema-design-and-data-modification/term/foreign-key
   term: Foreign key
   plain: A column referencing a parent table's primary or unique key so no orphan child row can exist.

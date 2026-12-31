@@ -16,25 +16,63 @@ quarry:
     url: https://github.com/framerslab/quarry-courses
     licenseUrl: https://creativecommons.org/licenses/by/4.0/
   sources:
-  - id: pg-ddl
-    publisher: PostgreSQL Global Development Group
-    title: 'PostgreSQL Documentation: Chapter 5 Data Definition'
-    url: https://www.postgresql.org/docs/current/ddl.html
-    accessed: "2026-12-09"
-    license: PostgreSQL License
+  - id: aalto-normalization
+    publisher: Aalto University
+    title: 'Aalto OpenCS, Databases: Normalization: From Anomalies to Normal Forms'
+    url: https://opencs.aalto.fi/en/courses/databases/part-8/4-normalization
+    accessed: "2026-12-25"
+    license: All rights reserved
   - id: pg-fk
     publisher: PostgreSQL Global Development Group
     title: 'PostgreSQL Documentation: 5.5.5 Foreign Keys'
     url: https://www.postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-FK
     accessed: "2026-12-09"
     license: PostgreSQL License
+  - id: aalto-er-diagrams
+    publisher: Aalto University
+    title: 'Aalto OpenCS, Databases: Entity-Relationship Diagrams'
+    url: https://opencs.aalto.fi/en/courses/databases/part-5/7-entity-relationship-diagrams
+    accessed: "2026-12-25"
+    license: All rights reserved
+  - id: aalto-anti-patterns
+    publisher: Aalto University
+    title: 'Aalto OpenCS, Databases: Design Patterns and Anti-Patterns'
+    url: https://opencs.aalto.fi/en/courses/databases/part-5/10-design-patterns-and-anti-patterns
+    accessed: "2026-12-25"
+    license: All rights reserved
+  - id: aalto-denormalization
+    publisher: Aalto University
+    title: 'Aalto OpenCS, Databases: Denormalization as a Deliberate Trade-Off'
+    url: https://opencs.aalto.fi/en/courses/databases/part-8/5-denormalization-as-a-deliberate-trade-off
+    accessed: "2026-12-25"
+    license: All rights reserved
+  - id: adobe-order-items
+    publisher: Adobe
+    title: 'Commerce Intelligence User Guide: sales_order_item Table'
+    url: https://experienceleague.adobe.com/en/docs/commerce-business-intelligence/mbi/analyze/tables/sales-flat-order-item-table
+    accessed: "2026-12-25"
+    license: All rights reserved
+  - id: pg-index-types
+    publisher: PostgreSQL Global Development Group
+    title: 'PostgreSQL Documentation: 11.2 Index Types'
+    url: https://www.postgresql.org/docs/current/indexes-types.html#INDEXES-TYPES-BTREE
+    accessed: "2026-12-24"
+    license: PostgreSQL License
+    section: "11.2.1 B-Tree"
+  - id: pg-pattern-matching
+    publisher: PostgreSQL Global Development Group
+    title: 'PostgreSQL Documentation: 9.7 Pattern Matching'
+    url: https://www.postgresql.org/docs/current/functions-matching.html#FUNCTIONS-LIKE
+    accessed: "2026-12-25"
+    license: PostgreSQL License
+    section: "9.7.1 LIKE"
 ---
 
 # Normalization (1NF-3NF) and ERDs
 
 ## In plain words
 
-Normalization organizes columns into linked tables so each independent fact is stored in one table rather than repeated across rows. First Normal Form requires atomic cell values, Second Normal Form removes partial dependencies on composite keys, and Third Normal Form removes transitive dependencies through non-key columns, modeled visually with entity-relationship diagrams. [src:pg-ddl] [src:pg-fk]
+Normalization organizes columns into linked tables so each independent fact is stored in one table rather than repeated across rows. First Normal Form requires atomic cell values, Second Normal Form removes partial dependencies on composite keys, and Third Normal Form removes transitive dependencies through non-key columns, modeled visually with entity-relationship diagrams. [src:aalto-normalization] [src:aalto-er-diagrams]
 
 ## Picture
 
@@ -69,13 +107,13 @@ drawing:
 
 ## Why it works
 
-Storing customer addresses, product names, and comma-separated item lists in a single flat table produces three structural anomalies: changing a product's price requires editing every order row that repeats it (update anomaly), inserting a new product requires a matching order row (insertion anomaly), and deleting the last order removes the product record (deletion anomaly). [src:pg-fk]
+Storing customer addresses, product names, and comma-separated item lists in a single flat table produces three structural anomalies: changing a product's price requires editing every order row that repeats it (update anomaly), inserting a new product requires a matching order row (insertion anomaly), and deleting the last order removes the product record (deletion anomaly). [src:aalto-normalization]
 
-Each normal form sets a structural rule: 1NF stores one atomic value per cell (no comma-separated lists); 2NF requires every non-key attribute in a composite-key table to depend on the whole key rather than only part of it; and 3NF requires non-key attributes to depend directly on a candidate key rather than transitively through another non-key column. [src:pg-ddl]
+Each normal form sets a structural rule: 1NF stores one atomic value per cell (no comma-separated lists); 2NF requires every non-key attribute in a composite-key table to depend on the whole key rather than only part of it; and 3NF requires non-key attributes to depend directly on a candidate key rather than transitively through another non-key column. [src:aalto-normalization]
 
 ## The rule
 
-Model each distinct entity as its own table, store one atomic value per cell (1NF), remove partial dependencies on composite keys (2NF) and transitive dependencies between non-key columns (3NF), and resolve every many-to-many relationship with a junction table holding both foreign keys. [src:pg-ddl] [src:pg-fk]
+Model each distinct entity as its own table, store one atomic value per cell (1NF), remove partial dependencies on composite keys (2NF) and transitive dependencies between non-key columns (3NF), and resolve every many-to-many relationship with a junction table holding both foreign keys. [src:aalto-normalization] [src:pg-fk]
 
 ## How to do it
 
@@ -100,14 +138,19 @@ Model each distinct entity as its own table, store one atomic value per cell (1N
       title TEXT NOT NULL
     );
     CREATE TABLE enrollments (
-      student_id INTEGER NOT NULL REFERENCES students(id),
-      course_id INTEGER NOT NULL REFERENCES courses(id),
+      student_id INTEGER NOT NULL
+        REFERENCES students(id) ON DELETE RESTRICT,
+      course_id INTEGER NOT NULL
+        REFERENCES courses(id) ON DELETE RESTRICT,
       grade TEXT NOT NULL,
       PRIMARY KEY (student_id, course_id)
     );
-    INSERT INTO students VALUES (1, 'Ana'), (2, 'Ben');
-    INSERT INTO courses VALUES (101, 'SQL'), (102, 'Python');
-    INSERT INTO enrollments VALUES (1, 101, 'A'), (1, 102, 'B'), (2, 101, 'A');
+    INSERT INTO students (id, name) VALUES (1, 'Ana'), (2, 'Ben');
+    INSERT INTO courses (id, title) VALUES (101, 'SQL'), (102, 'Python');
+    INSERT INTO enrollments (student_id, course_id, grade) VALUES
+      (1, 101, 'A'),
+      (1, 102, 'B'),
+      (2, 101, 'A');
 
     SELECT s.name, c.title, e.grade
     FROM enrollments AS e
@@ -116,24 +159,34 @@ Model each distinct entity as its own table, store one atomic value per cell (1N
     ORDER BY s.id, c.id;
   stdin: ""
   output: "name | title  | grade\n-----+--------+------\nAna  | SQL    | A    \nAna  | Python | B    \nBen  | SQL    | A    \n"
-  text: Each student and course is stored once, `grade` depends on the whole `(student_id, course_id)` composite key (2NF), and the composite primary key rejects duplicate enrollments. [src:pg-fk]
+  text: Each student and course is stored once, `grade` depends on the whole `(student_id, course_id)` composite key (2NF), and the composite primary key rejects duplicate enrollments. [src:aalto-normalization] [src:pg-fk]
 - id: sql/schema-design-and-data-modification/normalization-and-erd-modeling/third-normal-form-products
   title: Separate products from order_items so unit_price lives in one row
   code: |-
     PRAGMA foreign_keys = ON;
     CREATE TABLE products (
-      sku TEXT PRIMARY KEY,
+      sku TEXT NOT NULL PRIMARY KEY,
       title TEXT NOT NULL,
       unit_price INTEGER NOT NULL
     );
     CREATE TABLE order_items (
       order_id INTEGER NOT NULL,
-      sku TEXT NOT NULL REFERENCES products(sku),
+      sku TEXT NOT NULL
+        REFERENCES products(sku) ON DELETE RESTRICT,
       qty INTEGER NOT NULL CHECK (qty > 0),
       PRIMARY KEY (order_id, sku)
     );
-    INSERT INTO products VALUES ('MUG-1', 'Camp Mug', 12), ('BAG-2', 'Field Bag', 25);
-    INSERT INTO order_items VALUES (501, 'MUG-1', 2), (501, 'BAG-2', 1), (502, 'MUG-1', 3);
+    INSERT INTO products (sku, title, unit_price) VALUES
+      ('MUG-1', 'Camp Mug', 12),
+      ('BAG-2', 'Field Bag', 25);
+    INSERT INTO order_items (order_id, sku, qty) VALUES
+      (501, 'MUG-1', 2),
+      (501, 'BAG-2', 1),
+      (502, 'MUG-1', 3);
+
+    SELECT sku, unit_price
+    FROM products
+    WHERE sku = 'MUG-1';
 
     UPDATE products SET unit_price = 14 WHERE sku = 'MUG-1';
 
@@ -142,14 +195,14 @@ Model each distinct entity as its own table, store one atomic value per cell (1N
     INNER JOIN products AS p ON p.sku = o.sku
     ORDER BY o.order_id, o.sku;
   stdin: ""
-  output: "order_id | title     | qty | subtotal\n---------+-----------+-----+---------\n501      | Field Bag | 1   | 25      \n501      | Camp Mug  | 2   | 28      \n502      | Camp Mug  | 3   | 42      \n"
-  text: Because `unit_price` is stored once in `products`, updating `MUG-1` changes the joined `subtotal` for both order 501 and order 502 from a single `UPDATE`. (When historical invoice prices must freeze at purchase time, store `paid_unit_price` as a column on `order_items` itself.) [src:pg-ddl]
+  output: "sku   | unit_price\n------+-----------\nMUG-1 | 12        \n\norder_id | title     | qty | subtotal\n---------+-----------+-----+---------\n501      | Field Bag | 1   | 25      \n501      | Camp Mug  | 2   | 28      \n502      | Camp Mug  | 3   | 42      \n"
+  text: The first `SELECT` previews the row to change. Because `unit_price` is stored once in `products`, updating `MUG-1` changes the joined `subtotal` for both order 501 and order 502 from a single `UPDATE`. [src:aalto-normalization] (When historical invoice prices must freeze at purchase time, store `paid_unit_price` as a column on `order_items` itself.) [src:aalto-denormalization] [src:adobe-order-items]
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Normalizing an order sheet for 1NF and 2NF, plus a separate employee-department example for 3NF [src:pg-ddl]
+caption: Normalizing an order sheet for 1NF and 2NF, plus a separate employee-department example for 3NF
 columns:
 - Normal form
 - Problem spotted
@@ -174,7 +227,7 @@ rows:
 
 ## The trap
 
-Storing a comma-separated list of IDs or tags in one text column (breaking 1NF) prevents foreign keys, breaks index lookups, and forces brittle `LIKE '%id%'` queries that accidentally match `'12'` inside `'120'`. Always put multi-valued attributes into a normalized child or junction table. [src:pg-fk]
+Storing a comma-separated list of IDs or tags in one text column (breaking 1NF) [src:aalto-normalization] prevents a foreign key on each item, keeps an ordinary index from finding one item in the list, and invites `LIKE '%12%'` searches that also match `'120'`. [src:aalto-anti-patterns] [src:pg-index-types] [src:pg-pattern-matching] Always put multi-valued attributes into a normalized child or junction table. [src:aalto-anti-patterns]
 
 ## Quick checks
 
@@ -183,10 +236,10 @@ Storing a comma-separated list of IDs or tags in one text column (breaking 1NF) 
   q: A `books` table has a single `authors` column holding `'Ana Li, Ben Cho'`. Which normal form does this violate first?
   a: First Normal Form (1NF).
   why: "1NF requires each table cell to hold one atomic value rather than a repeating comma-separated list."
-  cite: pg-ddl
+  cite: aalto-normalization
 - id: sql/schema-design-and-data-modification/normalization-and-erd-modeling/qc-3nf-transitive
   q: In `employees(emp_id, dept_id, dept_building)` where `emp_id` is the sole candidate key, multiple employees can share a `dept_id` (so `dept_id` is not a superkey), and `dept_id` determines `dept_building`, which normal form is violated?
   a: Third Normal Form (3NF).
   why: Because emp_id is the only candidate key and dept_id is a non-key attribute, dept_building depends transitively on emp_id through dept_id; moving dept_building into a departments table removes the transitive dependency.
-  cite: pg-fk
+  cite: aalto-normalization
 ```

@@ -28,11 +28,11 @@ quarry:
     url: https://docs.python.org/3.13/tutorial/classes.html#method-objects
     accessed: "2026-12-05"
     license: Python Software Foundation License Version 2
-  - id: psf-random-remarks
+  - id: psf-class-instances
     publisher: Python Software Foundation
-    title: Python 3.13 Tutorial, 9.4 Random Remarks
-    url: https://docs.python.org/3.13/tutorial/classes.html#random-remarks
-    accessed: "2026-12-05"
+    title: Python 3.13 Language Reference, 3.2.11 Class instances
+    url: https://docs.python.org/3.13/reference/datamodel.html#id4
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
   - id: psf-text
     publisher: Python Software Foundation
@@ -46,11 +46,11 @@ quarry:
     url: https://docs.python.org/3.13/reference/expressions.html#calls
     accessed: "2026-12-05"
     license: Python Software Foundation License Version 2
-  - id: psf-print
+  - id: psf-first-steps
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Functions: print'
-    url: https://docs.python.org/3.13/library/functions.html#print
-    accessed: "2026-12-05"
+    title: Python 3.13 Tutorial, 3.2 First Steps Towards Programming
+    url: https://docs.python.org/3.13/tutorial/introduction.html#first-steps-towards-programming
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
 ---
 
@@ -62,13 +62,13 @@ A herb packet keeps the seed packet's layout but prints its own description.
 
 A derived class can **override** a method by defining one of the same name: for a Herb object, Herb's `describe` is found first and runs instead of Seed's. [src:psf-inheritance] The override can still use the base method by calling it through the base class, as in `Seed.describe(self)`. [src:psf-inheritance]
 
-Remember one sentence: after the object's own attributes, its class is searched before the base class, so the derived class's version wins. [src:psf-random-remarks] [src:psf-inheritance] To look it up, see section 9.5 of the Python 3.13 tutorial, Inheritance. [src:psf-inheritance]
+Remember one sentence: after the object's own attributes, its class is searched before the base class, so the derived class's version wins. [src:psf-class-instances] [src:psf-inheritance] To look it up, see section 9.5 of the Python 3.13 tutorial, Inheritance. [src:psf-inheritance]
 
 ## Picture
 
 ```quarry-visual
-caption: Which describe runs for a Seed object k and a Herb object b [src:psf-inheritance]
-alt: A table of two calls. k.describe on a Seed object runs Seed's describe. b.describe on a Herb object runs Herb's describe, which overrides Seed's. The second row is marked. [src:psf-inheritance]
+caption: Which describe runs for a Seed object k and a Herb object b
+alt: A table of two calls. k.describe on a Seed object runs Seed's describe. b.describe on a Herb object runs Herb's describe, which overrides Seed's. The second row is marked.
 drawing:
   kind: value_rows
   params:
@@ -82,14 +82,14 @@ drawing:
       - Herb.describe
     focus:
     - 2
-  alt: A table of two calls. k.describe on a Seed object runs Seed's describe. b.describe on a Herb object runs Herb's describe, which overrides Seed's. The second row is marked. [src:psf-inheritance]
+  alt: A table of two calls. k.describe on a Seed object runs Seed's describe. b.describe on a Herb object runs Herb's describe, which overrides Seed's. The second row is marked.
 ```
 
 ![A table of two calls. k.describe on a Seed object runs Seed's describe. b.describe on a Herb object runs Herb's describe, which overrides Seed's. The second row is marked.](./assets/diagrams/override-a-method-picture-1.svg)
 
 ## Why it works
 
-When the object has no attribute of that name, a method call searches the object's class and goes to the base class only when the name is not found there, so the derived class's definition is the one used. [src:psf-random-remarks] [src:psf-inheritance]
+When the object has no attribute of that name, a method call searches the object's class and goes to the base class only when the name is not found there, so the derived class's definition is the one used. [src:psf-class-instances] [src:psf-inheritance]
 
 This holds inside the base class too: when Seed's `tag` calls `self.describe()` on a Herb object, the object has no `describe` of its own, so the search goes on to Herb and runs Herb's `describe`. [src:psf-inheritance] Calling `Seed.describe(self)` names the base class directly, so it runs Seed's version and lets the override extend it. [src:psf-inheritance] [src:psf-method-objects]
 
@@ -101,7 +101,7 @@ A method defined in the derived class overrides the base class's method of the s
 
 1. In the derived class, write a `def` with the same name as the base method. [src:psf-inheritance]
 2. To build on the base version, call it as `Seed.describe(self)` and use what it returns. [src:psf-inheritance]
-3. To predict a call, look on the object, then in its class, then in the base class. [src:psf-random-remarks] [src:psf-inheritance]
+3. To predict a call, look on the object, then in its class, then in the base class. [src:psf-class-instances] [src:psf-inheritance]
 
 ## Worked example
 
@@ -183,7 +183,7 @@ A method defined in the derived class overrides the base class's method of the s
 ## Trace
 
 ```quarry-trace
-caption: Trace the base class calls the override program [src:psf-inheritance]
+caption: Trace the base class calls the override program
 columns:
 - Line
 - Runs
@@ -193,7 +193,7 @@ rows:
   - '`print(kale.tag())`'
   - Seed.tag, then Seed.describe
   - '[kale seed]'
-  text: kale is a Seed, so both names are found in Seed. [src:psf-inheritance]
+  text: kale is a Seed, so both names are found in Seed. [src:psf-method-objects]
 - cells:
   - '`basil.tag()`'
   - Seed.tag
@@ -208,7 +208,7 @@ rows:
   - '`print(basil.tag())`'
   - Seed.tag, then print
   - '[basil herb]'
-  text: Seed.tag resumes and adds the brackets, and print writes the line. [src:psf-text] [src:psf-print]
+  text: Seed.tag resumes and adds the brackets, and print writes the line. [src:psf-text] [src:psf-first-steps]
 ```
 
 ## The trap

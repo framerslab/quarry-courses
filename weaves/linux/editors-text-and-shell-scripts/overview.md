@@ -33,7 +33,7 @@ Edit configuration files with vim and nano, control exported environment variabl
 ```quarry-vocab
 - id: modal-editor
   term: modal editor
-  plain: A text editor such as vim where keystrokes mean navigation or commands in Normal mode and literal text only in Insert mode.
+  plain: A text editor such as vim where keystrokes are navigation or commands in Normal mode and become typed text in modes such as Insert mode.
 - id: environment-variable
   term: environment variable
   plain: A key-value setting marked with export so child processes inherit it from the shell, such as PATH, EDITOR, or LANG.
@@ -45,5 +45,5 @@ Edit configuration files with vim and nano, control exported environment variabl
   plain: A non-interactive filter such as sed or awk that transforms text line by line from stdin or files onto stdout.
 - id: strict-mode
   term: Bash strict mode
-  plain: Enabling set -euo pipefail in a Bash script so unhandled command failures, unset variables, and failed pipeline stages stop execution.
+  plain: Enabling set -euo pipefail in a Bash script so that most unhandled command failures, unset variables, and failed pipeline stages stop execution.
 ```

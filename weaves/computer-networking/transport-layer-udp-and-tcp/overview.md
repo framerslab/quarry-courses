@@ -42,14 +42,14 @@ Multiplex application processes using ports, weigh UDP's minimal framing against
   plain: A bounded range of unacknowledged sequence numbers a sender may keep in flight simultaneously to pipeline packets across the network.
 - id: three-way-handshake
   term: three-way handshake
-  plain: TCP's SYN, SYN-ACK, ACK exchange that synchronizes initial sequence numbers and verifies bidirectional reachability before data flows.
+  plain: TCP's SYN, SYN-ACK, ACK exchange, in which each side has its initial sequence number acknowledged by the other.
 - id: rwnd
   term: receive window (rwnd)
-  plain: The free receive-buffer space a TCP receiver advertises in every header so the sender does not overflow the receiver's memory.
+  plain: The amount of further data a TCP receiver announces in each header that it is ready to accept, so the sender does not overflow the receiver's buffer.
 - id: cwnd
   term: congestion window (cwnd)
-  plain: The sender-side limit on unacknowledged bytes in flight, adjusted dynamically in response to ACKs and loss to respond to shared-link congestion.
+  plain: The sender-side limit on unacknowledged bytes in flight, raised as ACKs arrive and cut on signs of congestion.
 - id: aimd
   term: AIMD
-  plain: 'Additive Increase, Multiplicative Decrease: growing cwnd linearly by about 1 MSS per RTT during congestion avoidance and halving it on congestion.'
+  plain: 'Additive increase, multiplicative decrease: growing cwnd by at most about 1 MSS per RTT while no congestion shows, and cutting it by a factor when it does.'
 ```

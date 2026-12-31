@@ -36,7 +36,7 @@ Trace how packet switching shares links through layered encapsulation, compute e
   plain: Splitting messages into discrete chunks that share network links on demand instead of reserving a fixed circuit.
 - id: encapsulation
   term: encapsulation
-  plain: Wrapping an upper-layer message inside a lower-layer header (and optional trailer) as data moves down the protocol stack.
+  plain: Carrying an upper-layer message as the payload of a lower-layer unit, behind that layer's header (and before a trailer where the layer has one), as data moves down the protocol stack.
 - id: transmission-delay
   term: transmission delay
   plain: The time a sender needs to push all L bits of a packet onto a link of rate R, equal to L divided by R.
@@ -45,11 +45,11 @@ Trace how packet switching shares links through layered encapsulation, compute e
   plain: The time a signal takes to travel physical distance d across a medium at propagation speed s, equal to d divided by s.
 - id: bandwidth-delay-product
   term: bandwidth-delay product
-  plain: The product of link rate and round-trip time (R times RTT), measuring how many bits can be in flight simultaneously.
+  plain: 'The product of link rate and round-trip time (R times RTT): the amount of data that must be in flight to keep the path full.'
 - id: dns-resolver
   term: recursive resolver
   plain: A DNS server that queries root, top-level domain, and authoritative servers on a client's behalf and caches the answer.
 - id: socket
   term: socket
-  plain: An operating-system endpoint pairing an IP address, protocol, and port number so application code can send and receive data.
+  plain: An operating-system endpoint through which application code sends and receives data; it has an IP address and port once it is bound or connected.
 ```

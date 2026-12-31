@@ -23,20 +23,52 @@ quarry:
     accessed: "2026-12-09"
   - id: ts-everyday
     publisher: Microsoft
-    title: 'TypeScript Handbook: Everyday Types and Narrowing'
+    title: 'TypeScript Handbook: Everyday Types'
     url: https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
-    accessed: "2026-12-09"
+    accessed: "2026-12-23"
+    license: All rights reserved
+  - id: ts-new-programmer
+    publisher: Microsoft
+    title: 'TypeScript Handbook: TypeScript for the New Programmer'
+    url: https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: ts-narrowing
+    publisher: Microsoft
+    title: 'TypeScript Handbook: Narrowing'
+    url: https://www.typescriptlang.org/docs/handbook/2/narrowing.html
+    accessed: "2026-12-23"
+    license: All rights reserved
+  - id: ts-functions
+    publisher: Microsoft
+    title: 'TypeScript Handbook: More on Functions'
+    url: https://www.typescriptlang.org/docs/handbook/2/functions.html#unknown
+    accessed: "2026-12-23"
+    license: All rights reserved
+    section: unknown
+  - id: ts-dom
+    publisher: Microsoft
+    title: 'TypeScript Handbook: DOM Manipulation'
+    url: https://www.typescriptlang.org/docs/handbook/dom-manipulation.html
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: ts-modules-theory
+    publisher: Microsoft
+    title: 'TypeScript Handbook: Modules - Theory'
+    url: https://www.typescriptlang.org/docs/handbook/modules/theory.html
+    accessed: "2026-12-23"
+    license: All rights reserved
 ---
 
 # Static types with TypeScript
 
 ## In plain words
 
-TypeScript adds static type annotations (primitive types, interfaces, unions, and typed function signatures) on top of standard JavaScript syntax. A type checker verifies values against those annotations before code runs, reporting mismatched property names, nullable accesses, or incompatible argument types, and then erases the annotations to emit plain JavaScript. [src:ts-handbook] [src:ts-everyday]
+TypeScript adds static type annotations (primitive types, interfaces, unions, and typed function signatures) on top of standard JavaScript syntax. A type checker verifies values against those annotations before code runs, reporting mismatched property names, nullable accesses, or incompatible argument types, and then erases the annotations to emit plain JavaScript. [src:ts-new-programmer] [src:ts-everyday]
 
-Annotate function parameters and return values with colons, for example `function total(price: number, qty: number): number`, and describe object shapes with `interface` or `type` aliases. Union types such as `string | null` or discriminated unions like `{ ok: true; value: number } | { ok: false; error: string }` require narrowing each branch before accessing branch-specific fields. Under strict null checking (`strictNullChecks`, included in `strict`), accessing a method on `value: string | null` fails at compile time until you guard against `null` with `if (value !== null)` (or return early on `if (value === null)`), narrowing `value` to `string`. [src:ts-everyday]
+Annotate function parameters and return values with colons, for example `function total(price: number, qty: number): number`, and describe object shapes with `interface` or `type` aliases. [src:ts-everyday] Union types such as `string | null` or discriminated unions like `{ ok: true; value: number } | { ok: false; error: string }` require narrowing each branch before accessing branch-specific fields. [src:ts-everyday] [src:ts-narrowing] Under strict null checking (`strictNullChecks`, included in `strict`), accessing a method on `value: string | null` fails at compile time until you guard against `null` with `if (value !== null)` (or return early on `if (value === null)`), narrowing `value` to `string`. [src:ts-handbook] [src:ts-everyday] [src:ts-narrowing]
 
-Because TypeScript performs structural type checking at compile time and erases types from the emitted JavaScript, type annotations do not perform runtime validation on external JSON or user input. TypeScript emits JavaScript even when type errors are reported unless `noEmitOnError` is enabled or the build pipeline stops on compiler diagnostics. [src:ts-handbook]
+Because TypeScript performs structural type checking at compile time and erases types from the emitted JavaScript, type annotations do not perform runtime validation on external JSON or user input. [src:ts-everyday] [src:ts-new-programmer] By default, TypeScript emits JavaScript even when type errors are reported; `noEmitOnError` stops that. [src:ts-handbook]
 
 ## Picture
 
@@ -62,17 +94,17 @@ drawing:
 
 ## Why it works
 
-TypeScript checks annotated property names, function arguments, and nullable unions (such as `Element | null` from `querySelector`) across files before execution, reporting type mismatches as compiler diagnostics. [src:ts-handbook] [src:ts-everyday]
+TypeScript checks annotated property names, function arguments, and nullable unions (such as `Element | null` from `querySelector`) across files before execution, reporting type mismatches as compiler diagnostics. [src:ts-handbook] [src:ts-dom] [src:ts-modules-theory]
 
 ## The rule
 
-Enable `strict` mode in TypeScript (and `noEmitOnError` when type errors should block output), narrow union types with `if` or `typeof` checks before reading specific fields, avoid `any`, and validate untrusted runtime data at API boundaries because types disappear after compilation. [src:ts-handbook] [src:ts-everyday]
+Turn on `strict`, narrow a union before you read a field that only some members have, and avoid `any`. Validate untrusted data at runtime, because types disappear after compilation. [src:ts-handbook] [src:ts-everyday]
 
 ## How to do it
 
 1. Annotate function parameters and public object shapes (`interface Item { name: string; price: number }`) while letting TypeScript infer local variables.
 2. Model fallible operations with a discriminated union such as `type Result = { ok: true; value: number } | { ok: false; error: string }`.
-3. Narrow a discriminated union with `if (result.ok)` so TypeScript knows `result.value` exists in the true branch and `result.error` exists in the else branch, and narrow a nullable union like `string | null` with `if (value !== null)` (or an early return on `if (value === null)`) before calling string methods. [src:ts-everyday]
+3. Narrow a discriminated union with `if (result.ok)` so TypeScript knows `result.value` exists in the true branch and `result.error` exists in the else branch, and narrow a nullable union like `string | null` with `if (value !== null)` (or an early return on `if (value === null)`) before calling string methods. [src:ts-narrowing] [src:ts-everyday]
 4. Treat decoded JSON from `fetch` or `localStorage` as `unknown` and validate its shape at runtime before reading its fields.
 
 ## Worked example
@@ -95,13 +127,13 @@ Enable `strict` mode in TypeScript (and `noEmitOnError` when type errors should 
   output: |
     total=42
     error=empty cart
-  text: 'In TypeScript source, annotating `result: Result` checks at compile time that `result.value` is read only when `result.ok` is `true` and `result.error` only when `result.ok` is `false`. After type erasure, only the runtime JavaScript above executes. [src:ts-everyday]'
+  text: 'In TypeScript source, annotating `result: Result` checks at compile time that `result.value` is read only when `result.ok` is `true` and `result.error` only when `result.ok` is `false`. [src:ts-narrowing] After type erasure, only the runtime JavaScript above executes. [src:ts-handbook]'
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Trace compile-time narrowing alongside emitted runtime execution for both branches of formatResult [src:ts-everyday]
+caption: Trace compile-time narrowing alongside emitted runtime execution for both branches of formatResult
 columns:
 - Input / Branch
 - Narrowed TS type
@@ -113,18 +145,18 @@ rows:
   - '{ ok: true; value: number }'
   - '`total=${result.value}`'
   - '"total=42"'
-  text: TypeScript permits result.value here and forbids result.error; with result.value equal to 42, the expression produces "total=42". [src:ts-everyday]
+  text: TypeScript permits result.value here and forbids result.error; with result.value equal to 42, the expression produces "total=42". [src:ts-narrowing]
 - cells:
   - '{ ok: false, error: "empty cart" } (result.ok === false)'
   - '{ ok: false; error: string }'
   - '`error=${result.error}`'
   - '"error=empty cart"'
-  text: TypeScript narrows to the error branch and permits result.error; with result.error equal to "empty cart", the expression produces "error=empty cart". [src:ts-everyday]
+  text: TypeScript narrows to the error branch and permits result.error; with result.error equal to "empty cart", the expression produces "error=empty cart". [src:ts-narrowing]
 ```
 
 ## The trap
 
-Writing `const data = (await res.json()) as User;` asserts a type without checking any field at runtime: if the server returns `{}` instead of a `User`, the code compiles without type errors and fails at runtime. Prefer `unknown` plus a runtime type guard, and avoid silencing diagnostics with `any`. [src:ts-everyday]
+Writing `const data = (await res.json()) as User;` asserts a type without checking any field at runtime: if the server returns `{}` instead of a `User`, the code compiles without type errors, the wrong assertion raises no exception at runtime, and each missing field reads as `undefined`. [src:ts-everyday] [src:ts-handbook] Prefer `unknown` plus a runtime type guard, and avoid silencing diagnostics with `any`. [src:ts-functions] [src:ts-narrowing] [src:ts-everyday]
 
 ## Quick checks
 
@@ -132,7 +164,7 @@ Writing `const data = (await res.json()) as User;` asserts a type without checki
 - id: javascript/asynchronous-javascript-and-modules/static-types-with-typescript-intro/qc-type-erasure
   q: 'If a TypeScript function has signature `function double(n: number): number`, does TypeScript automatically throw a `TypeError` at runtime when untrusted JSON passes a string?'
   a: No; TypeScript erases type annotations before JavaScript runs, so runtime checks must validate untrusted data.
-  why: TypeScript checks types statically at compile time and emits plain JavaScript with no hidden runtime type checks.
+  why: The string reaches the function unchecked. With a body of `n * 2`, the string `"4"` quietly gives 8 and `"tea"` gives `NaN`.
   cite: ts-handbook
 - id: javascript/asynchronous-javascript-and-modules/static-types-with-typescript-intro/qc-narrowing
   q: 'Given `value: string | null`, why does `value.toUpperCase()` produce a compile error in strict TypeScript, and how do you fix it?'

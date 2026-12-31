@@ -28,27 +28,112 @@ quarry:
     accessed: "2026-12-09"
   - id: aws-well-architected
     publisher: Amazon Web Services
-    title: 'AWS Well-Architected Framework: Disaster Recovery and Backup Testing'
-    url: https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html
-    accessed: "2026-12-09"
+    title: 'AWS Well-Architected Framework: REL13-BP01 Define recovery objectives for downtime and data loss'
+    url: https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp01.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: aws-backup-recovery-tests
+    publisher: Amazon Web Services
+    title: 'AWS Well-Architected Framework: REL09-BP04 Perform periodic recovery of the data to verify backup integrity and processes'
+    url: https://docs.aws.amazon.com/wellarchitected/latest/framework/rel09-bp04.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: aws-restore-testing
+    publisher: Amazon Web Services
+    title: 'AWS Backup Developer Guide: Restore testing'
+    url: https://docs.aws.amazon.com/aws-backup/latest/devguide/restore-testing.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: aws-chaos-engineering
+    publisher: Amazon Web Services
+    title: 'AWS Well-Architected Framework: REL12-BP04 Test resilience using chaos engineering'
+    url: https://docs.aws.amazon.com/wellarchitected/latest/framework/rel12-bp04.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: azure-disaster-recovery
+    publisher: Microsoft
+    title: 'Azure Well-Architected Framework: Develop a disaster recovery plan for multi-region deployments'
+    url: https://learn.microsoft.com/en-us/azure/well-architected/design-guides/disaster-recovery
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: google-sre-embracing-risk
+    publisher: Google / O'Reilly Media
+    title: 'Site Reliability Engineering, chapter 3: Embracing Risk'
+    url: https://sre.google/sre-book/embracing-risk/
+    accessed: "2026-12-24"
+    license: CC BY-NC-ND 4.0
+  - id: google-sre-toil
+    publisher: Google / O'Reilly Media
+    title: 'Site Reliability Engineering, chapter 5: Eliminating Toil'
+    url: https://sre.google/sre-book/eliminating-toil/
+    accessed: "2026-12-24"
+    license: CC BY-NC-ND 4.0
+  - id: google-sre-availability-table
+    publisher: Google / O'Reilly Media
+    title: 'Site Reliability Engineering, appendix A: Availability Table'
+    url: https://sre.google/sre-book/availability-table/
+    accessed: "2026-12-24"
+    license: CC BY-NC-ND 4.0
+  - id: google-sre-implementing-slos
+    publisher: Google / O'Reilly Media
+    title: 'The Site Reliability Workbook, chapter 2: Implementing SLOs'
+    url: https://sre.google/workbook/implementing-slos/
+    accessed: "2026-12-24"
+    license: CC BY-NC-ND 4.0
+  - id: google-sre-alerting-on-slos
+    publisher: Google / O'Reilly Media
+    title: 'The Site Reliability Workbook, chapter 5: Alerting on SLOs'
+    url: https://sre.google/workbook/alerting-on-slos/
+    accessed: "2026-12-24"
+    license: CC BY-NC-ND 4.0
+  - id: google-sre-incident-response
+    publisher: Google / O'Reilly Media
+    title: 'The Site Reliability Workbook, chapter 9: Incident Response'
+    url: https://sre.google/workbook/incident-response/
+    accessed: "2026-12-24"
+    license: CC BY-NC-ND 4.0
+  - id: google-sre-workbook-postmortem
+    publisher: Google / O'Reilly Media
+    title: 'The Site Reliability Workbook, chapter 10: Postmortem Culture: Learning from Failure'
+    url: https://sre.google/workbook/postmortem-culture/
+    accessed: "2026-12-24"
+    license: CC BY-NC-ND 4.0
+  - id: gcp-slo-concepts
+    publisher: Google Cloud
+    title: 'Google Cloud Observability documentation: Concepts in service monitoring'
+    url: https://docs.cloud.google.com/stackdriver/docs/solutions/slo-monitoring
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+  - id: gcp-setting-slos
+    publisher: Google Cloud
+    title: 'Google Cloud Blog: Setting SLOs: a step-by-step guide'
+    url: https://cloud.google.com/blog/products/management-tools/practical-guide-to-setting-slos
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: atlassian-postmortem
+    publisher: Atlassian
+    title: 'Atlassian: Incident Postmortem: Process and Best Practices'
+    url: https://www.atlassian.com/incident-management/postmortem
+    accessed: "2026-12-24"
+    license: All rights reserved
 ---
 
 # SLOs, error budgets and incidents
 
 ## In plain words
 
-Site Reliability Engineering turns reliability into a measurable engineering budget using SLIs (measured ratios), SLOs (internal targets), and error budgets (100 percent minus the SLO), paired with toil tracking, structured incident command, blameless postmortems, chaos drills, and regularly tested backups meeting explicit RTO and RPO targets. [src:google-sre-slo] [src:google-sre-postmortem]
+Site Reliability Engineering turns reliability into a measurable engineering budget using SLIs (measured indicators), SLOs (internal targets), and error budgets (100 percent minus the SLO), [src:google-sre-implementing-slos] [src:google-sre-slo] paired with toil tracking, [src:google-sre-toil] structured incident command, [src:google-sre-incident-response] blameless postmortems, [src:google-sre-postmortem] chaos drills, [src:aws-chaos-engineering] and regularly tested backups meeting explicit RTO and RPO targets. [src:aws-backup-recovery-tests]
 
-An SLI turns raw golden-signal telemetry into a user-facing ratio of good events over valid events, and multi-window burn-rate alerts page when error consumption crosses a configured burn-rate threshold. In a 30-day window (43,200 minutes), a 99.9 percent availability SLO allows 43.2 minutes of error budget, whereas 99.95 percent cuts the budget in half to 21.6 minutes. An SLA is an external legal contract setting contractual service commitments (and sometimes remedies if missed), typically looser than the internal SLO so the internal budget triggers engineering action before contractual thresholds are reached. When a service exhausts its monthly error budget, teams pause risky feature rollouts and invest sprint capacity in reliability, rollbacks, and backup restore drills. [src:google-sre-slo]
+An SLI turns raw golden-signal telemetry into a user-facing measurement, often the ratio of good events to valid events, and multi-window burn-rate alerts page when error consumption crosses a configured burn-rate threshold. [src:gcp-setting-slos] [src:google-sre-alerting-on-slos] In a 30-day window (43,200 minutes), an availability SLO that counts time up allows 43.2 minutes of downtime at 99.9 percent, whereas 99.95 percent cuts that budget in half to 21.6 minutes. [src:google-sre-availability-table] [src:gcp-slo-concepts] An SLA is an agreement with the service's users, often a contract with customers, that sets commitments and sometimes remedies if they are missed. It is typically looser than the internal SLO, so the internal budget triggers engineering action before the SLA is broken. [src:google-sre-slo] [src:gcp-slo-concepts] When a service has used up its error budget, a typical policy pauses risky feature rollouts and puts engineering time into reliability. [src:google-sre-embracing-risk] [src:google-sre-implementing-slos]
 
-During major outages, an incident commander coordinates triage and user communications while technical responders mitigate first and diagnose second. Afterward, teams commonly run a blameless postmortem that examines missing system guardrails rather than blaming individuals, recording concrete tracked action items with owners. Finally, backups are verified by testing restores on schedule against Recovery Point Objective (RPO: how far back in time the recovery point can be, representing the acceptable data-loss window) and Recovery Time Objective (RTO: maximum acceptable restore duration). [src:google-sre-postmortem] [src:aws-well-architected]
+During major outages, an incident commander coordinates triage and user communications while technical responders mitigate first and diagnose second. [src:google-sre-incident-response] Afterward, teams commonly run a blameless postmortem that examines missing system guardrails rather than blaming individuals, recording concrete tracked action items with owners. [src:google-sre-postmortem] [src:google-sre-workbook-postmortem] Finally, backups are verified by testing restores on schedule against Recovery Point Objective (RPO: how far back in time the recovery point can be, representing the acceptable data-loss window) and Recovery Time Objective (RTO: the longest acceptable time from the interruption until service is back). [src:aws-backup-recovery-tests] [src:aws-well-architected]
 
 ## Picture
 
 ```quarry-visual
-caption: Raising the availability target from 99.9 percent to 99.95 percent halves the 30-day error budget from 43.2 to 21.6 minutes (without adding another consecutive nine). [src:google-sre-slo]
-alt: 'Bar chart of 30-day error budget in minutes by SLO target: 99% gives 432 minutes, 99.5% gives 216 minutes, 99.9% gives 43.2 minutes, and 99.95% gives 21.6 minutes. [src:google-sre-slo]'
-text: Setting an unnecessarily strict SLO shrinks the allowed error budget for deployments and experiments over the 30-day window. [src:google-sre-slo]
+caption: Raising a time-based availability target from 99.9 percent to 99.95 percent halves the 30-day error budget from 43.2 to 21.6 minutes (without adding another consecutive nine). [src:google-sre-availability-table] [src:google-sre-slo]
+alt: 'Bar chart of 30-day error budget in minutes by SLO target: 99% gives 432 minutes, 99.5% gives 216 minutes, 99.9% gives 43.2 minutes, and 99.95% gives 21.6 minutes. [src:google-sre-availability-table]'
+text: Setting an unnecessarily strict SLO shrinks the allowed error budget for deployments and experiments over the 30-day window. [src:google-sre-embracing-risk] [src:gcp-slo-concepts]
 drawing:
   kind: vega_lite
   params:
@@ -74,25 +159,25 @@ drawing:
           field: mins
           type: quantitative
           title: Budget (min)
-  alt: 'Bar chart showing 30-day error budgets in minutes: 99% is 432, 99.5% is 216, 99.9% is 43.2, and 99.95% is 21.6. [src:google-sre-slo]'
+  alt: 'Bar chart showing 30-day error budgets in minutes: 99% is 432, 99.5% is 216, 99.9% is 43.2, and 99.95% is 21.6. [src:google-sre-availability-table]'
 ```
 
 ![Bar chart showing 30-day error budgets in minutes: 99% is 432, 99.5% is 216, 99.9% is 43.2, and 99.95% is 21.6.](./assets/diagrams/slos-error-budgets-and-postmortems-picture-1.svg)
 
 ## Why it works
 
-Aiming for 100 percent reliability leaves zero error budget for deployments or maintenance, and tighter availability targets require progressively more redundancy and operational engineering. Blameless postmortems document system gaps for follow-up fixes, and scheduled restore drills test whether backup files, keys, and procedures can restore service within target windows. [src:google-sre-slo] [src:google-sre-postmortem]
+Aiming for 100 percent reliability leaves zero error budget for deployments or maintenance, [src:gcp-slo-concepts] and tighter availability targets require progressively more redundancy and operational engineering. [src:google-sre-embracing-risk] Blameless postmortems document system gaps for follow-up fixes, [src:google-sre-postmortem] and scheduled restore drills test whether backup files, keys, and procedures can restore service within target windows. [src:aws-backup-recovery-tests] [src:aws-restore-testing]
 
 ## The rule
 
-Define user-facing SLIs and realistic SLOs, tie release velocity to remaining error budget, run blameless postmortems that document systemic gaps, and verify backup restores regularly against explicit RTO and RPO targets. [src:google-sre-slo] [src:google-sre-postmortem]
+Define user-facing SLIs and realistic SLOs, [src:google-sre-slo] tie release velocity to remaining error budget, [src:google-sre-embracing-risk] run blameless postmortems that document systemic gaps, [src:google-sre-postmortem] and verify backup restores regularly against explicit RTO and RPO targets. [src:aws-backup-recovery-tests]
 
 ## How to do it
 
-1. Pick 2 to 3 user-facing SLIs (such as proportion of HTTP requests returning non-5xx at or below 250 ms) and set a realistic 30-day SLO tighter than any customer SLA. [src:google-sre-slo]
-2. Write an explicit error-budget policy agreed by engineering and product stating what pauses when remaining budget hits zero. [src:google-sre-slo]
-3. Assign an incident commander during severe outages to keep mitigation moving and publish clear status updates, then write a blameless postmortem within 48 hours. [src:google-sre-postmortem]
-4. Schedule automated quarterly backup restore drills and controlled fault-injection (chaos) tests in staging to measure real RTO and RPO. [src:aws-well-architected]
+1. Pick a few user-facing SLIs (such as proportion of HTTP requests returning non-5xx at or below 250 ms) and set a realistic 30-day SLO tighter than any customer SLA. [src:google-sre-slo] [src:gcp-setting-slos] [src:gcp-slo-concepts]
+2. Write an explicit error-budget policy agreed by engineering and product stating what pauses when remaining budget hits zero. [src:google-sre-implementing-slos]
+3. Assign an incident commander during severe outages to keep mitigation moving and publish clear status updates, [src:google-sre-incident-response] then write a blameless postmortem within 48 hours. [src:atlassian-postmortem] [src:google-sre-postmortem]
+4. Schedule automated quarterly backup restore drills [src:azure-disaster-recovery] [src:aws-backup-recovery-tests] and controlled fault-injection (chaos) tests in staging to compare real recovery time and data loss with the RTO and RPO. [src:aws-chaos-engineering] [src:aws-backup-recovery-tests]
 
 ## Worked example
 
@@ -103,7 +188,7 @@ Define user-facing SLIs and realistic SLOs, tie release velocity to remaining er
     service: checkout-api
     sli: "good_requests (status != 5xx AND latency <= 250ms) / valid_requests"
     slo_target: 0.999   # 99.9% over rolling 30 days
-    sla_contract: 0.995 # external legal commitment
+    sla_contract: 0.995 # contract with customers
     monthly_traffic: 10000000 # 10M valid requests
     error_budget:
       allowed_bad_requests: 10000  # 0.1% of 10M
@@ -112,18 +197,18 @@ Define user-facing SLIs and realistic SLOs, tie release velocity to remaining er
       postmortem_policy: "blameless_postmortem_with_action_items"
     disaster_recovery:
       rpo_target_min: 5   # point-in-time WAL archive every 5m
-      rto_target_min: 30  # full restore + smoke verification
+      rto_target_min: 30  # from interruption to verified service
       recurring_drill_cadence: "quarterly"
-      last_restore_drill: "2026-12-01 (measured RTO: 18m, RPO: 2m -> PASS)"
+      last_restore_drill: "2026-12-01 (interruption to verified service: 18m, data lost: 2m -> PASS)"
   stdin: ""
   output: ""
-  text: This static YAML record produces no runtime output. It defines a request-based SLI (non-5xx with latency <= 250 ms), a 99.9 percent 30-day SLO yielding a 10,000-request error budget across 10 million valid requests, a blameless postmortem policy with tracked action items, and explicit 5-minute RPO and 30-minute RTO targets verified on a quarterly recurring restore-drill cadence. As a manual check against this record, assuming all other valid requests (including all non-5xx responses) met the 250 ms latency threshold with zero previous consumption, 4,200 5xx failures use 4,200 / 10,000 = 42 percent of the budget, leaving 5,800 bad requests (58 percent), and the recorded 18-minute restore (RTO target 30 minutes) and 2-minute archive lag (RPO target 5 minutes) both meet their targets. [src:google-sre-slo] [src:google-sre-postmortem] [src:aws-well-architected]
+  text: This static YAML record produces no runtime output. It defines a request-based SLI (non-5xx with latency <= 250 ms), a 99.9 percent 30-day SLO yielding a 10,000-request error budget across 10 million valid requests, a blameless postmortem policy with tracked action items, and explicit 5-minute RPO and 30-minute RTO targets verified on a quarterly recurring restore-drill cadence. As a manual check against this record, assuming all other valid requests (including all non-5xx responses) met the 250 ms latency threshold with zero previous consumption, 4,200 5xx failures use 4,200 / 10,000 = 42 percent of the budget, leaving 5,800 bad requests (58 percent), and the drill's 18 minutes from the simulated interruption to verified service (RTO target 30 minutes) and 2 minutes of lost data (RPO target 5 minutes) both meet their targets.
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Distinguish core SRE reliability and disaster-recovery concepts by definition and decision rule. [src:google-sre-slo] [src:google-sre-postmortem]
+caption: Distinguish core SRE reliability and disaster-recovery concepts by definition and decision rule.
 columns:
 - Concept
 - Exact meaning
@@ -131,29 +216,29 @@ columns:
 rows:
 - cells:
   - SLI vs SLO vs SLA
-  - Metric vs goal vs contract
-  - SLO governs internal action; SLA governs external commitments
-  text: An SLI measures observed behavior; an SLO sets the internal target; an SLA sets contractual service commitments and may specify remedies if those commitments are missed. [src:google-sre-slo]
+  - Metric vs goal vs agreement
+  - SLO governs internal action; SLA governs what users were promised
+  text: When the SLO is missed, your own team changes its plans. When the SLA is missed, users may be owed a remedy. [src:google-sre-slo] [src:gcp-slo-concepts]
 - cells:
   - Error budget
   - "1 minus the good-event SLO target fraction over the defined measurement window"
   - Team's error-budget policy determines when to pause and resume risky releases
-  text: For an SLO expressed as a target fraction of good events, the allowed fraction of bad events is 1 minus that target over the defined measurement window (for example, 30 days); the team's error-budget policy determines when to pause and resume risky releases based on remaining budget. [src:google-sre-slo]
+  text: At 99.9 percent, one valid request in a thousand may be bad before the budget is used up. [src:gcp-slo-concepts] [src:google-sre-implementing-slos]
 - cells:
   - Blameless postmortem
   - System-focused incident review
   - Documents timeline and missing guardrails
-  text: Focuses post-incident reviews on systemic conditions and follow-up actions rather than punishing individuals. [src:google-sre-postmortem]
+  text: People who fear blame can leave facts out, and the missing guardrail then stays missing. [src:google-sre-postmortem]
 - cells:
   - RPO vs RTO
-  - Max data-loss window vs max restore time
+  - Max data-loss window vs max time from interruption to restored service
   - Sets backup frequency and restore drill bar
-  text: Untested backups are assumptions, not verified recovery plans. [src:aws-well-architected]
+  text: One backup an hour cannot meet a five-minute RPO, and a restore that takes a day cannot meet a one-hour RTO. [src:aws-backup-recovery-tests] [src:azure-disaster-recovery]
 ```
 
 ## The trap
 
-Taking automated nightly database snapshots without ever testing a full restore into a clean environment gives false confidence: corrupt dumps, missing KMS encryption keys, or broken migration order are commonly discovered only during a real catastrophe. Treat untested backups as nonexistent and schedule routine restore drills. [src:aws-well-architected]
+Taking automated nightly database snapshots without ever testing a full restore into a clean environment gives false confidence: corrupt dumps, missing KMS encryption keys, or restores slower than the target can stay hidden until someone tries to restore. [src:aws-backup-recovery-tests] [src:aws-restore-testing] Treat untested backups as nonexistent and schedule routine restore drills. [src:azure-disaster-recovery] [src:aws-backup-recovery-tests]
 
 ## Quick checks
 
@@ -162,15 +247,15 @@ Taking automated nightly database snapshots without ever testing a full restore 
   q: A service defines its request-based SLI as good requests (non-5xx and within its latency threshold) divided by total valid requests, and handles 5,000,000 valid requests per month under a 99.9 percent SLO. How many bad requests (combining 5xx errors and slow responses above the latency threshold) make up its monthly error budget?
   a: "5,000 bad requests in total across errors and slow responses (0.1 percent, or 0.001 times 5,000,000)."
   why: For a request-based SLI that includes both status and latency criteria, both failed requests and slow successful requests count as bad events, and the error budget equals (1 - SLO) multiplied by total valid requests in the measurement window.
-  cite: google-sre-slo
+  cite: gcp-slo-concepts
 - id: cloud-and-devops/security-observability-sre-and-finops/slos-error-budgets-and-postmortems/qc-rpo-vs-rto
   q: What is the difference between RPO and RTO when designing a database backup plan?
-  a: RPO (Recovery Point Objective) is the acceptable data-loss window describing how far back in time the recovery point can be, while RTO (Recovery Time Objective) is the maximum acceptable time to restore service.
-  why: RPO governs backup/WAL replication frequency; RTO governs restore automation speed.
+  a: RPO (Recovery Point Objective) is the acceptable data-loss window describing how far back in time the recovery point can be, while RTO (Recovery Time Objective) is the longest acceptable time from the interruption until service is back, including detection and decisions.
+  why: RPO sets how often to back up or replicate. RTO sets how fast detection, decision, and restore together have to be.
   cite: aws-well-architected
 - id: cloud-and-devops/security-observability-sre-and-finops/slos-error-budgets-and-postmortems/qc-blameless
   q: Why do SRE teams practice blameless postmortems even when an engineer ran the command that triggered an outage?
   a: A blameless postmortem asks participants to document the incident timeline, contributing system conditions, and missing guardrails (such as peer review, dry runs, or automated limits) rather than attributing fault to an individual.
-  why: Documenting systemic gaps guides engineering follow-up work on tooling, review gates, and blast-radius limits.
+  why: The next person can make the same slip until the system makes it harder.
   cite: google-sre-postmortem
 ```

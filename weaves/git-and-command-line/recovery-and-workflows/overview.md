@@ -31,7 +31,7 @@ Choose the right undo command for uncommitted edits, local commits, and shared h
 ```quarry-vocab
 - id: git-restore
   term: git restore
-  plain: The modern Git command that discards uncommitted working-tree edits or unstages files from the staging area.
+  plain: The modern Git command that discards unstaged working-tree edits or unstages files from the staging area.
 - id: git-revert
   term: git revert
   plain: A Git command that records a new commit containing the inverse patch of an earlier commit while leaving existing commits unchanged.
@@ -40,7 +40,7 @@ Choose the right undo command for uncommitted edits, local commits, and shared h
   plain: A local history command that moves the current branch pointer to another commit, optionally updating the staging area and working tree.
 - id: stash
   term: stash
-  plain: A temporary local stack in Git that saves uncommitted edits and resets tracked working-tree files to `HEAD` until `git stash pop` or `git stash apply` restores them.
+  plain: A temporary local stack in Git that saves uncommitted edits to tracked files and resets those files to `HEAD` until `git stash pop` or `git stash apply` restores them.
 - id: reflog
   term: reflog
   plain: Git's local log of recent `HEAD` and branch pointer positions, recording each commit hash that those references pointed to.

@@ -38,13 +38,13 @@ Learn how cloud providers divide responsibility across service models and physic
   plain: One or more physically separate data centers within a cloud region with independent power, cooling, and networking linked by low-latency fiber.
 - id: cloud-and-devops/cloud-foundations-and-networking/term/vpc
   term: Virtual private cloud
-  plain: An isolated, software-defined virtual network inside a cloud region where you control IP address ranges, subnets, route tables, and firewall rules.
+  plain: An isolated, software-defined virtual network in a cloud account where you control IP address ranges, subnets, route tables, and firewall rules.
 - id: cloud-and-devops/cloud-foundations-and-networking/term/cidr
   term: CIDR block
   plain: Classless Inter-Domain Routing notation such as 10.0.0.0/16 specifying a base IP address and prefix length that fixes how many host addresses belong to a network.
 - id: cloud-and-devops/cloud-foundations-and-networking/term/load-balancer
   term: Load balancer
-  plain: A reverse proxy or network distributor that spreads incoming client connections across healthy backend instances and stops routing to failed targets.
+  plain: A reverse proxy or network distributor that spreads incoming client connections across backend instances. It normally stops sending new traffic to an instance that its health checks have marked unhealthy.
 - id: cloud-and-devops/cloud-foundations-and-networking/term/tls-termination
   term: TLS termination
   plain: Decrypting incoming HTTPS traffic at an edge proxy or load balancer so certificates are managed centrally before forwarding requests to backend services.

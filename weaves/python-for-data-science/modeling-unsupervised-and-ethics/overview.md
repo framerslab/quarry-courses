@@ -33,10 +33,10 @@ Build leak-free scikit-learn preprocessing and modeling pipelines, compare OLS r
 ```quarry-vocab
 - id: python-for-data-science/modeling-unsupervised-and-ethics/term/data-leakage
   term: data leakage
-  plain: Any mistake where information from the validation or test set influences preprocessing parameters, feature selection, or model fitting, inflating evaluation scores.
+  plain: Building a model with information that will not be available at prediction time, such as rows of the test set or a column recorded after the event. It usually makes evaluation scores look better than they are.
 - id: python-for-data-science/modeling-unsupervised-and-ethics/term/pipeline
   term: scikit-learn Pipeline
-  plain: A composable sequence of preprocessing transformers ending in an estimator that fits every step strictly on training folds and applies identical transforms to test data.
+  plain: A sequence of preprocessing transformers that usually ends in an estimator. `fit` learns every step from the rows it is given, and `predict` applies the learned steps to new rows.
 - id: python-for-data-science/modeling-unsupervised-and-ethics/term/cross-validation
   term: k-fold cross-validation
   plain: Partitioning the training set into k folds so the model trains k times on k - 1 folds and scores on each held-out fold to compare candidate hyperparameters.

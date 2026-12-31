@@ -31,23 +31,42 @@ quarry:
     title: 'React Docs: Updating Arrays in State'
     url: https://react.dev/learn/updating-arrays-in-state
     accessed: "2026-12-09"
+  - id: react-18-upgrade
+    publisher: React (a Series of LF Projects, LLC)
+    title: 'React: How to Upgrade to React 18'
+    url: https://react.dev/blog/2022/03/08/react-18-upgrade-guide#automatic-batching
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+    section: Automatic Batching
+  - id: react-usestate
+    publisher: React (a Series of LF Projects, LLC)
+    title: 'React Reference: useState'
+    url: https://react.dev/reference/react/useState
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+  - id: mdn-tosorted
+    publisher: Mozilla
+    title: 'MDN Web Docs: Array.prototype.toSorted()'
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/toSorted
+    accessed: "2026-12-24"
+    license: CC BY-SA 2.5
 ---
 
 # Batching and immutable updates
 
 ## In plain words
 
-React automatically batches multiple `setState` calls made inside the same event handler, timeout, or Promise callback, processing all queued updates together in a single re-render instead of running a separate render after each call. Because state is a snapshot within a handler, when `count` starts at `0`, calling `setCount(count + 1)` three times in a row queues `0 + 1` three times and lands on `1`, not `3`. When a next state depends on the previous queued state, pass a pure updater function (`setCount((n) => n + 1)`). React processes queued items in order during the next render: an updater function receives the latest queued value, whereas a direct replacement value overrides whatever preceded it in the queue. [src:react-queueing]
+Since React 18 (with `createRoot`), React automatically batches multiple `setState` calls made inside the same event handler, timeout, or Promise callback, processing all queued updates together in a single re-render instead of running a separate render after each call. [src:react-18-upgrade] Because state is a snapshot within a handler, when `count` starts at `0`, calling `setCount(count + 1)` three times in a row queues `0 + 1` three times and lands on `1`, not `3`. When a next state depends on the previous queued state, pass a pure updater function (`setCount((n) => n + 1)`). React processes queued items in order during the next render: an updater function receives the latest queued value, whereas a direct replacement value overrides whatever preceded it in the queue. [src:react-queueing]
 
-React compares the next state value against the previous one with `Object.is`. If you mutate an object or array in place (`user.name = "Ada"; setUser(user)` or `items.push(x); setItems(items)`), both references point to the exact same object, so `Object.is(prev, next)` returns `true` and React skips the re-render completely. [src:react-updating-objects] [src:react-updating-arrays]
+React compares the next state value against the previous one with `Object.is`. If you mutate an object or array in place (`user.name = "Ada"; setUser(user)` or `items.push(x); setItems(items)`), both references point to the exact same object, so `Object.is(prev, next)` returns `true` and React skips the re-render. [src:react-usestate]
 
-Always replace state with a newly created copy: use object spread (`{ ...user, name: "Ada" }`) for shallow edits, copy every ancestor level along the path for nested objects, and choose non-mutating array operations (`[...items, added]` to append, `.filter()` to remove, `.map()` to replace one element, and `[...items].sort()` or `.toSorted()` instead of in-place `.sort()`). [src:react-updating-objects] [src:react-updating-arrays]
+Always replace state with a newly created copy: use object spread (`{ ...user, name: "Ada" }`) for shallow edits, copy every ancestor level along the path for nested objects, and choose non-mutating array operations (`[...items, added]` to append, `.filter()` to remove, `.map()` to replace one element, and `[...items].sort()` or `.toSorted()` instead of in-place `.sort()`). [src:react-updating-objects] [src:react-updating-arrays] [src:mdn-tosorted]
 
 ## Picture
 
 ```quarry-visual
-caption: Spreading into a new object gives Object.is a fresh reference so React schedules a re-render. [src:react-updating-objects]
-alt: 'Horizontal flowchart with two paths from Prev Object into setState and an Object.is identity check: the Spread copy path creates a New Ref so Object.is returns No and triggers Schedule Render, while the Mutate in place path passes the Same Ref so Object.is returns Yes and triggers Skip Render. [src:react-updating-objects]'
+caption: Spreading into a new object gives Object.is a fresh reference so React schedules a re-render. [src:react-usestate]
+alt: 'Horizontal flowchart with two paths from Prev Object into setState and an Object.is identity check: the Spread copy path creates a New Ref so Object.is returns No and triggers Schedule Render, while the Mutate in place path passes the Same Ref so Object.is returns Yes and triggers Skip Render. [src:react-usestate]'
 drawing:
   kind: mermaid
   params:
@@ -60,18 +79,18 @@ drawing:
         C -->|No| R[Schedule Render]
         C -->|Yes| S((Skip Render))
     title: Immutable state update check
-  alt: 'Flowchart from Prev Object along two branches into setState and Object.is same?: Spread copy produces New Ref (Object.is No -> Schedule Render), while Mutate in place keeps Same Ref (Object.is Yes -> Skip Render). [src:react-updating-objects]'
+  alt: 'Flowchart from Prev Object along two branches into setState and Object.is same?: Spread copy produces New Ref (Object.is No -> Schedule Render), while Mutate in place keeps Same Ref (Object.is Yes -> Skip Render). [src:react-usestate]'
 ```
 
 ![Flowchart from Prev Object along two branches into setState and Object.is same?: Spread copy produces New Ref (Object.is No -> Schedule Render), while Mutate in place keeps Same Ref (Object.is Yes -> Skip Render).](./assets/diagrams/batching-and-immutable-updates-picture-1.svg)
 
 ## Why it works
 
-Replacing state with a fresh copy produces a new reference for O(1) `Object.is` comparison and leaves earlier object references untouched, whereas editing an object in place keeps the same reference and mutates every shared reference and previous snapshot pointing to it. [src:react-updating-objects]
+Replacing state with a fresh copy produces a new reference for a very fast `Object.is` comparison and leaves earlier object references untouched, whereas editing an object in place keeps the same reference and mutates every shared reference and previous snapshot pointing to it. [src:react-updating-objects] [src:react-usestate]
 
 ## The rule
 
-Use functional updaters (`setState((prev) => ...)`) whenever updating from prior state, and never mutate objects or arrays stored in React state in place; return a new object or array when its contents change, and reuse the existing reference when the update changes nothing. [src:react-queueing] [src:react-updating-arrays]
+Use functional updaters (`setState((prev) => ...)`) when an update must build on changes already queued. Never mutate objects or arrays in React state; pass a new object or array when the contents change. [src:react-usestate]
 
 ## How to do it
 

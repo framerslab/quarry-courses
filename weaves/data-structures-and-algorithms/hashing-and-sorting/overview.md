@@ -26,7 +26,7 @@ quarry:
 
 ## The story
 
-Map keys to buckets in O(1) expected time, keep binary search invariants tight, compare O(n log n) comparison sorts against their decision-tree lower bound, and break that bound with radix sort and Quickselect.
+Map keys to buckets in O(1) expected time, keep binary search invariants tight, compare O(n log n) comparison sorts against their decision-tree lower bound, sort integers by their digits with radix sort, and find one rank with Quickselect.
 
 ## Vocabulary
 
@@ -36,11 +36,11 @@ Map keys to buckets in O(1) expected time, keep binary search invariants tight, 
   plain: The ratio alpha = n / m of stored entries n to bucket slots m in a hash table, which controls average probe and chain lengths.
 - id: loop-invariant
   term: Loop invariant
-  plain: A condition that holds before the loop begins and after every iteration, guaranteeing that the answer remains inside the active search range.
+  plain: A condition that holds before a loop begins and after every iteration, so what it says when the loop ends can prove the result right.
 - id: stable-sort
   term: Stable sort
   plain: A sorting algorithm that preserves the original relative order of elements whose sort keys are equal.
 - id: order-statistic
   term: Order statistic
-  plain: The k-th smallest element in a collection, such as the minimum, median, or maximum, which Quickselect finds in O(n) expected time.
+  plain: The k-th smallest element in a collection, such as the minimum, the maximum, or the middle element, which Quickselect with a random pivot finds in O(n) expected time.
 ```

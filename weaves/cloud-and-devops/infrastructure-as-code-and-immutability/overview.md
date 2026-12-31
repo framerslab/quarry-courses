@@ -32,10 +32,10 @@ Replace manual cloud console clicks with versioned, declarative Infrastructure a
 ```quarry-vocab
 - id: cloud-and-devops/infrastructure-as-code-and-immutability/term/declarative-iac
   term: Declarative IaC
-  plain: Infrastructure definitions stating the desired end state of networks, compute, and databases so the engine computes the exact API calls needed to reach it.
+  plain: Infrastructure definitions that state the desired end state of networks, compute, and databases, so that the engine works out which changes lead to it.
 - id: cloud-and-devops/infrastructure-as-code-and-immutability/term/idempotency
   term: Idempotency
-  plain: The property that applying the same infrastructure definition multiple times produces the exact same result without creating duplicate resources.
+  plain: The property that applying the same infrastructure definition again leaves the same result in place, without creating duplicate resources.
 - id: cloud-and-devops/infrastructure-as-code-and-immutability/term/state-file
   term: State file
   plain: A structured record mapping logical resources declared in IaC files to real cloud resource identifiers and attributes.

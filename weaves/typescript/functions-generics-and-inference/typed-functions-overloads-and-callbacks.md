@@ -26,22 +26,49 @@ quarry:
     title: 'The TypeScript Handbook: Everyday Types'
     url: https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
     accessed: "2026-12-10"
+  - id: ts-dos-and-donts
+    publisher: Microsoft
+    title: 'TypeScript Documentation: Do''s and Don''ts'
+    url: https://www.typescriptlang.org/docs/handbook/declaration-files/do-s-and-don-ts.html
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+  - id: ts-declaration-merging
+    publisher: Microsoft
+    title: 'TypeScript Documentation: Declaration Merging'
+    url: https://www.typescriptlang.org/docs/handbook/declaration-merging.html#merging-interfaces
+    accessed: "2026-12-23"
+    license: CC BY 4.0
+    section: Merging Interfaces
+  - id: ts-optional-parameters
+    publisher: Microsoft
+    title: 'TypeScript Handbook: Functions'
+    url: https://www.typescriptlang.org/docs/handbook/functions.html#optional-and-default-parameters
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+    section: Optional and Default Parameters
+  - id: tt-utility-functions
+    publisher: Total TypeScript
+    title: 'Total TypeScript Essentials, chapter 16: Utility Folder Development'
+    url: https://www.totaltypescript.com/books/total-typescript-essentials/utility-folder-development-in-typescript#function-overloads
+    accessed: "2026-12-24"
+    license: CC BY-NC-SA 4.0
+    section: Function Overloads
 ---
 
 # Typed functions, overloads, and callbacks
 
 ## In plain words
 
-TypeScript describes function values with function type expressions such as `(value: number, index: number) => number`, supports optional (`?`), default, and rest (`...bonus: number[]`) parameters, and distinguishes a `void` return type from `undefined`. When a function's return type depends on which input shape a caller passes, function overloads declare specific call signatures above a single shared implementation. [src:ts-functions] [src:ts-everyday]
+TypeScript describes function values with function type expressions such as `(value: number, index: number) => number`, supports optional (`?`), default, and rest (`...bonus: number[]`) parameters, and distinguishes a `void` return type from `undefined`. [src:ts-functions] When a function's return type depends on which input shape a caller passes, function overloads declare specific call signatures above a single shared implementation. [src:ts-functions] [src:tt-utility-functions]
 
-In callback typing, a function with fewer parameters is assignable to a callback type expecting more parameters, because JavaScript callers ignore unused arguments (for example, `[1, 2].map((n) => n * 2)` ignores `index` and `array`). Similarly, a callback type returning `void` means the caller ignores the return value, so functions returning a value such as `arr.push(x)` satisfy `() => void`. [src:ts-functions]
+In callback typing, a function may name fewer parameters than the callback type lists, as long as the types of those parameters and its return type fit. JavaScript lets a caller pass more arguments than the function names. For example, `map` also passes `index` and `array` in `[1, 2].map((n) => n * 2)`, and the callback leaves them unused. Similarly, a callback type returning `void` means the caller ignores the return value, so functions returning a value such as `arr.push(x)` satisfy `() => void`. [src:ts-functions]
 
-With function overloads, TypeScript checks overload candidates in its resolution order (which can prioritize specialized literal signatures) and hides the implementation signature from callers. Use a union parameter whenever it preserves the accepted calls and their return types; use overloads when distinct input combinations map to distinct output types or reject mixed argument pairs. [src:ts-functions]
+With function overloads, TypeScript checks overload candidates in its resolution order (which can prioritize specialized literal signatures) and hides the implementation signature from callers. [src:ts-dos-and-donts] [src:ts-declaration-merging] [src:ts-functions] Use a union parameter whenever it preserves the accepted calls and their return types; use overloads when distinct input combinations map to distinct output types or reject mixed argument pairs. [src:ts-functions] [src:ts-dos-and-donts] [src:tt-utility-functions]
 
 ## Picture
 
 ```quarry-visual
-caption: TypeScript checks overload candidates in its resolution order, which can prioritize specialized literal signatures, and hides the implementation signature from callers. [src:ts-functions]
+caption: '`formatVal` accepts a number or an array of numbers. A call with a string matches neither overload, so it does not compile. [src:ts-functions]'
 alt: Flowchart showing a call to formatVal(arg) tested against Overload 1 (number -> string), then Overload 2 (number array -> string array), and producing a compile error if no overload matches.
 drawing:
   kind: mermaid
@@ -61,18 +88,18 @@ drawing:
 
 ## Why it works
 
-Explicit callback signatures, rest parameter types, and overloads specify exact parameter contracts and per-call return types (such as `string` versus `string[]`) directly in the function's type signature. [src:ts-functions]
+Explicit callback signatures, rest parameter types, and overloads specify exact parameter contracts and per-call return types (such as `string` versus `string[]`) directly in the function's type signature. [src:ts-functions] [src:tt-utility-functions]
 
 ## The rule
 
-Annotate function parameters when their types cannot be inferred or when an explicit type is part of the API contract, use `() => void` for callbacks whose return value is ignored, omit `?` on callback parameters unless the caller may omit that argument, and use overloads only when a union signature cannot preserve the accepted calls and their return types. [src:ts-functions] [src:ts-everyday]
+Annotate function parameters when their types cannot be inferred or when an explicit type is part of the API contract, use `() => void` for callbacks whose return value is ignored, omit `?` on callback parameters unless the caller may omit that argument, and use overloads only when a union signature cannot preserve the accepted calls and their return types. [src:ts-functions] [src:ts-everyday] [src:ts-dos-and-donts]
 
 ## How to do it
 
 1. Define reusable callback shapes with a type alias such as `type NumberMapper = (value: number, index: number) => number`. [src:ts-functions]
-2. Type rest parameters as arrays (`...bonus: number[]`) and keep optional parameters after required ones. [src:ts-functions]
-3. When overloading a function, list the most specific overload signatures first and write one compatible implementation signature below them. [src:ts-functions]
-4. Use `void` (not `undefined`) on callback types whose return values are discarded by the higher-order function. [src:ts-functions]
+2. Type rest parameters as arrays (`...bonus: number[]`) and keep optional parameters after required ones. [src:ts-functions] [src:ts-optional-parameters]
+3. When overloading a function, list the most specific overload signatures first and write one compatible implementation signature below them. [src:ts-dos-and-donts] [src:ts-functions]
+4. Use `void` (not `undefined`) on callback types whose return values are discarded by the higher-order function. [src:ts-functions] [src:ts-dos-and-donts]
 
 ## Worked example
 
@@ -101,7 +128,7 @@ Annotate function parameters when their types cannot be inferred or when an expl
   stdin: ""
   output: |
     $7.00 $23.00, $43.00
-  text: '`applyScores` sums the rest arguments `1` and `2` into `extra = 3`, runs the one-parameter callback `(n) => n * 2` (leaving `index` unused, with `n` contextually typed as `number`), and produces `[23, 43]`. Calling `formatValue(7)` resolves to overload 1 (`string`) and `formatValue(adjusted)` resolves to overload 2 (`string[]`), allowing `.join(", ")` without narrowing. [src:ts-functions]'
+  text: '`applyScores` sums the rest arguments `1` and `2` into `extra = 3`, runs the one-parameter callback `(n) => n * 2` (leaving `index` unused, with `n` contextually typed as `number`), and produces `[23, 43]`. [src:ts-functions] [src:ts-everyday] Calling `formatValue(7)` resolves to overload 1 (`string`) and `formatValue(adjusted)` resolves to overload 2 (`string[]`), allowing `.join(", ")` without narrowing. [src:ts-functions] [src:ts-dos-and-donts] [src:tt-utility-functions]'
 ```
 
 ## Trace
@@ -125,19 +152,19 @@ rows:
   - 'Overload 1: (input: number) => string'
   - string
   - '"$7.00"'
-  text: Matches the numeric overload and formats 7 as "$7.00". [src:ts-functions]
+  text: Matches the numeric overload and formats 7 as "$7.00". [src:ts-dos-and-donts]
 - cells:
   - formatValue(adjusted)
   - 'Overload 2: (input: readonly number[]) => string[]'
   - string[]
   - '["$23.00", "$43.00"]'
-  text: Matches the array overload so .join(", ") is immediately valid on the result. [src:ts-functions]
+  text: Matches the array overload so .join(", ") is immediately valid on the result. [src:ts-dos-and-donts] [src:tt-utility-functions]
 - cells:
   - console.log(...)
   - console.log
   - void
   - $7.00 $23.00, $43.00
-  text: Prints the formatted scalar and joined array values. [src:ts-everyday]
+  text: Prints the formatted scalar and joined array values.
 ```
 
 ## The trap
@@ -155,7 +182,7 @@ Because the overload implementation signature is hidden from callers, passing a 
 - id: typescript/functions-generics-and-inference/typed-functions-overloads-and-callbacks/qc-implementation-hidden
   q: Can external callers invoke a function using its overload implementation signature directly?
   a: No; callers can only match one of the declared overload signatures above the implementation.
-  why: The implementation signature exists solely to type-check the function body across all overloads and is not part of the public call signature list.
+  why: The implementation signature types the function body and has to be compatible with every overload, but it is not one of the signatures a caller can match.
   cite: ts-functions
 - id: typescript/functions-generics-and-inference/typed-functions-overloads-and-callbacks/qc-union-over-overload
   q: When can you replace function overloads with a single union parameter signature?

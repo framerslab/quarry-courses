@@ -26,22 +26,41 @@ quarry:
     title: 'The TypeScript Handbook: More on Functions'
     url: https://www.typescriptlang.org/docs/handbook/2/functions.html
     accessed: "2026-12-10"
+  - id: ts-objects
+    publisher: Microsoft
+    title: 'TypeScript Documentation: Object Types'
+    url: https://www.typescriptlang.org/docs/handbook/2/objects.html
+    accessed: "2026-12-23"
+    license: CC BY 4.0
+  - id: tt-generic-types
+    publisher: Total TypeScript
+    title: 'Total TypeScript Essentials, chapter 15: Designing Your Types'
+    url: https://www.totaltypescript.com/books/total-typescript-essentials/designing-your-types-in-typescript
+    accessed: "2026-12-24"
+    license: CC BY-NC-SA 4.0
+  - id: tt-utility-functions
+    publisher: Total TypeScript
+    title: 'Total TypeScript Essentials, chapter 16: Utility Folder Development'
+    url: https://www.totaltypescript.com/books/total-typescript-essentials/utility-folder-development-in-typescript#generic-functions
+    accessed: "2026-12-24"
+    license: CC BY-NC-SA 4.0
+    section: Generic Functions
 ---
 
 # Generics, constraints, and defaults
 
 ## In plain words
 
-Generics parameterize functions, interfaces, and type aliases with type variables (`<T>`, `<A, B>`) so one implementation preserves the exact relationship between inputs and outputs across many types. Unlike `any` or `unknown`, a generic type parameter remembers the caller's concrete type and carries it through to the return value. [src:ts-generics] [src:ts-functions]
+Generics parameterize functions, interfaces, and type aliases with type variables (`<T>`, `<A, B>`) so one implementation preserves the exact relationship between inputs and outputs across many types. [src:ts-generics] [src:ts-functions] [src:ts-objects] Unlike `any` or `unknown`, a generic type parameter remembers the caller's concrete type and carries it through to the return value. [src:ts-generics] [src:ts-objects]
 
-Because an unconstrained `T` could be any type, TypeScript refuses property access like `a.length` inside a generic function unless you narrow `T` with an `extends` constraint (`<T extends HasLength>`). Constraints state the minimum structure the function needs while still returning the caller's full subtype `T`. [src:ts-generics] [src:ts-functions]
+Because an unconstrained `T` could be any type, TypeScript refuses property access like `a.length` inside a generic function unless you constrain `T` with `extends` (`<T extends HasLength>`) or first narrow the value with a check such as `typeof a === "string"`. Constraints state the minimum structure the function needs while still returning the caller's full subtype `T`. [src:ts-generics] [src:ts-functions]
 
-Generic types can take multiple type parameters (`pair<A, B>`) and supply default type arguments (`interface Envelope<T = string, M = { source: string }>`). When callers omit an explicit type argument on `Envelope`, TypeScript fills in the default automatically while still allowing overrides such as `Envelope<number>`. [src:ts-generics]
+Generic types can take multiple type parameters (`pair<A, B>`) and supply default type arguments (`interface Envelope<T = string, M = { source: string }>`). [src:ts-functions] [src:tt-generic-types] When callers omit an explicit type argument on `Envelope`, TypeScript fills in the default automatically while still allowing overrides such as `Envelope<number>`. [src:ts-generics] [src:tt-utility-functions]
 
 ## Picture
 
 ```quarry-visual
-caption: TypeScript checks that the inferred or explicitly supplied type argument satisfies the extends constraint; a return type of T uses that type argument, which can be broader than the argument expression's type. [src:ts-generics] [src:ts-functions]
+caption: TypeScript checks that the inferred or explicitly supplied type argument satisfies the extends constraint; a return type of T uses that type argument, which can be broader than the argument expression's type. [src:ts-generics] [src:ts-functions] [src:tt-utility-functions]
 alt: 'Flowchart showing an inferred or explicitly supplied type argument T tested against T extends HasLen: if satisfied, the call resolves with that type argument and a return type of T uses that type argument (which can be broader than the argument expression''s type); if not, TypeScript reports a compile error.'
 drawing:
   kind: mermaid
@@ -64,14 +83,14 @@ Constrained generics check that callers supply the required properties while pre
 
 ## The rule
 
-Introduce a type parameter when callers need a type relationship across parts of a signature or an explicit type choice (such as `empty<T>(): T[]`), constrain it with `extends` to the smallest shape needed, and provide default type arguments on generic containers with a common default. [src:ts-functions] [src:ts-generics]
+Introduce a type parameter when callers need a type relationship across parts of a signature or an explicit type choice (such as `empty<T>(): T[]`), constrain it with `extends` to the smallest shape needed, and provide default type arguments on generic containers with a common default. [src:ts-functions] [src:ts-generics] [src:tt-utility-functions]
 
 ## How to do it
 
 1. Let TypeScript infer generic type arguments from function arguments instead of writing redundant `<string>` calls. [src:ts-generics]
-2. Add `extends SomeShape` whenever the generic body reads a property or calls a method on values of type `T`. [src:ts-generics]
-3. Use multiple type parameters (`<A, B>`) when two inputs are independent types that should stay distinct in the return value. [src:ts-functions]
-4. Attach `= DefaultType` to optional type parameters on generic interfaces and type aliases to keep common call sites concise. [src:ts-generics]
+2. Add `extends SomeShape` when the generic body reads the same property or calls the same method on every value of type `T`. [src:ts-generics]
+3. Use multiple type parameters (`<A, B>`) when two inputs are independent types that should stay distinct in the return value. [src:ts-functions] [src:ts-generics]
+4. Attach `= DefaultType` to optional type parameters on generic interfaces and type aliases to keep common call sites concise. [src:ts-generics] [src:tt-generic-types]
 
 ## Worked example
 
@@ -103,7 +122,7 @@ Introduce a type parameter when callers need a type relationship across parts of
   stdin: ""
   output: |
     cedar (5) via cli
-  text: '`longer` constrains `T` to `HasLength` so `a.length` and `b.length` type-check; calling `longer("oak", "cedar")` infers `T` as `"oak" | "cedar"` and returns `"cedar"` at runtime. `Envelope` applies its default type arguments (`T = string`, `M = { source: string }`), giving `msg.data` the type `string`, and `pair` infers `A = string` and `B = number` to build `readonly [string, number]`. [src:ts-generics] [src:ts-functions]'
+  text: '`longer` constrains `T` to `HasLength` so `a.length` and `b.length` type-check; calling `longer("oak", "cedar")` infers `T` as `"oak" | "cedar"` and returns `"cedar"` at runtime. [src:ts-functions] `Envelope` applies its default type arguments (`T = string`, `M = { source: string }`), giving `msg.data` the type `string`, and `pair` infers `A = string` and `B = number` to build `readonly [string, number]`. [src:ts-generics] [src:ts-functions] [src:ts-objects]'
 ```
 
 ## Trace
@@ -121,7 +140,7 @@ rows:
   - T = "oak" | "cedar" (satisfies HasLength)
   - '"oak" | "cedar"'
   - '"cedar"'
-  text: 'With longer<T extends HasLength>(a: T, b: T): T, TypeScript infers T as "oak" | "cedar", checks numeric length on both literals, compares 3 >= 5 (false), and returns "cedar". [src:ts-generics]'
+  text: 'With longer<T extends HasLength>(a: T, b: T): T, TypeScript infers T as "oak" | "cedar", and checks that both literals have a numeric length. At runtime JavaScript compares 3 >= 5 (false) and returns "cedar". [src:ts-functions]'
 - cells:
   - 'const msg: Envelope = ...'
   - 'T = string, M = { source: string }'
@@ -133,18 +152,18 @@ rows:
   - A = string, B = number
   - readonly [string, number]
   - '["cedar", 5]'
-  text: Preserves the two independent element types in a readonly tuple. [src:ts-functions]
+  text: Preserves the two independent element types in a readonly tuple. [src:ts-objects]
 - cells:
   - console.log(...)
   - '-'
   - void
   - 'undefined (console output: cedar (5) via cli)'
-  text: Returns undefined as its runtime value and writes cedar (5) via cli to console output. [src:ts-generics]
+  text: Returns undefined as its runtime value and writes cedar (5) via cli to console output.
 ```
 
 ## The trap
 
-Writing a generic function like `function minLen<T extends HasLength>(obj: T): T { return { length: 0 }; }` fails to compile: even though `{ length: 0 }` matches `HasLength`, it does not satisfy arbitrary subtypes of `T` (such as `string` or `{ length: number; id: string }`). Also avoid pointless single-use type parameters like `function log<T>(x: T): void` when `unknown` works directly. [src:ts-functions]
+Writing a generic function like `function minLen<T extends HasLength>(obj: T): T { return { length: 0 }; }` fails to compile: even though `{ length: 0 }` matches `HasLength`, it does not satisfy every type a caller may choose for `T` (such as `string` or `{ length: number; id: string }`). Also avoid pointless single-use type parameters like `function log<T>(x: T): void` when `unknown` works directly. [src:ts-functions]
 
 ## Quick checks
 

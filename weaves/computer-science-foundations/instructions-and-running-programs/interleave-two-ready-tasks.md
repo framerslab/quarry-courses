@@ -22,6 +22,18 @@ quarry:
     url: https://en.wikipedia.org/wiki/Computer_multitasking
     accessed: "2026-12-02"
     license: CC BY-SA 4.0
+  - id: wp-context-switch
+    publisher: Wikipedia contributors
+    title: 'Wikipedia: Context switch'
+    url: https://en.wikipedia.org/wiki/Context_switch
+    accessed: "2026-12-25"
+    license: CC BY-SA 4.0
+  - id: openstax-processes
+    publisher: OpenStax, Rice University
+    title: Introduction to Computer Science, 6.3 Processes and Concurrency
+    url: https://openstax.org/books/introduction-computer-science/pages/6-3-processes-and-concurrency
+    accessed: "2026-12-25"
+    license: CC BY-NC-SA 4.0
 ---
 
 # Interleave two ready tasks
@@ -32,15 +44,15 @@ A chess player plays two boards at once, making a move on one and then on the ot
 
 A computer with one processor can still run several tasks over the same period by switching between them: **multitasking**. To switch, it saves the running task's state, including the contents of its registers, loads the saved state of another task and carries on with that one; this is a **context switch**. [src:wp-computer-multitasking]
 
-In this lesson the Pocket computer runs two tasks. Task X, in cells 0 to 3, is LOAD 14, ADD 14, STORE 12, HALT; task Y, in cells 4 to 7, is LOAD 15, ADD 15, STORE 13, HALT. A task's state is its PC and its A, the registers a context switch saves. [src:wp-computer-multitasking] The tasks take turns of 2 instructions each, X first, which is this lesson's own setting where a real system may switch tasks at fixed intervals of time; after each turn the machine saves that task's PC and A and, if the other task has not yet halted, loads the other's. [src:wp-computer-multitasking] HALT ends the task that runs it, and the run ends once both tasks have halted.
+In this lesson the Pocket computer runs two tasks. Task X, in cells 0 to 3, is LOAD 14, ADD 14, STORE 12, HALT; task Y, in cells 4 to 7, is LOAD 15, ADD 15, STORE 13, HALT. A task's state is its PC and its A, the registers a context switch saves. [src:wp-context-switch] The tasks take turns of 2 instructions each, X first, which is this lesson's own setting where a real system may switch tasks at fixed intervals of time; after each turn the machine saves that task's PC and A and, if the other task has not yet halted, loads the other's. [src:wp-computer-multitasking] HALT ends the task that runs it, and the run ends once both tasks have halted.
 
-Remember one sentence: a task can be paused because its PC and registers are saved. To look it up, see the Wikipedia article Computer multitasking. [src:wp-computer-multitasking]
+Remember one sentence: a task can be paused because its PC and registers are saved. To look it up, see the Wikipedia article Context switch. [src:wp-context-switch]
 
 ## Picture
 
 ```quarry-visual
-caption: Four turns of two Pocket computer tasks sharing one processor [src:wp-computer-multitasking]
-alt: A table of four turns. In turn 1 task X runs and is saved with PC 2 and A 4. In turn 2 task Y runs and is saved with PC 6 and A 10. In turn 3 task X is restored, halts and is saved with PC 4 and A 4. In turn 4 task Y is restored, halts and is saved with PC 8 and A 10. The third turn is marked. [src:wp-computer-multitasking]
+caption: Four turns of two Pocket computer tasks sharing one processor
+alt: A table of four turns. In turn 1 task X runs and is saved with PC 2 and A 4. In turn 2 task Y runs and is saved with PC 6 and A 10. In turn 3 task X is restored, halts and is saved with PC 4 and A 4. In turn 4 task Y is restored, halts and is saved with PC 8 and A 10. The third turn is marked.
 drawing:
   kind: value_rows
   params:
@@ -63,20 +75,20 @@ drawing:
       - 'Y: PC 8, A 10'
     focus:
     - 3
-  alt: A table of four turns. In turn 1 task X runs and is saved with PC 2 and A 4. In turn 2 task Y runs and is saved with PC 6 and A 10. In turn 3 task X is restored, halts and is saved with PC 4 and A 4. In turn 4 task Y is restored, halts and is saved with PC 8 and A 10. The third turn is marked. [src:wp-computer-multitasking]
+  alt: A table of four turns. In turn 1 task X runs and is saved with PC 2 and A 4. In turn 2 task Y runs and is saved with PC 6 and A 10. In turn 3 task X is restored, halts and is saved with PC 4 and A 4. In turn 4 task Y is restored, halts and is saved with PC 8 and A 10. The third turn is marked.
 ```
 
 ![A table of four turns. In turn 1 task X runs and is saved with PC 2 and A 4. In turn 2 task Y runs and is saved with PC 6 and A 10. In turn 3 task X is restored, halts and is saved with PC 4 and A 4. In turn 4 task Y is restored, halts and is saved with PC 8 and A 10. The third turn is marked.](./assets/diagrams/interleave-two-ready-tasks-picture-1.svg)
 
 ## Why it works
 
-If the switches did not save and restore A, Y's run would leave its 10 in A, and X's STORE would write 10 instead of X's 4. Saving and restoring the registers at each switch keeps the tasks apart although they share one A. [src:wp-computer-multitasking]
+If the switches did not save and restore A, Y's run would leave its 10 in A, and X's STORE would write 10 instead of X's 4. Saving and restoring the registers at each switch keeps the tasks apart although they share one A. [src:wp-context-switch] [src:openstax-processes]
 
 Each task here ends with the results it would have had running alone; only the order of the instructions across the two tasks changes. Multitasking does not need tasks to run at exactly the same moment: it lets more than one task advance over a period of time. [src:wp-computer-multitasking]
 
 ## The rule
 
-To interleave two tasks on one processor, run one for its turn, save its PC and registers, load the other's saved PC and registers, and continue it. [src:wp-computer-multitasking] In this unit's runs the tasks use different cells, so each ends with the results it would have had alone.
+To interleave two tasks on one processor, run one for its turn, save its PC and registers, load the other's saved PC and registers, and continue it. [src:wp-context-switch] In this unit's runs the tasks use different cells, so each ends with the results it would have had alone.
 
 ## How to do it
 
@@ -88,7 +100,7 @@ To interleave two tasks on one processor, run one for its turn, save its PC and 
 ## Trace
 
 ```quarry-trace
-caption: Trace tasks X (cells 0 to 3) and Y (cells 4 to 7) in turns of two, with cell 14 holding 2 and cell 15 holding 5 [src:wp-computer-multitasking]
+caption: Trace tasks X (cells 0 to 3) and Y (cells 4 to 7) in turns of two, with cell 14 holding 2 and cell 15 holding 5
 columns:
 - Turn
 - Ran
@@ -100,7 +112,7 @@ rows:
   - LOAD 14, ADD 14
   - "4"
   - 'X: PC 2, A 4'
-  text: 'X starts at PC 0: 2 + 2 is 4. Its PC and A are saved. [src:wp-computer-multitasking]'
+  text: 'X starts at PC 0: 2 + 2 is 4. Its PC and A are saved.'
 - cells:
   - "2 (Y)"
   - LOAD 15, ADD 15
@@ -112,7 +124,7 @@ rows:
   - STORE 12, HALT
   - "4"
   - cell 12 = 4
-  text: X's PC 2 and A 4 are restored, so X stores its own 4. [src:wp-computer-multitasking]
+  text: X's PC 2 and A 4 are restored, so X stores its own 4.
 - cells:
   - "4 (Y)"
   - STORE 13, HALT
@@ -123,9 +135,9 @@ rows:
 
 ## The trap
 
-Saving the PC but not A loses the sum X has worked out and still needs for STORE 12: X would resume with Y's 10 in A and store 10 into cell 12. [src:wp-computer-multitasking]
+Saving the PC but not A loses the sum X has worked out and still needs for STORE 12: X would resume with Y's 10 in A and store 10 into cell 12.
 
-Restoring the wrong saved state sends a task down the other's instructions: if Y's second turn began from the state X saved after its first turn, PC 2, in place of Y's own PC 6, Y would run X's STORE 12 instead of its own STORE 13. Each task resumes from its own saved PC and A. [src:wp-computer-multitasking]
+Restoring the wrong saved state sends a task down the other's instructions: if Y's second turn began from the state X saved after its first turn, PC 2, in place of Y's own PC 6, Y would run X's STORE 12 instead of its own STORE 13. Each task resumes from its own saved PC and A. [src:wp-context-switch]
 
 ## Quick checks
 

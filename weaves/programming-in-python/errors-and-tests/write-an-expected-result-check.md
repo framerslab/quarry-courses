@@ -24,9 +24,9 @@ quarry:
     license: Python Software Foundation License Version 2
   - id: psf-assertion-error
     publisher: Python Software Foundation
-    title: 'Python 3.13 Library Reference, Built-in Exceptions: AssertionError'
-    url: https://docs.python.org/3.13/library/exceptions.html#AssertionError
-    accessed: "2026-12-02"
+    title: 'Python 3.13 Built-ins Reference, Built-in Exceptions: AssertionError'
+    url: https://docs.python.org/3.13/builtins/exceptions.html#AssertionError
+    accessed: "2026-12-25"
     license: Python Software Foundation License Version 2
   - id: psf-quality-control
     publisher: Python Software Foundation
@@ -73,8 +73,8 @@ Remember one sentence: work out the answer by hand, then let `==` compare and `a
 ## Picture
 
 ```quarry-visual
-caption: Each checked call with the answer worked out by hand [src:psf-assert-statement]
-alt: A table of three checks of tip. tip(200) is expected to be 30, since 200 times 15 is 3000 and 3000 floor divided by 100 is 30. tip(99) is expected to be 14, since 99 times 15 is 1485 and 1485 floor divided by 100 is 14. tip(0) is expected to be 0. All three pass. The row for tip(99) is marked. [src:psf-assert-statement]
+caption: Each checked call with the answer worked out by hand
+alt: A table of three checks of tip. tip(200) is expected to be 30, since 200 times 15 is 3000 and 3000 floor divided by 100 is 30. tip(99) is expected to be 14, since 99 times 15 is 1485 and 1485 floor divided by 100 is 14. tip(0) is expected to be 0. All three pass. The row for tip(99) is marked.
 drawing:
   kind: value_rows
   params:
@@ -94,7 +94,7 @@ drawing:
       - passes
     focus:
     - 2
-  alt: A table of three checks of tip. tip(200) is expected to be 30, since 200 times 15 is 3000 and 3000 floor divided by 100 is 30. tip(99) is expected to be 14, since 99 times 15 is 1485 and 1485 floor divided by 100 is 14. tip(0) is expected to be 0. All three pass. The row for tip(99) is marked. [src:psf-assert-statement]
+  alt: A table of three checks of tip. tip(200) is expected to be 30, since 200 times 15 is 3000 and 3000 floor divided by 100 is 30. tip(99) is expected to be 14, since 99 times 15 is 1485 and 1485 floor divided by 100 is 14. tip(0) is expected to be 0. All three pass. The row for tip(99) is marked.
 ```
 
 ![A table of three checks of tip. tip(200) is expected to be 30, since 200 times 15 is 3000 and 3000 floor divided by 100 is 30. tip(99) is expected to be 14, since 99 times 15 is 1485 and 1485 floor divided by 100 is 14. tip(0) is expected to be 0. All three pass. The row for tip(99) is marked.](./assets/diagrams/write-an-expected-result-check-picture-1.svg)
@@ -105,7 +105,7 @@ The expected value comes from working by hand, not from running the code, so the
 
 A check on a usual input, one on a boundary such as 0, and one where rounding matters each test a different part of the rule. 1485 // 100 is 14, not 15, because for numbers that are not negative, floor division discards the fractional part. [src:psf-numbers]
 
-The tutorial advises writing tests for each function as it is developed and running them often during development. [src:psf-quality-control] When the check is false and the assert has a second expression after a comma, Python evaluates it and passes its value to the AssertionError, which shows that value, a string here, as the error's detail; if evaluating it raises an exception, that exception is raised instead. [src:psf-assert-statement] [src:psf-exceptions-tutorial]
+The tutorial advises writing tests for each function as it is developed and running them often during development. [src:psf-quality-control] When the check is false and the assert has a second expression after a comma, Python evaluates it and passes its value to the AssertionError, which shows that value, a string here, as the error's detail. [src:psf-assert-statement] [src:psf-handling-exceptions]
 
 ## The rule
 
@@ -115,7 +115,7 @@ When Python runs normally, `assert expression` raises an AssertionError when the
 
 1. Choose the inputs to check: a usual one, then others the rule must also get right.
 2. Work out the right answer by hand, step by step.
-3. Write `assert function(input) == answer`, with a message after a comma if it helps. [src:psf-assert-statement]
+3. Write `assert function(input) == answer`, with a message after a comma if it helps.
 4. Run the file the normal way, without the -O option, so the asserts run. In a file like this one, where the checks run one after another with no `if` or try statement around them, reaching the line after the checks means every check passed; an AssertionError whose traceback ends at one of the checks means that check's expression was false. [src:psf-assert-statement] [src:psf-exceptions-tutorial]
 5. When a check fails, decide whether the code or the hand answer is wrong before changing either.
 
@@ -147,13 +147,13 @@ When Python runs normally, `assert expression` raises an AssertionError when the
   stdin: ""
   output: ""
   exception: AssertionError
-  text: 'This version divides by 10 instead of 100. Run the file: tip(200) is 300, the expression is false, and the program stops with an AssertionError carrying the message. [src:psf-assert-statement] [src:psf-assertion-error]'
+  text: 'This version divides by 10 instead of 100. Run the file: tip(200) is 300, the expression is false, and the program stops with an AssertionError carrying the message. [src:psf-assert-statement] [src:psf-handling-exceptions]'
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Trace the checks of the faulty tip [src:psf-assert-statement]
+caption: Trace the checks of the faulty tip
 columns:
 - Step
 - Value
@@ -163,7 +163,7 @@ rows:
   - '`tip(200)`'
   - "200 * 15 // 10 = 300"
   - —
-  text: This version's code has `// 10` where the first has `// 100`, and 3000 // 10 is 300. [src:psf-numbers]
+  text: This version's code has `// 10` where the first has `// 100`, and 3000 // 10 is 300.
 - cells:
   - '`tip(200) == 30`'
   - "False"
@@ -178,7 +178,7 @@ rows:
   - '`print("checks passed")`'
   - never runs
   - —
-  text: 'The program stopped at the check: nothing handles the AssertionError. [src:psf-assertion-error] [src:psf-handling-exceptions]'
+  text: 'The program stopped at the check: nothing handles the AssertionError. [src:psf-handling-exceptions]'
 ```
 
 ## The trap

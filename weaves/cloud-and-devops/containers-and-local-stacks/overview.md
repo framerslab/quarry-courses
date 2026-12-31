@@ -39,7 +39,7 @@ Understand how Linux namespaces, cgroups, and layered images package reproducibl
   plain: A Linux kernel mechanism that meters and enforces CPU, memory, and I/O limits across a group of processes.
 - id: cloud-and-devops/containers-and-local-stacks/term/image-layer
   term: Image layer
-  plain: An immutable, content-addressed filesystem diff produced by a Dockerfile instruction and stacked via an overlay filesystem to form a container image.
+  plain: An immutable, content-addressed filesystem diff, produced by a Dockerfile instruction that changes files. The stacked layers together form a container image's filesystem.
 - id: cloud-and-devops/containers-and-local-stacks/term/multi-stage-build
   term: Multi-stage build
   plain: A Dockerfile using multiple FROM stages so compilers and build tools stay in an early builder stage while only compiled artifacts are copied into a minimal final runtime image.
@@ -48,5 +48,5 @@ Understand how Linux namespaces, cgroups, and layered images package reproducibl
   plain: Storage managed by the container runtime outside a container's ephemeral writable layer so state survives container deletion and image upgrades.
 - id: cloud-and-devops/containers-and-local-stacks/term/backing-service
   term: Backing service
-  plain: Any external stateful resource an application consumes over the network (such as a database, cache, or queue) configured via URL or environment variables.
+  plain: Any service an application uses over the network (such as a database, cache, queue, or mail server), reached through a URL or credentials kept in its configuration.
 ```

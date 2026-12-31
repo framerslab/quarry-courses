@@ -37,7 +37,7 @@ Build multilayer perceptrons with nonlinear activations, derive exact gradients 
   plain: An elementwise nonlinear map such as ReLU or GELU placed between affine neural layers so stacked layers can represent curved decision boundaries.
 - id: backpropagation
   term: backpropagation
-  plain: Reverse-mode automatic differentiation that applies the chain rule backward through a computational graph to compute all parameter gradients in one pass.
+  plain: Reverse-mode automatic differentiation that applies the chain rule backward through a computational graph to compute all parameter gradients in one backward pass.
 - id: adam-optimizer
   term: Adam optimizer
   plain: An adaptive gradient optimizer tracking bias-corrected exponential moving averages of first moments (momentum) and squared gradients per parameter.

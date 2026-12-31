@@ -37,7 +37,7 @@ Adjust layouts and styles for viewport size, component container width, color sc
   plain: A CSS @container rule that adapts a component's layout to the size of its enclosing container element rather than the full browser viewport.
 - id: html-and-css/responsive-design-and-polish/term/focus-visible
   term: Focus ring (:focus-visible)
-  plain: A CSS pseudo-class that draws an outline around an interactive control when the browser determines keyboard or non-pointer focus should be shown.
+  plain: The outline a stylesheet draws around a focused control through :focus-visible, a pseudo-class that matches when the browser decides that focus should be shown.
 - id: html-and-css/responsive-design-and-polish/term/css-transform
   term: CSS transform
   plain: A visual coordinate operation such as translate, scale, or rotate that moves or reshapes a rendered element visually and can run on the compositor without triggering layout reflow.

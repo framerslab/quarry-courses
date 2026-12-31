@@ -22,12 +22,12 @@ quarry:
     url: https://en.wikipedia.org/wiki/Virtual_memory
     accessed: "2026-12-07"
     license: CC BY-SA 4.0
-  - id: wp-process-state
-    publisher: Wikipedia contributors
-    title: 'Wikipedia: Process state'
-    url: https://en.wikipedia.org/wiki/Process_state
-    accessed: "2026-12-07"
-    license: CC BY-SA 4.0
+  - id: dis-virtual-memory
+    publisher: Suzanne J. Matthews, Tia Newhall and Kevin C. Webb
+    title: 'Dive Into Systems: 13.3. Virtual Memory'
+    url: https://diveintosystems.org/book/C13-OS/vm.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-ND 4.0
   - id: wp-operating-system
     publisher: Wikipedia contributors
     title: 'Wikipedia: Operating system'
@@ -49,8 +49,8 @@ Remember one sentence: the program names a virtual address, and the operating sy
 ## Picture
 
 ```quarry-visual
-caption: Two processes using the same virtual address [src:wp-virtual-memory]
-alt: A table of two processes that both use virtual address 100. In this lesson's invented map, process A's addresses start at physical address 1000, so its address 100 is physical address 1100; process B's start at 2000, so its address 100 is physical address 2100. The second row is marked. [src:wp-virtual-memory]
+caption: Two processes using the same virtual address
+alt: A table of two processes that both use virtual address 100. In this lesson's invented map, process A's addresses start at physical address 1000, so its address 100 is physical address 1100; process B's start at 2000, so its address 100 is physical address 2100. The second row is marked.
 drawing:
   kind: value_rows
   params:
@@ -67,20 +67,20 @@ drawing:
       - "2100"
     focus:
     - 2
-  alt: A table of two processes that both use virtual address 100. In this lesson's invented map, process A's addresses start at physical address 1000, so its address 100 is physical address 1100; process B's start at 2000, so its address 100 is physical address 2100. The second row is marked. [src:wp-virtual-memory]
+  alt: A table of two processes that both use virtual address 100. In this lesson's invented map, process A's addresses start at physical address 1000, so its address 100 is physical address 1100; process B's start at 2000, so its address 100 is physical address 2100. The second row is marked.
 ```
 
 ![A table of two processes that both use virtual address 100. In this lesson's invented map, process A's addresses start at physical address 1000, so its address 100 is physical address 1100; process B's start at 2000, so its address 100 is physical address 2100. The second row is marked.](./assets/diagrams/give-each-process-its-own-memory-picture-1.svg)
 
 ## Why it works
 
-Because each process has its own address space, one process cannot reach the memory of another, which makes the computer more secure and keeps a fault in one program from damaging another. [src:wp-virtual-memory] [src:wp-process-state] Programs are easier to write, since each one can use addresses as if it had the memory to itself. [src:wp-virtual-memory]
+Because each process has its own address space, one process cannot reach the memory of another, which makes the computer more secure and keeps a fault in one program from damaging another. [src:dis-virtual-memory] [src:wp-operating-system] Programs are easier to write, since each one can use addresses as if it had the memory to itself. [src:wp-virtual-memory]
 
 Virtual memory can also give a program the use of more memory than the computer has, by keeping parts that are not in use on the disk. [src:wp-virtual-memory] [src:wp-operating-system] The map in this lesson, a starting physical address for each process, is the lesson's own invented one; real systems map memory in pieces.
 
 ## The rule
 
-The operating system maps each virtual address a process uses to a physical address; the same virtual address in two processes maps to two different physical addresses, so each process has its own memory. [src:wp-virtual-memory]
+The operating system maps each virtual address a process uses to a physical address; the same virtual address in two processes maps to two different physical addresses, so each process has its own memory. [src:dis-virtual-memory]
 
 ## How to do it
 
@@ -91,7 +91,7 @@ The operating system maps each virtual address a process uses to a physical addr
 ## Trace
 
 ```quarry-trace
-caption: 'Trace three memory accesses with this lesson''s map: A starts at 1000 and B at 2000 [src:wp-virtual-memory]'
+caption: 'Trace three memory accesses with this lesson''s map: A starts at 1000 and B at 2000'
 columns:
 - Process
 - Virtual address
@@ -101,22 +101,22 @@ rows:
   - A
   - "100"
   - "1100"
-  text: A's addresses start at 1000, and 1000 + 100 is 1100. [src:wp-virtual-memory]
+  text: A's addresses start at 1000, and 1000 + 100 is 1100.
 - cells:
   - B
   - "100"
   - "2100"
-  text: B's start at 2000, so the same virtual address gives 2100. [src:wp-virtual-memory]
+  text: B's start at 2000, so the same virtual address gives 2100.
 - cells:
   - A
   - "250"
   - "1250"
-  text: "1000 + 250 is 1250, still inside A's own memory. [src:wp-virtual-memory]"
+  text: "1000 + 250 is 1250, still inside A's own memory."
 ```
 
 ## The trap
 
-In this lesson's map, two processes that use the same virtual address do not share memory: A's address 100 and B's address 100 are different physical places, and a write to one leaves the other unchanged. [src:wp-virtual-memory]
+In this lesson's map, two processes that use the same virtual address do not share memory: A's address 100 and B's address 100 are different physical places, and a write to one leaves the other unchanged.
 
 A program does not choose its physical addresses: it uses virtual ones, and the operating system, with the hardware, does the mapping. [src:wp-virtual-memory]
 

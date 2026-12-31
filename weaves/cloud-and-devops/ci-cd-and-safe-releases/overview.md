@@ -33,7 +33,7 @@ Build automated delivery pipelines that run commit checks, promote immutable art
 ```quarry-vocab
 - id: cloud-and-devops/ci-cd-and-safe-releases/term/continuous-integration
   term: Continuous integration
-  plain: The practice of merging small code changes frequently to a shared branch while automated build, lint, and test gates validate every commit.
+  plain: The practice of merging small code changes frequently to a shared branch while automated build, lint, and test gates check each pushed change.
 - id: cloud-and-devops/ci-cd-and-safe-releases/term/artifact-promotion
   term: Artifact promotion
   plain: Deploying the exact same immutable build artifact, identified by its cryptographic digest, from staging to production without rebuilding from source.

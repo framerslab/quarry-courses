@@ -18,21 +18,84 @@ quarry:
   sources:
   - id: peterson-davie-eth
     publisher: Systems Approach LLC
-    title: 'Computer Networks: A Systems Approach: 2.4 Error Detection (CRC), 2.6 Ethernet, and 3.1 Switching'
-    url: https://book.systemsapproach.org/direct/error.html
-    accessed: "2026-12-09"
+    title: 'Computer Networks: A Systems Approach: 3.2 Switched Ethernet'
+    url: https://book.systemsapproach.org/internetworking/ethernet.html
+    accessed: "2026-12-24"
     license: CC BY 4.0
+  - id: peterson-davie-crc
+    publisher: Systems Approach LLC
+    title: 'Computer Networks: A Systems Approach: 2.4 Error Detection'
+    url: https://book.systemsapproach.org/direct/error.html
+    accessed: "2026-12-23"
+    license: CC BY 4.0
+    section: "2.4.2 Cyclic Redundancy Check"
+  - id: peterson-davie-frame
+    publisher: Systems Approach LLC
+    title: 'Computer Networks: A Systems Approach: 2.6 Multi-Access Networks'
+    url: https://book.systemsapproach.org/direct/ethernet.html
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+    section: "2.6.2 Access Protocol"
+  - id: peterson-davie-ip
+    publisher: Systems Approach LLC
+    title: 'Computer Networks: A Systems Approach: 3.3 Internet (IP)'
+    url: https://book.systemsapproach.org/internetworking/basic-ip.html
+    accessed: "2026-12-23"
+    license: CC BY 4.0
+    section: "3.3.4 Datagram Forwarding in IP; 3.3.6 Address Translation (ARP)"
   - id: rfc-826
     publisher: IETF
     title: 'RFC 826: An Ethernet Address Resolution Protocol (ARP)'
     url: https://www.rfc-editor.org/rfc/rfc826.html
     accessed: "2026-12-09"
     license: IETF Trust Legal Provisions
-  - id: kurose-ross-ch6
-    publisher: Pearson
-    title: 'Computer Networking: A Top-Down Approach (8th Edition): Chapter 6: The Link Layer and LANs'
-    url: https://www.pearson.com/en-us/subject-catalog/p/computer-networking/P200000003334/9780136681557
-    accessed: "2026-12-09"
+  - id: dordal-ethernet
+    publisher: Loyola University Chicago
+    title: 'An Introduction to Computer Networks: 2 Ethernet Basics'
+    url: https://intronetworks.cs.luc.edu/current2/html/ethernet1.html
+    accessed: "2026-12-24"
+    license: CC BY-NC-ND 3.0
+    section: "2.4.1 Ethernet Learning Algorithm"
+  - id: dordal-vlan
+    publisher: Loyola University Chicago
+    title: 'An Introduction to Computer Networks: 3 Advanced Ethernet'
+    url: https://intronetworks.cs.luc.edu/current2/html/ethernet2.html
+    accessed: "2026-12-24"
+    license: CC BY-NC-ND 3.0
+    section: "3.1 Spanning Tree Algorithm and Redundancy; 3.2 Virtual LAN (VLAN)"
+  - id: dordal-ipv4
+    publisher: Loyola University Chicago
+    title: 'An Introduction to Computer Networks: 9 IP version 4'
+    url: https://intronetworks.cs.luc.edu/current2/html/ipv4.html
+    accessed: "2026-12-24"
+    license: CC BY-NC-ND 3.0
+    section: "9.1 The IPv4 Header"
+  - id: wireshark-ethernet
+    publisher: Wireshark Foundation
+    title: 'Wireshark Wiki: Ethernet (IEEE 802.3)'
+    url: https://wiki.wireshark.org/Ethernet
+    accessed: "2026-12-24"
+    license: All rights reserved
+    section: Frame Check Sequence (FCS) field
+  - id: rfc-7348
+    publisher: RFC Editor (Independent Submission)
+    title: 'RFC 7348: Virtual eXtensible Local Area Network (VXLAN): A Framework for Overlaying Virtualized Layer 2 Networks over Layer 3 Networks'
+    url: https://www.rfc-editor.org/rfc/rfc7348.html
+    accessed: "2026-12-24"
+    license: IETF Trust Legal Provisions
+    section: "1. Introduction; 3.1. Limitations Imposed by Spanning Tree and VLAN Ranges"
+  - id: rfc-1812
+    publisher: IETF
+    title: 'RFC 1812: Requirements for IP Version 4 Routers'
+    url: https://www.rfc-editor.org/rfc/rfc1812.html
+    accessed: "2026-12-24"
+    license: IETF Trust Legal Provisions
+    section: "5.2.1 Forwarding Algorithm"
+  - id: ip-neighbour-man
+    publisher: iproute2 project (man7.org)
+    title: 'ip-neighbour(8): neighbour/arp tables management'
+    url: https://man7.org/linux/man-pages/man8/ip-neighbour.8.html
+    accessed: "2026-12-24"
     license: All rights reserved
 ---
 
@@ -40,17 +103,17 @@ quarry:
 
 ## In plain words
 
-The **link layer** moves frames across a single local network using **Ethernet** framing, **CRC-32** polynomial error detection, and 48-bit **MAC addresses**. **ARP** maps on-link IPv4 addresses to MAC addresses, **self-learning switches** build port-to-MAC tables automatically, **Spanning Tree Protocol (STP)** breaks Layer 2 broadcast loops, and **802.1Q VLANs** carve one switch into isolated broadcast domains. [src:peterson-davie-eth] [src:rfc-826]
+The **link layer** moves frames across a single local network using **Ethernet** framing, **CRC-32** polynomial error detection, and 48-bit **MAC addresses**. [src:peterson-davie-frame] [src:peterson-davie-crc] **ARP** maps on-link IPv4 addresses to MAC addresses, **self-learning switches** build tables that give the port for each MAC address, **Spanning Tree Protocol (STP)** breaks Layer 2 broadcast loops, and **802.1Q VLANs** carve one switch into isolated broadcast domains. [src:rfc-826] [src:peterson-davie-eth]
 
-Every Ethernet frame wraps an IP packet inside a 14-byte header (6-byte destination MAC, 6-byte source MAC, 2-byte EtherType such as `0x0800` for IPv4 or `0x0806` for ARP) and a 4-byte **CRC-32 Frame Check Sequence (FCS)**. Unlike simple addition checksums, CRC treats bit strings as polynomials over GF(2) (XOR without carry) and appends the remainder after dividing by a generator polynomial `G`, detecting all single-bit, double-bit, odd-bit, and burst errors up to 32 bits long. [src:peterson-davie-eth]
+An untagged Ethernet frame starts with a 14-byte header (6-byte destination MAC, 6-byte source MAC, 2-byte EtherType) and ends with a 4-byte **CRC-32 Frame Check Sequence (FCS)**. The EtherType names the payload between them: `0x0800` for an IPv4 packet, `0x0806` for an ARP message. [src:peterson-davie-frame] [src:dordal-ethernet] [src:wireshark-ethernet] Unlike simple addition checksums, CRC treats bit strings as polynomials over GF(2) (XOR without carry) and appends a check value based on the remainder after dividing by a generator polynomial `G`, which catches every single-bit error and most bursts of wrong bits. [src:peterson-davie-crc]
 
-Before sending an IP packet to an on-link host or an on-link router next hop (such as the default gateway or a non-default local router selected by routing), a host checks its **ARP cache**; on a miss, it broadcasts an **ARP Request** (`dest MAC = ff:ff:ff:ff:ff:ff`) asking for that on-link next-hop IP's MAC, and the target replies unicast with its MAC. An **Ethernet switch** learns every eligible sender's `(source MAC, ingress port)` automatically within the relevant VLAN on arrival: if the destination MAC is known on another port, it **forwards** out that port; if on the same ingress port, it **filters** (drops) the frame; if unknown or broadcast, it **floods** all other ports in that VLAN. Because Ethernet frames carry no TTL or hop-limit field, redundant links between switches let flooded frames circulate repeatedly around Layer 2 cycles; **STP** elects one root bridge and blocks redundant forwarding paths to break the loop, while **802.1Q VLANs** add a 4-byte tag (12-bit VLAN ID, up to 4094 VLANs) to keep separate groups' broadcasts isolated on shared trunk cabling. [src:rfc-826] [src:kurose-ross-ch6]
+Before sending an IP packet to an on-link host or an on-link router next hop (such as the default gateway or a non-default local router selected by routing), a host checks its **ARP cache**; on a miss, it broadcasts an **ARP Request** (`dest MAC = ff:ff:ff:ff:ff:ff`) asking for that on-link next-hop IP's MAC, and the target replies unicast with its MAC. [src:peterson-davie-ip] [src:rfc-826] An **Ethernet switch** learns every eligible sender's `(source MAC, ingress port)` automatically within the relevant VLAN on arrival: if the destination MAC is known on another port, it **forwards** out that port; if on the same ingress port, it **filters** (drops) the frame; if unknown or broadcast, it **floods** all other forwarding ports in that VLAN. [src:dordal-ethernet] [src:peterson-davie-eth] Because Ethernet frames carry no TTL or hop-limit field, redundant links between switches let flooded frames circulate repeatedly around Layer 2 cycles; **STP** elects one root bridge and blocks redundant forwarding paths to break the loop [src:dordal-ipv4] [src:peterson-davie-eth], while **802.1Q VLANs** add a 4-byte tag (12-bit VLAN ID, up to 4094 VLANs) to keep separate groups' broadcasts isolated on shared trunk cabling. [src:rfc-7348] [src:dordal-vlan]
 
 ## Picture
 
 ```quarry-visual
-caption: ARP broadcasts to find a local MAC while the switch learns each host's port from source MACs. [src:rfc-826]
-alt: 'Sequence diagram across Host A, Switch, and Host B: Host A broadcasts an ARP request for Host B''s IPv4 address to Switch, which learns A on port 1 on ingress and then floods; Host B returns a unicast ARP reply with MAC B to Switch, which learns B on port 2 on ingress and then forwards unicast; Host A sends an IP frame forwarded directly to port 2. [src:rfc-826]'
+caption: ARP broadcasts to find a local MAC while the switch learns each host's port from source MACs. [src:rfc-826] [src:peterson-davie-eth]
+alt: 'Sequence diagram across Host A, Switch, and Host B: Host A broadcasts an ARP request for Host B''s IPv4 address to Switch, which learns A on port 1 on ingress and then floods; Host B returns a unicast ARP reply with MAC B to Switch, which learns B on port 2 on ingress and then forwards unicast; Host A sends an IP frame forwarded directly to port 2.'
 drawing:
   kind: mermaid
   params:
@@ -68,31 +131,31 @@ drawing:
         A->>SW: IP frame to MAC B
         SW->>B: Direct forward p2
     title: ARP and self-learning switch
-  alt: 'Sequence diagram across Host A, Switch, and Host B: Host A broadcasts an ARP request for Host B''s IPv4 address to Switch, which learns A on port 1 on ingress and then floods; Host B returns a unicast ARP reply with MAC B to Switch, which learns B on port 2 on ingress and then forwards unicast; Host A sends an IP frame forwarded directly to port 2. [src:rfc-826]'
+  alt: 'Sequence diagram across Host A, Switch, and Host B: Host A broadcasts an ARP request for Host B''s IPv4 address to Switch, which learns A on port 1 on ingress and then floods; Host B returns a unicast ARP reply with MAC B to Switch, which learns B on port 2 on ingress and then forwards unicast; Host A sends an IP frame forwarded directly to port 2.'
 ```
 
 ![Sequence diagram across Host A, Switch, and Host B: Host A broadcasts an ARP request for Host B's IPv4 address to Switch, which learns A on port 1 on ingress and then floods; Host B returns a unicast ARP reply with MAC B to Switch, which learns B on port 2 on ingress and then forwards unicast; Host A sends an IP frame forwarded directly to port 2.](./assets/diagrams/ethernet-crc-arp-switches-and-vlans-picture-1.svg)
 
 ## Why it works
 
-IP addresses do not cross Ethernet switches on their own: every local hop relies on ARP and MAC tables, and a misconfigured trunk or disabled STP can trigger a broadcast storm that overwhelms affected LAN links. [src:peterson-davie-eth] [src:kurose-ross-ch6]
+An IPv4 packet crosses an Ethernet LAN only inside a frame, so its sender needs ARP to learn the next hop's MAC address, and switches use their MAC tables to keep it off ports that do not need it. A cabling loop with STP disabled can trigger a broadcast storm that overwhelms affected LAN links. [src:peterson-davie-ip] [src:dordal-vlan]
 
 ## The rule
 
-Use ARP to resolve the on-link IPv4 next hop selected by routing (either a same-subnet destination or an on-link router such as the default gateway or a non-default local router) into a MAC address, check Ethernet frames for transmission errors using CRC modulo-2 division, learn switch tables from source MACs within each VLAN, block redundant Layer 2 loops with STP, and isolate broadcast domains with 802.1Q VLANs. [src:rfc-826] [src:peterson-davie-eth] [src:kurose-ross-ch6]
+Use ARP to resolve the on-link IPv4 next hop into a MAC address, check Ethernet frames for transmission errors using CRC modulo-2 division, learn switch tables from source MACs within each VLAN, block redundant Layer 2 loops with STP, and isolate broadcast domains with 802.1Q VLANs. [src:peterson-davie-ip] [src:peterson-davie-crc] [src:peterson-davie-eth]
 
 ## How to do it
 
-1. Check the routing table for the destination IP to determine the on-link IPv4 next hop: ARP for the destination IP if it is on the local subnet, or ARP for the selected on-link router's IP (such as the default gateway or a more specific local router) if remote. [src:rfc-826]
-2. Compute a CRC remainder for `d`-bit data and `(r+1)`-bit generator `G`: append `r` zero bits to data and perform binary XOR division (no borrows) by `G`; the `r`-bit remainder is the FCS. [src:peterson-davie-eth]
-3. Update a switch MAC table whenever an eligible frame arrives: record `(source MAC -> incoming port)` within the relevant VLAN with a refresh timer, then forward out the destination port if known on another port, filter (drop) if the destination is on the incoming port, or flood all other ports in the VLAN when the destination is unknown or broadcast. [src:peterson-davie-eth] [src:kurose-ross-ch6]
-4. Tag frames crossing switch-to-switch trunks with IEEE 802.1Q VLAN IDs so switches never flood traffic between separate VLANs (requiring a Layer 3 router for inter-VLAN traffic). [src:kurose-ross-ch6]
+1. Decide which address to ask for. A host at `10.0.1.10/24` sends an ARP request for `10.0.1.42` itself when the packet goes there, but for its router `10.0.1.1` when the packet goes to `10.0.2.20`. [src:peterson-davie-ip]
+2. Compute a CRC remainder for `d`-bit data and `(r+1)`-bit generator `G`: append `r` zero bits to data and perform binary XOR division (no borrows) by `G`; the `r`-bit remainder is the check value. Ethernet's 32-bit FCS builds on this division but adds steps of its own, so this plain form shows the idea and does not reproduce a real FCS. [src:peterson-davie-crc] [src:wireshark-ethernet]
+3. Keep a switch's MAC table by hand for one VLAN: write down the source MAC and its port first, then look up the destination and choose forward, filter, or flood. Cross out an entry that no frame has refreshed for a while. [src:dordal-ethernet] [src:peterson-davie-eth]
+4. Tag frames on switch-to-switch trunks with IEEE 802.1Q VLAN IDs, so that each VLAN's floods stay in that VLAN. Traffic from one VLAN to another then needs a Layer 3 router. [src:dordal-vlan] [src:peterson-davie-eth]
 
 ## Worked example
 
 ```quarry-example
 - id: computer-networking/link-layer-security-and-diagnostics/ethernet-crc-arp-switches-and-vlans/crc-and-arp-worked
-  title: Compute a 3-bit CRC remainder and resolve an on-link next hop in an ARP table
+  title: Compute a 3-bit CRC remainder and print a sample ARP table
   code: |-
     python3 - <<'EOF'
     def crc_rem(bits: str, gen: str) -> str:
@@ -121,13 +184,13 @@ Use ARP to resolve the on-link IPv4 next hop selected by routing (either a same-
     CRC transmitted bits: 101101011 (remainder R = 011; receiver check = 000)
     192.168.1.1 dev eth0 lladdr 00:1a:2b:3c:4d:5e REACHABLE
     192.168.1.42 dev eth0 lladdr 52:54:00:12:34:56 STALE
-  text: Modulo-2 XOR division of `101101000` by `1011` leaves remainder `011`; appending `011` produces `101101011`, which divides by `1011` at the receiver with remainder `000`. The ARP table maps on-link IPv4 next hops (both local hosts and local routers; on Linux, `ip neigh show` inspects the live neighbor table). [src:peterson-davie-eth] [src:rfc-826]
+  text: Modulo-2 XOR division of `101101000` by `1011` leaves remainder `011`; appending `011` produces `101101011`, which divides by `1011` at the receiver with remainder `000`. [src:peterson-davie-crc] The ARP table maps on-link IPv4 next hops (both local hosts and local routers; on Linux, `ip neigh show` inspects the live neighbor table). [src:peterson-davie-ip] [src:ip-neighbour-man]
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Trace frame addresses across two Ethernet LANs separated by Router R1 [src:kurose-ross-ch6]
+caption: Trace frame addresses across two Ethernet LANs separated by Router R1
 columns:
 - Segment
 - Ethernet Src -> Dst MAC
@@ -137,22 +200,22 @@ rows:
   - Host A -> Router R1 (LAN 1)
   - '`MAC_A -> MAC_R1_left`'
   - '`10.0.1.10 -> 10.0.2.20`'
-  text: Host A ARPs for its on-link next-hop router `R1`, NOT for remote Host B; IP destination stays `10.0.2.20`. [src:rfc-826]
+  text: Host A ARPs for its on-link next-hop router `R1`, NOT for remote Host B; IP destination stays `10.0.2.20`. [src:peterson-davie-ip]
 - cells:
   - Inside Switch S1 on LAN 1
   - Unchanged (`MAC_A -> MAC_R1_left`)
   - Unchanged (`10.0.1.10 -> 10.0.2.20`)
-  text: Switches operate transparently at Layer 2 without rewriting MAC or IP addresses. [src:peterson-davie-eth]
+  text: Switches operate transparently at Layer 2 without rewriting MAC or IP addresses. [src:peterson-davie-eth] [src:dordal-ipv4]
 - cells:
   - Router R1 -> Host B (LAN 2)
   - '`MAC_R1_right -> MAC_B`'
   - '`10.0.1.10 -> 10.0.2.20`'
-  text: Router R1 strips LAN 1's Ethernet framing, preserves the source and destination IP addresses, decrements the IPv4 TTL, recomputes the IPv4 header checksum, ARPs for `10.0.2.20` on LAN 2, and builds a fresh Ethernet frame. [src:kurose-ross-ch6]
+  text: Router R1 strips LAN 1's Ethernet framing, preserves the source and destination IP addresses, decrements the IPv4 TTL, recomputes the IPv4 header checksum, ARPs for `10.0.2.20` on LAN 2, and builds a fresh Ethernet frame. [src:rfc-1812] [src:dordal-ipv4]
 ```
 
 ## The trap
 
-Never expect ARP to resolve a remote host's MAC address across a router. ARP broadcasts stop at Layer 3 router boundaries: to reach `93.184.215.14`, your laptop puts `93.184.215.14` in the IP destination field and its selected **on-link router's MAC** (such as the default gateway) in the Ethernet destination field. Also remember switches split collision domains per port, but all ports in one VLAN still share a single **broadcast domain**. [src:rfc-826] [src:kurose-ross-ch6]
+Never expect ARP to resolve a remote host's MAC address across a router. ARP broadcasts stop at Layer 3 router boundaries: to reach `93.184.215.14`, your laptop puts `93.184.215.14` in the IP destination field and its selected **on-link router's MAC** (such as the default gateway) in the Ethernet destination field. [src:rfc-1812] [src:peterson-davie-ip] Also remember switches split collision domains per port, but all ports in one VLAN still share a single **broadcast domain**. [src:dordal-ethernet] [src:dordal-vlan]
 
 ## Quick checks
 
@@ -165,11 +228,11 @@ Never expect ARP to resolve a remote host's MAC address across a router. ARP bro
 - id: computer-networking/link-layer-security-and-diagnostics/ethernet-crc-arp-switches-and-vlans/switch-mac-learning
   q: How does a self-learning Ethernet switch populate its forwarding table and decide when to flood?
   a: Whenever an eligible frame arrives on port `p`, the switch records `(source MAC -> port p)` within the relevant VLAN, forwards when the destination MAC is known on another port, filters when it is on port `p`, and floods broadcasts and unknown-destination frames.
-  why: Learning from source MACs automatically discovers active hosts' ports within each VLAN as soon as they transmit, while broadcast frames and unknown unicast destinations are flooded to all other ports in the VLAN.
+  why: Each frame names its sender, so the table fills without any setup. Until a host has sent something, flooding is the way to reach it.
   cite: peterson-davie-eth
 - id: computer-networking/link-layer-security-and-diagnostics/ethernet-crc-arp-switches-and-vlans/why-stp-needed
-  q: Why do redundant physical links between Ethernet switches cause a broadcast storm unless Spanning Tree Protocol (STP) runs?
+  q: Why can redundant links that form a loop between Ethernet switches cause a broadcast storm unless Spanning Tree Protocol (STP) runs?
   a: Ethernet frames carry no TTL or hop-limit field, so flooded broadcasts and unknown unicasts circulate repeatedly around Layer 2 loops and can overwhelm affected links and switch CPUs.
   why: STP blocks redundant forwarding paths logically to break Layer 2 cycles while keeping backup paths available for failover.
-  cite: kurose-ross-ch6
+  cite: dordal-vlan
 ```

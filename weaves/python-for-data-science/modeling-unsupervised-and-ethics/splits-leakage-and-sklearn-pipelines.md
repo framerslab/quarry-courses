@@ -28,24 +28,66 @@ quarry:
     url: https://scikit-learn.org/stable/modules/compose.html
     accessed: "2026-12-09"
     license: BSD-3-Clause
+  - id: sklearn-cv
+    publisher: scikit-learn Developers
+    title: 'scikit-learn User Guide: 3.1. Cross-validation: evaluating estimator performance'
+    url: https://scikit-learn.org/stable/modules/cross_validation.html
+    accessed: "2026-12-23"
+    license: BSD-3-Clause
+  - id: sklearn-onehot
+    publisher: scikit-learn Developers
+    title: 'scikit-learn API reference: OneHotEncoder'
+    url: https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.OneHotEncoder.html
+    accessed: "2026-12-24"
+    license: BSD-3-Clause
+  - id: sklearn-mixed-types
+    publisher: scikit-learn Developers
+    title: 'scikit-learn example gallery: Column Transformer with Mixed Types'
+    url: https://scikit-learn.org/stable/auto_examples/compose/plot_column_transformer_mixed_types.html
+    accessed: "2026-12-24"
+    license: BSD-3-Clause
+  - id: sklearn-impute
+    publisher: scikit-learn Developers
+    title: 'scikit-learn User Guide: 8.4. Imputation of missing values'
+    url: https://scikit-learn.org/stable/modules/impute.html
+    accessed: "2026-12-24"
+    license: BSD-3-Clause
+  - id: data100-cv
+    publisher: University of California, Berkeley
+    title: 'Data 100: Principles and Techniques of Data Science, course notes: Cross Validation and Regularization'
+    url: https://ds100.org/course-notes/cv-reg/
+    accessed: "2026-12-24"
+    license: BSD-3-Clause
+  - id: muller-categorical
+    publisher: Andreas C. Müller
+    title: 'Applied Machine Learning in Python: Categorical Variables'
+    url: https://amueller.github.io/aml/01-ml-workflow/04-categorical-variables.html
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: ibm-leakage
+    publisher: IBM
+    title: What is Data Leakage in Machine Learning?
+    url: https://www.ibm.com/think/topics/data-leakage-machine-learning
+    accessed: "2026-12-24"
+    license: All rights reserved
 ---
 
 # Splits, leakage, and pipelines
 
 ## In plain words
 
-**Predictive modeling** evaluates how well a model generalizes to unseen data by splitting observations into separate **training**, **validation**, and **test** sets before fitting any feature scaler, imputer, or encoder. Wrapping preprocessing and estimation inside a scikit-learn `Pipeline` and `ColumnTransformer` chains steps together so preprocessing transformers fit only on training rows and keep validation and test rows out of preprocessing fits. [src:sklearn-pitfalls] [src:sklearn-compose]
+**Predictive modeling** evaluates how well a model generalizes to unseen data by splitting observations into separate **training**, **validation**, and **test** sets before fitting any feature scaler, imputer, or encoder. [src:sklearn-cv] [src:sklearn-pitfalls] Wrapping preprocessing and estimation inside a scikit-learn `Pipeline` and `ColumnTransformer` chains the steps together. Split first, then fit the whole pipeline on training rows, or pass it whole to cross-validation, which fits it again on the training folds of each round. No row is then scored with preprocessing that was fitted on it. [src:sklearn-pitfalls] [src:sklearn-compose]
 
-Before fitting any transformer, hold back a test set with `train_test_split(X, y, test_size=0.2, random_state=42, stratify=y)` (for classification, `stratify=y` preserves class proportions; for time series, split strictly chronologically instead of shuffling). Do not fit `SimpleImputer`, `StandardScaler`, or `OneHotEncoder` on the full dataset prior to splitting; computing means or category lists across test rows leaks test distribution knowledge into training. [src:sklearn-pitfalls]
+Before fitting any transformer, hold back a test set with `train_test_split(X, y, test_size=0.2, random_state=42)`. For classification, add `stratify=y` to keep the class proportions about the same in both parts, and check that a rare class still has test rows; for time series, split strictly chronologically instead of shuffling. [src:sklearn-pitfalls] [src:sklearn-cv] [src:data100-cv] Do not fit `SimpleImputer`, `StandardScaler`, or `OneHotEncoder` on the full dataset prior to splitting; computing means or category lists across test rows leaks test distribution knowledge into training. [src:sklearn-pitfalls]
 
-Similar to composing small Python functions where one output feeds the next input, a `ColumnTransformer` routes numeric columns through median imputation plus `StandardScaler` and categorical columns through imputation plus `OneHotEncoder(handle_unknown="ignore")` (which encodes unseen categories as all zeros across the indicator columns instead of raising `ValueError`), then passes the combined feature matrix into an estimator inside one `Pipeline`. Calling `pipe.fit(X_train, y_train)` learns every preprocessing statistic strictly from `X_train`, and `pipe.predict(X_test)` applies those frozen training parameters to `X_test`. [src:sklearn-compose]
+Similar to composing small Python functions where one output feeds the next input, a `ColumnTransformer` routes numeric columns through median imputation plus `StandardScaler` and categorical columns through imputation plus `OneHotEncoder(handle_unknown="ignore")` (which encodes unseen categories as all zeros across the indicator columns instead of raising `ValueError`), then passes the combined feature matrix into an estimator inside one `Pipeline`. [src:sklearn-mixed-types] [src:sklearn-impute] [src:sklearn-onehot] Calling `pipe.fit(X_train, y_train)` learns every preprocessing statistic strictly from `X_train`, and `pipe.predict(X_test)` applies those frozen training parameters to `X_test`. [src:sklearn-compose] [src:sklearn-pitfalls]
 
 ## Picture
 
 ```quarry-visual
 caption: Split before preprocessing so fit sees train only and test sees transform only. [src:sklearn-pitfalls]
 alt: 'Left-to-right flowchart from Raw table to Train/Test split, branching to Train: fit Pipe (sending learned params to Test: transform) and Test: transform, leading to Test score.'
-text: Splitting before fitting scalers, imputers, and encoders keeps held-out test rows out of preprocessing fits (how representative Test score is also depends on choosing an appropriate split). [src:sklearn-pitfalls]
+text: Splitting before fitting scalers, imputers, and encoders keeps held-out test rows out of preprocessing fits (how representative Test score is also depends on choosing an appropriate split). [src:sklearn-pitfalls] [src:sklearn-cv]
 drawing:
   kind: mermaid
   params:
@@ -68,15 +110,15 @@ Data leakage from fitting preprocessing on held-out rows can inflate offline val
 
 ## The rule
 
-Split train and test sets first (chronologically for time series, stratified for imbalanced classes), fit every imputer, scaler, and encoder on training folds only (a `ColumnTransformer` inside a `Pipeline` is a standard way to bundle those steps), and apply `.transform()` / `.predict()` to validation and test sets. [src:sklearn-pitfalls] [src:sklearn-compose]
+Split off the test set before fitting anything: chronologically for time series, stratified for imbalanced classes. [src:sklearn-pitfalls] [src:sklearn-cv] Fit every imputer, scaler, and encoder on training folds only, for example inside one `Pipeline`. [src:sklearn-pitfalls] [src:sklearn-compose] Then apply the fitted steps to validation and test rows. [src:sklearn-pitfalls]
 
 ## How to do it
 
-1. Audit features for target leakage before splitting: remove any column recorded after the prediction time (such as refund date when predicting purchase). [src:sklearn-pitfalls]
-2. Hold out a final test set once at the start (`train_test_split(X, y, test_size=0.2, random_state=42, stratify=y)` for imbalanced classification, or a chronological split for time series), and reserve a validation split or cross-validation folds inside the remaining development data for hyperparameter tuning so the test set stays untouched until final evaluation. [src:sklearn-pitfalls]
-3. Build separate numeric (`SimpleImputer`, `StandardScaler`) and categorical (`SimpleImputer`, `OneHotEncoder(handle_unknown="ignore")`) sub-pipelines inside a `ColumnTransformer`. [src:sklearn-compose]
+1. Audit features for target leakage before splitting: remove any column recorded after the prediction time (such as refund date when predicting purchase). [src:sklearn-pitfalls] [src:ibm-leakage]
+2. Hold out a final test set once at the start (`train_test_split(X, y, test_size=0.2, random_state=42, stratify=y)` for imbalanced classification, or a chronological split for time series), and reserve a validation split or cross-validation folds inside the remaining development data for hyperparameter tuning so the test set stays untouched until final evaluation. [src:sklearn-cv] [src:data100-cv]
+3. Build separate numeric (`SimpleImputer`, `StandardScaler`) and categorical (`SimpleImputer`, `OneHotEncoder(handle_unknown="ignore")`) sub-pipelines inside a `ColumnTransformer`. [src:sklearn-mixed-types] [src:sklearn-impute] [src:sklearn-compose]
 4. Chain the preprocessor and estimator inside `Pipeline([("prep", preprocessor), ("model", estimator)])`. [src:sklearn-compose]
-5. Select hyperparameters on validation folds inside `X_train`, then fit the chosen pipeline on `X_train` with `pipe.fit(X_train, y_train)` to learn scaling and weights on training data only, and evaluate once on the held-out test set with `pipe.score(X_test, y_test)` or task-specific metrics. [src:sklearn-pitfalls]
+5. Select hyperparameters on validation folds inside `X_train`, then fit the chosen pipeline on `X_train` with `pipe.fit(X_train, y_train)` to learn scaling and weights on training data only, and evaluate once on the held-out test set with `pipe.score(X_test, y_test)` or task-specific metrics. [src:sklearn-cv] [src:sklearn-pitfalls] [src:data100-cv]
 
 ## Worked example
 
@@ -110,13 +152,13 @@ Split train and test sets first (chronologically for time series, stratified for
   output: |
     steps: ['prep', 'model']
     test_preds: [278.9, 509.5]
-  text: '`SimpleImputer`, `StandardScaler`, and `OneHotEncoder` learn medians, means, modes, and categories strictly inside `pipe.fit(X_tr, y_tr)`, then transform the two held-out test rows (`278.9`, `509.5`) without using test statistics or raising an error on unseen categories. [src:sklearn-compose] [src:sklearn-pitfalls]'
+  text: '`SimpleImputer`, `StandardScaler`, and `OneHotEncoder` learn medians, means, modes, and categories strictly inside `pipe.fit(X_tr, y_tr)`, then transform the two held-out test rows (`278.9`, `509.5`) without using test statistics. Both held-out cities also occur in the training rows; `handle_unknown="ignore"` would matter for a city that they lack.'
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Spot four common forms of data leakage and their exact fixes [src:sklearn-pitfalls]
+caption: Spot four common forms of data leakage and their exact fixes
 columns:
 - Leaky pattern
 - What leaks
@@ -136,34 +178,34 @@ rows:
   - Random split on time-ordered rows
   - Future rows train model predicting the past
   - Use chronological split or `TimeSeriesSplit`
-  text: Temporal forecasting tasks train on earlier dates and test on later dates. [src:sklearn-pitfalls]
+  text: Temporal forecasting tasks train on earlier dates and test on later dates, with a gap between them when a target covers several days. [src:data100-cv] [src:sklearn-cv]
 - cells:
   - Tuning `alpha` repeatedly on test set
   - Human choices overfit the test score
   - Tune on CV folds; touch test set once at end
-  text: Reserve the test set strictly for final reporting. [src:sklearn-pitfalls]
+  text: Reserve the test set strictly for final reporting. [src:data100-cv]
 ```
 
 ## The trap
 
-Calling `X_scaled = StandardScaler().fit_transform(X)` or `df["age"].fillna(df["age"].median())` on the entire DataFrame BEFORE `train_test_split` leaks test-set distribution statistics into training. Worse still, encoding categoricals with `pd.get_dummies(df)` before splitting leaks unseen test categories and breaks when future production records omit a category. Always use `OneHotEncoder(handle_unknown="ignore")` inside a `Pipeline`. [src:sklearn-pitfalls] [src:sklearn-compose]
+Calling `X_scaled = StandardScaler().fit_transform(X)` or `df["age"].fillna(df["age"].median())` on the entire DataFrame BEFORE `train_test_split` leaks test-set distribution statistics into training. [src:sklearn-pitfalls] Encoding categoricals with `pd.get_dummies(df)` before splitting also lets test rows decide which columns exist, and encoding a later batch by itself gives other columns when a category is missing from it. [src:muller-categorical] [src:sklearn-pitfalls] Use `OneHotEncoder(handle_unknown="ignore")` inside a `Pipeline`. [src:sklearn-onehot] [src:sklearn-compose]
 
 ## Quick checks
 
 ```quarry-quick
 - id: python-for-data-science/modeling-unsupervised-and-ethics/splits-leakage-and-sklearn-pipelines/qc-fit-before-split
   q: Why does running `SimpleImputer().fit_transform(X)` before `train_test_split(X, y)` invalidate your test-set evaluation?
-  a: Because imputation statistics (mean or median) were computed using test rows, leaking held-out test information into training.
-  why: In real deployment, future test observations are unavailable when computing training medians; wrap the imputer in a `Pipeline` so it fits on training folds only.
+  a: Because the imputation statistics (here, each column's mean) were computed using test rows, leaking held-out test information into training.
+  why: In real deployment, future test observations are unavailable when computing training means; wrap the imputer in a `Pipeline` so it fits on training folds only.
   cite: sklearn-pitfalls
 - id: python-for-data-science/modeling-unsupervised-and-ethics/splits-leakage-and-sklearn-pipelines/qc-handle-unknown
   q: What happens at prediction time if a test row has a new city never seen in `X_train` when using `OneHotEncoder(handle_unknown="ignore")`?
   a: The encoder outputs all zeros for that row's city indicator columns instead of raising `ValueError`.
-  why: '`handle_unknown="ignore"` lets production and cross-validation pipelines encode rare or newly appearing category values as zeros without raising `ValueError`.'
-  cite: sklearn-compose
+  why: The indicator columns are fixed when the encoder is fitted, so a new city matches none of them. A rare city that did occur in the training rows keeps its own column here.
+  cite: sklearn-onehot
 - id: python-for-data-science/modeling-unsupervised-and-ethics/splits-leakage-and-sklearn-pipelines/qc-time-split
   q: You are forecasting next-week store demand from 2024-2026 daily sales. Why should you avoid random `train_test_split`?
-  a: Random shuffling puts future days into training and past days into testing, creating temporal leakage and unrealistically optimistic error.
-  why: Time-dependent forecasting requires chronological splits (`TimeSeriesSplit` or a cutoff date) so training strictly precedes testing.
-  cite: sklearn-pitfalls
+  a: Random shuffling puts future days into training and past days into testing, so the model learns from the future and its error estimate can be far too optimistic.
+  why: Time-dependent forecasting requires chronological splits (`TimeSeriesSplit` or a cutoff date) so training strictly precedes testing. If a target covers the coming week, also leave a gap of that length before the test period, or the last training targets include test days.
+  cite: sklearn-cv
 ```

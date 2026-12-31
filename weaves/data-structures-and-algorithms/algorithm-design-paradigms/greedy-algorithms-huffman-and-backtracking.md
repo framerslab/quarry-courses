@@ -18,36 +18,71 @@ quarry:
   sources:
   - id: erickson-alg
     publisher: University of Illinois Urbana-Champaign
-    title: 'Algorithms: Backtracking and Greedy Algorithms'
-    url: https://jeffe.cs.illinois.edu/teaching/algorithms/
-    accessed: "2026-12-09"
+    title: 'Algorithms, Chapter 4: Greedy Algorithms'
+    url: https://jeffe.cs.illinois.edu/teaching/algorithms/book/04-greedy.pdf
+    accessed: "2026-12-24"
     license: CC BY 4.0
-  - id: sedgewick-algs4
-    publisher: Princeton University
-    title: 'Algorithms, 4th Edition: Data Compression and Huffman Coding'
-    url: https://algs4.cs.princeton.edu/home/
-    accessed: "2026-12-09"
-  - id: acm-cs2023
-    publisher: ACM / IEEE-CS / AAAI
-    title: 'Computer Science Curricula 2023: Algorithmic Strategies'
-    url: https://csed.acm.org/wp-content/uploads/2025/11/CS2023-Report.htm
-    accessed: "2026-12-09"
+  - id: laaksonen-cph
+    publisher: Antti Laaksonen (CSES)
+    title: Competitive Programmer's Handbook
+    url: https://cses.fi/book/book.pdf#page=67
+    accessed: "2026-12-24"
+    license: CC BY-NC-SA 4.0
+    section: 'Chapter 6: Greedy algorithms'
+  - id: washington-cse421
+    publisher: University of Washington
+    title: 'CSE 421 Introduction to Algorithms: Lecture 5, Greedy Algorithms'
+    url: https://courses.cs.washington.edu/courses/cse421/23au/lectures/lecture05-greedy.pdf
+    accessed: "2026-12-24"
+    license: All rights reserved
+    section: Interval Scheduling
+  - id: dasgupta-algorithms
+    publisher: University of California, Berkeley
+    title: 'Algorithms (Dasgupta, Papadimitriou and Vazirani), Chapter 5: Greedy algorithms'
+    url: https://people.eecs.berkeley.edu/~vazirani/algorithms/chap5.pdf
+    accessed: "2026-12-24"
+    license: All rights reserved
+    section: "5.2 Huffman encoding"
+  - id: hello-algo-greedy
+    publisher: Hello Algo
+    title: 'Hello Algo: Greedy algorithms'
+    url: https://github.com/krahets/hello-algo/blob/main/en/docs/chapter_greedy/greedy_algorithm.md
+    accessed: "2026-12-24"
+    license: CC BY-NC-SA 4.0
+  - id: hello-algo-backtracking
+    publisher: Hello Algo
+    title: 'Hello Algo: Backtracking'
+    url: https://github.com/krahets/hello-algo/blob/main/en/docs/chapter_backtracking/backtracking_algorithm.md
+    accessed: "2026-12-24"
+    license: CC BY-NC-SA 4.0
+  - id: stanford-cs106b
+    publisher: Stanford University
+    title: 'CS 106B Programming Abstractions (Fall 2025): Backtracking 1'
+    url: https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1262/lectures/11-backtracking1/
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: codepath-permutations
+    publisher: CodePath
+    title: 'CodePath Computer Science Guides: Permutations'
+    url: https://guides.codepath.org/compsci/Permutations
+    accessed: "2026-12-24"
+    license: All rights reserved
 ---
 
 # Greedy choice, Huffman and backtracking
 
 ## In plain words
 
-A greedy algorithm builds a solution step by step by always picking the locally best option without revisiting earlier choices, working only when both optimal substructure and the greedy-choice property hold (as in earliest-finish interval scheduling and Huffman coding). When a greedy rule does not preserve optimality, other methods such as dynamic programming or backtracking apply; backtracking searches candidate combinations systematically via choose, explore, and unchoose while pruning infeasible branches early. [src:erickson-alg] [src:sedgewick-algs4]
+A greedy algorithm builds a solution step by step by always picking the locally best option without revisiting earlier choices; its answer is shown to be optimal by proving that the problem has both optimal substructure and the greedy-choice property (as in earliest-finish interval scheduling and Huffman coding). [src:hello-algo-greedy] When a greedy rule does not preserve optimality, another method such as dynamic programming or backtracking may apply; backtracking searches candidate combinations systematically via choose, explore, and unchoose while pruning infeasible branches early. [src:hello-algo-greedy] [src:stanford-cs106b] [src:hello-algo-backtracking]
 
-Test a candidate greedy rule on small counterexamples, and establish optimality with a proof such as an exchange argument. [src:acm-cs2023]
+Test a candidate greedy rule on small counterexamples, and establish optimality with a proof such as an exchange argument. [src:erickson-alg]
 
 ## Picture
 
 ```quarry-visual
-caption: Huffman prefix tree for frequencies A:5, B:9, C:12, D:20 (total 86 bits) [src:sedgewick-algs4]
+caption: Huffman prefix tree for frequencies A:5, B:9, C:12, D:20 (total 86 bits)
 alt: Top-down Huffman binary tree diagram with binary bit-labeled edges leading from the root to symbol leaves placed at shallower depths for higher-frequency symbols and deeper depths for rarer symbols.
-text: Rooted at total weight 46, branch 0 reaches leaf D:20 (code 0); branch 1 reaches internal node 26, which splits 0 to C:12 (code 10) and 1 to internal node 14, which splits 0 to A:5 (code 110) and 1 to B:9 (code 111). [src:sedgewick-algs4]
+text: Rooted at total weight 46, branch 0 reaches leaf D:20 (code 0); branch 1 reaches internal node 26, which splits 0 to C:12 (code 10) and 1 to internal node 14, which splits 0 to A:5 (code 110) and 1 to B:9 (code 111).
 drawing:
   kind: mermaid
   params:
@@ -67,20 +102,20 @@ drawing:
 
 ## Why it works
 
-In interval scheduling, selecting the compatible activity with the earliest finish time leaves the maximum possible remaining time for subsequent activities; an exchange argument proves no optimal schedule can do better by starting with an interval that finishes later. [src:erickson-alg] In Huffman prefix coding, repeatedly merging the two lowest-frequency trees with a min-heap in O(n log n) places frequent symbols near the root (short bit codes) and rare symbols deep in the tree while ensuring no codeword is a prefix of another. [src:sedgewick-algs4]
+In interval scheduling, selecting the compatible activity with the earliest finish time leaves the most activities to choose from afterward; an exchange argument proves no schedule can do better by starting with an interval that finishes later. [src:erickson-alg] [src:laaksonen-cph] In Huffman prefix coding, repeatedly merging the two lowest-frequency trees with a min-heap in O(n log n) gives a more frequent symbol a code at most as long as a rarer symbol's code, and no codeword is a prefix of another. [src:erickson-alg] [src:laaksonen-cph]
 
-Many constraint problems, such as generating subsets, permutations, or placing non-attacking queens on a board, fail the greedy-choice property. Backtracking traverses the decision tree with DFS, appending a choice to a shared `path`, recursing, and popping that choice afterward so memory stays O(depth) while pruning eliminates dead subtrees immediately. [src:erickson-alg]
+Other problems ask for every arrangement or for one that meets a set of constraints, such as generating subsets, permutations, or placing non-attacking queens on a board. [src:hello-algo-backtracking] [src:stanford-cs106b] Backtracking traverses the decision tree with DFS, appending a choice to a shared `path`, recursing, and popping that choice afterward, so the search itself holds O(depth) memory; every stored solution adds its own. Pruning skips a subtree as soon as it cannot lead to a solution. [src:hello-algo-backtracking] [src:codepath-permutations]
 
 ## The rule
 
-Prove that greedy choices preserve optimality (often via an exchange argument) before relying on a greedy algorithm. If that property fails, choose a suitable alternative such as dynamic programming or backtracking; when using backtracking, apply choose, explore, and unchoose while pruning infeasible branches early. [src:erickson-alg] [src:sedgewick-algs4]
+Prove that greedy choices preserve optimality, often by an exchange argument, before relying on a greedy algorithm. [src:erickson-alg] If that property fails, try another method such as dynamic programming or backtracking. [src:hello-algo-greedy] In backtracking, choose, explore, and unchoose, and prune infeasible branches early. [src:stanford-cs106b] [src:hello-algo-backtracking]
 
 ## How to do it
 
-1. For greedy scheduling, sort intervals by finish time in O(n log n) and accept each interval whose `start >= last_finish`. [src:erickson-alg]
-2. For Huffman coding, push symbol weights into a min-heap (`heapq`) and repeatedly merge the two smallest nodes, adding each merged sum to the total encoded bit cost. [src:sedgewick-algs4]
-3. Test any new greedy heuristic on small adversarial inputs before trusting it (for example, with coin denominations `[1, 3, 4]` and target `6`, the greedy largest-coin rule picks 3 coins `4 + 1 + 1`, whereas the optimal solution uses 2 coins `3 + 3`). [src:erickson-alg]
-4. For backtracking, prune infeasible partial states first when the problem has constraints, handle the base case by recording a copy (`list(path)`), and explore branches by recursing on skip options or by appending a choice, recursing, and popping it afterward (the subset example below has no infeasible branches and recurses on the skip branch before appending). [src:erickson-alg]
+1. For greedy scheduling, sort intervals by finish time in O(n log n) and accept each interval whose `start >= last_finish`. [src:erickson-alg] [src:washington-cse421]
+2. For Huffman coding, push symbol weights into a min-heap (`heapq`) and repeatedly merge the two smallest nodes, adding each merged sum to the total encoded bit cost. [src:dasgupta-algorithms]
+3. Test any new greedy heuristic on small adversarial inputs before trusting it (for example, with coin denominations `[1, 3, 4]` and target `6`, the greedy largest-coin rule picks 3 coins `4 + 1 + 1`, whereas the optimal solution uses 2 coins `3 + 3`). [src:laaksonen-cph]
+4. For backtracking, prune infeasible partial states first when the problem has constraints, handle the base case by recording a copy (`list(path)`), and explore branches by recursing on skip options or by appending a choice, recursing, and popping it afterward (the subset example below has no infeasible branches and recurses on the skip branch before appending). [src:hello-algo-backtracking] [src:stanford-cs106b]
 
 ## Worked example
 
@@ -130,13 +165,13 @@ Prove that greedy choices preserve optimality (often via an exchange argument) b
     [(1, 4), (5, 7), (8, 9)]
     86
     [[], [2], [1], [1, 2]]
-  text: Sorting by finish time selects three compatible intervals `(1, 4)`, `(5, 7)`, and `(8, 9)`. Huffman merging sums the internal nodes `14 + 26 + 46 = 86` bits, matching `20*1 + 12*2 + 5*3 + 9*3`, and backtracking emits all `2^2 = 4` subsets cleanly. [src:erickson-alg] [src:sedgewick-algs4]
+  text: Sorting by finish time selects three compatible intervals `(1, 4)`, `(5, 7)`, and `(8, 9)`. Huffman merging sums the internal nodes `14 + 26 + 46 = 86` bits, matching `20*1 + 12*2 + 5*3 + 9*3`, and backtracking emits all `2^2 = 4` subsets.
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Min-heap merges building the Huffman tree for [5, 9, 12, 20] [src:sedgewick-algs4]
+caption: Min-heap merges building the Huffman tree for [5, 9, 12, 20]
 columns:
 - Step
 - Two smallest
@@ -148,24 +183,24 @@ rows:
   - "5 and 9"
   - "14"
   - "14"
-  text: Pop 5 and 9, push 14 -> heap becomes [12, 14, 20]. [src:sedgewick-algs4]
+  text: Pop 5 and 9, push 14; the heap now holds 12, 14, and 20.
 - cells:
   - "2"
   - "12 and 14"
   - "26"
   - "40"
-  text: Pop 12 and 14, push 26 -> heap becomes [20, 26]; total = 14 + 26 = 40. [src:sedgewick-algs4]
+  text: Pop 12 and 14, push 26; the heap now holds 20 and 26, and the total is 14 + 26 = 40.
 - cells:
   - "3"
   - "20 and 26"
   - "46"
   - "86"
-  text: Final merge creates root 46; total weighted bit length is 40 + 46 = 86. [src:sedgewick-algs4]
+  text: Final merge creates root 46; total weighted bit length is 40 + 46 = 86.
 ```
 
 ## The trap
 
-Two common mistakes break greedy and backtracking solutions: sorting intervals by start time or shortest duration instead of earliest finish time fails counterexamples (for instance, a short interval spanning the boundary between two longer ones), and appending `path` directly (`out.append(path)`) instead of a copy (`list(path)`) fills `out` with aliases to the same mutated list, ending as all empty lists. [src:erickson-alg]
+Two common mistakes break greedy and backtracking solutions: sorting intervals by start time or shortest duration instead of earliest finish time can give too few intervals (a long interval that starts first, or a short one across the boundary between two longer ones), and appending `path` directly (`out.append(path)`) instead of a copy (`list(path)`) fills `out` with aliases to the same mutated list, ending as all empty lists. [src:laaksonen-cph] [src:codepath-permutations]
 
 ## Quick checks
 
@@ -173,11 +208,11 @@ Two common mistakes break greedy and backtracking solutions: sorting intervals b
 - id: data-structures-and-algorithms/algorithm-design-paradigms/greedy-algorithms-huffman-and-backtracking/greedy-coin-counterexample
   q: For coin denominations `[1, 3, 4]` and target amount `6`, what does the greedy largest-coin rule choose versus the true minimum?
   a: Greedy picks 3 coins (`4 + 1 + 1`), while the optimal answer is 2 coins (`3 + 3`).
-  why: Taking the largest coin 4 first leaves remainder 2, forcing two 1-coins; non-canonical coin sets violate the greedy-choice property.
-  cite: erickson-alg
+  why: Taking the largest coin 4 first leaves remainder 2, forcing two 1-coins; this coin set does not have the greedy-choice property.
+  cite: laaksonen-cph
 - id: data-structures-and-algorithms/algorithm-design-paradigms/greedy-algorithms-huffman-and-backtracking/why-copy-backtrack-path
   q: In backtracking, why must you append `list(path)` rather than `path` when recording a complete solution?
   a: '`path` is mutated in place by subsequent `pop()` calls, so storing `path` directly aliases every recorded solution to the final empty list.'
   why: Copying `list(path)` snapshots the current elements before the recursion unwinds and removes them.
-  cite: erickson-alg
+  cite: codepath-permutations
 ```

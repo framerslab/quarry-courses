@@ -28,23 +28,38 @@ quarry:
     url: https://book.systemsapproach.org/e2e/tcp.html
     accessed: "2026-12-09"
     license: CC BY 4.0
-  - id: neteng-3way
-    publisher: Stack Exchange
-    title: 'Network Engineering Stack Exchange: Why TCP Requires a 3-Way Handshake'
-    url: https://networkengineering.stackexchange.com/questions/24068/why-do-we-need-a-3-way-handshake-why-not-just-2-way
-    accessed: "2026-12-09"
-    license: CC BY-SA 4.0
+  - id: dordal-tcp
+    publisher: Loyola University Chicago
+    title: 'An Introduction to Computer Networks: 17 TCP Transport Basics'
+    url: https://intronetworks.cs.luc.edu/current2/html/tcpA.html
+    accessed: "2026-12-24"
+    license: CC BY-NC-ND 3.0
+    section: "17.3 TCP Connection Establishment; 17.8.1 Closing a connection"
+  - id: rfc-4987
+    publisher: IETF
+    title: 'RFC 4987: TCP SYN Flooding Attacks and Common Mitigations'
+    url: https://www.rfc-editor.org/rfc/rfc4987.html
+    accessed: "2026-12-24"
+    license: IETF Trust Legal Provisions
+    section: "2.2. Theory of Operation"
+  - id: python-socket
+    publisher: Python Software Foundation
+    title: 'Python documentation: socket: Low-level networking interface'
+    url: https://docs.python.org/3/library/socket.html#example
+    accessed: "2026-12-24"
+    license: PSF License Version 2
+    section: Example
 ---
 
 # TCP headers, handshake, and teardown
 
 ## In plain words
 
-**TCP (Transmission Control Protocol)** delivers a reliable, full-duplex, ordered **byte stream** between two sockets using a 20-byte base header carrying ports, 32-bit byte-level **sequence** and **acknowledgment** numbers, control flags (`SYN`, `ACK`, `FIN`, `RST`), a 16-bit receive window, and a 16-bit TCP checksum covering the IP pseudo-header, TCP header, and TCP payload. Every connection opens with a **three-way handshake** (`SYN`, `SYN-ACK`, `ACK`) and closes with a `FIN`/`ACK` teardown. [src:rfc-9293] [src:peterson-davie-tcp]
+**TCP (Transmission Control Protocol)** delivers a reliable, full-duplex, ordered **byte stream** between two sockets using a 20-byte base header carrying ports, 32-bit byte-level **sequence** and **acknowledgment** numbers, control flags (`SYN`, `ACK`, `FIN`, `RST`), a 16-bit receive window, and a 16-bit TCP checksum covering the IP pseudo-header, TCP header, and TCP payload. [src:rfc-9293] [src:peterson-davie-tcp] A connection normally opens with a **three-way handshake** (`SYN`, `SYN-ACK`, `ACK`) and closes with a `FIN`/`ACK` teardown; a side that aborts sends `RST` instead. [src:rfc-9293]
 
 Unlike packet-numbered classroom protocols, TCP numbers every individual byte in the stream. If a sender picks initial sequence number `ISN = 1000` and sends 500 payload bytes after the handshake, its segment carries `seq = 1001` (since `SYN` consumes 1 sequence number), and the receiver acknowledges every byte through `1500` by returning cumulative **`ack = 1501`**, the exact sequence number of the **next byte expected**. [src:rfc-9293]
 
-A **three-way handshake** is essential because a 2-way handshake cannot stop a delayed duplicate `SYN` from opening a phantom half-open connection on the server: the third `ACK` confirms the client actually wants the server's fresh `SYN-ACK` sequence number. Closing is half-duplex: each side sends `FIN` (consuming 1 sequence number) and awaits `ACK`, either as four separate segments (`FIN`, `ACK`, `FIN`, `ACK`) or as three segments when the passive closer combines its `FIN` and `ACK` into one segment because it has no remaining data to send. The active closer waits in **`TIME_WAIT`** for `2 x MSL` (Maximum Segment Lifetime) so the final `ACK` can be resent if lost and straggling old packets expire before the same 4-tuple is reused. [src:rfc-9293] [src:neteng-3way]
+A **three-way handshake** is essential because the server cannot tell by itself whether a `SYN` is new or a delayed duplicate. It has to ask the client, and the third `ACK` is the answer: it confirms the connection and the server's own fresh sequence number. [src:rfc-9293] [src:dordal-tcp] Each direction closes on its own: each side sends `FIN` (consuming 1 sequence number) and awaits `ACK`, either as four separate segments (`FIN`, `ACK`, `FIN`, `ACK`) or as three segments when the passive closer combines its `FIN` and `ACK` into one segment because it has no remaining data to send. [src:dordal-tcp] [src:peterson-davie-tcp] The active closer waits in **`TIME_WAIT`** for `2 x MSL` (Maximum Segment Lifetime) so the final `ACK` can be resent if lost and straggling old packets expire before the same 4-tuple is reused. [src:rfc-9293]
 
 ## Picture
 
@@ -81,7 +96,7 @@ drawing:
 
 ## Why it works
 
-Reading real `tcpdump` and Wireshark captures hinges on tracking how `SYN`, data bytes, and `FIN` advance `seq` and `ack` numbers. [src:rfc-9293] Understanding why `TIME_WAIT` exists also explains why restarting a busy server quickly needs `SO_REUSEADDR` and why half-open `SYN` floods exhaust server state tables. [src:neteng-3way]
+Reading real `tcpdump` and Wireshark captures hinges on tracking how `SYN`, data bytes, and `FIN` advance `seq` and `ack` numbers. [src:rfc-9293] Understanding why `TIME_WAIT` exists also explains why a server that closed its connections first may be unable to rebind its port right after a restart unless it sets `SO_REUSEADDR`. [src:python-socket] A server normally keeps state for each `SYN` it receives, which explains how a `SYN` flood can exhaust it, and why SYN cookies, which put that state off until the final `ACK`, help. [src:rfc-4987]
 
 ## The rule
 
@@ -89,10 +104,10 @@ Track TCP sequence numbers by byte count (with `SYN` and `FIN` each consuming 1 
 
 ## How to do it
 
-1. Initialize independent random 32-bit sequence numbers on client (`x`) and server (`y`) during `SYN` and `SYN-ACK`. [src:rfc-9293]
-2. Advance the sequence number by `+1` for `SYN`, by `+len(payload)` for each data segment, and by `+1` for `FIN` (pure `ACK` segments consume 0 sequence numbers). [src:rfc-9293]
+1. Write down an initial sequence number for each side, `x` for the client and `y` for the server. Each host takes its own from a clock-driven generator, mixed with a secret so that outsiders cannot guess it. [src:rfc-9293]
+2. Advance the sequence number by `+1` for `SYN`, by `+len(payload)` for each segment of new data (a retransmission reuses its old numbers), and by `+1` for `FIN` (pure `ACK` segments consume 0 sequence numbers). [src:rfc-9293]
 3. Read any incoming `ACK = n` as confirming every sequence number up to `n - 1` (covering payload bytes as well as `SYN` and `FIN`, which each consume one sequence number) and giving `n` as the next expected sequence number. [src:rfc-9293]
-4. Trace teardown in either form: with separate passive-closer `ACK` and `FIN`, the active closer moves `FIN_WAIT_1 -> FIN_WAIT_2 -> TIME_WAIT` while the passive closer moves from `CLOSE_WAIT` to `LAST_ACK` upon sending its `FIN` and then to `CLOSED` upon receiving the client's final `ACK`; when the passive closer combines `FIN` and `ACK` in one segment, the active closer transitions directly from `FIN_WAIT_1` to `TIME_WAIT`. [src:rfc-9293] [src:peterson-davie-tcp]
+4. Trace teardown as two closes. The side that sends the first `FIN` ends in `TIME_WAIT`, and the other side goes through `CLOSE_WAIT` and `LAST_ACK` to `CLOSED`. A passive closer with nothing more to send can put its `ACK` and `FIN` in one segment, and then the active closer skips `FIN_WAIT_2`. [src:rfc-9293] [src:peterson-davie-tcp]
 
 ## Worked example
 
@@ -122,7 +137,7 @@ Track TCP sequence numbers by byte count (with `SYN` and `FIN` each consuming 1 
     After SYN handshake: C next seq=1001, S next seq=5001
     After 200 B request & 800 B reply: C next seq=1201, S next seq=5801
     After FIN teardown: final ACK carries seq=1202, ack=5802
-  text: Both `SYN` and `FIN` consume 1 sequence number even with zero payload, while pure `ACK` consumes 0. The 200-byte request advances client sequence from `1001` to `1201`, the 800-byte reply advances server sequence from `5001` to `5801`, and the server combines `FIN` and `ACK` before the client's final `ACK` (`seq=1202, ack=5802`). [src:rfc-9293]
+  text: The 200-byte request advances client sequence from `1001` to `1201`, the 800-byte reply advances server sequence from `5001` to `5801`, and the server combines `FIN` and `ACK` before the client's final `ACK` (`seq=1202, ack=5802`). [src:rfc-9293]
 ```
 
 ## Trace
@@ -138,22 +153,22 @@ rows:
   - Client sends `SYN (seq=x)`; server receives it
   - '`SYN_SENT`'
   - '`LISTEN` -> `SYN_RCVD`'
-  text: Server allocates half-open state upon receiving `SYN`. [src:rfc-9293]
+  text: The server normally allocates half-open state upon receiving `SYN`. [src:rfc-4987]
 - cells:
   - Server sends `SYN-ACK (seq=y, ack=x+1)`
   - '`SYN_SENT`'
   - '`SYN_RCVD`'
-  text: Server sends its initial sequence number `y` and acknowledges the client's `SYN` with `ack = x+1`. [src:rfc-9293]
+  text: The number `x+1` tells the client that the server saw its `SYN`, and `y` opens the server's own numbering. [src:rfc-9293]
 - cells:
   - Client receives `SYN-ACK` and sends `ACK (ack=y+1)`; server receives it
   - '`SYN_SENT` -> `ESTABLISHED`'
   - '`SYN_RCVD` -> `ESTABLISHED`'
-  text: Client verifies `ack = x+1`, transitions to `ESTABLISHED` as it sends the third `ACK`, and receiving that `ACK` moves the server to `ESTABLISHED` so full-duplex data may flow. [src:rfc-9293]
+  text: The client checks `ack = x+1` first, so a reply to some older `SYN` does not open the connection. [src:rfc-9293]
 - cells:
   - Client sends `FIN`; server sends separate `ACK`, then `FIN`
   - '`FIN_WAIT_1` -> `FIN_WAIT_2`'
   - '`CLOSE_WAIT` -> `LAST_ACK`'
-  text: When the server's `ACK` arrives before its `FIN`, the client moves from `FIN_WAIT_1` to `FIN_WAIT_2` while the server moves from `CLOSE_WAIT` to `LAST_ACK` upon sending `FIN` (a combined `FIN, ACK` permits moving directly to `TIME_WAIT`). [src:rfc-9293]
+  text: A server that has nothing left to send can put its `ACK` and `FIN` in one segment, and the client then goes from `FIN_WAIT_1` straight to `TIME_WAIT`. [src:rfc-9293]
 - cells:
   - Client receives server's `FIN` and sends final `ACK`
   - '`FIN_WAIT_2` -> `TIME_WAIT`'
@@ -163,23 +178,23 @@ rows:
   - Server receives client's final `ACK`
   - '`TIME_WAIT`'
   - '`LAST_ACK` -> `CLOSED`'
-  text: Upon receiving the client's final `ACK`, the server transitions from `LAST_ACK` to `CLOSED` while the client waits out `2 MSL` in `TIME_WAIT`. [src:rfc-9293]
+  text: The server is done with this connection at once; only the side that closed first has to wait out `2 MSL`. [src:rfc-9293]
 ```
 
 ## The trap
 
-Do not think a pure `ACK` segment increments the sender's sequence number, and do not forget that `SYN` and `FIN` DO increment it by 1. Also remember that TCP is a byte stream, not a message protocol: two `send()` calls of 100 bytes each may arrive as one 200-byte `recv()` chunk or four 50-byte chunks unless the application frames message boundaries itself. [src:rfc-9293]
+Do not think a pure `ACK` segment increments the sender's sequence number, and do not forget that `SYN` and `FIN` DO increment it by 1. Also remember that TCP is a byte stream, not a message protocol: two `send()` calls of 100 bytes each may arrive as one 200-byte `recv()` chunk or four 50-byte chunks, so the application must mark where each message ends (for example with a length prefix) and put the messages back together. [src:rfc-9293] [src:peterson-davie-tcp]
 
 ## Quick checks
 
 ```quarry-quick
 - id: computer-networking/transport-layer-udp-and-tcp/tcp-headers-handshake-and-teardown/why-3-way-not-2-way
   q: Why does TCP require a 3-way handshake instead of a 2-way handshake?
-  a: To confirm both endpoints' initial sequence numbers and verify bidirectional reachability before entering `ESTABLISHED`.
-  why: After the server replies with `SYN-ACK`, the client's final `ACK` confirms to the server that the client received the server's `SYN-ACK` and agreed on its sequence number before both sides enter `ESTABLISHED`.
-  cite: neteng-3way
+  a: So that each side learns that the other received its initial sequence number, which also shows that segments get through in both directions.
+  why: The `SYN-ACK` confirms the client's number, and the client enters `ESTABLISHED`. The server's own number is confirmed only when the client's final `ACK` arrives, and then the server enters `ESTABLISHED`.
+  cite: rfc-9293
 - id: computer-networking/transport-layer-udp-and-tcp/tcp-headers-handshake-and-teardown/next-ack-number
-  q: A host receives an established-connection TCP data segment with `seq = 4200`, `400` bytes of payload, and neither `SYN` nor `FIN` set (no gaps earlier). What `ack` number does it send back?
+  q: A host receives an established-connection TCP data segment with `seq = 4200`, `400` bytes of payload, and neither `SYN` nor `FIN` set (no gaps earlier and no later bytes waiting in its buffer). What `ack` number does it send back?
   a: '`ack = 4600`.'
   why: The segment carries bytes 4200 through 4599 with no `SYN` or `FIN` flag consuming an extra sequence number, so the next expected sequence number is `4200 + 400 = 4600`.
   cite: rfc-9293

@@ -25,7 +25,7 @@ quarry:
 
 ## The story
 
-Decide when a local greedy choice is provably optimal, explore constrained search spaces with backtracking, collapse exponential recursion into dynamic programming tables bounded by distinct subproblem states, and recognize intractable NP-hard boundaries.
+Decide when a local greedy choice is provably optimal, explore constrained search spaces with backtracking, collapse exponential recursion into dynamic programming tables bounded by distinct subproblem states, and recognize NP-hard problems.
 
 ## Vocabulary
 
@@ -38,7 +38,7 @@ Decide when a local greedy choice is provably optimal, explore constrained searc
   plain: A depth-first search over partial solutions that explores valid extensions, prunes invalid branches early, and undoes each choice upon return.
 - id: memoization
   term: Memoization
-  plain: Top-down dynamic programming that caches each recursive subproblem's result on first computation so repeated calls return in O(1) time.
+  plain: Top-down dynamic programming that caches each recursive subproblem's result on first computation so a repeated call looks the result up instead of computing it again.
 - id: optimal-substructure
   term: Optimal substructure
   plain: A property in which an optimal solution to a problem can be built directly from optimal solutions to its smaller subproblems.

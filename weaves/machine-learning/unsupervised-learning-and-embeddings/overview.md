@@ -44,5 +44,5 @@ Discover unlabeled group structure with k-means and hierarchical clustering, mod
   plain: An alternating iterative algorithm that computes latent posterior responsibilities (E-step) and updates parameters to maximize expected log-likelihood (M-step).
 - id: principal-component
   term: principal component
-  plain: An orthogonal unit direction along which centered data exhibit maximal variance, computed directly from the right singular vectors of the centered data matrix.
+  plain: A unit direction along which centered data vary most among the directions at right angles to the earlier components. The components are the right singular vectors of the centered data matrix.
 ```

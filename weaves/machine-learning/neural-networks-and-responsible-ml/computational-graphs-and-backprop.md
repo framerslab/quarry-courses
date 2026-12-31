@@ -18,39 +18,79 @@ quarry:
   sources:
   - id: d2l
     publisher: Cambridge University Press / D2L.ai
-    title: 'Dive into Deep Learning: Forward Propagation and Backpropagation'
-    url: https://d2l.ai/
-    accessed: "2026-12-09"
+    title: 'Dive into Deep Learning, section 4.3: Backpropagation'
+    url: https://d2l.ai/chapter_multilayer-perceptrons/backprop.html
+    accessed: "2026-12-23"
     license: CC BY-SA 4.0
-  - id: cs229
+  - id: d2l-autograd
+    publisher: Cambridge University Press / D2L.ai
+    title: 'Dive into Deep Learning, section 1.5: Automatic Differentiation'
+    url: https://d2l.ai/chapter_preliminaries/autograd.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: d2l-mlp
+    publisher: Cambridge University Press / D2L.ai
+    title: 'Dive into Deep Learning, section 4.1: Multilayer Perceptrons'
+    url: https://d2l.ai/chapter_multilayer-perceptrons/mlp.html
+    accessed: "2026-12-23"
+    license: CC BY-SA 4.0
+    section: Activation Functions
+  - id: d2l-init
+    publisher: Cambridge University Press / D2L.ai
+    title: 'Dive into Deep Learning, section 4.4: Numerical Stability and Initialization'
+    url: https://d2l.ai/chapter_multilayer-perceptrons/numerical-stability-and-init.html
+    accessed: "2026-12-23"
+    license: CC BY-SA 4.0
+  - id: d2l-resnet
+    publisher: Cambridge University Press / D2L.ai
+    title: 'Dive into Deep Learning, section 7.4: Residual Networks'
+    url: https://d2l.ai/chapter_convolutional-modern/resnet.html
+    accessed: "2026-12-23"
+    license: CC BY-SA 4.0
+    section: Residual Blocks
+  - id: cs231n-backprop
     publisher: Stanford University
-    title: 'CS229 Lecture Notes: Backpropagation and Gradient Checking'
-    url: https://cs229.stanford.edu/
-    accessed: "2026-12-09"
+    title: 'CS231n Deep Learning for Computer Vision: Backpropagation, Intuitions'
+    url: https://cs231n.github.io/optimization-2/
+    accessed: "2026-12-23"
     license: All rights reserved
-  - id: cmu-10601
-    publisher: Carnegie Mellon University
-    title: 'CMU 10-601: Automatic Differentiation and Backpropagation'
-    url: https://www.cs.cmu.edu/~mgormley/courses/10601/
-    accessed: "2026-12-09"
+  - id: cs231n-gradient-check
+    publisher: Stanford University
+    title: 'CS231n Deep Learning for Computer Vision: Neural Networks Part 3: Learning and Evaluation'
+    url: https://cs231n.github.io/neural-networks-3/
+    accessed: "2026-12-23"
     license: All rights reserved
+    section: Gradient Checks
+  - id: pascanu-gradients
+    publisher: ICML / arXiv
+    title: On the difficulty of training recurrent neural networks
+    url: https://arxiv.org/pdf/1211.5063
+    accessed: "2026-12-24"
+    license: arXiv non-exclusive distribution license 1.0
+  - id: pytorch-optimization
+    publisher: PyTorch Foundation
+    title: 'PyTorch Tutorials: Optimizing Model Parameters'
+    url: https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html
+    accessed: "2026-12-24"
+    license: BSD-3-Clause
+    section: Optimization Loop
 ---
 
 # Backpropagation and chain rule
 
 ## In plain words
 
-A neural network with millions of parameters cannot estimate derivatives by perturbing each weight separately (which would require millions of forward passes per step). **Backpropagation** is **reverse-mode automatic differentiation** over a **computational graph**: one **forward pass** computes and caches intermediate node values from inputs to scalar loss `L`, and one **backward pass** applies the multivariable **chain rule** in reverse topological order to compute `dL / dW` for *every* weight simultaneously at roughly the cost of two forward passes. [src:d2l] [src:cs229]
+Estimating derivatives by perturbing each weight separately is far too slow for a network with millions of parameters, because it takes millions of forward passes per step. **Backpropagation** is **reverse-mode automatic differentiation** over a **computational graph**: one **forward pass** computes and caches intermediate node values from inputs to scalar loss `L`, and one **backward pass** applies the multivariable **chain rule** in reverse topological order to compute `dL / dW` for *every* weight. The two passes together cost about two to three times a forward pass alone. [src:d2l]
 
-At each node `v = f(u)`, backprop multiplies the **upstream gradient** arriving from the loss (`dL / dv`) by the node's **local derivative** (`dv / du`) to pass `dL / du = (dL / dv) · (dv / du)` backward. When one node feeds multiple branches in the graph, reverse-mode **sums** the incoming gradients from every branch. For a linear layer `Z = X W + b` with upstream gradient `G = dL / dZ`, the matrix gradients stay remarkably compact: `dL / dW = X^T G`, `dL / db = ∑ G`, and `dL / dX = G W^T`. [src:d2l] [src:cmu-10601]
+At each node `v = f(u)`, backprop multiplies the **upstream gradient** arriving from the loss (`dL / dv`) by the node's **local derivative** (`dv / du`) to pass `dL / du = (dL / dv) · (dv / du)` backward. When one node feeds multiple branches in the graph, reverse-mode **sums** the incoming gradients from every branch. [src:cs231n-backprop] For a linear layer `Z = X W + b` with upstream gradient `G = dL / dZ`, the matrix gradients stay remarkably compact: `dL / dW = X^T G`, `dL / db = ∑ G` (summed over the batch rows), and `dL / dX = G W^T`. [src:d2l]
 
-Because deep backprop multiplies `L` local layer Jacobians across layers, if every layer Jacobian has spectral norm `c` (its largest singular value), the backpropagated gradient norm is at most `c^L` times the incoming gradient norm: `c < 1` forces exponential decay (**vanishing gradients**), while `c > 1` permits exponential growth (**exploding gradients**) depending on Jacobian directions. Whenever you hand-code a custom backward rule, verify it against **central finite differences** `(L(w + h) − L(w − h)) / (2 h)` on a small synthetic test case. [src:cs229] [src:d2l]
+Backprop through `D` layers multiplies `D` layer Jacobians. If every one has spectral norm `c` (its largest singular value), the backpropagated gradient norm is at most `c^D` times the incoming gradient norm: `c < 1` forces exponential decay (**vanishing gradients**), while `c > 1` permits exponential growth (**exploding gradients**) depending on Jacobian directions. [src:d2l-init] [src:pascanu-gradients] Whenever you hand-code a custom backward rule, verify it against **central finite differences** `(L(w + h) − L(w − h)) / (2 h)` on a small synthetic test case. [src:cs231n-gradient-check]
 
 ## Picture
 
 ```quarry-visual
 caption: Forward pass caches activations; backward pass multiplies local derivatives by chain rule. [src:d2l]
-alt: 'Four sequential stage tiles showing: 1. Forward z (1.5*2 - 1 = 2), 2. ReLU + Loss (0.5*(2-5)^2=4.5), 3. Local grad (dL/dz = -3.0), and 4. Chain rule (dL/dw = -6.0). [src:d2l]'
+alt: 'Four sequential stage tiles showing: 1. Forward z (1.5*2 - 1 = 2), 2. ReLU + Loss (0.5*(2-5)^2=4.5), 3. Local grad (dL/dz = -3.0), and 4. Chain rule (dL/dw = -6.0).'
 drawing:
   kind: stage_tiles
   params:
@@ -63,26 +103,26 @@ drawing:
       - dL/dz = -3.0
     - - "4. Chain rule"
       - dL/dw = -6.0
-  alt: 'Four sequential stage tiles showing: 1. Forward z (1.5*2 - 1 = 2), 2. ReLU + Loss (0.5*(2-5)^2=4.5), 3. Local grad (dL/dz = -3.0), and 4. Chain rule (dL/dw = -6.0). [src:d2l]'
+  alt: 'Four sequential stage tiles showing: 1. Forward z (1.5*2 - 1 = 2), 2. ReLU + Loss (0.5*(2-5)^2=4.5), 3. Local grad (dL/dz = -3.0), and 4. Chain rule (dL/dw = -6.0).'
 ```
 
 ![Four sequential stage tiles showing: 1. Forward z (1.5*2 - 1 = 2), 2. ReLU + Loss (0.5*(2-5)^2=4.5), 3. Local grad (dL/dz = -3.0), and 4. Chain rule (dL/dw = -6.0).](./assets/diagrams/computational-graphs-and-backprop-picture-1.svg)
 
 ## Why it works
 
-Frameworks (`PyTorch`, `JAX`, `TensorFlow`) run this computational-graph reverse pass under `loss.backward()`. [src:d2l] Tracing how upstream and local gradients multiply connects the chain rule directly to vanishing gradients, exploding norms, and custom backward rules. [src:cs229]
+Each framework has its own call for this reverse pass over the computational graph: PyTorch `loss.backward()`, JAX `jax.grad`, and TensorFlow `tape.gradient`. [src:d2l-autograd] Tracing how upstream and local gradients multiply connects the chain rule directly to vanishing gradients, exploding norms, and custom backward rules.
 
 ## The rule
 
-Cache forward activations needed for local derivatives, accumulate (sum) gradients at fan-out branches, clip exploding gradient norms if needed, and verify custom analytic gradients with central finite differences before training. [src:d2l] [src:cs229]
+Cache the forward values that the backward rules need, and sum gradients where one value feeds several branches. [src:cs231n-backprop] Check hand-written gradients with central finite differences before training. [src:cs231n-gradient-check]
 
 ## How to do it
 
-1. Draw the computational graph breaking a layer into elementary ops (`matmul`, `add`, `ReLU`, `loss`). [src:d2l]
-2. Run the forward pass and store each intermediate tensor required by its local derivative (`x` for `w*x`, mask `z > 0` for ReLU). [src:cmu-10601]
+1. Draw the computational graph breaking a layer into elementary ops (`matmul`, `add`, `ReLU`, `loss`). [src:cs231n-backprop] [src:d2l]
+2. Run the forward pass and store each intermediate tensor required by its local derivative (`x` for `w*x`, mask `z > 0` for ReLU). [src:d2l]
 3. Start at the scalar loss with `dL / dL = 1` and propagate `upstream * local` backward node by node. [src:d2l]
 4. Check every gradient tensor's shape: `dL / dW` must match `W.shape` identically. [src:d2l]
-5. Validate hand-derived gradients with central differences `(L(w + 1e-4) − L(w − 1e-4)) / 2e-4` expecting relative error under `1e-6`. [src:cs229]
+5. Validate hand-derived gradients in double precision (`float64`) with central differences `(L(w + h) − L(w − h)) / (2 h)` and `h` near `1e-5` (try `1e-4` or `1e-6` if the check fails). Expect a relative error of `1e-7` or less; up to `1e-4` can pass where the loss has kinks, as with ReLU. A step that crosses a kink spoils the estimate, so pick another test point there. [src:cs231n-gradient-check]
 
 ## Worked example
 
@@ -113,13 +153,13 @@ Cache forward activations needed for local derivatives, accumulate (sum) gradien
   output: |
     Forward: z=2.0, a=2.0, L=4.5
     Analytic: dL/dw=-6.0000, dL/db=-3.0000 | Finite-diff dL/dw=-6.0000
-  text: The forward pass yields `z = 2.0`, `a = 2.0`, `L = 4.5`. Multiplying upstream `dL/da = −3.0` through the active ReLU gate (`1.0`) and input `x = 2.0` gives `dL/dw = −6.0000`, matching central finite differences at the displayed four-decimal precision. [src:d2l] [src:cs229]
+  text: The forward pass yields `z = 2.0`, `a = 2.0`, `L = 4.5`. Multiplying upstream `dL/da = −3.0` through the active ReLU gate (`1.0`) and input `x = 2.0` gives `dL/dw = −6.0000`, matching central finite differences at the displayed four-decimal precision.
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Read how common graph nodes route upstream gradient G backward [src:d2l]
+caption: Read how common graph nodes route upstream gradient G backward. The `+` and `*` rules assume operands of equal shape; a broadcast operand, such as a bias added to every row, sums its gradient over the rows it was repeated for.
 columns:
 - Forward op
 - Backward rule
@@ -129,17 +169,17 @@ rows:
   - z = u + v
   - dL/du = G, dL/dv = G
   - Addition distributes gradient equally
-  text: Residual skip connections (`x + F(x)`) create a direct gradient highway via addition. [src:d2l]
+  text: Residual skip connections (`x + F(x)`) create a direct gradient highway via addition. [src:d2l-resnet]
 - cells:
   - z = u * v
   - dL/du = G * v, dL/dv = G * u
   - Multiplication swaps the two inputs
-  text: Scaling an input directly scales the gradient flowing to its partner. [src:cmu-10601]
+  text: Scaling an input directly scales the gradient flowing to its partner. [src:cs231n-backprop]
 - cells:
   - a = max(0, z)
   - dL/dz = G if z > 0 else 0
   - ReLU acts as a binary gate
-  text: The derivative gives `G` for `z > 0` and `0` for `z < 0`; ReLU is nondifferentiable at `z = 0`, where `0` is a common backpropagation convention. [src:d2l]
+  text: The derivative gives `G` for `z > 0` and `0` for `z < 0`; ReLU is nondifferentiable at `z = 0`, where `0` is a common backpropagation convention. [src:d2l-mlp] [src:cs231n-gradient-check]
 - cells:
   - Z = X @ W
   - dW = X^T @ G, dX = G @ W^T
@@ -149,24 +189,24 @@ rows:
 
 ## The trap
 
-In PyTorch and similar autograd engines, calling `loss.backward()` **accumulates** (`+=`) into existing `.grad` buffers rather than overwriting them. Forgetting `optimizer.zero_grad()` inside the training loop silently sums gradients across batches forever, causing training loss to oscillate or diverge inexplicably. [src:d2l]
+In PyTorch, calling `loss.backward()` **accumulates** (`+=`) into existing `.grad` buffers rather than overwriting them. [src:d2l-autograd] Forgetting `optimizer.zero_grad()` inside the training loop silently sums gradients across batches, so each update counts the earlier batches again. [src:pytorch-optimization]
 
 ## Quick checks
 
 ```quarry-quick
 - id: machine-learning/neural-networks-and-responsible-ml/computational-graphs-and-backprop/reverse-vs-finite-diff
   q: Why does deep learning use reverse-mode backpropagation instead of finite differences to train a network with 10 million parameters?
-  a: Backpropagation computes all 10 million parameter gradients in one forward pass plus one backward pass (together costing roughly twice a forward pass alone), whereas finite differences would require over 10 million separate forward passes per step.
+  a: Backpropagation computes all 10 million parameter gradients in one forward pass plus one backward pass (together costing two to three times a forward pass alone), whereas finite differences would require over 10 million separate forward passes per step.
   why: Reverse-mode autodiff shares intermediate chain-rule factors when mapping many parameters to one scalar loss.
   cite: d2l
 - id: machine-learning/neural-networks-and-responsible-ml/computational-graphs-and-backprop/relu-zero-gradient
   q: In the backward pass of `a = max(0, z)`, what gradient passes to `z` when the forward pre-activation was `z = −1.4`?
   a: '`0.0`, because the ReLU gate was closed (`z ≤ 0`) during the forward pass.'
   why: ReLU's local derivative is `0` for negative inputs and `1` for positive inputs.
-  cite: cmu-10601
+  cite: d2l-mlp
 - id: machine-learning/neural-networks-and-responsible-ml/computational-graphs-and-backprop/vanishing-gradients
   q: Why do repeated multiplications across dozens of layers cause vanishing or exploding gradients?
-  a: 'If all `L` layer Jacobians have spectral norm `c`, the backpropagated gradient norm is at most `c^L` times the incoming gradient norm: `c < 1` forces exponential decay toward `0`, while `c > 1` permits exponential growth depending on Jacobian directions.'
-  why: Residual skip connections, normalization layers, and He or Xavier initialization are used to moderate gradient scaling across deep stacks.
-  cite: cs229
+  a: 'If all `D` layer Jacobians have spectral norm `c`, the backpropagated gradient norm is at most `c^D` times the incoming gradient norm: `c < 1` forces exponential decay toward `0`, while `c > 1` permits exponential growth depending on Jacobian directions.'
+  why: Each layer multiplies the gradient by its own Jacobian, so a factor below or above 1 compounds with depth.
+  cite: d2l-init
 ```

@@ -22,6 +22,12 @@ quarry:
     url: https://en.wikipedia.org/wiki/Operating_system
     accessed: "2026-12-07"
     license: CC BY-SA 4.0
+  - id: wp-application-software
+    publisher: Wikipedia contributors
+    title: 'Wikipedia: Application software'
+    url: https://en.wikipedia.org/wiki/Application_software
+    accessed: "2026-12-25"
+    license: CC BY-SA 4.0
 ---
 
 # Say what an operating system does
@@ -37,7 +43,7 @@ Remember one sentence: the operating system shares out the computer and serves t
 ## Picture
 
 ```quarry-visual
-caption: Three resources an operating system shares among programs [src:wp-operating-system]
+caption: Three resources an operating system shares among programs
 alt: A table of three resources and what the operating system gives each program of them. Of the processor, it gives turns of time. Of memory, it gives each program a space of its own. Of the disk and the network, it gives a common way to use them. The first row is marked. [src:wp-operating-system]
 drawing:
   kind: value_rows
@@ -78,7 +84,7 @@ An operating system manages the computer's resources, deciding which program get
 ## Trace
 
 ```quarry-trace
-caption: Trace a program that saves a file [src:wp-operating-system]
+caption: Trace a program that saves a file
 columns:
 - Who
 - Does
@@ -103,7 +109,7 @@ rows:
 
 ## The trap
 
-The operating system is not the programs a person opens, such as a browser or a game: those are applications, and the operating system is the software that manages the computer for them. [src:wp-operating-system]
+The operating system is not the programs a person opens, such as a browser or a game: those are applications, and the operating system is the software that manages the computer for them. [src:wp-operating-system] [src:wp-application-software]
 
 A program does not reach the disk or the network directly: it asks the operating system, which acts as the intermediary. [src:wp-operating-system]
 

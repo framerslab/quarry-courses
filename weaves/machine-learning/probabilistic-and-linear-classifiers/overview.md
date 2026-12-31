@@ -33,10 +33,10 @@ Unify loss functions and regularization through MLE and MAP estimation, train lo
 ```quarry-vocab
 - id: maximum-likelihood
   term: maximum likelihood estimation (MLE)
-  plain: Choosing model parameters that maximize the probability (or log-probability) of observing the training targets under an assumed noise distribution.
+  plain: Choosing model parameters that maximize the likelihood of the observed training targets under an assumed distribution. The likelihood uses probabilities for discrete targets and densities for continuous ones.
 - id: map-estimation
   term: maximum a posteriori (MAP)
-  plain: Choosing parameters that maximize the posterior probability proportional to likelihood times a prior distribution, turning priors into regularization penalties.
+  plain: Choosing the parameters at the peak of the posterior, which is proportional to the likelihood times a prior distribution. The negative log-prior acts as a regularization penalty.
 - id: cross-entropy-loss
   term: cross-entropy loss
   plain: The negative log-likelihood loss for classification, −∑ y_c log(p_c), which heavily penalizes confident wrong probabilities.
@@ -45,5 +45,5 @@ Unify loss functions and regularization through MLE and MAP estimation, train lo
   plain: The area under the Receiver Operating Characteristic curve plotting true positive rate against false positive rate across all classification thresholds.
 - id: maximum-margin
   term: maximum margin
-  plain: The largest geometric buffer between a linear separating hyperplane and the closest training points (support vectors) from either class.
+  plain: The widest geometric buffer that a linear hyperplane can leave between two separable classes. The closest training points (support vectors) set its position.
 ```

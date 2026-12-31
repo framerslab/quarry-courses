@@ -43,8 +43,8 @@ Remember one sentence: each ready process gets one equal slice in turn until it 
 ## Picture
 
 ```quarry-visual
-caption: Three processes scheduled round robin with 100 ms slices [src:wp-round-robin]
-alt: A table of three processes that all arrive at time 0, scheduled round robin with slices of 100 milliseconds in the order P1, P2, P3. P1 needs 250 milliseconds of processor time and finishes at 500. P2 needs 100 and finishes at 200. P3 needs 150 and finishes at 450. The first row is marked. [src:wp-round-robin]
+caption: Three processes scheduled round robin with 100 ms slices
+alt: A table of three processes that all arrive at time 0, scheduled round robin with slices of 100 milliseconds in the order P1, P2, P3. P1 needs 250 milliseconds of processor time and finishes at 500. P2 needs 100 and finishes at 200. P3 needs 150 and finishes at 450. The first row is marked.
 drawing:
   kind: value_rows
   params:
@@ -64,20 +64,20 @@ drawing:
       - "450 ms"
     focus:
     - 1
-  alt: A table of three processes that all arrive at time 0, scheduled round robin with slices of 100 milliseconds in the order P1, P2, P3. P1 needs 250 milliseconds of processor time and finishes at 500. P2 needs 100 and finishes at 200. P3 needs 150 and finishes at 450. The first row is marked. [src:wp-round-robin]
+  alt: A table of three processes that all arrive at time 0, scheduled round robin with slices of 100 milliseconds in the order P1, P2, P3. P1 needs 250 milliseconds of processor time and finishes at 500. P2 needs 100 and finishes at 200. P3 needs 150 and finishes at 450. The first row is marked.
 ```
 
 ![A table of three processes that all arrive at time 0, scheduled round robin with slices of 100 milliseconds in the order P1, P2, P3. P1 needs 250 milliseconds of processor time and finishes at 500. P2 needs 100 and finishes at 200. P3 needs 150 and finishes at 450. The first row is marked.](./assets/diagrams/schedule-processes-round-robin-picture-1.svg)
 
 ## Why it works
 
-Round robin is fair: each process gets an equal share in turn, and none waits forever, since every process in the queue comes to the front. [src:wp-round-robin] It is preemptive: the scheduler forces a process off the processor when its slice runs out, even if it could go on. [src:wp-round-robin]
+Round robin is fair: each process gets an equal share in turn, and none waits forever, since every process in the queue comes to the front. [src:wp-round-robin] [src:wp-scheduling] It is preemptive: the scheduler forces a process off the processor when its slice runs out, even if it could go on. [src:wp-round-robin]
 
 A process that finishes, or blocks, before its slice is over gives up the processor at once, and the scheduler picks the next process in the queue. [src:wp-round-robin] Switching from one process to the next is a context switch, as the unit Instructions and running programs showed.
 
 ## The rule
 
-In round-robin scheduling, the process at the front of the ready queue runs for at most one time slice; if it has not finished, it goes to the back of the queue, and the next process runs. [src:wp-round-robin]
+In round-robin scheduling, the process at the front of the ready queue runs for at most one time slice; if it has not finished, it goes to the back of the queue, and the next process runs. [src:wp-round-robin] [src:wp-scheduling]
 
 ## How to do it
 
@@ -89,7 +89,7 @@ In round-robin scheduling, the process at the front of the ready queue runs for 
 ## Trace
 
 ```quarry-trace
-caption: Trace the round-robin schedule in the picture, slices of 100 ms [src:wp-round-robin]
+caption: Trace the round-robin schedule in the picture, slices of 100 ms
 columns:
 - Time (ms)
 - Runs
@@ -99,39 +99,39 @@ rows:
   - "0 to 100"
   - P1
   - "150"
-  text: P1 runs a whole slice, has 150 left and goes to the back. [src:wp-round-robin]
+  text: P1 runs a whole slice, has 150 left and goes to the back.
 - cells:
   - "100 to 200"
   - P2
   - "0"
-  text: P2 needs exactly one slice and finishes at 200. [src:wp-round-robin]
+  text: P2 needs exactly one slice and finishes at 200.
 - cells:
   - "200 to 300"
   - P3
   - "50"
-  text: P3 runs a whole slice, has 50 left and goes to the back. [src:wp-round-robin]
+  text: P3 runs a whole slice, has 50 left and goes to the back.
 - cells:
   - "300 to 400"
   - P1
   - "50"
-  text: P1 runs its second slice and has 50 left. [src:wp-round-robin]
+  text: P1 runs its second slice and has 50 left.
 - cells:
   - "400 to 450"
   - P3
   - "0"
-  text: P3 needs only 50, finishes at 450 and gives up the rest of its slice. [src:wp-round-robin]
+  text: P3 needs only 50, finishes at 450 and gives up the rest of its slice.
 - cells:
   - "450 to 500"
   - P1
   - "0"
-  text: P1 runs its last 50 and finishes at 500. [src:wp-round-robin]
+  text: P1 runs its last 50 and finishes at 500.
 ```
 
 ## The trap
 
-A process that needs less than a slice does not keep the processor for the whole slice: P3's last turn lasts 50 milliseconds, and P1 starts at 450, not at 500. [src:wp-round-robin]
+A process that needs less than a slice does not keep the processor for the whole slice [src:wp-round-robin]: P3's last turn lasts 50 milliseconds, and P1 starts at 450, not at 500.
 
-Round robin gives no priority: a short process does not jump the queue, and P2 waits for P1's first slice even though it needs only one slice itself. [src:wp-round-robin]
+Round robin gives no priority: a short process does not jump the queue [src:wp-round-robin] [src:wp-scheduling], and P2 waits for P1's first slice even though it needs only one slice itself.
 
 ## Quick checks
 
@@ -145,5 +145,5 @@ Round robin gives no priority: a short process does not jump the queue, and P2 w
   q: A process's slice ends before it has finished. Where does it go?
   a: To the back of the ready queue.
   why: Round robin interrupts a process at the end of its slice, and it waits for its next turn.
-  cite: wp-round-robin
+  cite: wp-scheduling
 ```

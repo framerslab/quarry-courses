@@ -30,22 +30,52 @@ quarry:
     license: PostgreSQL License
   - id: sqlite-select
     publisher: SQLite Consortium
-    title: 'SQLite Query Language: SELECT (JOIN Clause)'
-    url: https://www.sqlite.org/lang_select.html#fromclause
-    accessed: "2026-12-09"
+    title: 'SQLite Query Language: SELECT (WHERE clause filtering)'
+    url: https://www.sqlite.org/lang_select.html#whereclause
+    accessed: "2026-12-23"
     license: Public Domain
+  - id: looker-symmetric-aggregates
+    publisher: Google Cloud
+    title: 'Looker Documentation: Understanding symmetric aggregates'
+    url: https://docs.cloud.google.com/looker/docs/best-practices/understanding-symmetric-aggregates
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+  - id: tableau-cardinality
+    publisher: Salesforce (Tableau)
+    title: 'Tableau Desktop and Web Authoring Help: Cardinality and Referential Integrity'
+    url: https://help.tableau.com/current/pro/desktop/en-us/cardinality_and_ri.htm
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: microsoft-normalization
+    publisher: Microsoft
+    title: 'Microsoft Learn: Description of the database normalization basics'
+    url: https://learn.microsoft.com/en-us/previous-versions/troubleshoot/microsoft-365/microsoft-365-apps/access/database-normalization-description
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: mysql-outer-join
+    publisher: Oracle (MySQL)
+    title: 'MySQL 8.4 Reference Manual: 10.2.1.10 Outer Join Simplification'
+    url: https://dev.mysql.com/doc/refman/8.4/en/outer-join-simplification.html
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: pg-with
+    publisher: PostgreSQL Global Development Group
+    title: 'PostgreSQL Documentation: 7.8 WITH Queries (Common Table Expressions)'
+    url: https://www.postgresql.org/docs/current/queries-with.html
+    accessed: "2026-12-23"
+    license: PostgreSQL License
 ---
 
 # INNER and OUTER joins without fan-out
 
 ## In plain words
 
-A SQL `JOIN` combines rows from two tables that satisfy an `ON` condition. `INNER JOIN` returns only matched pairs, while `LEFT OUTER JOIN` preserves every row from the left table and fills unmatched right columns with `NULL`. In a one-to-many join, each parent row repeats once per matching child row, which multiplies parent column values if they are summed directly after the join. [src:pg-joins] [src:pg-from]
+A SQL `JOIN` pairs rows from two tables, usually those that satisfy an `ON` condition. `INNER JOIN` returns only matched pairs, while `LEFT OUTER JOIN` preserves every row from the left table and fills unmatched right columns with `NULL`. [src:pg-joins] [src:pg-from] In a one-to-many join, each parent row repeats once per matching child row, which multiplies parent column values if they are summed directly after the join. [src:pg-from] [src:looker-symmetric-aggregates]
 
 ## Picture
 
 ```quarry-visual
-caption: Each CUSTOMER row can fan out to zero or more ORDER rows, and each ORDER to one or more LINE_ITEM rows. [src:pg-joins]
+caption: Each CUSTOMER row can fan out to zero or more ORDER rows, and each ORDER to one or more LINE_ITEM rows.
 alt: An entity-relationship diagram linking CUSTOMER one-to-zero-or-many to ORDER (places), and ORDER one-to-one-or-many to LINE_ITEM (holds), with id, name, budget, cust_id, total, ord_id, and qty attributes.
 drawing:
   kind: mermaid
@@ -77,20 +107,20 @@ drawing:
 
 ## Why it works
 
-Normalizing data splits entities across separate tables so a customer's name and budget are stored once instead of repeated on every order. Joins reconnect them on demand: `INNER JOIN` keeps matches, `LEFT JOIN` keeps every left row, `RIGHT JOIN` keeps every right row, `FULL OUTER JOIN` keeps both sides, and `CROSS JOIN` produces every pair. [src:pg-from] [src:sqlite-select]
+Normalizing data splits entities across separate tables so a customer's name and budget are stored once instead of repeated on every order. [src:microsoft-normalization] Joins reconnect them on demand: `INNER JOIN` keeps matches, `LEFT JOIN` keeps every left row, `RIGHT JOIN` keeps every right row, `FULL OUTER JOIN` keeps both sides, and `CROSS JOIN` produces every pair. [src:pg-from]
 
-When one parent row (`teams`) matches two child rows (`expenses`), the joined result contains two copies of the parent row. Running `SUM(teams.budget)` on that joined result doubles the team's budget. Pre-aggregating child rows to one row per `team_id` reduces the join to 1:1 so each parent row appears once in the sum. [src:pg-from]
+When one parent row (`teams`) matches two child rows (`expenses`), the joined result contains two copies of the parent row. Running `SUM(teams.budget)` on that joined result doubles the team's budget. [src:looker-symmetric-aggregates] Pre-aggregating child rows to one row per `team_id` leaves at most one match per team, so each parent row appears once in the sum. [src:pg-from] [src:tableau-cardinality]
 
 ## The rule
 
-Use explicit `JOIN ... ON` syntax, put right-side filters in `ON` when unmatched left rows should be preserved (using `WHERE` only when you intentionally want to filter the joined result), and pre-aggregate a one-to-many child table to one row per join key before joining when fan-out would distort a parent aggregate such as `SUM`, `COUNT`, or `AVG`. [src:pg-from]
+Use explicit `JOIN ... ON` syntax [src:pg-joins], put right-side filters in `ON` when unmatched left rows should be preserved (using `WHERE` only when you intentionally want to filter the joined result) [src:pg-from], and pre-aggregate a one-to-many child table to one row per join key before joining when fan-out would distort a parent aggregate such as `SUM`, `COUNT`, or `AVG`. [src:looker-symmetric-aggregates] [src:tableau-cardinality]
 
 ## How to do it
 
-1. Identify the join key and cardinality (1:1, 1:N, or M:N) before writing the `JOIN`. [src:pg-joins]
+1. Identify the join key and cardinality (1:1, 1:N, or M:N) before writing the `JOIN`. [src:tableau-cardinality]
 2. Choose `INNER JOIN` when unmatched rows should be dropped, or `LEFT JOIN` when every left-side record must appear even with no right-side match.
 3. Place conditions that restrict which right-side rows match a `LEFT JOIN` in the `ON` clause so unmatched left rows stay in the output. [src:pg-from]
-4. When aggregating metrics from two different grains (such as team budgets and individual expenses) and fan-out would distort parent aggregates like `SUM` or `COUNT`, aggregate the many-side in a subquery or CTE first so each key appears at most once. [src:pg-from]
+4. When aggregating metrics from two different grains (such as team budgets and individual expenses) and fan-out would distort parent aggregates like `SUM` or `COUNT` [src:looker-symmetric-aggregates], aggregate the many-side in a subquery or CTE first so each key appears at most once. [src:pg-from] [src:pg-with] [src:tableau-cardinality]
 
 ## Worked example
 
@@ -98,6 +128,7 @@ Use explicit `JOIN ... ON` syntax, put right-side filters in `ON` when unmatched
 - id: sql/aggregation-and-joins/inner-and-left-joins-without-row-duplication/left-join-on-vs-where
   title: Preserve unmatched customers by placing right-table filters in ON
   code: |-
+    -- Use a new database: the previous lesson made another orders table.
     CREATE TABLE customers (
       id INTEGER PRIMARY KEY,
       name TEXT NOT NULL
@@ -121,7 +152,7 @@ Use explicit `JOIN ... ON` syntax, put right-side filters in `ON` when unmatched
     ORDER BY c.id;
   stdin: ""
   output: "name | amount\n-----+-------\nAna  | 50    \nBen  | NULL  \nCara | NULL  \n"
-  text: Putting `o.status = 'paid'` in `ON` restricts which orders match before `LEFT JOIN` pads unmatched customers with `NULL`, so Ben and Cara stay visible. Moving `o.status = 'paid'` to `WHERE` would discard both NULL rows and turn the query into an `INNER JOIN`. [src:pg-from]
+  text: Putting `o.status = 'paid'` in `ON` restricts which orders match before `LEFT JOIN` pads unmatched customers with `NULL`, so Ben and Cara stay visible. Moving `o.status = 'paid'` to `WHERE` would discard Ben, whose only order is open, and Cara, whose `o.status` is `NULL`, and turn the query into an `INNER JOIN`. [src:pg-from]
 - id: sql/aggregation-and-joins/inner-and-left-joins-without-row-duplication/prevent-fan-out
   title: Pre-aggregate the many-side to avoid inflating parent sums
   code: |-
@@ -152,13 +183,13 @@ Use explicit `JOIN ... ON` syntax, put right-side filters in `ON` when unmatched
     ORDER BY t.id;
   stdin: ""
   output: "name  | budget | spent\n------+--------+------\nLab   | 500    | 200  \nField | 300    | 90   \n"
-  text: Aggregating `expenses` by `team_id` first creates one row per team, so `Lab`'s budget stays 500 rather than doubling to 1000 across its two expense rows. [src:pg-from]
+  text: Aggregating `expenses` by `team_id` first creates one row per team, so `Lab` appears once with its budget of 500. A raw join would list it twice, and a sum of its budget would come to 1000.
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Comparing raw 1:N join rows vs pre-aggregated 1:1 join rows for teams and expenses [src:pg-from]
+caption: Comparing raw one-to-many join rows vs pre-aggregated join rows for teams and expenses
 columns:
 - Join shape
 - Rows for Lab
@@ -176,24 +207,24 @@ rows:
   - "1 row (500 / 200)"
   - "500 (exact)"
   - "200"
-  text: Pre-aggregation makes the join 1:1 on team_id.
+  text: The subquery holds one row per team_id, so no budget is counted twice.
 ```
 
 ## The trap
 
-Filtering a column from the right side of a `LEFT JOIN` inside `WHERE` (such as `WHERE o.status = 'paid'`) silently converts the `LEFT JOIN` into an `INNER JOIN`, because `NULL = 'paid'` evaluates to `UNKNOWN` and drops every unmatched left row. Keep right-table match filters inside `ON` whenever unmatched left rows must remain in the result. [src:pg-from]
+Filtering a column from the right side of a `LEFT JOIN` inside `WHERE` with a test that rejects `NULL` (such as `WHERE o.status = 'paid'`) silently converts the `LEFT JOIN` into an `INNER JOIN`, because `NULL = 'paid'` evaluates to `UNKNOWN` and drops every unmatched left row. [src:mysql-outer-join] [src:sqlite-select] Keep right-table match filters inside `ON` whenever unmatched left rows must remain in the result. [src:pg-from]
 
 ## Quick checks
 
 ```quarry-quick
 - id: sql/aggregation-and-joins/inner-and-left-joins-without-row-duplication/qc-left-where-trap
-  q: In `customers LEFT JOIN orders ON orders.customer_id = customers.id WHERE orders.status = 'paid'`, do customers with no orders appear?
-  a: No. `WHERE orders.status = 'paid'` eliminates all rows where `orders.status` is `NULL`.
-  why: WHERE runs after LEFT JOIN; NULL = 'paid' evaluates to UNKNOWN, dropping every unmatched customer.
+  q: In `customers LEFT JOIN orders ON orders.customer_id = customers.id WHERE orders.amount > 20`, do customers with no orders appear?
+  a: No. Their `orders.amount` is `NULL`, so `WHERE orders.amount > 20` eliminates them.
+  why: WHERE runs after LEFT JOIN, and NULL > 20 evaluates to UNKNOWN. Moving the test into ON would keep these customers.
   cite: pg-from
 - id: sql/aggregation-and-joins/inner-and-left-joins-without-row-duplication/qc-fan-out
   q: A customer with `credit = 200` has 3 rows in `orders`. What does `SUM(c.credit)` produce for that customer when grouping by `c.id` after a raw `customers JOIN orders`?
   a: '`600` (three times the true credit).'
   why: Each of the 3 matching order rows carries a copy of that customer's row, so SUM adds 200 three times.
-  cite: pg-joins
+  cite: looker-symmetric-aggregates
 ```

@@ -40,6 +40,12 @@ quarry:
     url: https://docs.python.org/3.13/tutorial/datastructures.html#more-on-lists
     accessed: "2026-12-05"
     license: Python Software Foundation License Version 2
+  - id: psf-class-instances
+    publisher: Python Software Foundation
+    title: Python 3.13 Language Reference, 3.2.11 Class instances
+    url: https://docs.python.org/3.13/reference/datamodel.html#id4
+    accessed: "2026-12-25"
+    license: Python Software Foundation License Version 2
 ---
 
 # Keep each object's own values
@@ -48,15 +54,15 @@ quarry:
 
 Every packet in a box says "seed" on the side, but each has its own name.
 
-A **class variable** is an attribute of the class itself, shared by every instance, such as one assigned in the class body, outside any method; an **instance variable** is an attribute of one object, usually assigned through `self` in `__init__`. [src:psf-class-and-instance-variables] Reading `kale.kind` finds the shared value on the class when the object has no attribute of that name; an attribute on the object comes first. [src:psf-random-remarks]
+A **class variable** is an attribute of the class itself, shared by every instance, such as one assigned in the class body, outside any method; an **instance variable** is an attribute of one object, usually assigned through `self` in `__init__`. [src:psf-class-and-instance-variables] Reading `kale.kind` finds the shared value on the class when the object has no attribute of that name; an attribute on the object comes first. [src:psf-random-remarks] [src:psf-class-instances]
 
 Remember one sentence: a value set on the object belongs to that object, and a value in the class body is shared. To look it up, see section 9.3.5 of the Python 3.13 tutorial, Class and Instance Variables. [src:psf-class-and-instance-variables]
 
 ## Picture
 
 ```quarry-visual
-caption: Where a class variable and an instance variable are kept [src:psf-class-and-instance-variables]
-alt: A table of two names of the Seed class. kind is kept on the class and shared by every object. name is kept on each object and not shared. The second row is marked. [src:psf-class-and-instance-variables]
+caption: Where a class variable and an instance variable are kept
+alt: A table of two names of the Seed class. kind is kept on the class and shared by every object. name is kept on each object and not shared. The second row is marked.
 drawing:
   kind: value_rows
   params:
@@ -73,16 +79,16 @@ drawing:
       - "no"
     focus:
     - 2
-  alt: A table of two names of the Seed class. kind is kept on the class and shared by every object. name is kept on each object and not shared. The second row is marked. [src:psf-class-and-instance-variables]
+  alt: A table of two names of the Seed class. kind is kept on the class and shared by every object. name is kept on each object and not shared. The second row is marked.
 ```
 
 ![A table of two names of the Seed class. kind is kept on the class and shared by every object. name is kept on each object and not shared. The second row is marked.](./assets/diagrams/keep-each-objects-own-values-picture-1.svg)
 
 ## Why it works
 
-There is one class, so a value assigned in its body exists once, and every instance with no attribute of that name of its own reads the same one. [src:psf-class-and-instance-variables] [src:psf-random-remarks] `__init__` runs once per new object, so `self.name = name` gives each object a value of its own. [src:psf-class-objects]
+There is one class, so a value assigned in its body exists once, and every instance with no attribute of that name of its own reads the same one. [src:psf-class-and-instance-variables] [src:psf-class-instances] `__init__` runs once per new object, so `self.name = name` gives each object a value of its own. [src:psf-class-objects] [src:psf-class-and-instance-variables]
 
-Sharing matters most for a list: one list in the class body is changed by the `append` of every object that reaches it, so a bed that should keep only its own crops needs its own list, made in `__init__`. [src:psf-class-and-instance-variables] [src:psf-more-on-lists]
+Sharing matters most for a list: one list in the class body is changed by the `append` of every object that reaches it, so a bed that should keep only its own crops needs its own list, made in `__init__`. [src:psf-class-and-instance-variables]
 
 ## The rule
 
@@ -159,7 +165,7 @@ Assign shared values in the class body and per-object values through `self` in `
 ## Trace
 
 ```quarry-trace
-caption: Trace the one list for every bed program [src:psf-class-and-instance-variables]
+caption: Trace the one list for every bed program
 columns:
 - Line
 - The list
@@ -174,12 +180,12 @@ rows:
   - '`a = Bed()` and `b = Bed()`'
   - Bed.crops = []
   - —
-  text: Bed defines no __init__ that makes a list, so neither object gets one of its own. [src:psf-class-objects]
+  text: Bed defines no __init__ that makes a list, so neither object gets one of its own. [src:psf-class-and-instance-variables]
 - cells:
   - '`a.plant("kale")`'
   - '[''kale'']'
   - —
-  text: self.crops finds the class's list, and append adds to it. [src:psf-random-remarks] [src:psf-more-on-lists]
+  text: self.crops finds the class's list, and append adds to it. [src:psf-class-instances] [src:psf-more-on-lists]
 - cells:
   - '`b.plant("pea")`'
   - '[''kale'', ''pea'']'
@@ -189,14 +195,14 @@ rows:
   - '`print(a.crops)`'
   - '[''kale'', ''pea'']'
   - '[''kale'', ''pea'']'
-  text: a shows both crops. [src:psf-class-and-instance-variables]
+  text: a shows both crops.
 ```
 
 ## The trap
 
-A list written in the class body is one list for every object that has no `crops` of its own: an `append` through one such object changes that list, and every other such object shows the change. [src:psf-class-and-instance-variables] [src:psf-random-remarks]
+A list written in the class body is one list for every object that has no `crops` of its own: an `append` through one such object changes that list, and every other such object shows the change. [src:psf-class-and-instance-variables] [src:psf-class-instances]
 
-Assigning through an object, as in `pea.kind = "bean"`, does not change the class: it gives `pea` an attribute of its own, found before the class's, and the other objects still read `"seed"`. [src:psf-random-remarks]
+Assigning through an object, as in `pea.kind = "bean"`, does not change the class: it gives `pea` an attribute of its own, found before the class's, and the other objects still read `"seed"`. [src:psf-random-remarks] [src:psf-class-instances]
 
 ## Quick checks
 

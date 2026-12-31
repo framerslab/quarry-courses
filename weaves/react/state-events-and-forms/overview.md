@@ -39,7 +39,7 @@ Handle synthetic browser events, trace useState snapshots across render and comm
   plain: The fixed state value captured for one render pass; calling a state setter queues the next render without changing the current render's variable.
 - id: react/state-events-and-forms/vocab/updater-function
   term: Updater function
-  plain: A pure callback like setCount((n) => n + 1) that computes the next state from the latest queued value instead of the current render's snapshot.
+  plain: A pure function passed to a setter, such as `(n) => n + 1` in `setCount((n) => n + 1)`, that computes the next state from the latest queued value instead of the current render's snapshot.
 - id: react/state-events-and-forms/vocab/controlled-input
   term: Controlled input
   plain: A form control whose displayed value is driven by React state via value or checked and updated through an onChange handler.

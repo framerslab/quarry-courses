@@ -42,5 +42,5 @@ Traverse hierarchical trees, maintain ordered keys in BSTs, extract priorities i
   plain: A linear ordering of the vertices of a directed acyclic graph such that every directed edge u -> v places u before v.
 - id: minimum-spanning-tree
   term: Minimum spanning tree
-  plain: A subset of edges connecting all vertices of an undirected weighted graph with no cycles and the smallest possible total edge weight.
+  plain: A subset of edges that connects all vertices of a connected undirected weighted graph with no cycles and the smallest possible total edge weight.
 ```

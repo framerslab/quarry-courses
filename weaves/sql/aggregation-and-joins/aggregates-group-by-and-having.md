@@ -34,13 +34,37 @@ quarry:
     url: https://www.sqlite.org/lang_aggfunc.html
     accessed: "2026-12-09"
     license: Public Domain
+  - id: oracle-ora-00934
+    publisher: Oracle
+    title: 'Oracle Database Error Messages: ORA-00934, group function is not allowed here'
+    url: https://docs.oracle.com/en/error-help/db/ora-00934/
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: pg-aggregate-functions
+    publisher: PostgreSQL Global Development Group
+    title: 'PostgreSQL Documentation: 9.22 Aggregate Functions'
+    url: https://www.postgresql.org/docs/current/functions-aggregate.html
+    accessed: "2026-12-24"
+    license: PostgreSQL License
+  - id: sqlite-select
+    publisher: SQLite Consortium
+    title: 'SQLite Query Language: SELECT (Generation of the set of result rows)'
+    url: https://www.sqlite.org/lang_select.html#resultset
+    accessed: "2026-12-23"
+    license: Public Domain
+  - id: sqlite-query-planning
+    publisher: SQLite Consortium
+    title: 'SQLite Documentation: Query Planning'
+    url: https://www.sqlite.org/queryplanner.html
+    accessed: "2026-12-23"
+    license: Public Domain
 ---
 
 # Aggregates, GROUP BY, and HAVING
 
 ## In plain words
 
-Aggregate functions combine many table rows into one summary number per group: `COUNT` counts rows or present values, `SUM` totals numbers, `AVG` computes the mean, and `MIN` and `MAX` find extremes. `GROUP BY` partitions rows into buckets by shared keys, while `HAVING` filters completed groups after aggregation finishes. [src:pg-agg] [src:pg-grouping]
+Aggregate functions combine many table rows into one summary value per group: `COUNT` counts rows or present values, `SUM` totals numbers, `AVG` computes the mean, and `MIN` and `MAX` find extremes. [src:pg-agg] [src:sqlite-agg] `GROUP BY` partitions rows into buckets by shared keys, while `HAVING` filters completed groups after aggregation finishes. [src:pg-grouping] [src:pg-agg]
 
 ## Picture
 
@@ -51,7 +75,7 @@ drawing:
   kind: vega_lite
   params:
     spec:
-      title: HAVING total >= 100 cutoff
+      title: HAVING SUM(amount) >= 100 cutoff
       data:
         values:
         - dept: Books
@@ -92,13 +116,13 @@ drawing:
 
 ## Why it works
 
-Counting repeated labels in a dictionary loops through records one by one; `GROUP BY` expresses the same grouping declaratively in SQL. Separating `WHERE` from `HAVING` matters because `WHERE` discards unwanted detail rows (such as voided orders) before sums are computed, whereas `HAVING` tests the resulting group total after grouping completes. [src:pg-grouping]
+Counting repeated labels in a dictionary loops through records one by one; `GROUP BY` expresses the same grouping declaratively in SQL. [src:pg-grouping] [src:sqlite-query-planning] Separating `WHERE` from `HAVING` matters because `WHERE` discards unwanted detail rows (such as voided orders) before sums are computed, whereas `HAVING` tests the resulting group total after grouping completes. [src:pg-agg]
 
-Every aggregate except `COUNT(*)` ignores `NULL` inputs. That distinction keeps missing scores from dragging down `AVG(score)`, but it also means `COUNT(*)` and `COUNT(score)` return different numbers whenever any cell is `NULL`. [src:sqlite-agg]
+`COUNT(col)`, `SUM`, `AVG`, `MIN` and `MAX` ignore `NULL` inputs, while `COUNT(*)` counts every row. [src:pg-aggregate-functions] That distinction keeps missing scores from dragging down `AVG(score)`, but it also means `COUNT(*)` and `COUNT(score)` return different numbers whenever a `score` is `NULL`. PostgreSQL's `array_agg` is an exception: it collects `NULL` values too. [src:sqlite-agg] [src:pg-aggregate-functions]
 
 ## The rule
 
-Use `WHERE` to filter individual rows before grouping, list every non-aggregated `SELECT` column in `GROUP BY`, and use `HAVING` to filter grouped rows after aggregation (typically on group aggregates, though `HAVING` can also reference grouping columns). Remember that `COUNT(*)` counts every row in the group while `COUNT(col)`, `SUM(col)`, and `AVG(col)` ignore `NULL`. [src:pg-grouping] [src:sqlite-agg]
+Use `WHERE` to filter individual rows before grouping, list every non-aggregated `SELECT` column in `GROUP BY`, and use `HAVING` to filter grouped rows after aggregation (typically on group aggregates, though `HAVING` can also reference grouping columns). [src:pg-agg] [src:pg-grouping] Remember that `COUNT(*)` counts every row in the group while `COUNT(col)`, `SUM(col)`, and `AVG(col)` ignore `NULL`. [src:sqlite-agg]
 
 ## How to do it
 
@@ -130,7 +154,7 @@ Use `WHERE` to filter individual rows before grouping, list every non-aggregated
       AVG(score) AS mean_score
     FROM ratings;
   stdin: ""
-  output: "all_rows | scored_rows | total | mean_score\n---------+-------------+-------+-----------\n4        | 3           | 60    | 20        \n"
+  output: "all_rows | scored_rows | total | mean_score\n---------+-------------+-------+-----------\n4        | 3           | 60    | 20.0      \n"
   text: '`COUNT(*)` counts all 4 rows, while `COUNT(score)` counts only the 3 non-NULL scores. `AVG(score)` divides 60 by 3 (giving 20), not by 4. [src:sqlite-agg]'
 - id: sql/aggregation-and-joins/aggregates-group-by-and-having/where-group-by-having
   title: Filter rows in WHERE, group by category, and filter totals in HAVING
@@ -182,7 +206,7 @@ rows:
   - "2"
   - GROUP BY category
   - 'Books: 145, Games: 80, Music: 120, Tools: 65'
-  text: Remaining rows collapse into four category buckets.
+  text: Each category is one row from here on, so a single sale can no longer be picked out.
 - cells:
   - "3"
   - HAVING SUM(amount) >= 100
@@ -192,19 +216,19 @@ rows:
 
 ## The trap
 
-Writing an aggregate inside `WHERE`, such as `WHERE SUM(amount) >= 100`, raises an error because `WHERE` runs before rows are grouped. Put row filters in `WHERE` and aggregate filters in `HAVING`. Also avoid selecting ungrouped columns outside aggregate functions, which PostgreSQL rejects and SQLite fills from an arbitrary row in the group. [src:pg-grouping] [src:sqlite-agg]
+Writing an aggregate inside `WHERE`, such as `WHERE SUM(amount) >= 100`, raises an error because `WHERE` runs before rows are grouped. Put row filters in `WHERE` and aggregate filters in `HAVING`. [src:pg-agg] [src:oracle-ora-00934] Also avoid selecting an ungrouped column outside an aggregate function. PostgreSQL rejects it unless you group by the primary key of its table. SQLite fills it from an arbitrary row of the group, or from the row with the extreme value when the query has one `MIN` or `MAX`. [src:pg-grouping] [src:sqlite-select]
 
 ## Quick checks
 
 ```quarry-quick
 - id: sql/aggregation-and-joins/aggregates-group-by-and-having/qc-avg-null
-  q: A column holds the four values `10`, `20`, `NULL`, and `30`. What does `AVG(col)` return?
-  a: '`20` (not `15`).'
-  why: AVG ignores NULLs, summing 10 + 20 + 30 = 60 and dividing by the 3 non-NULL values.
+  q: A column holds the five values `4`, `NULL`, `8`, `NULL`, and `12`. What does `AVG(col)` return?
+  a: '`8` (not `4.8`).'
+  why: AVG ignores NULLs, summing 4 + 8 + 12 = 24 and dividing by the 3 non-NULL values.
   cite: sqlite-agg
 - id: sql/aggregation-and-joins/aggregates-group-by-and-having/qc-where-vs-having
   q: When should a condition go in `WHERE` instead of `HAVING`?
   a: Whenever the condition tests individual row columns before aggregation rather than a group summary.
-  why: WHERE filters individual rows before GROUP BY forms groups, whereas HAVING filters grouped rows after aggregation.
+  why: Rows that WHERE drops never reach a group, so they add nothing to its sum, and by the time HAVING runs a single row can no longer be tested.
   cite: pg-grouping
 ```

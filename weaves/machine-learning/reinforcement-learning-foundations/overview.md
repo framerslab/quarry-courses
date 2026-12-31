@@ -37,11 +37,11 @@ Model sequential decision problems as Markov Decision Processes, solve exact val
   plain: A rule π(a | s) specifying which action (or probability distribution over actions) an agent chooses in every state.
 - id: bellman-equation
   term: Bellman equation
-  plain: A recursive identity expressing a state's value as the immediate expected reward plus the discounted value of the next state.
+  plain: A recursive identity expressing a state's value as the expected immediate reward plus the expected discounted value of the next state.
 - id: td-error
   term: temporal-difference (TD) error
-  plain: The gap between a newly observed bootstrap target r + γ max Q(s', a') and the current stored estimate Q(s, a).
+  plain: The gap between a bootstrap target and the current stored estimate. In Q-learning it is r + γ max Q(s', a') − Q(s, a), or r − Q(s, a) when s' is a terminal state.
 - id: epsilon-greedy
   term: epsilon-greedy policy
-  plain: An exploration strategy that selects a random action with small probability eps and chooses the highest-value greedy action with probability 1 − eps.
+  plain: An exploration strategy that selects a random action with probability eps and otherwise chooses the action with the highest estimated value.
 ```

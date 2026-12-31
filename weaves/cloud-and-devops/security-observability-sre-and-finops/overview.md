@@ -39,7 +39,7 @@ Secure cloud identities and build supply chains without static keys, instrument 
   plain: Short-lived federated authentication where a CI runner or Kubernetes Pod exchanges a signed OpenID Connect token for temporary cloud credentials without storing static access keys.
 - id: cloud-and-devops/security-observability-sre-and-finops/term/sbom
   term: Software Bill of Materials (SBOM)
-  plain: A machine-readable inventory of every OS package, library, and version included in a built container image or binary.
+  plain: A machine-readable inventory of the OS packages, libraries, and versions that a tool finds in a built container image or binary.
 - id: cloud-and-devops/security-observability-sre-and-finops/term/golden-signals
   term: Four golden signals
   plain: 'The core SRE telemetry set for user-facing systems: latency, traffic, errors, and saturation.'

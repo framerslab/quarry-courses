@@ -40,6 +40,12 @@ quarry:
     url: https://en.wikipedia.org/wiki/Computer_data_storage
     accessed: "2026-12-02"
     license: CC BY-SA 4.0
+  - id: toy-machine
+    publisher: Robert Sedgewick and Kevin Wayne, Princeton University
+    title: 'Computer Science: An Interdisciplinary Approach, booksite, 6.2 TOY Machine'
+    url: https://introcs.cs.princeton.edu/java/62toy/
+    accessed: "2026-12-25"
+    license: All rights reserved
 ---
 
 # Trace registers and a memory address
@@ -48,17 +54,17 @@ quarry:
 
 A cook keeps a finger on the current line of a recipe and one small bowl for whatever is being mixed.
 
-A **register** is a small, fast storage place inside the processor. Values are loaded into registers from memory, worked on there, and the results are stored in registers or back in memory. [src:wp-processor-register] The **program counter**, PC, is the register that holds the memory address the processor uses to find its instructions; on many processors, and on the Pocket computer, it holds the address of the next instruction to run. [src:wp-program-counter] The processor repeats one cycle: it **fetches** the instruction at the address in the PC, **decodes** it and **executes** it. [src:wp-instruction-cycle]
+A **register** is a small, fast storage place inside the processor. Values are loaded into registers from memory, worked on there, and the results are stored in registers or back in memory. [src:wp-processor-register] [src:wp-computer-data-storage] The **program counter**, PC, is the register that holds the memory address the processor uses to find its instructions; on many processors, and on the Pocket computer, it holds the address of the next instruction to run. [src:wp-program-counter] The processor repeats one cycle: it **fetches** the instruction at the address in the PC, **decodes** it and **executes** it. [src:wp-instruction-cycle]
 
-The Pocket computer has two registers, PC and A. It starts with PC 0 and A 0, this unit's own starting values, so the first fetch is from cell 0. [src:wp-program-counter] During each fetch it adds 1 to the PC, so while the instruction runs the PC names the next cell, unless the instruction is a jump that writes a new address into it; the instruction cycle on many processors moves the PC on in the same way. [src:wp-instruction-cycle]
+The Pocket computer has two registers, PC and A. It starts with PC 0 and A 0, this unit's own starting values, so the first fetch is from cell 0. During each fetch it adds 1 to the PC, so while the instruction runs the PC names the next cell, unless the instruction is a jump that writes a new address into it; the instruction cycle on many processors moves the PC on in the same way. [src:wp-instruction-cycle]
 
 Remember one sentence: fetch at the PC, add one to the PC, decode, execute. To look it up, see the Wikipedia article Instruction cycle. [src:wp-instruction-cycle]
 
 ## Picture
 
 ```quarry-visual
-caption: The add-two-numbers program in cells 0 to 3; cell 13 holds 0, cell 14 holds 5 and cell 15 holds 3 [src:wp-program-counter]
-alt: A table of the first four cells of the Pocket computer's memory, with their bits. Cell 0 holds LOAD 14, cell 1 holds ADD 15, cell 2 holds STORE 13 and cell 3 holds HALT. Elsewhere, cell 13 holds 0, cell 14 holds the number 5 and cell 15 holds 3. The STORE row is marked. [src:wp-program-counter]
+caption: The add-two-numbers program in cells 0 to 3; cell 13 holds 0, cell 14 holds 5 and cell 15 holds 3
+alt: A table of the first four cells of the Pocket computer's memory, with their bits. Cell 0 holds LOAD 14, cell 1 holds ADD 15, cell 2 holds STORE 13 and cell 3 holds HALT. Elsewhere, cell 13 holds 0, cell 14 holds the number 5 and cell 15 holds 3. The STORE row is marked.
 drawing:
   kind: value_rows
   params:
@@ -81,22 +87,22 @@ drawing:
       - HALT
     focus:
     - 3
-  alt: A table of the first four cells of the Pocket computer's memory, with their bits. Cell 0 holds LOAD 14, cell 1 holds ADD 15, cell 2 holds STORE 13 and cell 3 holds HALT. Elsewhere, cell 13 holds 0, cell 14 holds the number 5 and cell 15 holds 3. The STORE row is marked. [src:wp-program-counter]
+  alt: A table of the first four cells of the Pocket computer's memory, with their bits. Cell 0 holds LOAD 14, cell 1 holds ADD 15, cell 2 holds STORE 13 and cell 3 holds HALT. Elsewhere, cell 13 holds 0, cell 14 holds the number 5 and cell 15 holds 3. The STORE row is marked.
 ```
 
 ![A table of the first four cells of the Pocket computer's memory, with their bits. Cell 0 holds LOAD 14, cell 1 holds ADD 15, cell 2 holds STORE 13 and cell 3 holds HALT. Elsewhere, cell 13 holds 0, cell 14 holds the number 5 and cell 15 holds 3. The STORE row is marked.](./assets/diagrams/trace-registers-and-a-memory-address-picture-1.svg)
 
 ## Why it works
 
-Registers are the fastest storage a computer has, so a processor works on values there rather than in main memory. [src:wp-computer-data-storage] Every instruction of this program but HALT names its cell by address, so the same program adds other numbers put in cells 14 and 15: LOAD 14 and ADD 15 read the cells they name, and STORE 13 writes A into the cell it names. [src:wp-instruction-cycle]
+Registers are the fastest storage a computer has, and a processor works on values there rather than in main memory. [src:wp-computer-data-storage] [src:wp-processor-register] Every instruction of this program but HALT names its cell by address, so the same program adds other numbers put in cells 14 and 15: LOAD 14 and ADD 15 read the cells they name, and STORE 13 writes A into the cell it names.
 
-Processors store results from registers back in main memory. [src:wp-processor-register] On the Pocket computer STORE copies, so after STORE 13, A still holds 8 and cell 13 holds 8 as well. [src:wp-processor-register]
+Processors store results from registers back in main memory. [src:wp-processor-register] On the Pocket computer STORE copies, so after STORE 13, A still holds 8 and cell 13 holds 8 as well.
 
 A processor fetches instructions one after another from memory unless an instruction changes the PC, so moving the PC on at each fetch is what walks the machine through the program in order. [src:wp-program-counter]
 
 ## The rule
 
-Each cycle of the Pocket computer fetches the instruction in the cell the PC names, adds 1 to the PC, decodes the instruction and executes it, until HALT. LOAD, ADD and SUB write a new value into A; STORE writes a cell and leaves A as it was. [src:wp-instruction-cycle]
+Each cycle of the Pocket computer fetches the instruction in the cell the PC names, adds 1 to the PC, decodes the instruction and executes it, until HALT. LOAD, ADD and SUB write a new value into A; STORE writes a cell and leaves A as it was. [src:toy-machine]
 
 ## How to do it
 
@@ -108,7 +114,7 @@ Each cycle of the Pocket computer fetches the instruction in the cell the PC nam
 ## Trace
 
 ```quarry-trace
-caption: Trace the add-two-numbers program on the Pocket computer [src:wp-instruction-cycle]
+caption: Trace the add-two-numbers program on the Pocket computer
 columns:
 - Fetch at
 - Instruction
@@ -122,7 +128,7 @@ rows:
   - "1"
   - "5"
   - "0"
-  text: The fetch moves the PC to 1. A gets the 5 in cell 14. [src:wp-instruction-cycle]
+  text: The fetch moves the PC to 1. A gets the 5 in cell 14.
 - cells:
   - "1"
   - ADD 15
@@ -148,9 +154,9 @@ rows:
 
 ## The trap
 
-In this program, which has no jump, forgetting to add 1 to the PC makes a trace fetch LOAD 14 again and again. [src:wp-instruction-cycle]
+In this program, which has no jump, forgetting to add 1 to the PC makes a trace fetch LOAD 14 again and again.
 
-LOAD 14 copies the number in cell 14; it does not put the number 14 into A. An address names a place, and the place holds the value. [src:wp-computer-data-storage]
+LOAD 14 copies the number in cell 14; it does not put the number 14 into A. An address names a place, and the place holds the value. [src:toy-machine]
 
 ## Quick checks
 

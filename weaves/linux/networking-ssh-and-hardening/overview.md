@@ -35,10 +35,10 @@ Inspect Linux network interfaces, routing tables, and DNS resolution, diagnose l
   plain: Slash notation such as 192.168.1.20/24 specifying how many leading bits identify the local network versus host addresses.
 - id: default-gateway
   term: default gateway
-  plain: The router IP address (0.0.0.0/0 route) where the Linux kernel sends packets whose destination does not match a local subnet.
+  plain: The next-hop router to which the Linux kernel sends packets whose destination matches no more specific route.
 - id: listening-socket
   term: listening socket
-  plain: A bound IP address and TCP or UDP port where a running process waits to accept incoming network connections.
+  plain: A TCP socket bound to an IP address and port where a process waits to accept connections; a bound UDP socket receives datagrams without connections.
 - id: port-forwarding
   term: SSH port forwarding
   plain: Listening on a local or remote TCP port and forwarding connections through an encrypted SSH session to a target host and port.

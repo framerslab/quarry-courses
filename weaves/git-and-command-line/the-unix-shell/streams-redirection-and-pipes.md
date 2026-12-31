@@ -28,23 +28,47 @@ quarry:
     url: https://www.gnu.org/software/bash/manual/bash.html
     accessed: "2026-12-09"
     license: GFDL-1.3
+  - id: stdin-manual
+    publisher: Linux man-pages project
+    title: 'stdin(3): standard I/O streams'
+    url: https://man7.org/linux/man-pages/man3/stdin.3.html
+    accessed: "2026-12-24"
+    license: Public domain
+  - id: linuxcommand-redirection
+    publisher: William Shotts, LinuxCommand.org
+    title: 'Learning the shell, Lesson 7: I/O Redirection'
+    url: https://linuxcommand.org/lc3_lts0070.php
+    accessed: "2026-12-24"
+    license: Verbatim copying and distribution permitted
+  - id: null-manual
+    publisher: Linux man-pages project
+    title: 'null(4): data sink'
+    url: https://man7.org/linux/man-pages/man4/null.4.html
+    accessed: "2026-12-24"
+    license: GPL-2.0-or-later
+  - id: ubuntu-command-line
+    publisher: Canonical Ltd. (Ubuntu)
+    title: 'Ubuntu OS documentation: The Linux command line for beginners'
+    url: https://ubuntu.com/os/docs/latest/tutorial/learn-the-command-line/the-linux-command-line-for-beginners/
+    accessed: "2026-12-25"
+    license: All rights reserved
 ---
 
 # Streams, redirection, and pipes
 
 ## In plain words
 
-Every Unix process starts with three standard data streams: **standard input** (`stdin`, file descriptor `0`) for reading data, **standard output** (`stdout`, `1`) for normal results, and **standard error** (`stderr`, `2`) for diagnostics. Redirection connects these streams to files, while a **pipe** (`|`) connects one command's stdout directly to the next command's stdin. [src:posix-shell]
+A Unix program normally starts with three standard data streams: **standard input** (`stdin`, file descriptor `0`) for reading data, **standard output** (`stdout`, `1`) for normal results, and **standard error** (`stderr`, `2`) for diagnostics. [src:stdin-manual] Redirection connects these streams to files, while a **pipe** (`|`) connects one command's stdout directly to the next command's stdin. [src:gnu-bash] [src:posix-shell]
 
-By default, `stdin` reads from the keyboard and both `stdout` and `stderr` write to the terminal screen. Redirection rewires those channels before the command executes: `>` writes `stdout` to a file (creating or replacing it), `>>` appends to the end of a file, `2>` redirects `stderr`, and `2>&1` sends `stderr` to wherever `stdout` is currently pointed. [src:gnu-bash]
+By default, `stdin` reads from the keyboard and both `stdout` and `stderr` write to the terminal screen. [src:linuxcommand-redirection] [src:stdin-manual] Redirection rewires those channels before the command executes: `>` writes `stdout` to a file (creating or replacing it), `>>` appends to the end of a file, `2>` redirects `stderr`, and `2>&1` sends `stderr` to wherever `stdout` is currently pointed. [src:gnu-bash]
 
-Sending output to `/dev/null` discards it quietly (for instance `2>/dev/null` hides permission warnings). A pipeline such as `cat list.txt | sort | wc -l` passes data in memory from stage to stage without creating temporary files, and by default carries `stdout` only while leaving `stderr` visible on the terminal. [src:posix-shell]
+Sending output to `/dev/null` discards it quietly (for instance `2>/dev/null` hides permission warnings). [src:null-manual] A pipeline such as `cat list.txt | sort | wc -l` passes data from stage to stage without temporary files of your own to name and delete, and by default carries `stdout` only while leaving `stderr` visible on the terminal. [src:ubuntu-command-line] [src:gnu-bash] [src:stdin-manual]
 
 ## Picture
 
 ```quarry-visual
-caption: Redirection and pipes route stdout (1) separately from stderr (2). [src:posix-shell]
-alt: 'A left-to-right flowchart: stdin 0 feeds into command; solid arrow stdout 1 leads to pipe or >, while dashed arrow stderr 2 leads to terminal/2>. [src:posix-shell]'
+caption: Redirection and pipes route stdout (1) separately from stderr (2). [src:gnu-bash]
+alt: 'A left-to-right flowchart: stdin 0 feeds into command; solid arrow stdout 1 leads to pipe or >, while dashed arrow stderr 2 leads to terminal/2>.'
 drawing:
   kind: mermaid
   params:
@@ -54,14 +78,14 @@ drawing:
         P -->|stdout 1| O[pipe or >]
         P -.->|stderr 2| E[terminal/2>]
     title: Standard streams of a command
-  alt: 'A left-to-right flowchart: stdin 0 feeds into command; solid arrow stdout 1 leads to pipe or >, while dashed arrow stderr 2 leads to terminal/2>. [src:posix-shell]'
+  alt: 'A left-to-right flowchart: stdin 0 feeds into command; solid arrow stdout 1 leads to pipe or >, while dashed arrow stderr 2 leads to terminal/2>.'
 ```
 
 ![A left-to-right flowchart: stdin 0 feeds into command; solid arrow stdout 1 leads to pipe or >, while dashed arrow stderr 2 leads to terminal/2>.](./assets/diagrams/streams-redirection-and-pipes-picture-1.svg)
 
 ## Why it works
 
-Descriptor `1` (`stdout`) and descriptor `2` (`stderr`) use separate channels, so by default diagnostic output on descriptor `2` goes to the terminal rather than into a pipe or a `>` output file. [src:posix-shell] Redirecting `> output.log 2>&1` merges both streams into one log file when you want a single transcript of a build or test run. [src:gnu-bash]
+When a program writes its error messages to `stderr`, they stay out of the saved file and of the next command in a pipe unless you send them there. [src:stdin-manual] [src:gnu-bash] Redirecting `> output.log 2>&1` merges both streams into one log file when you want a single transcript of a build or test run. [src:gnu-bash]
 
 ## The rule
 
@@ -69,11 +93,11 @@ Use `>` to overwrite and `>>` to append `stdout`, `2>` to capture `stderr`, `> l
 
 ## How to do it
 
-1. Save a command's output cleanly with `ls -1 > files.txt`, or add new lines with `echo "done" >> files.txt`. [src:posix-shell]
+1. Save a command's output with `ls -1 src > files.txt`, which replaces any `files.txt` already there, or add new lines with `echo "done" >> files.txt`. [src:posix-shell]
 2. Separate error messages into their own log using `ls src missing 1> ok.txt 2> err.txt`.
 3. Combine stdout and stderr into one file by redirecting stdout first, then pointing descriptor 2 to the current target of descriptor 1: `cmd > run.log 2>&1`. [src:gnu-bash]
-4. Feed one command's output into another with a pipe: `ls -1 | wc -l` counts entries in the folder.
-5. Discard unwanted warnings without hiding results using `find /etc -name "*.conf" 2>/dev/null`.
+4. Feed one command's output into another with a pipe: `ls -1 | wc -l` counts the lines `ls` prints, normally one for each name that is not hidden.
+5. Discard error messages you do not need, without hiding the results, using `find /etc -name "*.conf" 2>/dev/null`.
 
 ## Worked example
 
@@ -81,22 +105,22 @@ Use `>` to overwrite and `>>` to append `stdout`, `2>` to capture `stderr`, `> l
 - id: git-and-command-line/the-unix-shell/streams-redirection-and-pipes/separate-stdout-and-stderr
   title: Split stdout and stderr into separate files
   code: |-
-    touch existing.txt
-    rm -f missing.txt
+    d=$(mktemp -d) && cd "$d" &&
+    touch existing.txt &&
     ls existing.txt missing.txt > out.txt 2> err.txt
     cat out.txt
     cat err.txt
   stdin: ""
   output: |
     existing.txt
-    ls: missing.txt: No such file or directory
-  text: Starting with `existing.txt` present and `missing.txt` absent, `>` captures descriptor 1 (`existing.txt`) in `out.txt`, while `2>` captures descriptor 2 (the missing-file error) in `err.txt`. Neither stream pollutes the other. [src:posix-shell]
+    ls: cannot access 'missing.txt': No such file or directory
+  text: '`mktemp -d` makes a new empty folder, and `&&` stops the chain if that fails, so no file of yours is overwritten. The error message is worded a little differently on macOS. With `existing.txt` present and `missing.txt` absent, `>` captures descriptor 1 (`existing.txt`) in `out.txt`, while `2>` captures descriptor 2 (the missing-file error) in `err.txt`. Neither stream pollutes the other. [src:gnu-bash]'
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Trace where descriptor 1 and descriptor 2 point under each redirection [src:gnu-bash]
+caption: Trace where descriptor 1 and descriptor 2 point under each redirection
 columns:
 - Redirection
 - stdout (1) goes to
@@ -139,6 +163,6 @@ Never redirect a command's output back into the same file it is reading, as in `
 - id: git-and-command-line/the-unix-shell/streams-redirection-and-pipes/truncate-same-file
   q: What happens if you run `sort scores.txt > scores.txt`?
   a: '`scores.txt` becomes empty because the shell truncates it before `sort` reads it.'
-  why: Redirections are set up prior to executing the command, so `>` erases the file before `sort` opens it for reading.
+  why: The shell sets up redirections before it starts the command. Sorting into a new file and renaming it on success keeps the data.
   cite: posix-shell
 ```

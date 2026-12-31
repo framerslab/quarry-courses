@@ -39,16 +39,16 @@ Frame bits with Ethernet CRC, ARP, self-learning switches, STP, and VLANs, coord
   plain: A local LAN protocol that broadcasts an IPv4 query ('Who has IP X?') to discover the matching 48-bit MAC address and caches the mapping.
 - id: crc
   term: CRC (Cyclic Redundancy Check)
-  plain: A polynomial modulo-2 remainder appended to a link-layer frame (such as Ethernet's 32-bit FCS) to detect burst bit errors reliably.
+  plain: A check value, based on the remainder of a polynomial division, that is appended to a link-layer frame (such as Ethernet's 32-bit FCS) so that the receiver can detect transmission errors.
 - id: vlan
   term: VLAN (IEEE 802.1Q)
-  plain: A 12-bit tag inserted into Ethernet frames to split one physical switch fabric into multiple isolated Layer 2 broadcast domains.
+  plain: A logical Layer 2 broadcast domain on shared switches; on trunk links, a 4-byte 802.1Q tag with a 12-bit VLAN ID marks which VLAN a frame belongs to.
 - id: csma-ca
   term: CSMA/CA (Collision Avoidance)
   plain: Wi-Fi 802.11 medium access combining carrier sensing, random backoff, link-layer ACKs, and optional RTS/CTS reservations because radios cannot detect collisions while transmitting.
 - id: tls-13
   term: TLS 1.3
-  plain: Transport Layer Security version 1.3 (RFC 8446), establishing authenticated, forward-secret encrypted channels (HTTPS) in 1 round trip using ephemeral ECDHE and AEAD ciphers.
+  plain: Transport Layer Security version 1.3 (RFC 8446), establishing authenticated, forward-secret encrypted channels (HTTPS) normally in 1 round trip, using ephemeral ECDHE and AEAD ciphers.
 - id: packet-capture
   term: packet capture (pcap)
   plain: A timestamped recording of raw frames seen by a network interface, captured via tcpdump or Wireshark for layered protocol inspection.

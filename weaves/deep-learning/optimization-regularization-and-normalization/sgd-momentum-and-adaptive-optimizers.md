@@ -18,22 +18,53 @@ quarry:
   sources:
   - id: d2l-opt
     publisher: Cambridge University Press / D2L.ai
-    title: 'Dive into Deep Learning: Optimization Algorithms (Momentum, RMSProp, Adam)'
+    title: 'Dive into Deep Learning, section 9.5: Adam and AdamW'
     url: https://d2l.ai/chapter_optimization/adam.html
-    accessed: "2026-12-10"
+    accessed: "2026-12-23"
     license: CC BY-SA 4.0 / Apache-2.0
-  - id: goodfellow-opt
-    publisher: MIT Press
-    title: 'Deep Learning (Chapter 8: Optimization for Training Deep Models)'
-    url: https://www.deeplearningbook.org/contents/optimization.html
-    accessed: "2026-12-10"
-    license: All rights reserved (free online HTML edition)
+  - id: d2l-landscapes
+    publisher: Cambridge University Press / D2L.ai
+    title: 'Dive into Deep Learning, section 9.1: Landscapes and Gradient Descent'
+    url: https://d2l.ai/chapter_optimization/gd.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: d2l-sgd
+    publisher: Cambridge University Press / D2L.ai
+    title: 'Dive into Deep Learning, section 9.2: Stochastic and Minibatch Gradient Descent'
+    url: https://d2l.ai/chapter_optimization/sgd.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: d2l-momentum
+    publisher: Cambridge University Press / D2L.ai
+    title: 'Dive into Deep Learning, section 9.4: Momentum'
+    url: https://d2l.ai/chapter_optimization/momentum.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
+  - id: d2l-schedules
+    publisher: Cambridge University Press / D2L.ai
+    title: 'Dive into Deep Learning, section 9.7: Schedules'
+    url: https://d2l.ai/chapter_optimization/lr-scheduler.html
+    accessed: "2026-12-23"
+    license: CC BY-SA 4.0
+    section: "9.7.3 Learning-Rate Warmup"
+  - id: d2l-recipes
+    publisher: Cambridge University Press / D2L.ai
+    title: 'Dive into Deep Learning, section 7.6: Modern Training Recipes for Convnets'
+    url: https://d2l.ai/chapter_convolutional-modern/training-recipes.html
+    accessed: "2026-12-24"
+    license: CC BY-SA 4.0
   - id: pytorch-optim
     publisher: PyTorch Foundation
-    title: 'PyTorch Documentation: torch.optim Optimizers and LR Schedulers'
-    url: https://pytorch.org/docs/stable/optim.html
-    accessed: "2026-12-10"
-    license: BSD-3-Clause
+    title: 'PyTorch 2.16 documentation: AdamW'
+    url: https://docs.pytorch.org/docs/2.16/generated/torch.optim.AdamW.html
+    accessed: "2026-12-24"
+    license: All rights reserved
+  - id: pytorch-embedding
+    publisher: PyTorch Foundation
+    title: 'PyTorch 2.16 documentation: Embedding'
+    url: https://docs.pytorch.org/docs/2.16/generated/torch.nn.Embedding.html
+    accessed: "2026-12-25"
+    license: All rights reserved
   - id: cs231n-opt
     publisher: Stanford University
     title: 'CS231n Course Notes: Neural Networks Part 3 (Learning and Evaluation)'
@@ -46,11 +77,11 @@ quarry:
 
 ## In plain words
 
-Mini-batch **stochastic gradient descent (SGD)** estimates the full-dataset gradient from a small batch of `B` examples and steps `w <- w - eta * g`. Deep loss landscapes typically exhibit **ill-conditioning**: curvature is steep along some parameter axes and nearly flat along others. A single global learning rate `eta` small enough to avoid bouncing across the steep ravine walls moves very slowly along the flat valley floor. [src:goodfellow-opt] [src:d2l-opt]
+Mini-batch **stochastic gradient descent (SGD)** estimates the full-dataset gradient from a small batch of `B` examples and steps `w <- w - eta * g`. [src:d2l-sgd] Deep loss landscapes typically exhibit **ill-conditioning**: curvature is steep along some parameter axes and nearly flat along others. A single global learning rate `eta` small enough to avoid bouncing across the steep ravine walls moves very slowly along the flat valley floor. [src:d2l-landscapes]
 
-Classical **momentum** keeps a velocity buffer `v <- beta * v + g` (commonly `beta = 0.9`) and updates `w <- w - eta * v`. Alternating signs across a steep wall partially cancel inside the moving average, while aligned gradients along the valley floor accumulate; **Nesterov momentum** evaluates the gradient at the look-ahead point `w - eta * beta * v`. [src:goodfellow-opt] [src:cs231n-opt]
+Classical **momentum** keeps a velocity buffer `v <- beta * v + g` (commonly `beta = 0.9`) and updates `w <- w - eta * v`. Alternating signs across a steep wall partially cancel inside this decaying sum, while aligned gradients along the valley floor accumulate; **Nesterov momentum** evaluates the gradient at the look-ahead point `w - eta * beta * v`. [src:d2l-momentum]
 
-Adaptive methods rescale each parameter's step by its recent gradient magnitude. **RMSProp** tracks an exponential moving average of squared gradients `s_t = beta2 * s_prev + (1 - beta2) * g_t^2` and divides updates by `sqrt(s_t) + eps`. **Adam** tracks both the first moment `m_t` and second moment `v_t`, applies **bias correction** `m_hat = m_t / (1 - beta1^t)` and `v_hat = v_t / (1 - beta2^t)` to counter zero initialization on early steps, and steps by `eta * m_hat / (sqrt(v_hat) + eps)`. **AdamW** decouples weight decay from the adaptive denominator by applying `w <- (1 - eta * lambda) * w` separately from the normalized gradient step, keeping shrinkage proportional across parameters regardless of gradient scale. [src:d2l-opt] [src:pytorch-optim]
+Adaptive methods rescale each parameter's step by its recent gradient magnitude. **RMSProp** tracks an exponential moving average of squared gradients `s_t = beta2 * s_prev + (1 - beta2) * g_t^2` and divides updates by `sqrt(s_t) + eps`. [src:d2l-opt] [src:cs231n-opt] **Adam** tracks both the first moment `m_t` and second moment `v_t`, applies **bias correction** `m_hat = m_t / (1 - beta1^t)` and `v_hat = v_t / (1 - beta2^t)` to counter zero initialization on early steps, and steps by `eta * m_hat / (sqrt(v_hat) + eps)`. **AdamW** decouples weight decay from the adaptive denominator by applying `w <- (1 - eta * lambda) * w` separately from the normalized gradient step, keeping shrinkage proportional across parameters regardless of gradient scale. [src:d2l-opt]
 
 ## Picture
 
@@ -80,15 +111,15 @@ drawing:
 
 ## Why it works
 
-Adding L2 penalty `lambda * w` directly to the gradient inside standard Adam divides the decay term by `sqrt(v_hat)`, causing parameters with historically large gradients to receive weaker regularization than quiet parameters. [src:pytorch-optim] Separating momentum and per-coordinate scaling explains why SGD with momentum often requires a larger learning rate than Adam (typically `1e-2` vs `1e-3`) while storing half the optimizer state memory. [src:d2l-opt]
+Adding L2 penalty `lambda * w` directly to the gradient inside standard Adam mixes it into both moment estimates, so the penalty is rescaled together with the gradient. How much a weight shrinks then depends on its gradients: as a rule, weights with large loss gradients are regularized less than quiet ones. [src:d2l-opt] Separating momentum and per-coordinate scaling explains why SGD with momentum often requires a larger learning rate than Adam (`0.05` against `0.002` for one ResNet-18) while storing half the optimizer state memory. [src:d2l-recipes] [src:d2l-opt] [src:d2l-momentum]
 
 ## The rule
 
-Use AdamW for dense gradients with uneven per-parameter scales (such as transformers; note PyTorch AdamW expects dense gradient tensors) or SGD with momentum for normalized convolutional stacks, exclude bias vectors and normalization scale parameters from weight decay, and account for optimizer state memory (1 buffer per parameter for momentum, 2 buffers for AdamW). [src:pytorch-optim] [src:cs231n-opt]
+Use AdamW for dense gradients with uneven per-parameter scales (such as transformers; note PyTorch AdamW expects dense gradient tensors) [src:d2l-opt] [src:pytorch-embedding] or SGD with momentum for normalized convolutional stacks [src:d2l-recipes], exclude bias vectors and normalization scale parameters from weight decay, and account for optimizer state memory (1 buffer per parameter for momentum, 2 buffers for AdamW). [src:d2l-opt] [src:d2l-momentum]
 
 ## How to do it
 
-1. Separate trainable parameters into a decayed group (2D+ weights) and a non-decayed group (1D biases and normalization scales). [src:pytorch-optim]
+1. Separate trainable parameters into a decayed group (weight matrices and convolution kernels, which have two or more dimensions) and a non-decayed group (1D biases and normalization scales). [src:d2l-opt]
 2. Initialize first-moment (`m`) and second-moment (`v`) state buffers to zero with the exact shape of each parameter tensor. [src:d2l-opt]
 3. At step `t >= 1`, update `m` and `v`, divide by `1 - beta1^t` and `1 - beta2^t`, and verify `eps` (commonly `1e-8`) stays non-zero. [src:d2l-opt]
 4. Apply the decoupled decay `w = w - lr * wd * w` alongside the adaptive moment step rather than adding `wd * w` into `g`. [src:pytorch-optim]
@@ -146,13 +177,13 @@ Use AdamW for dense gradients with uneven per-parameter scales (such as transfor
     SGD (lr=0.045)      -> w=(+0.2525, +0.0000) loss=0.031878
     Momentum (lr=0.02)  -> w=(+0.0275, -0.0000) loss=0.000379
     Adam (lr=0.15)      -> w=(-0.1655, +0.0079) loss=0.014949
-  text: On `0.5 * (w0^2 + 40 * w1^2)` starting at `(4, 2)` with a 40:1 curvature ratio, 60 steps of SGD leave `w0 = +0.2525` (`loss = 0.031878`), momentum damps the steep axis while accelerating along the shallow axis to `loss = 0.000379`, and Adam rescales both coordinates to roughly equal step sizes (`loss = 0.014949`). [src:goodfellow-opt] [src:d2l-opt]
+  text: On `0.5 * (w0^2 + 40 * w1^2)` starting at `(4, 2)` with a 40:1 curvature ratio, 60 steps of SGD leave `w0 = +0.2525` (`loss = 0.031878`), momentum damps the steep axis while accelerating along the shallow axis to `loss = 0.000379`, and Adam rescales both coordinates to roughly equal step sizes (`loss = 0.014949`).
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Compare optimizer state requirements, update formulas, and typical behavior [src:d2l-opt] [src:pytorch-optim]
+caption: Compare optimizer state requirements, update formulas, and typical behavior
 columns:
 - Optimizer
 - State per param
@@ -162,40 +193,40 @@ rows:
   - SGD
   - "0 extra buffers"
   - w -= lr * g
-  text: Lowest memory footprint; single global step size moves slowly along flat axes when steep axes bound lr. [src:goodfellow-opt]
+  text: On `0.5 * (w0^2 + 40 * w1^2)` plain SGD converges only with a rate below `2 / 40 = 0.05`, so `w0` shrinks by less than 5% per step.
 - cells:
   - SGD + Momentum
   - "1 buffer (v)"
   - v = beta*v + g; w -= lr * v
-  text: Accumulates velocity along persistent directions and can damp zig-zag oscillations across ravines depending on the learning rate, momentum coefficient, and curvature. [src:goodfellow-opt]
+  text: Accumulates velocity along persistent directions and can damp zig-zag oscillations across ravines depending on the learning rate, momentum coefficient, and curvature. [src:d2l-momentum]
 - cells:
   - RMSProp
   - "1 buffer (s)"
   - s = beta2*s + (1-beta2)*g^2; w -= lr*g/(sqrt(s)+eps)
-  text: Normalizes per-parameter gradient scale using recent squared gradient magnitude. [src:d2l-opt]
+  text: 'This form has no momentum: the current gradient alone decides whether a weight goes up or down, and `s` sets only how far. [src:d2l-opt]'
 - cells:
   - AdamW
   - "2 buffers (m, v)"
   - Bias-corrected m_hat/(sqrt(v_hat)+eps) + decoupled decay
-  text: Combines momentum, per-parameter scaling, early-step bias correction, and scale-independent weight decay. [src:pytorch-optim]
+  text: Holds twice the optimizer state of momentum, in exchange for a step size of its own for every parameter. [src:d2l-opt]
 ```
 
 ## The trap
 
-Copying an SGD learning rate (such as `0.1`) directly into Adam or AdamW usually destabilizes training on the first few iterations because Adam divides by `sqrt(v_hat)`, turning even small gradients into steps of size approximately `lr`. Conversely, using Adam's default `lr = 1e-3` inside plain SGD often makes training appear frozen when gradients are small. [src:cs231n-opt] [src:pytorch-optim]
+Copying an SGD learning rate (such as `0.1`) directly into Adam or AdamW can wreck the initial weights on the very first step, because Adam divides by `sqrt(v_hat)`, so that even a small gradient gives a first step of size approximately `lr`, as long as it is much larger than `eps`. [src:d2l-opt] [src:d2l-schedules] Conversely, Adam's default `lr = 1e-3` can be far too small for plain SGD: one small language model needed `lr = 0.5` under SGD, more than a hundred times the rate used with Adam. [src:d2l-opt] [src:pytorch-optim]
 
 ## Quick checks
 
 ```quarry-quick
 - id: deep-learning/optimization-regularization-and-normalization/sgd-momentum-and-adaptive-optimizers/adam-bias-correction
   q: In Adam, `m_0 = 0` and `v_0 = 0` with `beta2 = 0.999`. What happens on step `t = 1` if you omit the `1 / (1 - beta2^t)` bias correction?
-  a: '`v_1 = 0.001 * g_1^2` is underestimated by a factor of 1000, so dividing by `sqrt(v_1)` inflates early step sizes by roughly `sqrt(1000) ~= 31.6x`.'
-  why: Zero-initialized exponential moving averages stay biased toward zero until `t` exceeds roughly `1 / (1 - beta)`.
+  a: '`v_1 = 0.001 * g_1^2` is underestimated by a factor of 1000. If the first moment is corrected and `eps` is negligible, dividing by `sqrt(v_1)` makes the first step about `sqrt(1000) ~= 31.6x` too large.'
+  why: The weights inside `v_t` sum to `1 - beta2^t`, which is only `0.001` at step 1 and still about `0.632` at step 1,000.
   cite: d2l-opt
 - id: deep-learning/optimization-regularization-and-normalization/sgd-momentum-and-adaptive-optimizers/adam-vs-adamw-decay
   q: How does AdamW differ mathematically from Adam with an L2 penalty added to the loss?
   a: Adam with L2 adds `lambda * w` into `g` before adaptive scaling by `1 / sqrt(v_hat)`, whereas AdamW subtracts `lr * lambda * w` directly from `w` outside the adaptive denominator.
-  why: Decoupling ensures every decayed parameter shrinks by the exact same fractional rate `lr * lambda` per step.
+  why: Decoupling makes the decay term remove the same fraction `lr * lambda` of every decayed parameter per step.
   cite: pytorch-optim
 - id: deep-learning/optimization-regularization-and-normalization/sgd-momentum-and-adaptive-optimizers/optimizer-memory-cost
   q: A model has 100 million FP32 parameters (400 MB). How much extra memory do AdamW's `m` and `v` state buffers require in FP32?

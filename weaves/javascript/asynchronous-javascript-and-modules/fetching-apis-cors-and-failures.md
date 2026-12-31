@@ -26,17 +26,36 @@ quarry:
     title: 'MDN Web Docs: Cross-Origin Resource Sharing (CORS)'
     url: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS
     accessed: "2026-12-09"
+  - id: mdn-window-fetch
+    publisher: Mozilla
+    title: 'MDN Web Docs: Window: fetch() method'
+    url: https://developer.mozilla.org/en-US/docs/Web/API/Window/fetch
+    accessed: "2026-12-24"
+    license: CC BY-SA 2.5
+  - id: mdn-abortsignal
+    publisher: Mozilla
+    title: 'MDN Web Docs: AbortSignal'
+    url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+    accessed: "2026-12-24"
+    license: CC BY-SA 2.5
+  - id: whatwg-fetch
+    publisher: WHATWG
+    title: Fetch Standard
+    url: https://fetch.spec.whatwg.org/#fetch-method
+    accessed: "2026-12-24"
+    license: CC BY 4.0
+    section: Fetch method
 ---
 
 # Fetching APIs, CORS, and failures
 
 ## In plain words
 
-The `fetch(url, options)` API sends HTTP requests and resolves to a `Response` object once headers arrive. Because `fetch` rejects only on network errors or aborts and not on HTTP `404` or `500` statuses, callers must check `response.ok`, cancel slow requests with `AbortController`, and respect Cross-Origin Resource Sharing (CORS) server headers. [src:mdn-fetch] [src:mdn-cors]
+The `fetch(url, options)` API sends HTTP requests and resolves to a `Response` object once headers arrive. [src:mdn-fetch] Because `fetch` rejects when the request itself fails (a network error, a malformed URL, or an abort) and not on HTTP `404` or `500` statuses, callers must check `response.ok` themselves. An `AbortController` can cancel a slow request. [src:mdn-window-fetch] [src:mdn-fetch]
 
 Reading a response body is a second asynchronous step (`await response.json()` or `await response.text()`), and a response stream can be consumed only once. When sending JSON, set `method: "POST"`, include the header `"Content-Type": "application/json"`, and pass `body: JSON.stringify(payload)`. [src:mdn-fetch]
 
-When a browser script requests a different scheme, host, or port (a cross-origin request), the browser enforces CORS: the server must return an `Access-Control-Allow-Origin` header permitting the page's origin (and handle `OPTIONS` preflight requests for custom headers or JSON `POST`s), or the browser blocks the script from reading the response. [src:mdn-cors]
+When a browser script requests a different scheme, host, or port (a cross-origin request), the browser enforces Cross-Origin Resource Sharing (CORS): the server must return an `Access-Control-Allow-Origin` header permitting the page's origin (and handle `OPTIONS` preflight requests for custom headers or JSON `POST`s), or the browser blocks the script from reading the response. [src:mdn-cors]
 
 ## Picture
 
@@ -63,24 +82,24 @@ drawing:
 
 ## Why it works
 
-Because `fetch` resolves on HTTP `404` and `500` responses, calling `response.json()` without checking `response.ok` attempts to parse error payloads as JSON. `AbortController` cancels pending requests through `{ signal }`, and CORS access depends on response headers sent by the target server rather than client-side fetch options. [src:mdn-fetch] [src:mdn-cors]
+Error pages are often HTML, so calling `response.json()` on a `500` response without checking `response.ok` can throw a parse error that hides the real status. The server, not the page, decides who may read its responses across origins, so no `fetch` option can grant that access. [src:mdn-fetch] [src:mdn-cors]
 
 ## The rule
 
-Check `if (!res.ok) throw new Error(...)` before calling `res.json()`, pass `{ signal }` from an `AbortController` (or `AbortSignal.timeout(ms)`) for timeouts and cancellation, and resolve CORS blocks by configuring response headers on the server rather than setting `mode: "no-cors"`. [src:mdn-fetch] [src:mdn-cors]
+Check `res.ok` before you read the body, and pass a `signal` so that a slow request can be canceled. Fix a CORS block in the server's response headers, not with `mode: "no-cors"`. [src:mdn-fetch] [src:mdn-abortsignal] [src:mdn-cors]
 
 ## How to do it
 
-1. Create an `AbortController` and pass `{ signal: controller.signal }` to `fetch`, or pass `{ signal: AbortSignal.timeout(5000) }` directly for a timeout without a separate controller. [src:mdn-fetch]
+1. Create an `AbortController`, pass `{ signal: controller.signal }` to `fetch`, and call `controller.abort()` to cancel the request while it is pending. Or pass `{ signal: AbortSignal.timeout(5000) }` directly for a timeout without a separate controller. [src:mdn-fetch] [src:mdn-abortsignal]
 2. Await `const res = await fetch(url, { signal })` and immediately test `if (!res.ok) throw new Error("HTTP " + res.status)` before reading the response body. [src:mdn-fetch]
-3. Parse the body once by returning `res.json()` from your `async` helper (as `getJson` does below) or awaiting `res.json()`, and wrap the caller's `await` (or the whole `fetch` and `res.json()` sequence) in a `try`/`catch` block so network errors, aborts, thrown HTTP status errors, and malformed JSON all flow into `catch`. [src:mdn-fetch]
-4. If a cross-origin request fails with a CORS error in DevTools, verify the server's `Access-Control-Allow-Origin` and `OPTIONS` preflight headers.
+3. Parse the body once with `res.json()`. Wrap the caller's `await getJson(url)` in a `try`/`catch` block, so network errors, aborts, thrown HTTP status errors, and malformed JSON all flow into `catch`. To catch them inside the helper instead, write `return await res.json()` within its own `try` block. [src:mdn-fetch]
+4. If a cross-origin request fails with a CORS error in DevTools, check the server's `Access-Control-Allow-Origin` header and, if the browser sent an `OPTIONS` preflight, the headers of that response.
 
 ## Worked example
 
 ```quarry-example
 - id: javascript/asynchronous-javascript-and-modules/fetching-apis-cors-and-failures/check-ok-and-abort
-  title: Check response.ok, parse JSON, and cancel with AbortController
+  title: Check response.ok, parse JSON, and handle an aborted signal
   code: |
     function mockFetch(url, { signal } = {}) {
       return new Promise((resolve, reject) => {
@@ -113,13 +132,13 @@ Check `if (!res.ok) throw new Error(...)` before calling `res.json()`, pass `{ s
     tea 4
     HTTP 404
     AbortError: request aborted
-  text: 'The first call succeeds with `ok: true` and prints `tea 4`. The second receives a resolved `404` response where `if (!res.ok)` converts the HTTP failure into a thrown `HTTP 404` error. The third passes an aborted `AbortController` signal, rejecting immediately before any body is read. [src:mdn-fetch]'
+  text: 'Run this as a module too, because it uses `await` outside a function. The first call succeeds with `ok: true` and prints `tea 4`. The second receives a resolved `404` response where `if (!res.ok)` converts the HTTP failure into a thrown `HTTP 404` error. The third passes an aborted `AbortController` signal, rejecting immediately before any body is read. [src:mdn-fetch]'
 ```
 
 ## Trace
 
 ```quarry-trace
-caption: Trace the success, error-status, and aborted outcomes of getJson [src:mdn-fetch]
+caption: Trace the success, error-status, and aborted outcomes of getJson
 columns:
 - Call
 - fetch settles as
@@ -129,7 +148,7 @@ rows:
   - getJson("/api/item")
   - 'fulfilled { ok: true, status: 200 }'
   - 'returned Promise fulfills with { item: "tea", price: 4 }'
-  text: 'res.ok is true, so res.json() parses the body and the returned Promise fulfills with { item: "tea", price: 4 } (awaiting it yields that payload). [src:mdn-fetch]'
+  text: 'res.ok is true, so res.json() is called and the returned Promise fulfills with { item: "tea", price: 4 } (awaiting it yields that payload). [src:mdn-fetch]'
 - cells:
   - getJson("/api/missing")
   - 'fulfilled { ok: false, status: 404 }'
@@ -139,12 +158,12 @@ rows:
   - getJson("/api/item", abortedSignal)
   - 'rejected with abort error (real fetch: signal reason, default AbortError; mock: Error("AbortError: ..."))'
   - returned Promise rejects with that abort error
-  text: 'AbortController aborts the signal: real fetch rejects with the signal''s reason (default AbortError), which the mock simulates by rejecting with an Error whose message starts with "AbortError"; getJson rejects with that error before any response body is read. [src:mdn-fetch]'
+  text: 'AbortController aborts the signal: real fetch rejects with the signal''s reason (default AbortError), which the mock simulates by rejecting with an Error whose message starts with "AbortError"; getJson rejects with that error before any response body is read. [src:whatwg-fetch] [src:mdn-abortsignal]'
 ```
 
 ## The trap
 
-Assuming `try { const res = await fetch(url); } catch (e)` catches `404` or `500` responses is a frequent `fetch` mistake: HTTP error responses resolve the promise with `res.ok === false`. Setting `mode: "no-cors"` does not resolve a CORS block either: it returns an opaque response whose status and body script code cannot read. [src:mdn-fetch] [src:mdn-cors]
+Assuming `try { const res = await fetch(url); } catch (e) { ... }` catches `404` or `500` responses is a `fetch` mistake: HTTP error responses resolve the promise with `res.ok === false`. [src:mdn-fetch] Setting `mode: "no-cors"` does not resolve a CORS block either: it returns an opaque response whose status and body script code cannot read. [src:mdn-fetch]
 
 ## Quick checks
 
@@ -152,7 +171,7 @@ Assuming `try { const res = await fetch(url); } catch (e)` catches `404` or `500
 - id: javascript/asynchronous-javascript-and-modules/fetching-apis-cors-and-failures/qc-404-resolves
   q: When a server responds with HTTP status `404 Not Found`, does `fetch(url)` fulfill or reject its returned Promise?
   a: It fulfills with a Response whose ok property is false and status is 404.
-  why: fetch rejects only on network failures, DNS/TLS errors, or aborted signals; HTTP error statuses fulfill normally.
+  why: fetch rejects on network failures, DNS/TLS errors, or aborted signals; HTTP error statuses fulfill normally.
   cite: mdn-fetch
 - id: javascript/asynchronous-javascript-and-modules/fetching-apis-cors-and-failures/qc-cors-where
   q: Where must `Access-Control-Allow-Origin` headers be configured to permit a browser script on `https://app.example` to read JSON from `https://api.example`?

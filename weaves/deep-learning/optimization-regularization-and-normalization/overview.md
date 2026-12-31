@@ -33,13 +33,13 @@ Navigate ill-conditioned loss surfaces with momentum and AdamW, vary learning ra
 ```quarry-vocab
 - id: momentum
   term: momentum
-  plain: An optimizer state vector that maintains an exponentially weighted moving average of past gradients to damp oscillations across high-curvature axes and build speed along consistent slopes.
+  plain: An optimizer state vector that keeps an exponentially decaying sum of past gradients, which can damp oscillations across high-curvature axes and build speed along consistent slopes.
 - id: adamw
   term: AdamW
   plain: An adaptive optimizer combining bias-corrected first and second gradient moments with decoupled weight decay applied directly to parameters rather than inside the adaptive gradient scaling.
 - id: gradient-clipping
   term: gradient clipping
-  plain: Rescaling the concatenated parameter gradient vector whenever its global L2 norm exceeds a threshold so its direction stays intact while its step magnitude stays bounded.
+  plain: Rescaling the concatenated parameter gradient vector whenever its global L2 norm exceeds a threshold so its direction stays intact while the gradient norm that reaches the optimizer stays bounded.
 - id: inverted-dropout
   term: inverted dropout
   plain: Zeroing random hidden activations with probability p during training while dividing surviving activations by (1 - p) so inference requires no rescaling.

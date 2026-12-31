@@ -36,7 +36,7 @@ Represent batched data as tensors, compose affine layers with nonlinear activati
   plain: A parameterized linear map plus bias shift, Z = XW + b, that projects a batch of input vectors into a new feature space.
 - id: activation-function
   term: activation function
-  plain: An elementwise nonlinear map such as ReLU, GELU, or tanh applied after an affine layer so stacked layers do not collapse into one linear transformation.
+  plain: An elementwise nonlinear map such as ReLU, GELU, or tanh applied after an affine layer so stacked layers do not collapse into one affine transformation.
 - id: logits
   term: logits
   plain: Unnormalized real-valued class scores output by the final linear layer before softmax or sigmoid maps them into probabilities.
@@ -45,7 +45,7 @@ Represent batched data as tensors, compose affine layers with nonlinear activati
   plain: Reverse-mode automatic differentiation that walks a computation graph from loss back to inputs, multiplying upstream gradients by local Jacobians to obtain every parameter gradient in one backward pass.
 - id: vanishing-gradient
   term: vanishing gradient
-  plain: Exponential shrinkage of backpropagated gradients toward zero across many layers when repeated Jacobian products have norms below 1.
+  plain: Shrinkage of backpropagated gradients toward zero across many layers, exponential in depth when every layer shrinks them by at least the same factor below 1.
 - id: kaiming-initialization
   term: Kaiming initialization
   plain: Weight initialization that draws zero-mean entries with variance 2 / fan_in so the expected activation second moment stays roughly constant across layers that use ReLU.

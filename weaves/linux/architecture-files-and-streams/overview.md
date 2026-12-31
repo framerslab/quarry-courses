@@ -42,7 +42,7 @@ Separate the Linux kernel from user-space utilities, map the Filesystem Hierarch
   plain: The layout specification that defines standard roles for top-level Linux directories such as /etc, /var, /usr, /dev, and /proc.
 - id: inode
   term: inode
-  plain: A filesystem metadata record storing a file's owner, permissions, timestamps, link count, and pointers to its data blocks, separate from its filename.
+  plain: A filesystem metadata record storing a file's owner, permissions, timestamps, link count, and pointers to its data blocks. A directory maps the filename to it.
 - id: file-descriptor
   term: file descriptor
   plain: A non-negative integer handle a process uses for open I/O channels, starting with 0 (stdin), 1 (stdout), and 2 (stderr).

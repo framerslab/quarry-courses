@@ -28,6 +28,12 @@ quarry:
     url: https://en.wikipedia.org/wiki/Process_state
     accessed: "2026-12-07"
     license: CC BY-SA 4.0
+  - id: dis-processes
+    publisher: Suzanne J. Matthews, Tia Newhall and Kevin C. Webb
+    title: 'Dive Into Systems: 13.2. Processes'
+    url: https://diveintosystems.org/book/C13-OS/processes.html
+    accessed: "2026-12-25"
+    license: CC BY-NC-ND 4.0
 ---
 
 # Follow a process through its states
@@ -43,7 +49,7 @@ Remember one sentence: one process at a time runs on each processor, and the rea
 ## Picture
 
 ```quarry-visual
-caption: Four states of a process [src:wp-process-state]
+caption: Four states of a process
 alt: A table of four process states. A ready process waits to run on a processor. A running process runs on the processor now. A blocked process waits for an event, such as input. A terminated process has finished. The second row, running, is marked. [src:wp-process-state]
 drawing:
   kind: value_rows
@@ -69,9 +75,9 @@ drawing:
 
 ## Why it works
 
-A processor runs at most one process at a time, so in a one-processor system every other process that could run is ready and waiting in a queue. [src:wp-process-state] A process that cannot go on until something happens outside it, such as a person typing or a printer becoming free, is blocked rather than ready, because giving it the processor would be of no use. [src:wp-process-state]
+A processor runs at most one process at a time, so in a one-processor system every other process that could run is ready and waiting in a queue. [src:wp-process-state] A process that cannot go on until something happens outside it, such as a person typing or a printer becoming free, is blocked rather than ready, because giving it the processor would be of no use. [src:wp-process-state] [src:dis-processes]
 
-When the event comes, a blocked process becomes ready again and waits for its turn; a running process that completes its work is terminated. [src:wp-process-state]
+When the event comes, a blocked process becomes ready again and waits for its turn; a running process that completes its work is terminated. [src:dis-processes] [src:wp-process-state]
 
 ## The rule
 
@@ -87,7 +93,7 @@ A process is new when created, ready while it waits for the processor, running w
 ## Trace
 
 ```quarry-trace
-caption: Trace a process that asks for a person's input [src:wp-process-state]
+caption: Trace a process that asks for a person's input
 columns:
 - Event
 - State before
@@ -112,12 +118,12 @@ rows:
   - input typed
   - blocked
   - ready
-  text: The event has come, so it waits for the processor again. [src:wp-process-state]
+  text: The event has come, so it waits for the processor again. [src:dis-processes]
 - cells:
   - given the processor
   - ready
   - running
-  text: It is chosen again and carries on. [src:wp-process-state]
+  text: It is chosen again and carries on. [src:dis-processes]
 - cells:
   - finishes
   - running
@@ -127,7 +133,7 @@ rows:
 
 ## The trap
 
-A blocked process does not go straight back to running when its input comes: it becomes ready and waits for the processor like the others. [src:wp-process-state]
+A blocked process does not go straight back to running when its input comes: it becomes ready and waits for the processor like the others. [src:dis-processes]
 
 A program and a process are not the same thing: one program opened twice can be two processes, each with its own memory and state. [src:wp-process]
 

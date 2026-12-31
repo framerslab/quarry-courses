@@ -42,5 +42,5 @@ Measure how running time and memory scale with input size, analyze recursive wor
   plain: A linear sequence of nodes where each node stores a value and a reference to the next node rather than occupying contiguous memory slots.
 - id: sliding-window
   term: Sliding window
-  plain: A contiguous range bounded by two indices that moves across a sequence, updating a running aggregate in O(1) per shift instead of recomputing from scratch.
+  plain: A contiguous range bounded by two indices that moves across a sequence. A running sum over it is updated at each step instead of recomputed.
 ```

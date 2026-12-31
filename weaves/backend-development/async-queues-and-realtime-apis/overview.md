@@ -33,17 +33,17 @@ Decouple slow work with at-least-once job queues, exponential backoff, and dead-
 ```quarry-vocab
 - id: at-least-once
   term: At-least-once delivery
-  plain: A messaging guarantee that every job is delivered one or more times, requiring workers to leave the intended effect unchanged when processing duplicate deliveries.
+  plain: Delivery that sends a job again when no acknowledgment arrives, so a worker can receive the same job more than once and must leave the intended effect unchanged.
 - id: dead-letter-queue
   term: Dead-letter queue (DLQ)
-  plain: A separate queue where jobs are moved after exhausting retry limits so poison messages do not block healthy workers.
+  plain: A separate queue for jobs that failed permanently or used up their retry limit, so poison messages do not block healthy workers.
 - id: idempotency-key
   term: Idempotency key
   plain: A client-generated unique identifier sent on a mutating request so the server stores and replays the original result on retries instead of repeating the side effect.
 - id: sse
   term: Server-Sent Events (SSE)
-  plain: A unidirectional HTTP streaming format (text/event-stream) where servers push text events to browsers with built-in Last-Event-ID reconnection.
+  plain: A unidirectional HTTP streaming format (text/event-stream) where servers push text events to browsers that reconnect by themselves.
 - id: backpressure
   term: Backpressure
-  plain: Flow control that slows, buffers with bounds, or disconnects fast producers when downstream consumers cannot keep up.
+  plain: 'Limiting what a fast producer may send or queue when its consumer cannot keep up: slow the producer, drop updates, or close the slow connection.'
 ```

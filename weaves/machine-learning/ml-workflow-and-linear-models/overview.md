@@ -33,10 +33,10 @@ Frame supervised, unsupervised, and reinforcement learning tasks, partition data
 ```quarry-vocab
 - id: data-leakage
   term: data leakage
-  plain: Any pathway through which information from validation, test, or future outcomes enters model training or preprocessing, producing artificially inflated evaluation scores.
+  plain: Information from validation data, test data, or future outcomes that enters training or preprocessing, so the evaluation score can mislead, often by looking too good.
 - id: feature-pipeline
   term: feature pipeline
-  plain: A chained sequence of preprocessing transformers and an estimator whose statistics are fitted strictly on training folds and applied unchanged to held-out data.
+  plain: A chained sequence of preprocessing transformers and an estimator, fitted together on training data and applied unchanged to held-out data.
 - id: gradient-descent
   term: gradient descent
   plain: An iterative optimization algorithm that updates model weights in the opposite direction of the loss gradient scaled by a learning rate.
@@ -45,5 +45,5 @@ Frame supervised, unsupervised, and reinforcement learning tasks, partition data
   plain: The balance between underfitting error from overly rigid assumptions (high bias) and overfitting sensitivity to training-sample noise (high variance).
 - id: regularization
   term: regularization
-  plain: Adding a penalty on parameter magnitude, such as L2 Ridge or L1 Lasso, to shrink model weights during fitting.
+  plain: Limiting overfitting during training, for example by adding a penalty on weight size, such as L2 Ridge or L1 Lasso.
 ```
