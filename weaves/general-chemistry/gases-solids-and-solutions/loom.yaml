@@ -1,0 +1,10 @@
+slug: gases-solids-and-solutions
+title: Gases, solids, and solutions
+kind: unit
+summary: This unit follows matter from the thinnest state to the most ordered one, and then into solution.
+ordering: manual
+relationships:
+- targetSlug: stoichiometry-and-aqueous-reactions
+  type: extends
+- targetSlug: electrons-bonding-and-imfs
+  type: extends

@@ -1,0 +1,8 @@
+slug: momentum-and-collisions
+title: Momentum and collisions
+kind: unit
+summary: This unit is about one quantity that pushes can pass around but never make or destroy.
+ordering: manual
+relationships:
+- targetSlug: work-energy-and-power
+  type: extends

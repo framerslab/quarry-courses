@@ -1,0 +1,10 @@
+slug: electrons-bonding-and-imfs
+title: Electrons, bonding, and IMFs
+kind: unit
+summary: This unit follows one thread, the electrons of an atom, from the light they give off to the way water boils.
+ordering: manual
+relationships:
+- targetSlug: matter-atoms-and-nomenclature
+  type: extends
+- targetSlug: stoichiometry-and-aqueous-reactions
+  type: extends

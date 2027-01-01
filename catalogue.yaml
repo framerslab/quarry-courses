@@ -16,6 +16,9 @@ subjects:
 - id: science
   title: Science
   broader: []
+- id: physical-science
+  title: Physical science
+  broader: []
 entries:
 - slug: college-algebra
   home: mathematics
@@ -104,6 +107,19 @@ entries:
   requires:
   - college-algebra
   - trigonometry
+- slug: general-chemistry
+  home: physical-science
+  subjects:
+  - physical-science
+  requires:
+  - college-algebra
+- slug: physics-1
+  home: physical-science
+  subjects:
+  - physical-science
+  requires:
+  - trigonometry
+  - college-algebra
 - slug: data-structures-and-algorithms
   home: computing
   subjects:
@@ -117,6 +133,11 @@ entries:
   requires:
   - college-algebra
   - computer-science-foundations
+- slug: geology
+  home: physical-science
+  subjects:
+  - physical-science
+  requires: []
 - slug: cloud-and-devops
   home: computing
   subjects:

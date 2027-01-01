@@ -1,0 +1,8 @@
+slug: surface-water-resources-and-climate
+title: Surface water, resources, climate
+kind: unit
+summary: This unit follows water and ice over the land, under it, and through the climate of the past.
+ordering: manual
+relationships:
+- targetSlug: plate-tectonics-and-earth-materials
+  type: extends

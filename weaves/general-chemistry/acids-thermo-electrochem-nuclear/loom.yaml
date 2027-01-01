@@ -1,0 +1,8 @@
+slug: acids-thermo-electrochem-nuclear
+title: Acids, thermo, electrochem, and nuclear
+kind: unit
+summary: Much of chemistry is about what passes from one particle to another.
+ordering: manual
+relationships:
+- targetSlug: thermochemistry-kinetics-equilibrium
+  type: extends

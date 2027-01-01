@@ -1,0 +1,10 @@
+slug: thermochemistry-kinetics-equilibrium
+title: Thermochemistry, kinetics, equilibrium
+kind: unit
+summary: This unit asks three questions about a chemical reaction.
+ordering: manual
+relationships:
+- targetSlug: stoichiometry-and-aqueous-reactions
+  type: extends
+- targetSlug: gases-solids-and-solutions
+  type: extends

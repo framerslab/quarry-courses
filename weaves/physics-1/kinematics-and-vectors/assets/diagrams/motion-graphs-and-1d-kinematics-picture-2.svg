@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="plot graph-layout" viewBox="0 0 320 260" role="img" aria-label="graph"><style>:root { --bg: #FFFFFF; --panel: #F5F6F3; --ink: #141512; --dim: #474842; --accent: #164B35; --wash: #DCEFE0; --line: #DCE0DA; --edge: #646962; --grid: #E3E6E0; --ui: "Quarry Signs", "Hanken Grotesk", sans-serif; --rulebg: var(--panel); --curve: var(--accent); --gold: var(--dim); --mid: var(--ink); }
+svg { background: var(--panel); }
+svg .c2 {
+  stroke-dasharray: 7 4;
+}
+svg .dom {
+  stroke: var(--accent);
+  stroke-width: 8;
+  stroke-opacity: 0.35;
+  stroke-linecap: round;
+}
+svg .rng {
+  stroke: var(--gold);
+  stroke-width: 8;
+  stroke-opacity: 0.5;
+  stroke-linecap: round;
+}
+svg .lbdom {
+  font: 600 11.5px var(--ui);
+  fill: var(--accent);
+}
+svg .lbrng {
+  font: 600 11.5px var(--ui);
+  fill: var(--gold);
+}
+svg .ax {
+  stroke: var(--dim);
+  stroke-width: 1.3;
+}
+svg .grid {
+  stroke: var(--grid);
+  stroke-width: 1;
+}
+svg .asym {
+  stroke: var(--mid);
+  stroke-width: 1.2;
+  stroke-dasharray: 5 4;
+}
+svg .c1 {
+  stroke: var(--curve);
+  stroke-width: 2.4;
+  fill: none;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+svg .c2 {
+  stroke: var(--mid);
+  stroke-width: 2.2;
+  fill: none;
+}
+svg .c3 {
+  stroke: var(--dim);
+  stroke-width: 1.5;
+  fill: none;
+  stroke-dasharray: 4 4;
+}
+svg .hl {
+  stroke: var(--gold);
+  stroke-width: 1.4;
+  stroke-dasharray: 6 4;
+}
+svg .tk {
+  font: 11px var(--ui);
+  fill: var(--dim);
+}
+svg .lb {
+  font: 600 12px var(--ui);
+  fill: var(--ink);
+}
+svg .lbd {
+  font: 12px var(--ui);
+  fill: var(--dim);
+}
+svg .lba {
+  font: 600 12.5px var(--ui);
+  fill: var(--accent);
+}
+svg .lbw {
+  font: 600 12.5px var(--ui);
+  fill: var(--mid);
+}
+svg .pt {
+  fill: var(--mid);
+}
+svg .dotc {
+  fill: var(--curve);
+  stroke: var(--curve);
+  stroke-width: 2;
+}
+svg .doto {
+  fill: var(--panel);
+  stroke: var(--curve);
+  stroke-width: 2;
+}
+svg .arc {
+  stroke: var(--gold);
+  stroke-width: 2;
+  fill: none;
+}
+svg .ah {
+  fill: var(--gold);
+}
+svg .wd {
+  fill: var(--rulebg);
+  stroke: var(--line);
+  stroke-width: 1;
+}
+svg .wdo {
+  fill: var(--accent);
+  fill-opacity: 0.28;
+  stroke: var(--accent);
+  stroke-width: 1.2;
+}
+svg .wdx {
+  fill: var(--mid);
+  fill-opacity: 0.3;
+  stroke: var(--mid);
+  stroke-width: 1.2;
+}
+svg .dim {
+  stroke: var(--dim);
+  stroke-width: 1.2;
+  fill: none;
+  stroke-dasharray: 3 3;
+}
+svg .vx {
+  fill: var(--ink);
+}
+svg .lbs {
+  font: 600 10.5px var(--ui);
+  fill: var(--ink);
+}
+svg .lbsa {
+  font: 600 10.5px var(--ui);
+  fill: var(--accent);
+}
+svg .lbsw {
+  font: 600 10.5px var(--ui);
+  fill: var(--mid);
+}
+svg .lbsd {
+  font: 10.5px var(--ui);
+  fill: var(--dim);
+}
+svg .lbsg {
+  font: 600 10.5px var(--ui);
+  fill: var(--gold);
+}
+svg .sh {
+  fill: var(--rulebg);
+  stroke: var(--accent);
+  stroke-width: 1.6;
+}
+svg .ln {
+  stroke: var(--ink);
+  stroke-width: 1.8;
+  fill: none;
+}
+svg .lna {
+  stroke: var(--accent);
+  stroke-width: 2.2;
+  fill: none;
+}
+svg .lna.on {
+  stroke-width: 3.2;
+}
+svg .lnw {
+  stroke: var(--mid);
+  stroke-width: 2.2;
+  fill: none;
+}
+svg .ftc {
+  fill: var(--panel);
+  stroke: var(--line);
+  stroke-width: 1.2;
+}
+svg .fte, svg .fts {
+  fill: var(--wash);
+  stroke: none;
+}
+svg .ftb {
+  stroke: var(--edge);
+  stroke-width: 1;
+}
+svg .fta {
+  stroke: var(--accent);
+  stroke-width: 2.2;
+}
+svg .ftah {
+  fill: var(--accent);
+}
+svg .ftw {
+  stroke: var(--gold);
+  stroke-width: 2.2;
+}
+svg .ftwh {
+  fill: var(--gold);
+}
+svg .ftdot {
+  fill: var(--accent);
+}
+svg .ftdotw {
+  fill: var(--gold);
+}
+svg .mir {
+  stroke: var(--dim);
+  stroke-dasharray: 4 4;
+  stroke-width: 1.2;
+}
+svg .nlseg {
+  stroke: var(--accent);
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+svg .nlhead {
+  fill: var(--accent);
+}
+svg .nlc {
+  fill: var(--accent);
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+svg .nlo {
+  fill: var(--bg);
+  stroke: var(--accent);
+  stroke-width: 2.5;
+}
+svg .nst0 {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 1.5;
+}
+svg .nst1, svg .nst2, svg .nst3, svg .nst4 {
+  fill: color-mix(in srgb, var(--accent) 7%, transparent);
+  stroke: var(--accent);
+  stroke-width: 1.3;
+}
+svg .nsti {
+  fill: color-mix(in srgb, var(--gold) 12%, transparent);
+  stroke: var(--gold);
+  stroke-width: 1.3;
+}
+svg .tk, svg .lbdom, svg .lbrng {
+  font-size: 12px;
+}</style><line class="grid" x1="48.0" y1="48" x2="48.0" y2="212"/><line class="grid" x1="85.3" y1="48" x2="85.3" y2="212"/><line class="grid" x1="122.7" y1="48" x2="122.7" y2="212"/><line class="grid" x1="197.3" y1="48" x2="197.3" y2="212"/><line class="grid" x1="234.7" y1="48" x2="234.7" y2="212"/><line class="grid" x1="272.0" y1="48" x2="272.0" y2="212"/><line class="grid" x1="48" y1="212.0" x2="272" y2="212.0"/><line class="grid" x1="48" y1="184.7" x2="272" y2="184.7"/><line class="grid" x1="48" y1="157.3" x2="272" y2="157.3"/><line class="grid" x1="48" y1="102.7" x2="272" y2="102.7"/><line class="grid" x1="48" y1="75.3" x2="272" y2="75.3"/><line class="grid" x1="48" y1="48.0" x2="272" y2="48.0"/><line class="ax" x1="48" y1="130.0" x2="272" y2="130.0"/><line class="ax" x1="160.0" y1="48" x2="160.0" y2="212"/><path class="c1" d="M66.7,212.0 L67.0,211.5 L67.4,210.9 L67.8,210.4 L68.2,209.8 L68.5,209.3 L68.9,208.7 L69.3,208.2 L69.7,207.6 L70.0,207.1 L70.4,206.5 L70.8,206.0 L71.1,205.4 L71.5,204.9 L71.9,204.3 L72.3,203.8 L72.6,203.3 L73.0,202.7 L73.4,202.2 L73.8,201.6 L74.1,201.1 L74.5,200.5 L74.9,200.0 L75.3,199.4 L75.6,198.9 L76.0,198.3 L76.4,197.8 L76.7,197.2 L77.1,196.7 L77.5,196.1 L77.9,195.6 L78.2,195.1 L78.6,194.5 L79.0,194.0 L79.4,193.4 L79.7,192.9 L80.1,192.3 L80.5,191.8 L80.9,191.2 L81.2,190.7 L81.6,190.1 L82.0,189.6 L82.3,189.0 L82.7,188.5 L83.1,187.9 L83.5,187.4 L83.8,186.9 L84.2,186.3 L84.6,185.8 L85.0,185.2 L85.3,184.7 L85.7,184.1 L86.1,183.6 L86.5,183.0 L86.8,182.5 L87.2,181.9 L87.6,181.4 L87.9,180.8 L88.3,180.3 L88.7,179.7 L89.1,179.2 L89.4,178.7 L89.8,178.1 L90.2,177.6 L90.6,177.0 L90.9,176.5 L91.3,175.9 L91.7,175.4 L92.1,174.8 L92.4,174.3 L92.8,173.7 L93.2,173.2 L93.5,172.6 L93.9,172.1 L94.3,171.5 L94.7,171.0 L95.0,170.5 L95.4,169.9 L95.8,169.4 L96.2,168.8 L96.5,168.3 L96.9,167.7 L97.3,167.2 L97.7,166.6 L98.0,166.1 L98.4,165.5 L98.8,165.0 L99.1,164.4 L99.5,163.9 L99.9,163.3 L100.3,162.8 L100.6,162.3 L101.0,161.7 L101.4,161.2 L101.8,160.6 L102.1,160.1 L102.5,159.5 L102.9,159.0 L103.3,158.4 L103.6,157.9 L104.0,157.3 L104.4,156.8 L104.7,156.2 L105.1,155.7 L105.5,155.1 L105.9,154.6 L106.2,154.1 L106.6,153.5 L107.0,153.0 L107.4,152.4 L107.7,151.9 L108.1,151.3 L108.5,150.8 L108.9,150.2 L109.2,149.7 L109.6,149.1 L110.0,148.6 L110.3,148.0 L110.7,147.5 L111.1,146.9 L111.5,146.4 L111.8,145.9 L112.2,145.3 L112.6,144.8 L113.0,144.2 L113.3,143.7 L113.7,143.1 L114.1,142.6 L114.5,142.0 L114.8,141.5 L115.2,140.9 L115.6,140.4 L115.9,139.8 L116.3,139.3 L116.7,138.7 L117.1,138.2 L117.4,137.7 L117.8,137.1 L118.2,136.6 L118.6,136.0 L118.9,135.5 L119.3,134.9 L119.7,134.4 L120.1,133.8 L120.4,133.3 L120.8,132.7 L121.2,132.2 L121.5,131.6 L121.9,131.1 L122.3,130.5 L122.7,130.0 L123.0,129.5 L123.4,128.9 L123.8,128.4 L124.2,127.8 L124.5,127.3 L124.9,126.7 L125.3,126.2 L125.7,125.6 L126.0,125.1 L126.4,124.5 L126.8,124.0 L127.1,123.4 L127.5,122.9 L127.9,122.3 L128.3,121.8 L128.6,121.3 L129.0,120.7 L129.4,120.2 L129.8,119.6 L130.1,119.1 L130.5,118.5 L130.9,118.0 L131.3,117.4 L131.6,116.9 L132.0,116.3 L132.4,115.8 L132.7,115.2 L133.1,114.7 L133.5,114.1 L133.9,113.6 L134.2,113.1 L134.6,112.5 L135.0,112.0 L135.4,111.4 L135.7,110.9 L136.1,110.3 L136.5,109.8 L136.9,109.2 L137.2,108.7 L137.6,108.1 L138.0,107.6 L138.3,107.0 L138.7,106.5 L139.1,105.9 L139.5,105.4 L139.8,104.9 L140.2,104.3 L140.6,103.8 L141.0,103.2 L141.3,102.7 L141.7,102.1 L142.1,101.6 L142.5,101.0 L142.8,100.5 L143.2,99.9 L143.6,99.4 L143.9,98.8 L144.3,98.3 L144.7,97.7 L145.1,97.2 L145.4,96.7 L145.8,96.1 L146.2,95.6 L146.6,95.0 L146.9,94.5 L147.3,93.9 L147.7,93.4 L148.1,92.8 L148.4,92.3 L148.8,91.7 L149.2,91.2 L149.5,90.6 L149.9,90.1 L150.3,89.5 L150.7,89.0 L151.0,88.5 L151.4,87.9 L151.8,87.4 L152.2,86.8 L152.5,86.3 L152.9,85.7 L153.3,85.2 L153.7,84.6 L154.0,84.1 L154.4,83.5 L154.8,83.0 L155.1,82.4 L155.5,81.9 L155.9,81.3 L156.3,80.8 L156.6,80.3 L157.0,79.7 L157.4,79.2 L157.8,78.6 L158.1,78.1 L158.5,77.5 L158.9,77.0 L159.3,76.4 L159.6,75.9 L160.0,75.3 L160.4,74.8 L160.7,74.2 L161.1,73.7 L161.5,73.1 L161.9,72.6 L162.2,72.1 L162.6,71.5 L163.0,71.0 L163.4,70.4 L163.7,69.9 L164.1,69.3 L164.5,68.8 L164.9,68.2 L165.2,67.7 L165.6,67.1 L166.0,66.6 L166.3,66.0 L166.7,65.5 L167.1,64.9 L167.5,64.4 L167.8,63.9 L168.2,63.3 L168.6,62.8 L169.0,62.2 L169.3,61.7 L169.7,61.1 L170.1,60.6 L170.5,60.0 L170.8,59.5 L171.2,58.9 L171.6,58.4 L171.9,57.8 L172.3,57.3 L172.7,56.7 L173.1,56.2 L173.4,55.7 L173.8,55.1 L174.2,54.6 L174.6,54.0 L174.9,53.5 L175.3,52.9 L175.7,52.4 L176.1,51.8 L176.4,51.3 L176.8,50.7 L177.2,50.2 L177.5,49.6 L177.9,49.1 L178.3,48.5 L178.7,48.0"/><text class="tk" x="48.0" y="237.0" text-anchor="middle">−6</text><text class="tk" x="85.3" y="237.0" text-anchor="middle">−4</text><text class="tk" x="122.7" y="237.0" text-anchor="middle">−2</text><text class="tk" x="197.3" y="237.0" text-anchor="middle">2</text><text class="tk" x="234.7" y="237.0" text-anchor="middle">4</text><text class="tk" x="272.0" y="237.0" text-anchor="middle">6</text><text class="tk" x="38.0" y="217.0" text-anchor="end">−6</text><text class="tk" x="38.0" y="189.7" text-anchor="end">−4</text><text class="tk" x="38.0" y="162.3" text-anchor="end">−2</text><text class="tk" x="38.0" y="107.7" text-anchor="end">2</text><text class="tk" x="38.0" y="80.3" text-anchor="end">4</text><text class="tk" x="38.0" y="53.0" text-anchor="end">6</text></svg>

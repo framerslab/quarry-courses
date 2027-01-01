@@ -1,0 +1,8 @@
+slug: forces-and-newtons-laws
+title: Forces and Newton's laws
+kind: unit
+summary: The unit before this one described motion.
+ordering: manual
+relationships:
+- targetSlug: kinematics-and-vectors
+  type: extends

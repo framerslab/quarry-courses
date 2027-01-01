@@ -1,0 +1,8 @@
+slug: stoichiometry-and-aqueous-reactions
+title: Stoichiometry and aqueous reactions
+kind: unit
+summary: This unit turns a chemical equation into amounts.
+ordering: manual
+relationships:
+- targetSlug: matter-atoms-and-nomenclature
+  type: extends

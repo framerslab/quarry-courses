@@ -1,0 +1,8 @@
+slug: gravity-waves-fluids-and-heat
+title: Gravity, waves, fluids, and heat
+kind: unit
+summary: This unit takes forces, energy and momentum out of the workshop and into the wider world.
+ordering: manual
+relationships:
+- targetSlug: rotation-equilibrium-and-solids
+  type: extends

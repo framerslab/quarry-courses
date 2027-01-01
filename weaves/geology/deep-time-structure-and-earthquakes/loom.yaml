@@ -1,0 +1,8 @@
+slug: deep-time-structure-and-earthquakes
+title: Deep time, structure, and quakes
+kind: unit
+summary: Rock keeps a record, and this unit reads it.
+ordering: manual
+relationships:
+- targetSlug: plate-tectonics-and-earth-materials
+  type: extends

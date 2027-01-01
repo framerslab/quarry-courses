@@ -1,0 +1,8 @@
+slug: work-energy-and-power
+title: Work, energy, and power
+kind: unit
+summary: This unit follows motion by keeping accounts in place of drawing accelerations.
+ordering: manual
+relationships:
+- targetSlug: forces-and-newtons-laws
+  type: extends

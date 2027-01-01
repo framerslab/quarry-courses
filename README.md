@@ -47,8 +47,11 @@ You can also study the lessons at [Quarry School](https://quarry.school), where 
 | [JavaScript Programming](weaves/javascript/) | 4 | 19 | [Course page](https://quarry.school/courses/javascript/) |
 | [SQL and Relational Databases](weaves/sql/) | 5 | 18 | [Course page](https://quarry.school/courses/sql/) |
 | [Linear Algebra](weaves/linear-algebra/) | 6 | 22 | [Course page](https://quarry.school/courses/linear-algebra/) |
+| [General Chemistry](weaves/general-chemistry/) | 6 | 52 | [Course page](https://quarry.school/courses/general-chemistry/) |
+| [Physics 1: Mechanics](weaves/physics-1/) | 6 | 48 | [Course page](https://quarry.school/courses/physics-1/) |
 | [Data Structures and Algorithms](weaves/data-structures-and-algorithms/) | 4 | 15 | [Course page](https://quarry.school/courses/data-structures-and-algorithms/) |
 | [Discrete Mathematics](weaves/discrete-mathematics/) | 6 | 24 | [Course page](https://quarry.school/courses/discrete-mathematics/) |
+| [Physical Geology](weaves/geology/) | 3 | 23 | [Course page](https://quarry.school/courses/geology/) |
 | [Cloud and DevOps](weaves/cloud-and-devops/) | 6 | 22 | [Course page](https://quarry.school/courses/cloud-and-devops/) |
 | [Applied AI Engineering (LLMs)](weaves/ai-engineering/) | 5 | 18 | [Course page](https://quarry.school/courses/ai-engineering/) |
 | [Python for Data Science](weaves/python-for-data-science/) | 5 | 19 | [Course page](https://quarry.school/courses/python-for-data-science/) |

@@ -1,0 +1,8 @@
+slug: rotation-equilibrium-and-solids
+title: Rotation, equilibrium, and solids
+kind: unit
+summary: This unit is about bodies that turn, and about bodies held so that they do not.
+ordering: manual
+relationships:
+- targetSlug: momentum-and-collisions
+  type: extends
