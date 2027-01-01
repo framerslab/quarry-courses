@@ -1,0 +1,8 @@
+slug: alkanes-conformations-and-chirality
+title: Alkanes, chairs, and chirality
+kind: unit
+summary: Paper is flat and molecules are not.
+ordering: manual
+relationships:
+- targetSlug: structure-bonding-and-acids
+  type: extends

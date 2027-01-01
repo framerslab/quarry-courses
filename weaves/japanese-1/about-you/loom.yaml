@@ -1,0 +1,8 @@
+slug: about-you
+title: About you
+kind: unit
+summary: You ask a person's name, say where you are from and what you do, and ask and answer yes or no questions.
+ordering: manual
+relationships:
+- targetSlug: first-words
+  type: extends

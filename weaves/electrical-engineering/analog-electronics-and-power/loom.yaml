@@ -1,0 +1,8 @@
+slug: analog-electronics-and-power
+title: Analog electronics and power
+kind: unit
+summary: 'This unit adds parts that do more than resistors, capacitors and coils can: op-amps, diodes and transistors.'
+ordering: manual
+relationships:
+- targetSlug: frequency-laplace-and-fourier
+  type: extends

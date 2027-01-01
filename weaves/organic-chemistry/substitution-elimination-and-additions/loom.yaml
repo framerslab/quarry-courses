@@ -1,0 +1,10 @@
+slug: substitution-elimination-and-additions
+title: Substitution, elimination, additions
+kind: unit
+summary: This unit covers three kinds of change at carbon.
+ordering: manual
+relationships:
+- targetSlug: structure-bonding-and-acids
+  type: extends
+- targetSlug: alkanes-conformations-and-chirality
+  type: extends

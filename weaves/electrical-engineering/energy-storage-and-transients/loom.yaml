@@ -1,0 +1,8 @@
+slug: energy-storage-and-transients
+title: Energy storage and transients
+kind: unit
+summary: Resistors answer at once.
+ordering: manual
+relationships:
+- targetSlug: dc-circuit-analysis
+  type: extends

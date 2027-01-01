@@ -176,6 +176,12 @@ entries:
   subjects:
   - languages
   requires: []
+- slug: electrical-engineering
+  home: physical-science
+  subjects:
+  - physical-science
+  requires:
+  - calculus-1
 - slug: backend-development
   home: computing
   subjects:
@@ -199,6 +205,12 @@ entries:
   - statistics
   - linear-algebra
   - programming-in-python
+- slug: organic-chemistry
+  home: physical-science
+  subjects:
+  - physical-science
+  requires:
+  - general-chemistry
 - slug: japanese-1
   home: languages
   subjects:

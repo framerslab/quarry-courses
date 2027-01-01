@@ -1,0 +1,8 @@
+slug: about-you
+title: About you
+kind: unit
+summary: After this unit you can speak politely to a person you do not know, say where you are from, give your nationality, your work and the languages you speak, and say no when something is not so.
+ordering: manual
+relationships:
+- targetSlug: first-meeting
+  type: extends

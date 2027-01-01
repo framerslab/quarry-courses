@@ -1,0 +1,10 @@
+slug: aromatics-and-carbonyl-reactions
+title: Aromatics and carbonyl reactions
+kind: unit
+summary: 'This unit is about two places in molecules where electrons are shared unevenly or in an unusual way: rows of p orbitals, and the C=O group.'
+ordering: manual
+relationships:
+- targetSlug: substitution-elimination-and-additions
+  type: extends
+- targetSlug: alcohols-ethers-radicals-and-spectra
+  type: extends

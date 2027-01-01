@@ -1,0 +1,8 @@
+slug: frequency-laplace-and-fourier
+title: Frequency response, Laplace, and Fourier
+kind: unit
+summary: This unit asks how a circuit treats each frequency, and what that says about any signal.
+ordering: manual
+relationships:
+- targetSlug: ac-phasors-and-transformers
+  type: extends

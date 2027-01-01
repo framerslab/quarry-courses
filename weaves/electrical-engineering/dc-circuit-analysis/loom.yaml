@@ -1,0 +1,5 @@
+slug: dc-circuit-analysis
+title: DC circuit analysis
+kind: unit
+summary: This unit is about circuits whose voltages and currents hold steady, known as direct-current or DC circuits.
+ordering: manual

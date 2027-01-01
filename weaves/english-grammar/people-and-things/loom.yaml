@@ -1,0 +1,8 @@
+slug: people-and-things
+title: People and things
+kind: unit
+summary: You name one thing or many, things you can count and things you cannot.
+ordering: manual
+relationships:
+- targetSlug: whole-sentences
+  type: extends

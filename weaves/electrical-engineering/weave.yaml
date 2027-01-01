@@ -1,0 +1,7 @@
+slug: electrical-engineering
+title: Electrical Engineering
+kind: course
+description: DC and AC circuit analysis, transients, phasors, Bode plots, Laplace and Fourier transforms, op-amps, semiconductors, regulators, CMOS logic, and safe bench measurements.
+license: CC-BY-4.0
+tags:
+- Physical science

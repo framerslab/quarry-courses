@@ -1,0 +1,8 @@
+slug: alcohols-ethers-radicals-and-spectra
+title: Alcohols, radicals, and spectra
+kind: unit
+summary: Many of the substances in this unit are hazardous, and not each one has a warning beside it, so all its reactions stay on paper.
+ordering: manual
+relationships:
+- targetSlug: substitution-elimination-and-additions
+  type: extends

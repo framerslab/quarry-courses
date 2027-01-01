@@ -1,0 +1,8 @@
+slug: digital-interface-and-bench-lab
+title: Digital interface and bench lab
+kind: unit
+summary: Voltages in the world vary smoothly, and a computer works with two levels only.
+ordering: manual
+relationships:
+- targetSlug: analog-electronics-and-power
+  type: extends

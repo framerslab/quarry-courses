@@ -1,0 +1,8 @@
+slug: ac-phasors-and-transformers
+title: AC phasors and transformers
+kind: unit
+summary: This unit covers circuits driven by one steady sinusoid.
+ordering: manual
+relationships:
+- targetSlug: energy-storage-and-transients
+  type: extends

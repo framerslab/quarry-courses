@@ -1,0 +1,8 @@
+slug: about-you
+title: About you
+kind: unit
+summary: You say where you are from and what you do, ask yes or no questions and answer them, and say no when something is not so.
+ordering: manual
+relationships:
+- targetSlug: first-words
+  type: extends

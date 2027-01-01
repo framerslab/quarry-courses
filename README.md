@@ -58,17 +58,19 @@ You can also study the lessons at [Quarry School](https://quarry.school), where 
 | [Python for Data Science](weaves/python-for-data-science/) | 5 | 19 | [Course page](https://quarry.school/courses/python-for-data-science/) |
 | [Computer Networking](weaves/computer-networking/) | 5 | 19 | [Course page](https://quarry.school/courses/computer-networking/) |
 | [Writing and Composition](weaves/writing-and-composition/) | 1 | 8 | [Course page](https://quarry.school/courses/writing-and-composition/) |
+| [Electrical Engineering](weaves/electrical-engineering/) | 6 | 52 | [Course page](https://quarry.school/courses/electrical-engineering/) |
 | [Backend Development and APIs](weaves/backend-development/) | 5 | 20 | [Course page](https://quarry.school/courses/backend-development/) |
 | [React Web Interfaces](weaves/react/) | 5 | 20 | [Course page](https://quarry.school/courses/react/) |
 | [Machine Learning](weaves/machine-learning/) | 6 | 21 | [Course page](https://quarry.school/courses/machine-learning/) |
-| [Japanese 1](weaves/japanese-1/) | 1 | 8 | [Course page](https://quarry.school/courses/japanese-1/) |
+| [Organic Chemistry](weaves/organic-chemistry/) | 5 | 45 | [Course page](https://quarry.school/courses/organic-chemistry/) |
+| [Japanese 1](weaves/japanese-1/) | 2 | 16 | [Course page](https://quarry.school/courses/japanese-1/) |
 | [Physics 2: Electricity and Magnetism](weaves/physics-2/) | 6 | 41 | [Course page](https://quarry.school/courses/physics-2/) |
-| [Spanish 1](weaves/spanish-1/) | 1 | 8 | [Course page](https://quarry.school/courses/spanish-1/) |
+| [Spanish 1](weaves/spanish-1/) | 2 | 16 | [Course page](https://quarry.school/courses/spanish-1/) |
 | [Large Language Models & Transformers](weaves/transformers-and-llms/) | 5 | 20 | [Course page](https://quarry.school/courses/transformers-and-llms/) |
 | [TypeScript Programming](weaves/typescript/) | 5 | 18 | [Course page](https://quarry.school/courses/typescript/) |
 | [Deep Learning](weaves/deep-learning/) | 5 | 20 | [Course page](https://quarry.school/courses/deep-learning/) |
-| [Mandarin Chinese 1](weaves/chinese-1/) | 1 | 8 | [Course page](https://quarry.school/courses/chinese-1/) |
-| [English Grammar](weaves/english-grammar/) | 1 | 8 | [Course page](https://quarry.school/courses/english-grammar/) |
+| [Mandarin Chinese 1](weaves/chinese-1/) | 2 | 16 | [Course page](https://quarry.school/courses/chinese-1/) |
+| [English Grammar](weaves/english-grammar/) | 2 | 16 | [Course page](https://quarry.school/courses/english-grammar/) |
 
 Each course folder holds its units, and each unit folder holds its lessons. [OpenQuarry](https://github.com/framerslab/openquarry) describes the format, and its `openquarry check` command reads a folder and reports any file that does not fit it.
 
