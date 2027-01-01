@@ -60,7 +60,7 @@ drawing:
   alt: Horizontal chain showing instance c with its own value property delegating to Counter.prototype with step, then Object.prototype, then null.
 ```
 
-![Horizontal chain showing instance c with its own value property delegating to Counter.prototype with step, then Object.prototype, then null.](./assets/diagrams/prototypes-this-and-classes-picture-1.svg)
+![Chain showing instance c with its own value property delegating to Counter.prototype with step, then Object.prototype, then null.](./assets/diagrams/prototypes-this-and-classes-picture-1.svg)
 
 ## Why it works
 

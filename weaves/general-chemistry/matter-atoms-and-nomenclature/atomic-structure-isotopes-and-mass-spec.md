@@ -50,7 +50,7 @@ params:
 caption: 'For ions of 1+, m/z is very close to the mass number. Each bar is one isotope of rubidium: 72.17% of its atoms have 48 neutrons (rubidium-85) and 27.83% have 50 (rubidium-87).'
 ```
 
-![Mass spectrum of rubidium](./assets/diagrams/atomic-structure-isotopes-and-mass-spec-picture-1.svg)
+![Mass spectrum of rubidium. Share of the atoms (%) by m/z of the ions, all 1+. 72.17 at 85 and 27.83 at 87.](./assets/diagrams/atomic-structure-isotopes-and-mass-spec-picture-1.svg)
 
 ## Why it works
 

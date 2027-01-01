@@ -79,7 +79,7 @@ params:
 caption: Heating 1 mole of water, 18.02 g, from ice at −20 °C to steam at 120 °C. The flat stretch at 0 °C is melting, 6.01 kJ. The long flat stretch at 100 °C is boiling, 40.65 kJ.
 ```
 
-![Chart of Temperature, °C by Heat added, kJ](./assets/diagrams/calorimetry-and-heating-curves-picture-1.svg)
+![Temperature, °C by Heat added, kJ. −20 at 0, 0 at 0.76, 0 at 6.77, 100 at 14.3, 100 at 54.95 and 120 at 55.7. Marked: ice melts, water boils and water warms.](./assets/diagrams/calorimetry-and-heating-curves-picture-1.svg)
 
 ## Why it works
 

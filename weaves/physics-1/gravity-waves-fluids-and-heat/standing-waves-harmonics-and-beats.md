@@ -226,7 +226,7 @@ params:
 caption: A string 0.60 m long, drawn when it stands out farthest. With one arch (solid) only the ends stay still. With two (dashed) the middle stays still as well, and with three (dotted) the points at 0.20 m and 0.40 m.
 ```
 
-![Three patterns on one string](./assets/diagrams/standing-waves-harmonics-and-beats-picture-1.svg)
+![Three patterns on one string. Displacement by Place on the string (m). Solid line: from 0 at 0 up to 1 at 0.3 and down to 0 at 0.6. Dashed line: from 0 at 0 up to 1 at 0.15, down to −1 at 0.45 and up to 0 at 0.6. Dotted line: from 0 at 0 up to 0.99 at 0.09, down to −1 at 0.3, up to 0.99 at 0.51 and down to 0 at 0.6. Marked: 1 arch, 2 arches and 3 arches.](./assets/diagrams/standing-waves-harmonics-and-beats-picture-1.svg)
 
 ## Why it works
 

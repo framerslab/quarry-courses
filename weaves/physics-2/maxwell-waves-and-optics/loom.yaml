@@ -1,0 +1,8 @@
+slug: maxwell-waves-and-optics
+title: Maxwell, waves, and optics
+kind: unit
+summary: This unit is about light, and it begins with a gap in a law.
+ordering: manual
+relationships:
+- targetSlug: induction-and-ac-circuits
+  type: extends

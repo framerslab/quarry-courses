@@ -122,7 +122,7 @@ drawing:
   alt: 'Left-to-right pipeline flowchart: Raw HTML Crawl -> Text Extract -> Language ID and Heuristics -> Exact and MinHash LSH Dedup -> PII Scrub and Quality Classifier -> Domain Mix Packing.'
 ```
 
-![Left-to-right pipeline flowchart: Raw HTML Crawl -> Text Extract -> Language ID and Heuristics -> Exact and MinHash LSH Dedup -> PII Scrub and Quality Classifier -> Domain Mix Packing.](./assets/diagrams/corpus-filtering-deduplication-and-data-mixes-picture-1.svg)
+![Pipeline flowchart: Raw HTML Crawl -> Text Extract -> Language ID and Heuristics -> Exact and MinHash LSH Dedup -> PII Scrub and Quality Classifier -> Domain Mix Packing.](./assets/diagrams/corpus-filtering-deduplication-and-data-mixes-picture-1.svg)
 
 ## Why it works
 

@@ -142,7 +142,7 @@ params:
 caption: Binding energy per nucleon, worked out from measured masses, for H-2, H-3, He-4, Li-7, C-12, O-16, Ca-40, Fe-56, Ni-62, Kr-92, Ag-107, Ba-141, U-235 and U-238. The labels H-3 and Li-7 stand at the end of a line drawn from their points. The curve climbs steeply for light nuclei (H-3 2.83, He-4 7.07), dips at Li-7 (5.61), peaks near iron and nickel (Fe-56 8.79) and sinks slowly to U-235 (7.59). A reaction that keeps the same protons and neutrons gives out energy when the total binding energy of what it makes is larger than that of what went in.
 ```
 
-![Binding energy (MeV per nucleon)](./assets/diagrams/nuclear-binding-energy-fission-and-fusion-picture-1.svg)
+![Binding energy (MeV per nucleon). MeV per nucleon by Mass number A. Solid line: from 1.11 at 2 up to 7.07 at 4, down to 5.61 at 7, up to 8.79 at 56, level to 8.79 at 62 and down to 7.57 at 238. Solid line: 5.61 at 7 and 5.61 at 30. Dashed line: 2.83 at 3 and 2.83 at 26. Marked: Li-7, H-3, Fe-56 and U-235.](./assets/diagrams/nuclear-binding-energy-fission-and-fusion-picture-1.svg)
 
 ## Why it works
 

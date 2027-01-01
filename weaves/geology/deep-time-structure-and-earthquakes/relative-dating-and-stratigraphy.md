@@ -134,7 +134,7 @@ params:
 caption: An angular unconformity from the side. The dashed and dotted layers were laid down level, tilted, and worn flat at 30 m. The level layers on top came last.
 ```
 
-![Chart of Height (m) by Distance (m)](./assets/diagrams/relative-dating-and-stratigraphy-picture-1.svg)
+![Height (m) by Distance (m). 7 lines make the drawing. Marked: younger, level, worn surface, older and tilted.](./assets/diagrams/relative-dating-and-stratigraphy-picture-1.svg)
 
 ## Why it works
 

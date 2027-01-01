@@ -72,7 +72,7 @@ drawing:
   alt: 'A left-to-right diagram of an LSTM cell: c_(t-1) passes through multiply-by-f_t and add-(i_t * g_t) along the top lane to produce c_t, while inputs x_t and h_(t-1) feed gates f_t, i_t, g_t, and o_t, and tanh(c_t) multiplied by o_t yields h_t.'
 ```
 
-![A left-to-right diagram of an LSTM cell: c_(t-1) passes through multiply-by-f_t and add-(i_t * g_t) along the top lane to produce c_t, while inputs x_t and h_(t-1) feed gates f_t, i_t, g_t, and o_t, and tanh(c_t) multiplied by o_t yields h_t.](./assets/diagrams/lstms-grus-and-gated-memory-picture-1.svg)
+![A diagram of an LSTM cell: c_(t-1) passes through multiply-by-f_t and add-(i_t * g_t) to produce c_t, while inputs x_t and h_(t-1) feed gates f_t, i_t, g_t, and o_t, and tanh(c_t) multiplied by o_t yields h_t.](./assets/diagrams/lstms-grus-and-gated-memory-picture-1.svg)
 
 ## Why it works
 

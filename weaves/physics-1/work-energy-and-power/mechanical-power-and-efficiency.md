@@ -316,4 +316,4 @@ Multiplying by the efficiency when you should divide. A motor with e = 0.80 that
   caption: A rider for whom air drag is 9.0 N at 6.0 m/s. Twice the speed, 12 m/s, takes eight times the power.
 ```
 
-![Power against air drag (W)](./assets/diagrams/mechanical-power-and-efficiency-picture-2.svg)
+![Power against air drag (W). Power (W) by Speed (m/s). From 0 at 0 up to 432 at 12. 54 at 6 and 432 at 12. Marked: 54 W and 432 W.](./assets/diagrams/mechanical-power-and-efficiency-picture-2.svg)

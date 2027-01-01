@@ -132,7 +132,7 @@ params:
 caption: The pH of 40.0 mL of 0.150 M propanoic acid (pK_{a} = 4.87) as 0.200 M NaOH is added. At 15 mL, halfway, the pH is 4.87. At 30 mL, equivalence, it is 8.90.
 ```
 
-![Propanoic acid with NaOH](./assets/diagrams/titration-curves-and-indicators-picture-1.svg)
+![Propanoic acid with NaOH. pH by 0.200 M NaOH added (mL). From 2.85 at 0 up to 12.55 at 45. 4.87 at 15 and 8.9 at 30. Marked: halfway 4.87 and equivalence 8.90.](./assets/diagrams/titration-curves-and-indicators-picture-1.svg)
 
 ## Why it works
 
@@ -424,4 +424,4 @@ Using the starting volume at the equivalence point. Base has been added, so the 
   caption: "40.0 mL of 0.150 M acid each time. The solid line is propanoic acid, the dashed line HCl. Both reach equivalence at 30 mL. HCl starts lower, leaps further, and passes pH 7.00 there."
 ```
 
-![Strong acid and weak acid](./assets/diagrams/titration-curves-and-indicators-picture-2.svg)
+![Strong acid and weak acid. pH by 0.200 M NaOH added (mL). Solid line: from 2.85 at 0 up to 12.55 at 45. Dashed line: from 0.82 at 0 up to 12.55 at 45. Marked: propanoic acid and HCl.](./assets/diagrams/titration-curves-and-indicators-picture-2.svg)

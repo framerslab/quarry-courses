@@ -39,7 +39,7 @@ params:
 caption: Because gcd(3, 5) = 1, the residue 8 mod 15 corresponds bijectively to the remainder pair (2 mod 3, 3 mod 5).
 ```
 
-![Chinese Remainder Theorem bijection](./assets/diagrams/modular-arithmetic-and-crt-picture-1.svg)
+![Chinese Remainder Theorem bijection. 8 mod 15 leads to 8 mod 3 = 2 and 8 mod 5 = 3. 8 mod 3 = 2 leads to CRT Recombine. 8 mod 5 = 3 leads to CRT Recombine. CRT Recombine leads to x ≡ 8 mod 15 (a heavy line). x ≡ 8 mod 15 has round ends.](./assets/diagrams/modular-arithmetic-and-crt-picture-1.svg)
 
 ## Why it works
 

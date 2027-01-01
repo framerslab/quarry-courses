@@ -38,7 +38,7 @@ params:
 caption: A maps its r-dim row space one-to-one onto its r-dim column space and sends N(A) to 0.
 ```
 
-![Four fundamental subspaces of an m x n matrix A](./assets/diagrams/four-fundamental-subspaces-and-rank-nullity-picture-1.svg)
+![Four fundamental subspaces of an m x n matrix A. Row space dim r leads to Col space dim r (A restricted to row space is a bijection). Col space dim r is joined to Left null dim m-r. Nullspace dim n-r leads to Zero in R^m (A maps to 0, a dashed line).](./assets/diagrams/four-fundamental-subspaces-and-rank-nullity-picture-1.svg)
 
 ## Why it works
 

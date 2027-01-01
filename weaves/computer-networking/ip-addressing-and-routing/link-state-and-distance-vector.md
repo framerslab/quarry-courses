@@ -65,7 +65,7 @@ drawing:
   alt: Left-to-right weighted router graph with four nodes A, B, C, D and edges A to B (cost 2), A to C (cost 5), B to C (cost 1), B to D (cost 6), and C to D (cost 2). [src:peterson-davie-routing]
 ```
 
-![Left-to-right weighted router graph with four nodes A, B, C, D and edges A to B (cost 2), A to C (cost 5), B to C (cost 1), B to D (cost 6), and C to D (cost 2).](./assets/diagrams/link-state-and-distance-vector-picture-1.svg)
+![Weighted router graph with four nodes A, B, C, D and edges A to B (cost 2), A to C (cost 5), B to C (cost 1), B to D (cost 6), and C to D (cost 2).](./assets/diagrams/link-state-and-distance-vector-picture-1.svg)
 
 ## Why it works
 

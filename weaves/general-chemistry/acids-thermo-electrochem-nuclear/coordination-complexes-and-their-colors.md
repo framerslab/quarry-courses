@@ -36,7 +36,7 @@ params:
 caption: With six ligands around it at the corners of an octahedron, a metal ion has two of its d orbitals raised above the other three. The gap between the two groups is Δ. If the d orbitals are partly filled, the complex may absorb light of about that energy, and the rest is the color you see.
 ```
 
-![Six ligands split the d orbitals](./assets/diagrams/coordination-complexes-and-their-colors-picture-1.svg)
+![Six ligands split the d orbitals. 5 d orbitals leads to 2 raised and 3 lower.](./assets/diagrams/coordination-complexes-and-their-colors-picture-1.svg)
 
 ## Why it works
 

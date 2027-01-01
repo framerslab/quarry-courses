@@ -128,7 +128,7 @@ drawing:
   alt: 'Top-down decision flowchart: Gap in evals goes to Prompt fix?; yes goes to Refine prompt; no goes to Missing facts?; yes goes to Improve RAG or tool lookup; no goes to Persistent gap + verified data?; yes goes to Fine-tune (SFT, often with LoRA), and no goes to Collect data or revisit evals.'
 ```
 
-![Top-down decision flowchart: Gap in evals goes to Prompt fix?; yes goes to Refine prompt; no goes to Missing facts?; yes goes to Improve RAG or tool lookup; no goes to Persistent gap + verified data?; yes goes to Fine-tune (SFT, often with LoRA), and no goes to Collect data or revisit evals.](./assets/diagrams/prompting-rag-and-fine-tuning-picture-1.svg)
+![Decision flowchart: Gap in evals goes to Prompt fix?; yes goes to Refine prompt; no goes to Missing facts?; yes goes to Improve RAG or tool lookup; no goes to Persistent gap + verified data?; yes goes to Fine-tune (SFT, often with LoRA), and no goes to Collect data or revisit evals.](./assets/diagrams/prompting-rag-and-fine-tuning-picture-1.svg)
 
 ## Why it works
 

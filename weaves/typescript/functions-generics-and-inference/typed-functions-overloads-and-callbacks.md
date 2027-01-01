@@ -84,7 +84,7 @@ drawing:
   alt: Top-down decision flowchart showing overload resolution checking signature 1, then signature 2, or failing to compile.
 ```
 
-![Top-down decision flowchart showing overload resolution checking signature 1, then signature 2, or failing to compile.](./assets/diagrams/typed-functions-overloads-and-callbacks-picture-1.svg)
+![Decision flowchart showing overload resolution checking signature 1, then signature 2, or failing to compile.](./assets/diagrams/typed-functions-overloads-and-callbacks-picture-1.svg)
 
 ## Why it works
 

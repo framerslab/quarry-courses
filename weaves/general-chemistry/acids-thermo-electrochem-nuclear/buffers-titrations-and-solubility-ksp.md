@@ -68,7 +68,7 @@ params:
 caption: The same 0.030 mol of HCl takes a liter of pure water from pH 7.00 to 1.52, and the buffer of the worked example from 4.77 to 4.67.
 ```
 
-![pH before and after 0.030 mol HCl](./assets/diagrams/buffers-titrations-and-solubility-ksp-picture-1.svg)
+![pH before and after 0.030 mol HCl. pH by One liter of each. Before: Water 7 and Buffer 4.77. After: Water 1.52 and Buffer 4.67.](./assets/diagrams/buffers-titrations-and-solubility-ksp-picture-1.svg)
 
 ## Why it works
 

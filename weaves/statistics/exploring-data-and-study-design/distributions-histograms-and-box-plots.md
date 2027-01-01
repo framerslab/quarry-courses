@@ -157,7 +157,7 @@ params:
 caption: 'Modified box plot of the 11 daily deliveries: box from Q1 = 17 to Q3 = 25 with median 21, whiskers to 14 and 27, dashed upper fence at 37, and outlier plotted separately at 46.'
 ```
 
-![Modified Box Plot of Daily Deliveries](./assets/diagrams/distributions-histograms-and-box-plots-picture-1.svg)
+![Modified Box Plot of Daily Deliveries. Daily deliveries. Marked: Min 14, Med 21, Whisker 27, Fence 37, Outlier 46, Q1 17 and Q3 25.](./assets/diagrams/distributions-histograms-and-box-plots-picture-1.svg)
 
 ## Why it works
 

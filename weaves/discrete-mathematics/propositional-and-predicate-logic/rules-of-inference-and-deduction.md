@@ -40,7 +40,7 @@ params:
 caption: Modus tollens produces ~p, which combines with p ∨ r via disjunctive syllogism to force r.
 ```
 
-![Formal deduction chain](./assets/diagrams/rules-of-inference-and-deduction-picture-1.svg)
+![Formal deduction chain. Premise 1: p -> q leads to Modus Tollens. Modus Tollens leads to Step 4: ~p. Premise 2: ~q leads to Modus Tollens. Step 4: ~p leads to Disjunctive Syll. Premise 3: p OR r leads to Disjunctive Syll. Disjunctive Syll. leads to Step 5: r (a heavy line). Step 5: r stands in a circle.](./assets/diagrams/rules-of-inference-and-deduction-picture-1.svg)
 
 ## Why it works
 

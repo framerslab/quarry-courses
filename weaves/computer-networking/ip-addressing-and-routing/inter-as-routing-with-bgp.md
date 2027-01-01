@@ -64,7 +64,7 @@ drawing:
   alt: 'Top-down AS relationship flowchart: Tier-1 AS1 connects down as provider to ISP AS2 and Peer AS3; AS2 and AS3 are joined by an undirected peer link (no peer-to-peer transit), with AS3 drawn below AS2 in the top-down layout; ISP AS2 serves Customer AS4 below. [src:peterson-davie-bgp]'
 ```
 
-![Top-down AS relationship flowchart: Tier-1 AS1 connects down as provider to ISP AS2 and Peer AS3; AS2 and AS3 are joined by an undirected peer link (no peer-to-peer transit), with AS3 drawn below AS2 in the top-down layout; ISP AS2 serves Customer AS4 below.](./assets/diagrams/inter-as-routing-with-bgp-picture-1.svg)
+![AS relationship flowchart: Tier-1 AS1 connects down as provider to ISP AS2 and Peer AS3; AS2 and AS3 are joined by an undirected peer link (no peer-to-peer transit); ISP AS2 serves Customer AS4 below.](./assets/diagrams/inter-as-routing-with-bgp-picture-1.svg)
 
 ## Why it works
 

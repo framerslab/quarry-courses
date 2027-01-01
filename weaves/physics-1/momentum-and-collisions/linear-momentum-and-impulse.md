@@ -67,7 +67,7 @@ params:
 caption: Two ways to stop the same cart. The hard stop peaks at 1,200 N and lasts 0.1 s; the cushioned one peaks at 200 N and lasts 0.6 s. Both areas are 60 N·s.
 ```
 
-![Chart of Force (N) by Time (s)](./assets/diagrams/linear-momentum-and-impulse-picture-1.svg)
+![Force (N) by Time (s). cushioned: 0 at 0, 200 at 0.3 and 0 at 0.6. hard: 0 at 0, 1200 at 0.05 and 0 at 0.1.](./assets/diagrams/linear-momentum-and-impulse-picture-1.svg)
 
 ## Why it works
 

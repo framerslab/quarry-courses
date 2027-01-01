@@ -1,0 +1,8 @@
+slug: dc-circuits-and-rc-transients
+title: DC circuits and RC transients
+kind: unit
+summary: This unit follows charge around closed paths made of batteries, resistors and capacitors.
+ordering: manual
+relationships:
+- targetSlug: electric-potential-and-capacitance
+  type: extends

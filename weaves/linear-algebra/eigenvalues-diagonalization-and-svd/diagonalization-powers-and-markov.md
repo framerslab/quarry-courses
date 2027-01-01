@@ -79,7 +79,7 @@ params:
 caption: With M = [0.8, 0.3; 0.2, 0.7] and u₀ = ⟨1, 0⟩, the transient 0.4(0.5)^{k}⟨1, −1⟩ mode decays to 0, so the full state vector u_{k} converges to the steady state ⟨0.6, 0.4⟩.
 ```
 
-![Markov chain converging to steady state](./assets/diagrams/diagonalization-powers-and-markov-picture-1.svg)
+![Markov chain converging to steady state. Share by Step k. State A: 1 at 0, 0.8 at 1, 0.7 at 2, 0.65 at 3 and 0.625 at 4. State B: 0 at 0, 0.2 at 1, 0.3 at 2, 0.35 at 3 and 0.375 at 4.](./assets/diagrams/diagonalization-powers-and-markov-picture-1.svg)
 
 ## Why it works
 

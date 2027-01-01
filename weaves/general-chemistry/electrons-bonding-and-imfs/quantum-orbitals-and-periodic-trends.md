@@ -130,7 +130,7 @@ params:
 caption: 'The energy that frees one electron from an atom, for the first twenty elements. It climbs along each row to a peak at helium (2,372), neon (2,081) and argon (1,521 kJ/mol), then falls to a low where the next row starts: lithium 520, sodium 496, potassium 419.'
 ```
 
-![First ionization energy (kJ/mol)](./assets/diagrams/quantum-orbitals-and-periodic-trends-picture-1.svg)
+![First ionization energy (kJ/mol). kJ/mol by Atomic number. From 1312 at 1 to 590 at 20, turning 14 times between 419 at 19 and 2372 at 2. Marked: He, Be, N, Ne, Mg, P, Ar and Ca.](./assets/diagrams/quantum-orbitals-and-periodic-trends-picture-1.svg)
 
 ## Why it works
 

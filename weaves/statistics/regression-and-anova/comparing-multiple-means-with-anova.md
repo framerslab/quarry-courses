@@ -135,7 +135,7 @@ params:
 caption: Soil blend yields (N = 15, five plots per blend) with group means 8, 10, and 12 kg labeled below each column against the dashed grand mean at 10 kg.
 ```
 
-![Soil Blend Yields (kg, N = 15)](./assets/diagrams/comparing-multiple-means-with-anova-picture-1.svg)
+![Soil Blend Yields (kg, N = 15). Yield (kg) by Soil blend (1=A, 2=B, 3=C). A dashed line from 10 at 0 to 10 at 4. Blend A: 6 at 1, 8 at 0.85, 8 at 1, 8 at 1.15 and 10 at 1. Blend B: 8 at 2, 10 at 1.85, 10 at 2, 10 at 2.15 and 12 at 2. Blend C: 10 at 3, 12 at 2.85, 12 at 3, 12 at 3.15 and 14 at 3. Marked: ȳA = 8, ȳB = 10 and ȳC = 12.](./assets/diagrams/comparing-multiple-means-with-anova-picture-1.svg)
 
 ## Why it works
 

@@ -134,7 +134,7 @@ drawing:
   alt: A top-down flowchart showing Working tree linked by git add to Staging area, linked by git commit to Local .git repo, linked by git push over SSH to Remote host.
 ```
 
-![A top-down flowchart showing Working tree linked by git add to Staging area, linked by git commit to Local .git repo, linked by git push over SSH to Remote host.](./assets/diagrams/git-config-ssh-keys-and-commits-picture-1.svg)
+![A flowchart showing Working tree linked by git add to Staging area, linked by git commit to Local .git repo, linked by git push over SSH to Remote host.](./assets/diagrams/git-config-ssh-keys-and-commits-picture-1.svg)
 
 ## Why it works
 

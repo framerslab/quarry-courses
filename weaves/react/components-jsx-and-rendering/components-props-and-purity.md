@@ -66,7 +66,7 @@ drawing:
   alt: 'Top-down component hierarchy: App passes title to Panel and user to ProfileCard; Panel renders StatusBadge through its children slot, and ProfileCard passes role to RoleTag. [src:react-props]'
 ```
 
-![Top-down component hierarchy: App passes title to Panel and user to ProfileCard; Panel renders StatusBadge through its children slot, and ProfileCard passes role to RoleTag.](./assets/diagrams/components-props-and-purity-picture-1.svg)
+![Component hierarchy: App passes title to Panel and user to ProfileCard; Panel renders StatusBadge through its children slot, and ProfileCard passes role to RoleTag.](./assets/diagrams/components-props-and-purity-picture-1.svg)
 
 ## Why it works
 

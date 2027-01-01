@@ -81,7 +81,7 @@ drawing:
   alt: 'Left-to-right flowchart comparing three allocations at fixed compute C = 6 N D: Undertrained (large N, small D) leads to Higher loss at budget C; Chinchilla Frontier (N and D scaling as C^0.5) leads to Min loss at fixed C = 6 N D; and Overtrained (smaller N, larger D) leads to Higher loss at C with about 2N inference FLOPs per token.'
 ```
 
-![Left-to-right flowchart comparing three allocations at fixed compute C = 6 N D: Undertrained (large N, small D) leads to Higher loss at budget C; Chinchilla Frontier (N and D scaling as C^0.5) leads to Min loss at fixed C = 6 N D; and Overtrained (smaller N, larger D) leads to Higher loss at C with about 2N inference FLOPs per token.](./assets/diagrams/compute-optimal-chinchilla-scaling-laws-picture-1.svg)
+![Flowchart comparing three allocations at fixed compute C = 6 N D: Undertrained (large N, small D) leads to Higher loss at budget C; Chinchilla Frontier (N and D scaling as C^0.5) leads to Min loss at fixed C = 6 N D; and Overtrained (smaller N, larger D) leads to Higher loss at C with about 2N inference FLOPs per token.](./assets/diagrams/compute-optimal-chinchilla-scaling-laws-picture-1.svg)
 
 ## Why it works
 

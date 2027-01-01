@@ -60,7 +60,7 @@ params:
 caption: Binomial coefficients C(6, k) peak in the middle at C(6, 3) = 20 and are symmetric across the axis k = 3, with C(6, k) = C(6, 6 − k).
 ```
 
-![Binomial row C(6, k), sum = 64](./assets/diagrams/counting-permutations-and-combinations-picture-1.svg)
+![Binomial row C(6, k), sum = 64. C(6, k) by Subset size k. 1 at 0, 6 at 1, 15 at 2, 20 at 3, 15 at 4, 6 at 5 and 1 at 6.](./assets/diagrams/counting-permutations-and-combinations-picture-1.svg)
 
 ## Why it works
 

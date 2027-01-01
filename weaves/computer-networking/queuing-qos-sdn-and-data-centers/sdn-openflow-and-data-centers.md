@@ -74,7 +74,7 @@ drawing:
   alt: 'Top-down Clos fabric diagram: SDN Controller at top programs Spine 1, Spine 2, Leaf 1 (Rack A), and Leaf 2 (Rack B); bidirectional links connect each Spine to both Leaf 1 and Leaf 2, creating two equal-cost paths between racks. [src:peterson-davie-sdn] [src:kurose-ross-ch6]'
 ```
 
-![Top-down Clos fabric diagram: SDN Controller at top programs Spine 1, Spine 2, Leaf 1 (Rack A), and Leaf 2 (Rack B); bidirectional links connect each Spine to both Leaf 1 and Leaf 2, creating two equal-cost paths between racks.](./assets/diagrams/sdn-openflow-and-data-centers-picture-1.svg)
+![Clos fabric diagram: SDN Controller at top programs Spine 1, Spine 2, Leaf 1 (Rack A), and Leaf 2 (Rack B); bidirectional links connect each Spine to both Leaf 1 and Leaf 2, creating two equal-cost paths between racks.](./assets/diagrams/sdn-openflow-and-data-centers-picture-1.svg)
 
 ## Why it works
 

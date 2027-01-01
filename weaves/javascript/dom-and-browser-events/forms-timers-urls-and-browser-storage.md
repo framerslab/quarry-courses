@@ -63,7 +63,7 @@ drawing:
   alt: Left-to-right flowchart showing Form submit passing through preventDefault, Read FormData, and Validate fields, then branching to URLSearchParams and through JSON.stringify into localStorage.
 ```
 
-![Left-to-right flowchart showing Form submit passing through preventDefault, Read FormData, and Validate fields, then branching to URLSearchParams and through JSON.stringify into localStorage.](./assets/diagrams/forms-timers-urls-and-browser-storage-picture-1.svg)
+![Flowchart showing Form submit passing through preventDefault, Read FormData, and Validate fields, then branching to URLSearchParams and through JSON.stringify into localStorage.](./assets/diagrams/forms-timers-urls-and-browser-storage-picture-1.svg)
 
 ## Why it works
 

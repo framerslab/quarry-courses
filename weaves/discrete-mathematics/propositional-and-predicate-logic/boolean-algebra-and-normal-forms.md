@@ -39,7 +39,7 @@ params:
 caption: Three NAND gates compute ~(~x · ~y) = x + y, implementing NOT on each input wire and OR at the output.
 ```
 
-![OR built from three NAND gates](./assets/diagrams/boolean-algebra-and-normal-forms-picture-1.svg)
+![OR built from three NAND gates. Input x leads to NAND x,x. NAND x,x leads to NAND (~x). Input y leads to NAND y,y. NAND y,y leads to NAND (~y). NAND leads to x OR y (a heavy line). x OR y stands in a circle.](./assets/diagrams/boolean-algebra-and-normal-forms-picture-1.svg)
 
 ## Why it works
 

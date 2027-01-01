@@ -40,7 +40,7 @@ params:
 caption: 'Ga means billion years ago. The gaps are not to scale: nearly nine tenths of the time had passed before animals with shells became common.'
 ```
 
-![Five moments in Earth history](./assets/diagrams/earth-origin-history-and-geobiology-picture-1.svg)
+![Five moments in Earth history. 4.54 Ga: Earth forms. 3.5 Ga: Microbes. 2.4 Ga: Oxygen. 0.539 Ga: Many shells. 0.066 Ga: Impact.](./assets/diagrams/earth-origin-history-and-geobiology-picture-1.svg)
 
 ## Why it works
 

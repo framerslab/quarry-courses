@@ -38,7 +38,7 @@ params:
 caption: For an invertible matrix A, factoring A = LU once (when no row swaps are needed) turns each new right-hand side b into two fast triangular solves, Lc = b and Ux = c; if pivoting is needed (as for [0, 1; 1, 0]), factor PA = LU once and solve Lc = Pb and Ux = c.
 ```
 
-![Solving Ax = b with LU factorization](./assets/diagrams/inverses-elementary-matrices-and-lu-picture-1.svg)
+![Solving Ax = b with LU factorization. Factor A = LU leads to Solve Lc = b. Solve Lc = b leads to Solve Ux = c. Solve Ux = c leads to Check Ax = b.](./assets/diagrams/inverses-elementary-matrices-and-lu-picture-1.svg)
 
 ## Why it works
 

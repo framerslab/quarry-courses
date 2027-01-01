@@ -119,7 +119,7 @@ params:
 caption: The cross-section of the worked example, drawn to scale. The two dashed lines are the contacts, dipping 20° to the east. The drill under the school meets them at 218 m and 364 m.
 ```
 
-![Chart of Height (m) by West to east (m)](./assets/diagrams/geologic-maps-and-geohazard-mitigation-picture-1.svg)
+![Height (m) by West to east (m). Solid line: 0 at 0 and 0 at 1200. Dashed line: 0 at 0 and −437 at 1200. Solid line: 0 at 1000 and −364 at 1000.01. Dashed line: 0 at 400 and −291 at 1200. Marked: school, A, B, C, 218 m and 364 m.](./assets/diagrams/geologic-maps-and-geohazard-mitigation-picture-1.svg)
 
 ## Why it works
 

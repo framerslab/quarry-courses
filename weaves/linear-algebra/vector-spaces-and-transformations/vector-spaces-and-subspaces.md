@@ -40,7 +40,7 @@ params:
 caption: Check zero membership first, then test closure under both addition and scalar scaling.
 ```
 
-![The three-part subspace test](./assets/diagrams/vector-spaces-and-subspaces-picture-1.svg)
+![The three-part subspace test. Test W leads to 0 in W? 0 in W? leads to Not subspace (No) and u+v and cu in W? (Yes). u+v and cu in W? leads to Subspace (Yes) and Not subspace (No). 0 in W? and u+v and cu in W? stand in diamonds.](./assets/diagrams/vector-spaces-and-subspaces-picture-1.svg)
 
 ## Why it works
 

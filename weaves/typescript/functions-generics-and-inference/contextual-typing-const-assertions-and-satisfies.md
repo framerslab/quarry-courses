@@ -114,7 +114,7 @@ drawing:
   alt: Top-down flowchart comparing colon type annotation supplying the declared type, as const preserving compile-time readonly literals, and satisfies checking compatibility and influencing inference through contextual typing (where literal types may widen depending on the contextual type).
 ```
 
-![Top-down flowchart comparing colon type annotation supplying the declared type, as const preserving compile-time readonly literals, and satisfies checking compatibility and influencing inference through contextual typing (where literal types may widen depending on the contextual type).](./assets/diagrams/contextual-typing-const-assertions-and-satisfies-picture-1.svg)
+![Flowchart comparing colon type annotation supplying the declared type, as const preserving compile-time readonly literals, and satisfies checking compatibility and influencing inference through contextual typing (where literal types may widen depending on the contextual type).](./assets/diagrams/contextual-typing-const-assertions-and-satisfies-picture-1.svg)
 
 ## Why it works
 

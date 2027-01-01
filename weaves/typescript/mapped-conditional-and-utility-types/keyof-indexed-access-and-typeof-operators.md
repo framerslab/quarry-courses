@@ -60,7 +60,7 @@ drawing:
   alt: Horizontal diagram showing typeof producing an object type from the runtime value HTTP_CODES, then keyof and indexed access deriving key and value unions.
 ```
 
-![Horizontal diagram showing typeof producing an object type from the runtime value HTTP_CODES, then keyof and indexed access deriving key and value unions.](./assets/diagrams/keyof-indexed-access-and-typeof-operators-picture-1.svg)
+![Diagram showing typeof producing an object type from the runtime value HTTP_CODES, then keyof and indexed access deriving key and value unions.](./assets/diagrams/keyof-indexed-access-and-typeof-operators-picture-1.svg)
 
 ## Why it works
 

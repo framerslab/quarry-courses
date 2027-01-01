@@ -132,7 +132,7 @@ drawing:
   alt: 'A left-to-right flowchart where input x splits into two branches: the top branch passes through frozen W_0 (FP16 for LoRA or NF4 dequantized to BF16 for QLoRA), the bottom branch passes through trainable A, trainable B, and scaling by alpha/r, and both branches sum into output h.'
 ```
 
-![A left-to-right flowchart where input x splits into two branches: the top branch passes through frozen W_0 (FP16 for LoRA or NF4 dequantized to BF16 for QLoRA), the bottom branch passes through trainable A, trainable B, and scaling by alpha/r, and both branches sum into output h.](./assets/diagrams/lora-qlora-and-test-time-reasoning-picture-1.svg)
+![A flowchart where input x splits into two branches: one branch passes through frozen W_0 (FP16 for LoRA or NF4 dequantized to BF16 for QLoRA), the other branch passes through trainable A, trainable B, and scaling by alpha/r, and both branches sum into output h.](./assets/diagrams/lora-qlora-and-test-time-reasoning-picture-1.svg)
 
 ## Why it works
 

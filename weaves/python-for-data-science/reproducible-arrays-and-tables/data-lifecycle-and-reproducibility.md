@@ -65,7 +65,7 @@ drawing:
   alt: Left-to-right flowchart from data/raw to Pinned venv, then src/*.py, then Notebook, then Verified report.
 ```
 
-![Left-to-right flowchart from data/raw to Pinned venv, then src/*.py, then Notebook, then Verified report.](./assets/diagrams/data-lifecycle-and-reproducibility-picture-1.svg)
+![Flowchart from data/raw to Pinned venv, then src/*.py, then Notebook, then Verified report.](./assets/diagrams/data-lifecycle-and-reproducibility-picture-1.svg)
 
 ## Why it works
 

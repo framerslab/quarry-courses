@@ -86,7 +86,7 @@ params:
 caption: 'One toy dropped and one batted sideways off the same shelf, shown every 0.1 s: always at equal heights.'
 ```
 
-![Height (m) against distance (m)](./assets/diagrams/projectile-and-relative-motion-picture-1.svg)
+![Height (m) against distance (m). Height (m) by Distance (m). dropped: 0.784 at 0, 0.735 at 0, 0.588 at 0, 0.343 at 0 and 0 at 0. batted: 0.784 at 0, 0.735 at 0.16, 0.588 at 0.32, 0.343 at 0.48 and 0 at 0.64.](./assets/diagrams/projectile-and-relative-motion-picture-1.svg)
 
 ## Why it works
 

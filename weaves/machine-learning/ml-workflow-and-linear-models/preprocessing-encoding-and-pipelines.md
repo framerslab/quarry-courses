@@ -125,7 +125,7 @@ drawing:
   alt: A top-down flowchart showing Train rows branching into Numeric (Median impute then StandardScaler) and Categorical (Mode impute then OneHotEncoder), joining inside ColumnTransformer into the Estimator.
 ```
 
-![A top-down flowchart showing Train rows branching into Numeric (Median impute then StandardScaler) and Categorical (Mode impute then OneHotEncoder), joining inside ColumnTransformer into the Estimator.](./assets/diagrams/preprocessing-encoding-and-pipelines-picture-1.svg)
+![A flowchart showing Train rows branching into Numeric (Median impute then StandardScaler) and Categorical (Mode impute then OneHotEncoder), joining inside ColumnTransformer into the Estimator.](./assets/diagrams/preprocessing-encoding-and-pipelines-picture-1.svg)
 
 ## Why it works
 

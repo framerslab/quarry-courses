@@ -122,7 +122,7 @@ params:
 caption: A rope with a wave on it at one instant, like a photograph. The crests at 0.3 m and 1.5 m are one wavelength apart, 1.2 m.
 ```
 
-![Height (cm) along the rope](./assets/diagrams/mechanical-waves-and-sound-picture-1.svg)
+![Height (cm) along the rope. Height (cm) by Place on the rope (m). From 0 at 0 up to 2 at 0.3, down to −2 at 0.9, up to 2 at 1.5, down to −2 at 2.1 and up to 0 at 2.4. Marked: crest, crest and λ = 1.2 m.](./assets/diagrams/mechanical-waves-and-sound-picture-1.svg)
 
 ## Why it works
 
@@ -439,4 +439,4 @@ Thinking that a higher frequency makes a wave go faster. On the same string, or 
   caption: 'The same wave watched at one place as time passes. The shape is the same, but now the gap between two crests is a time, the period: 0.040 s.'
 ```
 
-![Height (cm) at one place](./assets/diagrams/mechanical-waves-and-sound-picture-2.svg)
+![Height (cm) at one place. Height (cm) by Time (thousandths of a s). From 2 at 0 down to −2 at 20, up to 2 at 40, down to −2 at 60 and up to 2 at 80. Marked: T = 40.](./assets/diagrams/mechanical-waves-and-sound-picture-2.svg)

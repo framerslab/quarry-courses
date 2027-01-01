@@ -122,7 +122,7 @@ params:
 caption: 'Every half-life halves what is there: 50%, 25%, 12.5% and 6.25% after 1, 2, 3 and 4 half-lives. The curve has this shape for every large sample of one kind of nucleus. Only the length of the half-life differs.'
 ```
 
-![Percent left after each half-life](./assets/diagrams/nuclear-chemistry-and-coordination-intro-picture-1.svg)
+![Percent left after each half-life. Percent left by Half-lives passed. From 100 at 0 down to 3.1 at 5. 50 at 1, 25 at 2, 12.5 at 3 and 6.25 at 4. Marked: 50%, 25%, 12.5% and 6.25%.](./assets/diagrams/nuclear-chemistry-and-coordination-intro-picture-1.svg)
 
 ## Why it works
 
@@ -321,4 +321,4 @@ Lowering Z in a beta-minus decay because something was thrown out. The electron 
   caption: A rule of thumb for the decays that change Z. (Gamma rays may follow any of them.) Very heavy nuclei often give out alpha particles. Lighter ones with too many neutrons give out beta-minus particles. Those with too many protons give out positrons or capture an electron (EC).
 ```
 
-![Which decay to expect](./assets/diagrams/nuclear-chemistry-and-coordination-intro-picture-2.svg)
+![Which decay to expect. Unstable leads to Very heavy? Very heavy? leads to Often alpha (yes) and Neutron-rich? (no). Neutron-rich? leads to Often beta-minus (yes) and Often beta-plus or EC (no). Very heavy? and Neutron-rich? stand in diamonds.](./assets/diagrams/nuclear-chemistry-and-coordination-intro-picture-2.svg)

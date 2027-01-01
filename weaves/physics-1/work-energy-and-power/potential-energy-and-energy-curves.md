@@ -210,7 +210,7 @@ params:
 caption: With a total energy of 5 J, an object in the valley moves between about x = 0.9 m and x = 3.5 m, where the curve crosses the dashed line.
 ```
 
-![U (J) against position (m)](./assets/diagrams/potential-energy-and-energy-curves-picture-1.svg)
+![U (J) against position (m). U (J) by Position x (m). From 8 at 0.5 down to 2 at 2, up to 8 at 5 and down to 2 at 6.5. A dashed line at 5. Marked: valley, hill and E = 5 J.](./assets/diagrams/potential-energy-and-energy-curves-picture-1.svg)
 
 ## Why it works
 

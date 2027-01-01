@@ -216,7 +216,7 @@ params:
 caption: Rung 3 drawn to scale. The circle around A (solid) and part of the circle around B (dashed) cross at two points. The circle around C (dotted) passes through only one of them, (54, 72).
 ```
 
-![Chart of North (km) by East (km)](./assets/diagrams/locating-an-earthquake-from-p-and-s-waves-picture-1.svg)
+![North (km) by East (km). 0 at 0, 0 at 189, 135 at 54 and 72 at 54. 5 lines make the drawing. Marked: A, B, C and epicenter ↗.](./assets/diagrams/locating-an-earthquake-from-p-and-s-waves-picture-1.svg)
 
 ## Why it works
 

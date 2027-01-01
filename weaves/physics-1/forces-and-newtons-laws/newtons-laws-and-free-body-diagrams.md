@@ -46,7 +46,7 @@ params:
 caption: A sled of mass m pulled across snow, drawn alone. Each arrow has something that gives it.
 ```
 
-![Free-body force diagram with labels: snow pushes, Earth pulls, rope pulls, snow drags](./assets/diagrams/newtons-laws-and-free-body-diagrams-picture-1.svg)
+![Free-body force diagram: rope pulls points to the right, Earth pulls points down, snow drags points to the left, snow pushes points up](./assets/diagrams/newtons-laws-and-free-body-diagrams-picture-1.svg)
 
 ## Why it works
 

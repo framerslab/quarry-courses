@@ -37,7 +37,7 @@ params:
 caption: Three divisions shrink (252, 105) to (21, 0), revealing gcd(252, 105) = 21 with zero factoring.
 ```
 
-![Euclidean algorithm remainder chain](./assets/diagrams/euclidean-algorithm-and-bezout-picture-1.svg)
+![Euclidean algorithm remainder chain. 252, 105 leads to 105, 42 (252 = 2x105 + 42). 105, 42 leads to 42, 21 (105 = 2x42 + 21). 42, 21 leads to gcd = 21 (42 = 2x21 + 0). gcd = 21 stands in a circle.](./assets/diagrams/euclidean-algorithm-and-bezout-picture-1.svg)
 
 ## Why it works
 

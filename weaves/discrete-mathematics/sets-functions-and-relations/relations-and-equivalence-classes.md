@@ -42,7 +42,7 @@ params:
 caption: Including all four reflexive self-loops (1 → 1, 2 → 2, 3 → 3, 4 → 4) alongside two-way same-parity links splits {1, 2, 3, 4} into odds {1, 3} and evens {2, 4}.
 ```
 
-![Parity equivalence on {1, 2, 3, 4}](./assets/diagrams/relations-and-equivalence-classes-picture-1.svg)
+![Parity equivalence on {1, 2, 3, 4}. 1 leads to 3. 1 leads back to itself. 3 leads to 1. 3 leads back to itself. 2 leads to 4. 2 leads back to itself. 4 leads to 2. 4 leads back to itself.](./assets/diagrams/relations-and-equivalence-classes-picture-1.svg)
 
 ## Why it works
 

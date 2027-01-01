@@ -120,7 +120,7 @@ drawing:
   alt: A left-to-right flowchart showing Queries and Keys entering a scaled dot-product scoring box, passing through a Softmax weights box, and combining with Values in a Weighted sum box.
 ```
 
-![A left-to-right flowchart showing Queries and Keys entering a scaled dot-product scoring box, passing through a Softmax weights box, and combining with Values in a Weighted sum box.](./assets/diagrams/cnns-and-self-attention-intuition-picture-1.svg)
+![A flowchart showing Queries and Keys entering a scaled dot-product scoring box, passing through a Softmax weights box, and combining with Values in a Weighted sum box.](./assets/diagrams/cnns-and-self-attention-intuition-picture-1.svg)
 
 ## Why it works
 

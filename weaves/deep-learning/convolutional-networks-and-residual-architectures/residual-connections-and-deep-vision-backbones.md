@@ -65,7 +65,7 @@ drawing:
   alt: 'A left-to-right flowchart of a residual block where input x splits into two parallel branches: a residual branch of convolution, normalization, and activation layers producing F(x), and a parallel skip branch (identity or projection shortcut P) rejoining at an elementwise addition node to yield y = F(x) + x for the identity shortcut or y = F(x) + P(x) for a projection shortcut P.'
 ```
 
-![A left-to-right flowchart of a residual block where input x splits into two parallel branches: a residual branch of convolution, normalization, and activation layers producing F(x), and a parallel skip branch (identity or projection shortcut P) rejoining at an elementwise addition node to yield y = F(x) + x for the identity shortcut or y = F(x) + P(x) for a projection shortcut P.](./assets/diagrams/residual-connections-and-deep-vision-backbones-picture-1.svg)
+![A flowchart of a residual block where input x splits into two parallel branches: a residual branch of convolution, normalization, and activation layers producing F(x), and a parallel skip branch (identity or projection shortcut P) rejoining at an elementwise addition node to yield y = F(x) + x for the identity shortcut or y = F(x) + P(x) for a projection shortcut P.](./assets/diagrams/residual-connections-and-deep-vision-backbones-picture-1.svg)
 
 ## Why it works
 

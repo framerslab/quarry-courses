@@ -109,7 +109,7 @@ drawing:
   alt: Top-down flowchart showing git bisect on linear range c1 good to c8 bad, testing balanced candidate c4, branching on good to Keep c5 to c8 and on bad to Keep c2 to c4.
 ```
 
-![Top-down flowchart showing git bisect on linear range c1 good to c8 bad, testing balanced candidate c4, branching on good to Keep c5 to c8 and on bad to Keep c2 to c4.](./assets/diagrams/reflog-recovery-and-git-bisect-picture-1.svg)
+![Flowchart showing git bisect on linear range c1 good to c8 bad, testing balanced candidate c4, branching on good to Keep c5 to c8 and on bad to Keep c2 to c4.](./assets/diagrams/reflog-recovery-and-git-bisect-picture-1.svg)
 
 ## Why it works
 

@@ -86,7 +86,7 @@ drawing:
   alt: Top-down flowchart showing X branching into Q, K, and V projections, splitting across h heads, multiplying Q by K transpose divided by sqrt(d_k), adding the causal mask, applying softmax, multiplying by V, concatenating heads, and projecting via W_O.
 ```
 
-![Top-down flowchart showing X branching into Q, K, and V projections, splitting across h heads, multiplying Q by K transpose divided by sqrt(d_k), adding the causal mask, applying softmax, multiplying by V, concatenating heads, and projecting via W_O.](./assets/diagrams/causal-self-attention-and-multi-head-projections-picture-1.svg)
+![Flowchart showing X branching into Q, K, and V projections, splitting across h heads, multiplying Q by K transpose divided by sqrt(d_k), adding the causal mask, applying softmax, multiplying by V, concatenating heads, and projecting via W_O.](./assets/diagrams/causal-self-attention-and-multi-head-projections-picture-1.svg)
 
 ## Why it works
 

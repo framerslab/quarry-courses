@@ -155,7 +155,7 @@ params:
 caption: A block on a spring, let go 8 cm from the middle. It is back where it started after 0.42 s, one period T, and again after 0.84 s.
 ```
 
-![Displacement from the middle (cm)](./assets/diagrams/simple-harmonic-motion-and-resonance-picture-1.svg)
+![Displacement from the middle (cm). Displacement (cm) by Time (s). From 8 at 0 down to −7.9 at 0.2, level to −7.9 at 0.22, up to 8 at 0.42, down to −7.9 at 0.62, level to −7.9 at 0.64 and up to 8 at 0.84. Marked: A = 8 cm and T = 0.42 s.](./assets/diagrams/simple-harmonic-motion-and-resonance-picture-1.svg)
 
 ## Why it works
 

@@ -134,7 +134,7 @@ drawing:
   alt: Left-to-right diagram of a singly linked list where Head points to the first node and each node links via a next arrow to the following node.
 ```
 
-![Left-to-right diagram of a singly linked list where Head points to the first node and each node links via a next arrow to the following node.](./assets/diagrams/dynamic-arrays-linked-lists-and-two-pointers-picture-1.svg)
+![Diagram of a singly linked list where Head points to the first node and each node links via a next arrow to the following node.](./assets/diagrams/dynamic-arrays-linked-lists-and-two-pointers-picture-1.svg)
 
 ## Why it works
 

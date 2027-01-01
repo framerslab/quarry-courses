@@ -58,7 +58,7 @@ params:
 caption: Adding one element to A doubles the power set because every existing subset can either include or omit it.
 ```
 
-![Power set size |P(A)| = 2^n](./assets/diagrams/sets-operations-and-power-sets-picture-1.svg)
+![Power set size |P(A)| = 2^n. Subsets |P(A)| by Elements |A|. 1 at 0, 2 at 1, 4 at 2, 8 at 3, 16 at 4 and 32 at 5.](./assets/diagrams/sets-operations-and-power-sets-picture-1.svg)
 
 ## Why it works
 

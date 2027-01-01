@@ -83,7 +83,7 @@ params:
 caption: 'The flow grows in step with the gradient, which is how steeply the water level falls. Each sand has its own slope, K: 60 m/day for the coarse sand and 40 m/day for the medium.'
 ```
 
-![Flow q (m/day) in two sands](./assets/diagrams/groundwater-aquifers-and-darcys-law-picture-1.svg)
+![Flow q (m/day) in two sands. Flow q (m/day) by Hydraulic gradient i. coarse: 0 at 0, 0.6 at 0.01 and 1.2 at 0.02. medium: 0 at 0, 0.4 at 0.01 and 0.8 at 0.02.](./assets/diagrams/groundwater-aquifers-and-darcys-law-picture-1.svg)
 
 ## Why it works
 

@@ -38,7 +38,7 @@ params:
 caption: In each cycle 800 J of heat go in, 240 J come out as work and 560 J as heat. 800 = 240 + 560. This engine turns 240 ÷ 800 = 30% of the heat into work.
 ```
 
-![One cycle of an engine](./assets/diagrams/heat-ideal-gases-and-thermodynamics-picture-1.svg)
+![One cycle of an engine. Hot side leads to Engine (800 J). Engine leads to Work (240 J) and Cold side (560 J).](./assets/diagrams/heat-ideal-gases-and-thermodynamics-picture-1.svg)
 
 ## Why it works
 

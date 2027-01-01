@@ -53,7 +53,7 @@ params:
 caption: 'The share of acetic acid that is split into ions: 0.42% at 1.0 M, 1.3% at 0.10 M, 4.1% at 0.010 M and 12% at 0.0010 M. At all four concentrations most of the acid is whole.'
 ```
 
-![Acetic acid ionized (%)](./assets/diagrams/acids-bases-ph-and-weak-equilibria-picture-1.svg)
+![Acetic acid ionized (%). Percent by Concentration. 0.42 at 1.0 M, 1.31 at 0.10 M, 4.1 at 0.010 M and 12.38 at 0.0010 M.](./assets/diagrams/acids-bases-ph-and-weak-equilibria-picture-1.svg)
 
 ## Why it works
 

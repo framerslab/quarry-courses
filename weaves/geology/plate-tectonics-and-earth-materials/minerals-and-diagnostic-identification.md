@@ -59,7 +59,7 @@ params:
 caption: Each item scratches everything to its left. A copper coin, taken as 3.5, scratches calcite, and glass, 5.5, scratches both.
 ```
 
-![Mohs hardness: minerals and tools](./assets/diagrams/minerals-and-diagnostic-identification-picture-1.svg)
+![Mohs hardness: minerals and tools. Hardness by Mineral or tool. Gypsum 2, Calcite 3, Copper 3.5, Glass 5.5, Quartz 7 and Diamond 10.](./assets/diagrams/minerals-and-diagnostic-identification-picture-1.svg)
 
 ## Why it works
 

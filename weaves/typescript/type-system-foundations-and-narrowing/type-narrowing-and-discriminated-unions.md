@@ -56,7 +56,7 @@ drawing:
   alt: Top-down flowchart showing switch on s.kind narrowing to Circle, Rect, or an exhaustive assertNever default branch.
 ```
 
-![Top-down flowchart showing switch on s.kind narrowing to Circle, Rect, or an exhaustive assertNever default branch.](./assets/diagrams/type-narrowing-and-discriminated-unions-picture-1.svg)
+![Flowchart showing switch on s.kind narrowing to Circle, Rect, or an exhaustive assertNever default branch.](./assets/diagrams/type-narrowing-and-discriminated-unions-picture-1.svg)
 
 ## Why it works
 

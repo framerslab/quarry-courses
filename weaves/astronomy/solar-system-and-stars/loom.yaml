@@ -1,0 +1,8 @@
+slug: solar-system-and-stars
+title: Solar system and stars
+kind: unit
+summary: This unit starts at home, with the disk of gas and dust that made the Sun's planets, and shows how a mass and a radius tell you what a planet is made of.
+ordering: manual
+relationships:
+- targetSlug: sky-orbits-and-telescopes
+  type: extends

@@ -90,7 +90,7 @@ drawing:
   alt: A left-to-right diagram showing raw logits z flowing into a shift block s = z - max(z), then into log-probabilities log p = s - log(sum(exp(s))), then into cross-entropy loss L = -mean(log p_y), with a dashed backward arrow showing dL/dz = (p - one_hot(y)) / N.
 ```
 
-![A left-to-right diagram showing raw logits z flowing into a shift block s = z - max(z), then into log-probabilities log p = s - log(sum(exp(s))), then into cross-entropy loss L = -mean(log p_y), with a dashed backward arrow showing dL/dz = (p - one_hot(y)) / N.](./assets/diagrams/loss-functions-and-softmax-cross-entropy-picture-1.svg)
+![A diagram showing raw logits z flowing into a shift block s = z - max(z), then into log-probabilities log p = s - log(sum(exp(s))), then into cross-entropy loss L = -mean(log p_y), with a dashed backward arrow showing dL/dz = (p - one_hot(y)) / N.](./assets/diagrams/loss-functions-and-softmax-cross-entropy-picture-1.svg)
 
 ## Why it works
 

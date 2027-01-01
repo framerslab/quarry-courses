@@ -36,7 +36,7 @@ params:
 caption: 'Zinc atoms give up electrons at the anode: Zn → Zn²⁺ + 2 e⁻. The electrons pass through the wire and the lamp to the cathode, where Cu²⁺ + 2 e⁻ → Cu. The salt bridge between the beakers carries ions, never electrons.'
 ```
 
-![The road the electrons take](./assets/diagrams/galvanic-cells-and-the-nernst-equation-picture-1.svg)
+![The road the electrons take. Zn anode leads to Lamp. Lamp leads to Cu cathode. Lamp stands in a circle.](./assets/diagrams/galvanic-cells-and-the-nernst-equation-picture-1.svg)
 
 ## Why it works
 

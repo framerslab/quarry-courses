@@ -84,7 +84,7 @@ params:
 caption: By n = 16, quadratic growth n² = 256 already towers over n log₂ n = 64 (the Θ(n log n) growth class of merge sort, whose exact operation count depends on which operations are counted) and linear n = 16.
 ```
 
-![Growth rates: n, n log2 n, and n^2](./assets/diagrams/recurrences-and-asymptotic-growth-picture-1.svg)
+![Growth rates: n, n log2 n, and n^2. Operations by Input size n. n: 2 at 2, 4 at 4, 8 at 8 and 16 at 16. n log n: 2 at 2, 8 at 4, 24 at 8 and 64 at 16. n^2: 4 at 2, 16 at 4, 64 at 8 and 256 at 16.](./assets/diagrams/recurrences-and-asymptotic-growth-picture-1.svg)
 
 ## Why it works
 

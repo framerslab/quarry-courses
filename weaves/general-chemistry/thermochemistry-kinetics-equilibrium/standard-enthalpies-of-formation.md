@@ -61,7 +61,7 @@ params:
 caption: 'Standard enthalpies of formation as heights above or below the elements, in kJ/mol: O₂ 0, HI +26.5, NH₃ −45.9, CO −110.5, H₂O as a gas −241.8 and CO₂ −393.5.'
 ```
 
-![Chart of ΔHf°, kJ/mol by Gases at 25 °C](./assets/diagrams/standard-enthalpies-of-formation-picture-1.svg)
+![ΔHf°, kJ/mol by Gases at 25 °C. O₂ 0, HI 26.5, NH₃ −45.9, CO −110.5, H₂O gas −241.8 and CO₂ −393.5.](./assets/diagrams/standard-enthalpies-of-formation-picture-1.svg)
 
 ## Why it works
 

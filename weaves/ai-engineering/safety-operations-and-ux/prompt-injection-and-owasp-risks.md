@@ -125,7 +125,7 @@ drawing:
   alt: 'Left-to-right flowchart: Untrusted doc passes through Isolate data to Model call, then to Policy check; allowed branches to Scoped tool, and denied branches to Block + log.'
 ```
 
-![Left-to-right flowchart: Untrusted doc passes through Isolate data to Model call, then to Policy check; allowed branches to Scoped tool, and denied branches to Block + log.](./assets/diagrams/prompt-injection-and-owasp-risks-picture-1.svg)
+![Flowchart: Untrusted doc passes through Isolate data to Model call, then to Policy check; allowed branches to Scoped tool, and denied branches to Block + log.](./assets/diagrams/prompt-injection-and-owasp-risks-picture-1.svg)
 
 ## Why it works
 

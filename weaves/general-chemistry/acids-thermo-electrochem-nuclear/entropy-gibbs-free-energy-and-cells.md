@@ -103,7 +103,7 @@ params:
 caption: 'ΔG for ice turning to water at normal pressure, estimated with one ΔH and one ΔS throughout: +0.44 kJ/mol at −20 °C, zero at 0 °C and −0.44 kJ/mol at 20 °C. Above the dashed line ice stays ice. Below it, ice melts.'
 ```
 
-![ΔG of melting ice (kJ/mol)](./assets/diagrams/entropy-gibbs-free-energy-and-cells-picture-1.svg)
+![ΔG of melting ice (kJ/mol). ΔG by Temperature (°C). 0.44 at −20, 0 at 0 and −0.44 at 20. A dashed line at 0. Marked: ice stays ice and ice melts.](./assets/diagrams/entropy-gibbs-free-energy-and-cells-picture-1.svg)
 
 ## Why it works
 

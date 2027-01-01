@@ -121,7 +121,7 @@ drawing:
   alt: Left-to-right directed weighted graph showing vertices S, A, B, C, and T connected by labeled edges from source S to target T.
 ```
 
-![Left-to-right directed weighted graph showing vertices S, A, B, C, and T connected by labeled edges from source S to target T.](./assets/diagrams/dijkstra-shortest-paths-and-minimum-spanning-trees-picture-1.svg)
+![Directed weighted graph showing vertices S, A, B, C, and T connected by labeled edges from source S to target T.](./assets/diagrams/dijkstra-shortest-paths-and-minimum-spanning-trees-picture-1.svg)
 
 ## Why it works
 

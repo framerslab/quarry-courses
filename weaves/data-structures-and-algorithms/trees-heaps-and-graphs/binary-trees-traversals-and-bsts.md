@@ -116,7 +116,7 @@ drawing:
   alt: Top-down diagram of a binary search tree showing a root node with a left subtree of smaller keys and a right subtree of larger keys.
 ```
 
-![Top-down diagram of a binary search tree showing a root node with a left subtree of smaller keys and a right subtree of larger keys.](./assets/diagrams/binary-trees-traversals-and-bsts-picture-1.svg)
+![Diagram of a binary search tree showing a root node with a left subtree of smaller keys and a right subtree of larger keys.](./assets/diagrams/binary-trees-traversals-and-bsts-picture-1.svg)
 
 ## Why it works
 

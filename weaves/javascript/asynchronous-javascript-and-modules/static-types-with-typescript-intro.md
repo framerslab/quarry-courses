@@ -90,7 +90,7 @@ drawing:
   alt: 'Left-to-right pipeline: app.ts enters Type check; Pass erases types to emit app.js; Errors report diagnostics and either stop emission under noEmitOnError or continue through Erase types to emit app.js by default.'
 ```
 
-![Left-to-right pipeline: app.ts enters Type check; Pass erases types to emit app.js; Errors report diagnostics and either stop emission under noEmitOnError or continue through Erase types to emit app.js by default.](./assets/diagrams/static-types-with-typescript-intro-picture-1.svg)
+![Pipeline: app.ts enters Type check; Pass erases types to emit app.js; Errors report diagnostics and either stop emission under noEmitOnError or continue through Erase types to emit app.js by default.](./assets/diagrams/static-types-with-typescript-intro-picture-1.svg)
 
 ## Why it works
 

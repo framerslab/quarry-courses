@@ -37,7 +37,7 @@ params:
 caption: One path from rock to rock. Sand in place of mud would end as sandstone.
 ```
 
-![Flowchart with 4 steps](./assets/diagrams/weathering-soils-and-sedimentary-rocks-picture-1.svg)
+![Solid rock leads to Loose grains (weathering). Loose grains leads to Layers of mud (carried, laid down). Layers of mud leads to Shale (lithification).](./assets/diagrams/weathering-soils-and-sedimentary-rocks-picture-1.svg)
 
 ## Why it works
 

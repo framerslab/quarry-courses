@@ -60,7 +60,7 @@ drawing:
   alt: Left-to-right pipeline diagram transforming an array through filter, map, and reduce into a single numeric total.
 ```
 
-![Left-to-right pipeline diagram transforming an array through filter, map, and reduce into a single numeric total.](./assets/diagrams/array-transformations-map-filter-reduce-picture-1.svg)
+![Pipeline diagram transforming an array through filter, map, and reduce into a single numeric total.](./assets/diagrams/array-transformations-map-filter-reduce-picture-1.svg)
 
 ## Why it works
 

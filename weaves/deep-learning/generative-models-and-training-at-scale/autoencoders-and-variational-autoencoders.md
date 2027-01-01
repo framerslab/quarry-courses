@@ -111,7 +111,7 @@ drawing:
   alt: 'A left-to-right flowchart: Input x enters Encoder producing mu and logvar; a separate KL branch computes KL(q || N(0,I)), while mu, sigma=exp(0.5*logvar), and external noise eps combine at z = mu + sigma * eps, which feeds Decoder to yield x_hat; Reconstruction loss compares x_hat with x.'
 ```
 
-![A left-to-right flowchart: Input x enters Encoder producing mu and logvar; a separate KL branch computes KL(q || N(0,I)), while mu, sigma=exp(0.5*logvar), and external noise eps combine at z = mu + sigma * eps, which feeds Decoder to yield x_hat; Reconstruction loss compares x_hat with x.](./assets/diagrams/autoencoders-and-variational-autoencoders-picture-1.svg)
+![A flowchart: Input x enters Encoder producing mu and logvar; a separate KL branch computes KL(q || N(0,I)), while mu, sigma=exp(0.5*logvar), and external noise eps combine at z = mu + sigma * eps, which feeds Decoder to yield x_hat; Reconstruction loss compares x_hat with x.](./assets/diagrams/autoencoders-and-variational-autoencoders-picture-1.svg)
 
 ## Why it works
 

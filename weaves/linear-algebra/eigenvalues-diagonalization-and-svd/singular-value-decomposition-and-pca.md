@@ -50,7 +50,7 @@ params:
 caption: For A = [2, 2; −1, 1], σ₁² = 8 holds 80% of total matrix energy (8 + 2 = 10).
 ```
 
-![Energy captured by singular values](./assets/diagrams/singular-value-decomposition-and-pca-picture-1.svg)
+![Energy captured by singular values. Squared singular value by Singular mode. σ₁² 8 and σ₂² 2.](./assets/diagrams/singular-value-decomposition-and-pca-picture-1.svg)
 
 ## Why it works
 

@@ -64,7 +64,7 @@ params:
 caption: Three standard solutions, at 0.020, 0.040 and 0.060 mM, read A = 0.150, 0.300 and 0.450. They lie on one straight line through the origin with slope 7.5 per mM, so a reading of 0.360 belongs to 0.048 mM.
 ```
 
-![Absorbance against concentration](./assets/diagrams/light-spectra-pes-and-beer-lambert-picture-1.svg)
+![Absorbance against concentration. Absorbance A by Concentration (mM). 0 at 0, 0.15 at 0.02, 0.3 at 0.04 and 0.45 at 0.06.](./assets/diagrams/light-spectra-pes-and-beer-lambert-picture-1.svg)
 
 ## Why it works
 

@@ -51,7 +51,7 @@ params:
 caption: 'The same 1,000 J given to 100 g of each: water warms by 2.4 °C, aluminum by 11.1 °C and copper by 26.0 °C.'
 ```
 
-![Chart of Warming, °C by 100 g each, given 1,000 J](./assets/diagrams/heat-and-specific-heat-picture-1.svg)
+![Warming, °C by 100 g each, given 1,000 J. water 2.4, aluminum 11.1 and copper 26.](./assets/diagrams/heat-and-specific-heat-picture-1.svg)
 
 ## Why it works
 

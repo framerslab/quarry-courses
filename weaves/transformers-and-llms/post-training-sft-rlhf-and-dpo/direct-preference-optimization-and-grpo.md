@@ -115,7 +115,7 @@ drawing:
   alt: 'A left-to-right flowchart showing four stages: sampling G completions from the policy, scoring each completion with a reward source, computing group-normalized advantages A_i = (r_i - mean(r)) / (std(r) + eps), and applying the clipped policy update with KL regularization toward the reference policy.'
 ```
 
-![A left-to-right flowchart showing four stages: sampling G completions from the policy, scoring each completion with a reward source, computing group-normalized advantages A_i = (r_i - mean(r)) / (std(r) + eps), and applying the clipped policy update with KL regularization toward the reference policy.](./assets/diagrams/direct-preference-optimization-and-grpo-picture-1.svg)
+![A flowchart showing four stages: sampling G completions from the policy, scoring each completion with a reward source, computing group-normalized advantages A_i = (r_i - mean(r)) / (std(r) + eps), and applying the clipped policy update with KL regularization toward the reference policy.](./assets/diagrams/direct-preference-optimization-and-grpo-picture-1.svg)
 
 ## Why it works
 

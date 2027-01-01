@@ -107,7 +107,7 @@ params:
 caption: An example of a reaction in two steps, with other things about equal. The first barrier is 90 kJ/mol, so that step is slow. The intermediate sits in the dip between the two peaks. From there the second barrier is only 15 kJ/mol, so that step is fast.
 ```
 
-![Chart of Energy, kJ/mol by Progress of the reaction](./assets/diagrams/reaction-mechanisms-and-the-slow-step-picture-1.svg)
+![Energy, kJ/mol by Progress of the reaction. From 0 at 0 level to 0 at 1, up to 90 at 3, down to 50 at 5, up to 65 at 6.5, down to −30 at 8.5 and level to −30 at 10. Marked: slow step, fast step and intermediate.](./assets/diagrams/reaction-mechanisms-and-the-slow-step-picture-1.svg)
 
 ## Why it works
 

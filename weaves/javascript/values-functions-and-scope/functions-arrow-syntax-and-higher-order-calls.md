@@ -56,7 +56,7 @@ drawing:
   alt: Horizontal flowchart showing callback and input nodes entering applyTwice, followed by sequential call nodes leading to the output.
 ```
 
-![Horizontal flowchart showing callback and input nodes entering applyTwice, followed by sequential call nodes leading to the output.](./assets/diagrams/functions-arrow-syntax-and-higher-order-calls-picture-1.svg)
+![Flowchart showing callback and input nodes entering applyTwice, followed by sequential call nodes leading to the output.](./assets/diagrams/functions-arrow-syntax-and-higher-order-calls-picture-1.svg)
 
 ## Why it works
 

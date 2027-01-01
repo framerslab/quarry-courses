@@ -39,7 +39,7 @@ params:
 caption: Heavy edges match all three applicants to distinct qualified roles, satisfying Hall's condition |N(S)| ≥ |S|.
 ```
 
-![Bipartite matching (heavy edges)](./assets/diagrams/planarity-coloring-and-matching-picture-1.svg)
+![Bipartite matching (heavy edges). Alice is joined to Backend (a heavy line) and Design. Backend is joined to Cara. Design is joined to Ben (a heavy line). Cara is joined to Data (a heavy line).](./assets/diagrams/planarity-coloring-and-matching-picture-1.svg)
 
 ## Why it works
 

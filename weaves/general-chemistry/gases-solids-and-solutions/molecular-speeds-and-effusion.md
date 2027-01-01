@@ -313,7 +313,7 @@ params:
 caption: Three gases at 300 K. Heavy xenon atoms crowd at low speeds. Light helium atoms spread out to high ones. The average kinetic energy is the same for all three.
 ```
 
-![Chart of % per 100 m/s by Speed (m/s)](./assets/diagrams/molecular-speeds-and-effusion-picture-1.svg)
+![% per 100 m/s by Speed (m/s). Solid line: from 0 at 0 up to 7.43 at 1100 and down to 0.11 at 3000. Dashed line: from 0 at 0 up to 16.7 at 500 and down to 0.05 at 1500. Dotted line: from 0 at 0 up to 42.53 at 200 and down to 0.08 at 600. Marked: xenon, neon and helium.](./assets/diagrams/molecular-speeds-and-effusion-picture-1.svg)
 
 ## Why it works
 

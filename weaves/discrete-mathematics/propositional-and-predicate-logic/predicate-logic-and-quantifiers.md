@@ -38,7 +38,7 @@ params:
 caption: 'Pushing negation through a quantifier swaps the quantifier and negates the predicate: negating ∀x P(x) produces an existential counterexample claim ∃x ~P(x), while negating ∃x P(x) produces a universal denial ∀x ~P(x) proved for an arbitrary x in the domain.'
 ```
 
-![Quantifier negation flip](./assets/diagrams/predicate-logic-and-quantifiers-picture-1.svg)
+![Quantifier negation flip. NOT all x: P x leads to Some x: NOT P x. Some x: NOT P x leads to Needs 1 counterexample. NOT some x: P x leads to All x: NOT P x. All x: NOT P x leads to Show ~P(x) for arbitrary x in domain. Needs 1 counterexample and Show ~P(x) for arbitrary x in domain have round ends.](./assets/diagrams/predicate-logic-and-quantifiers-picture-1.svg)
 
 ## Why it works
 

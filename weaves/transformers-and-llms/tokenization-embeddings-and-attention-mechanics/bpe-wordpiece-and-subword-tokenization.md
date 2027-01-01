@@ -117,7 +117,7 @@ drawing:
   alt: Left-to-right flowchart from UTF-8 text to Pre-tokenize, BPE or Unigram segmentation, Token IDs t_1..t_T, and Embedding matrix E of shape V by d_model yielding X of shape T by d_model.
 ```
 
-![Left-to-right flowchart from UTF-8 text to Pre-tokenize, BPE or Unigram segmentation, Token IDs t_1..t_T, and Embedding matrix E of shape V by d_model yielding X of shape T by d_model.](./assets/diagrams/bpe-wordpiece-and-subword-tokenization-picture-1.svg)
+![Flowchart from UTF-8 text to Pre-tokenize, BPE or Unigram segmentation, Token IDs t_1..t_T, and Embedding matrix E of shape V by d_model yielding X of shape T by d_model.](./assets/diagrams/bpe-wordpiece-and-subword-tokenization-picture-1.svg)
 
 ## Why it works
 

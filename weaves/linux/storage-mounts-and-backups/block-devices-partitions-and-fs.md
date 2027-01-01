@@ -64,7 +64,7 @@ drawing:
   alt: 'A top-down storage stack diagram: partition /dev/nvme0n1p2 -> Physical Volume (PV) -> Volume Group vg0 -> Logical Volumes root (ext4) and var (XFS).'
 ```
 
-![A top-down storage stack diagram: partition /dev/nvme0n1p2 -> Physical Volume (PV) -> Volume Group vg0 -> Logical Volumes root (ext4) and var (XFS).](./assets/diagrams/block-devices-partitions-and-fs-picture-1.svg)
+![A storage stack diagram: partition /dev/nvme0n1p2 -> Physical Volume (PV) -> Volume Group vg0 -> Logical Volumes root (ext4) and var (XFS).](./assets/diagrams/block-devices-partitions-and-fs-picture-1.svg)
 
 ## Why it works
 

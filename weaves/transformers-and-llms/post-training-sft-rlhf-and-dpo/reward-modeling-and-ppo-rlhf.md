@@ -122,7 +122,7 @@ drawing:
   alt: A left-to-right flowchart showing prompt x entering policy pi_theta to produce sampled reply y, which goes to reward model r_phi and reference policy pi_ref. The reward score, the reference log-probabilities, and the policy's own log-probabilities merge into a KL-penalized reward node, which feeds a clipped PPO update node with value critic V.
 ```
 
-![A left-to-right flowchart showing prompt x entering policy pi_theta to produce sampled reply y, which goes to reward model r_phi and reference policy pi_ref. The reward score, the reference log-probabilities, and the policy's own log-probabilities merge into a KL-penalized reward node, which feeds a clipped PPO update node with value critic V.](./assets/diagrams/reward-modeling-and-ppo-rlhf-picture-1.svg)
+![A flowchart showing prompt x entering policy pi_theta to produce sampled reply y, which goes to reward model r_phi and reference policy pi_ref. The reward score, the reference log-probabilities, and the policy's own log-probabilities merge into a KL-penalized reward node, which feeds a clipped PPO update node with value critic V.](./assets/diagrams/reward-modeling-and-ppo-rlhf-picture-1.svg)
 
 ## Why it works
 

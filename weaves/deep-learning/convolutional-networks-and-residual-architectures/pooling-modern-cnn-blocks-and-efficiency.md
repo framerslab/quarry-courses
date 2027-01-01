@@ -69,7 +69,7 @@ drawing:
   alt: A left-to-right flowchart showing an input feature map entering a depthwise convolution stage, passing into a pointwise convolution stage that changes channel count, and ending at global average pooling into a channel vector.
 ```
 
-![A left-to-right flowchart showing an input feature map entering a depthwise convolution stage, passing into a pointwise convolution stage that changes channel count, and ending at global average pooling into a channel vector.](./assets/diagrams/pooling-modern-cnn-blocks-and-efficiency-picture-1.svg)
+![A flowchart showing an input feature map entering a depthwise convolution stage, passing into a pointwise convolution stage that changes channel count, and ending at global average pooling into a channel vector.](./assets/diagrams/pooling-modern-cnn-blocks-and-efficiency-picture-1.svg)
 
 ## Why it works
 

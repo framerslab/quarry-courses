@@ -55,7 +55,7 @@ params:
 caption: 'A typical silica content for four lavas: basalt 49%, andesite 60%, dacite 66%, rhyolite 74%. As a rule the melt gets stiffer from left to right.'
 ```
 
-![Silica in four lavas (% by weight)](./assets/diagrams/igneous-rocks-magma-and-volcanism-picture-1.svg)
+![Silica in four lavas (% by weight). Silica (%) by Runny left, stiff right. Basalt 49, Andesite 60, Dacite 66 and Rhyolite 74.](./assets/diagrams/igneous-rocks-magma-and-volcanism-picture-1.svg)
 
 ## Why it works
 

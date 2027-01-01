@@ -69,7 +69,7 @@ drawing:
   alt: A left-to-right diagram showing initial state h_0 feeding cell h_1 with input x_1, then h_2 with x_2, then h_3 with x_3, each sharing recurrent weight W_hh and emitting outputs y_1, y_2, y_3.
 ```
 
-![A left-to-right diagram showing initial state h_0 feeding cell h_1 with input x_1, then h_2 with x_2, then h_3 with x_3, each sharing recurrent weight W_hh and emitting outputs y_1, y_2, y_3.](./assets/diagrams/rnns-bptt-and-vanishing-gradients-picture-1.svg)
+![A diagram showing initial state h_0 feeding cell h_1 with input x_1, then h_2 with x_2, then h_3 with x_3, each sharing recurrent weight W_hh and emitting outputs y_1, y_2, y_3.](./assets/diagrams/rnns-bptt-and-vanishing-gradients-picture-1.svg)
 
 ## Why it works
 

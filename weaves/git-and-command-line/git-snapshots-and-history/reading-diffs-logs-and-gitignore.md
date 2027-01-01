@@ -102,7 +102,7 @@ drawing:
   alt: 'A top-down flowchart: Working tree connects via git diff to Staging area, which connects via git diff --staged to Last commit HEAD; beside it, Untracked file connects via .gitignore to Ignored by Git.'
 ```
 
-![A top-down flowchart: Working tree connects via git diff to Staging area, which connects via git diff --staged to Last commit HEAD; beside it, Untracked file connects via .gitignore to Ignored by Git.](./assets/diagrams/reading-diffs-logs-and-gitignore-picture-1.svg)
+![A flowchart: Working tree connects via git diff to Staging area, which connects via git diff --staged to Last commit HEAD; beside it, Untracked file connects via .gitignore to Ignored by Git.](./assets/diagrams/reading-diffs-logs-and-gitignore-picture-1.svg)
 
 ## Why it works
 

@@ -71,7 +71,7 @@ params:
 caption: 'Energy on a plain scale, with a magnitude 5 earthquake as 1. Magnitude 6 is 32 and magnitude 7 is 1,000: next to it the other two nearly vanish.'
 ```
 
-![Chart of Energy (mag. 5 = 1) by Magnitude](./assets/diagrams/earthquake-seismology-and-magnitude-picture-1.svg)
+![Energy (mag. 5 = 1) by Magnitude. 1 at 5, 32 at 6 and 1000 at 7. Marked: 1, 32 and 1,000.](./assets/diagrams/earthquake-seismology-and-magnitude-picture-1.svg)
 
 ## Why it works
 

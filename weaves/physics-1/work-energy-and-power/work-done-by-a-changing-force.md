@@ -81,7 +81,7 @@ params:
 caption: 'A spring that pulls back with 250 N for each meter of stretch. The work to stretch it by 0.20 m is the triangle: [[1|2]] × 0.20 × 50 = 5 J.'
 ```
 
-![Pull (N) against stretch (m)](./assets/diagrams/work-done-by-a-changing-force-picture-1.svg)
+![Pull (N) against stretch (m). Pull (N) by Stretch x (m). 0 at 0 and 50 at 0.2. Marked: area = 5 J and slope 250 N/m.](./assets/diagrams/work-done-by-a-changing-force-picture-1.svg)
 
 ## Why it works
 

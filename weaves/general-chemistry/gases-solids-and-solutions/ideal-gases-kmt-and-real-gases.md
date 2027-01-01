@@ -146,7 +146,7 @@ params:
 caption: "1.00 mol of ideal gas. On the 298 K curve, halving the volume from 20 L to 10 L (the two dots) doubles the pressure from 1.22 atm to 2.45 atm. At 596 K, twice the temperature, every pressure is twice as high."
 ```
 
-![Chart of Pressure (atm) by Volume (L)](./assets/diagrams/ideal-gases-kmt-and-real-gases-picture-1.svg)
+![Pressure (atm) by Volume (L). Solid line: from 4.89 at 5 down to 0.49 at 50. Dashed line: from 4.89 at 10 down to 0.98 at 50. 1.22 at 20 and 2.45 at 10. Marked: 298 K and 596 K.](./assets/diagrams/ideal-gases-kmt-and-real-gases-picture-1.svg)
 
 ## Why it works
 

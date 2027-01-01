@@ -62,7 +62,7 @@ drawing:
   alt: Horizontal flowchart showing Init leading to Cond decision diamond; True goes to Body then Update and back to Cond; False goes to Exit.
 ```
 
-![Horizontal flowchart showing Init leading to Cond decision diamond; True goes to Body then Update and back to Cond; False goes to Exit.](./assets/diagrams/control-flow-and-iteration-picture-1.svg)
+![Flowchart showing Init leading to Cond decision diamond; True goes to Body then Update and back to Cond; False goes to Exit.](./assets/diagrams/control-flow-and-iteration-picture-1.svg)
 
 ## Why it works
 

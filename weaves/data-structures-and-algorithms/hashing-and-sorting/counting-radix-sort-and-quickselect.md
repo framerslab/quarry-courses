@@ -77,7 +77,7 @@ drawing:
   alt: Top-down pipeline diagram showing an integer list passing through three successive digit-sorting stages from ones to tens to hundreds.
 ```
 
-![Top-down pipeline diagram showing an integer list passing through three successive digit-sorting stages from ones to tens to hundreds.](./assets/diagrams/counting-radix-sort-and-quickselect-picture-1.svg)
+![Pipeline diagram showing an integer list passing through three successive digit-sorting stages from ones to tens to hundreds.](./assets/diagrams/counting-radix-sort-and-quickselect-picture-1.svg)
 
 ## Why it works
 

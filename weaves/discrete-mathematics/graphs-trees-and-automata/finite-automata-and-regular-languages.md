@@ -40,7 +40,7 @@ params:
 caption: This 3-state NFA has both 0 and 1 self-loops at q₀, then transitions on 0 to q₁ and on 1 into accepting state q₂.
 ```
 
-![NFA accepting strings ending in 01](./assets/diagrams/finite-automata-and-regular-languages-picture-1.svg)
+![NFA accepting strings ending in 01. The start leads to q0. q0 leads to q1 (0). q0 leads back to itself (0, 1). q1 leads to q2 (accept) (1).](./assets/diagrams/finite-automata-and-regular-languages-picture-1.svg)
 
 ## Why it works
 

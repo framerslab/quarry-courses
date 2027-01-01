@@ -60,7 +60,7 @@ drawing:
   alt: Top-down flowchart showing try branching on Throws? to catch on Yes or finally on No, with catch either running finally then continuing when handled or running finally then propagating when rethrown.
 ```
 
-![Top-down flowchart showing try branching on Throws? to catch on Yes or finally on No, with catch either running finally then continuing when handled or running finally then propagating when rethrown.](./assets/diagrams/error-handling-and-debugging-picture-1.svg)
+![Flowchart showing try branching on Throws? to catch on Yes or finally on No, with catch either running finally then continuing when handled or running finally then propagating when rethrown.](./assets/diagrams/error-handling-and-debugging-picture-1.svg)
 
 ## Why it works
 

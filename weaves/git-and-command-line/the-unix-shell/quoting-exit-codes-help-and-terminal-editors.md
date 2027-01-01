@@ -121,7 +121,7 @@ drawing:
   alt: 'A top-down flowchart: Run command 1 flows into an Exit status decision; 0 success branches to Run && command, non-zero branches to Run || fallback, and a non-zero status of the && command leads to Run || fallback as well. [src:posix-shell]'
 ```
 
-![A top-down flowchart: Run command 1 flows into an Exit status decision; 0 success branches to Run && command, non-zero branches to Run || fallback, and a non-zero status of the && command leads to Run || fallback as well.](./assets/diagrams/quoting-exit-codes-help-and-terminal-editors-picture-1.svg)
+![A flowchart: Run command 1 flows into an Exit status decision; 0 success branches to Run && command, non-zero branches to Run || fallback, and a non-zero status of the && command leads to Run || fallback as well.](./assets/diagrams/quoting-exit-codes-help-and-terminal-editors-picture-1.svg)
 
 ## Why it works
 

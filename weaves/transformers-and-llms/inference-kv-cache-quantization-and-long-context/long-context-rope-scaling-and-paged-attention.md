@@ -97,7 +97,7 @@ drawing:
   alt: 'A left-to-right flowchart in which arrows directly connect logical sequence blocks to physical KV blocks: both requests'' logical prefix blocks point to one shared physical KV block, while each request''s logical unique block points to its own separate physical KV block.'
 ```
 
-![A left-to-right flowchart in which arrows directly connect logical sequence blocks to physical KV blocks: both requests' logical prefix blocks point to one shared physical KV block, while each request's logical unique block points to its own separate physical KV block.](./assets/diagrams/long-context-rope-scaling-and-paged-attention-picture-1.svg)
+![A flowchart in which arrows directly connect logical sequence blocks to physical KV blocks: both requests' logical prefix blocks point to one shared physical KV block, while each request's logical unique block points to its own separate physical KV block.](./assets/diagrams/long-context-rope-scaling-and-paged-attention-picture-1.svg)
 
 ## Why it works
 

@@ -60,7 +60,7 @@ drawing:
   alt: Top-down flowchart showing that calling nextA invokes the inner arrow function, which finds count in makeCounter's lexical environment. Lookup continues outward to Module or Global scope only if that environment lacks the binding.
 ```
 
-![Top-down flowchart showing that calling nextA invokes the inner arrow function, which finds count in makeCounter's lexical environment. Lookup continues outward to Module or Global scope only if that environment lacks the binding.](./assets/diagrams/lexical-scope-closures-and-recursion-picture-1.svg)
+![Flowchart showing that calling nextA invokes the inner arrow function, which finds count in makeCounter's lexical environment. Lookup continues outward to Module or Global scope only if that environment lacks the binding.](./assets/diagrams/lexical-scope-closures-and-recursion-picture-1.svg)
 
 ## Why it works
 

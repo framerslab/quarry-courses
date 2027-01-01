@@ -107,7 +107,7 @@ drawing:
   alt: Left-to-right flowchart showing Input sequence x_1..x_(T-1) entering Causal Decoder to produce Logits z_1..z_(T-1), paired with Shifted targets x_2..x_T inside Log-Softmax Cross-Entropy to output mean loss L, Perplexity exp(L), and Bits per Byte.
 ```
 
-![Left-to-right flowchart showing Input sequence x_1..x_(T-1) entering Causal Decoder to produce Logits z_1..z_(T-1), paired with Shifted targets x_2..x_T inside Log-Softmax Cross-Entropy to output mean loss L, Perplexity exp(L), and Bits per Byte.](./assets/diagrams/next-token-cross-entropy-and-perplexity-picture-1.svg)
+![Flowchart showing Input sequence x_1..x_(T-1) entering Causal Decoder to produce Logits z_1..z_(T-1), paired with Shifted targets x_2..x_T inside Log-Softmax Cross-Entropy to output mean loss L, Perplexity exp(L), and Bits per Byte.](./assets/diagrams/next-token-cross-entropy-and-perplexity-picture-1.svg)
 
 ## Why it works
 

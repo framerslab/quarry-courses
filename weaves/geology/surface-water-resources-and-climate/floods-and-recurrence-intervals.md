@@ -82,7 +82,7 @@ params:
 caption: 'The chance of at least one 100-year flood grows with the wait: 26% in 30 years, 63% in 100, and never quite 100%.'
 ```
 
-![Chance of a 100-year flood (%)](./assets/diagrams/floods-and-recurrence-intervals-picture-1.svg)
+![Chance of a 100-year flood (%). Chance (%) by Length of the wait (years). From 0 at 0 up to 86.6 at 200.](./assets/diagrams/floods-and-recurrence-intervals-picture-1.svg)
 
 ## Why it works
 

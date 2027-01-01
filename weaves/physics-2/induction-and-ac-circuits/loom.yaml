@@ -1,0 +1,8 @@
+slug: induction-and-ac-circuits
+title: Induction and AC circuits
+kind: unit
+summary: This unit is about magnetic fields that change and what they do in circuits.
+ordering: manual
+relationships:
+- targetSlug: magnetic-fields-and-forces
+  type: extends

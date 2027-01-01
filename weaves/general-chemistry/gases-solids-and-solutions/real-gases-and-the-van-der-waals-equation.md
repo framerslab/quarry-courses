@@ -159,7 +159,7 @@ params:
 caption: Z for one mole of each gas at 300 K, from measured volumes. Methane dips to 0.82 near 150 atm, where attraction wins, then climbs past 1 as crowding takes over. Nitrogen attracts weakly and hardly dips.
 ```
 
-![Chart of Z = PV/nRT by Pressure (atm)](./assets/diagrams/real-gases-and-the-van-der-waals-equation-picture-1.svg)
+![Z = PV/nRT by Pressure (atm). Solid line: from 1 at 0 down to 0.823 at 150 and up to 1.193 at 500. Dashed line: from 1 at 0 level to 0.997 at 50 and up to 1.372 at 500. Dotted line: 1 at 0 and 1 at 500. Marked: nitrogen, methane and ideal gas.](./assets/diagrams/real-gases-and-the-van-der-waals-equation-picture-1.svg)
 
 ## Why it works
 

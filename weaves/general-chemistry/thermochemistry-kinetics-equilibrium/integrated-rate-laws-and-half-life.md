@@ -121,7 +121,7 @@ params:
 caption: A first-order reaction with a half-life of 8 hours. The amount left is 50% at 8 hours, 25% at 16, 12.5% at 24 and 6.25% at 32.
 ```
 
-![Chart of Percent left by Time, hours](./assets/diagrams/integrated-rate-laws-and-half-life-picture-1.svg)
+![Percent left by Time, hours. From 100 at 0 down to 6.25 at 32. 100 at 0, 50 at 8, 25 at 16, 12.5 at 24 and 6.25 at 32. Marked: 50%, 25% and 12.5%.](./assets/diagrams/integrated-rate-laws-and-half-life-picture-1.svg)
 
 ## Why it works
 

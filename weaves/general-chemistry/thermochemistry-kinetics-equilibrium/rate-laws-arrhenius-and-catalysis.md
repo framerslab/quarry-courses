@@ -148,7 +148,7 @@ params:
 caption: The energy climb of one reaction. The solid line has no catalyst and a barrier of 75 kJ/mol. The dashed line is the path with a catalyst, with a barrier of 50 kJ/mol. The products lie 40 kJ/mol below the reactants on both paths.
 ```
 
-![Chart of Energy, kJ/mol by Progress of the reaction](./assets/diagrams/rate-laws-arrhenius-and-catalysis-picture-1.svg)
+![Energy, kJ/mol by Progress of the reaction. Solid line: from 0 at 0 level to 0 at 2, up to 75 at 5, down to −40 at 8 and level to −40 at 10. Dashed line: from 0 at 0 level to 0 at 2, up to 50 at 5, down to −40 at 8 and level to −40 at 10. Marked: no catalyst, with catalyst, reactants and products.](./assets/diagrams/rate-laws-arrhenius-and-catalysis-picture-1.svg)
 
 ## Why it works
 

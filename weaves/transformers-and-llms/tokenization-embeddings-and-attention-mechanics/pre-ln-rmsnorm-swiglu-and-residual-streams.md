@@ -94,7 +94,7 @@ drawing:
   alt: Top-down flowchart showing residual stream x entering RMSNorm then Causal Attention, adding back to x at a residual sum node, then entering a second RMSNorm and SwiGLU FFN, and adding back to the residual stream.
 ```
 
-![Top-down flowchart showing residual stream x entering RMSNorm then Causal Attention, adding back to x at a residual sum node, then entering a second RMSNorm and SwiGLU FFN, and adding back to the residual stream.](./assets/diagrams/pre-ln-rmsnorm-swiglu-and-residual-streams-picture-1.svg)
+![Flowchart showing residual stream x entering RMSNorm then Causal Attention, adding back to x at a residual sum node, then entering a second RMSNorm and SwiGLU FFN, and adding back to the residual stream.](./assets/diagrams/pre-ln-rmsnorm-swiglu-and-residual-streams-picture-1.svg)
 
 ## Why it works
 

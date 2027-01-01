@@ -39,7 +39,7 @@ params:
 caption: With 5 objects mapped into 4 holes, at least one hole is forced to hold 2 or more objects.
 ```
 
-![5 pigeons into 4 holes](./assets/diagrams/pigeonhole-and-inclusion-exclusion-picture-1.svg)
+![5 pigeons into 4 holes. P1 leads to Hole 1. P2 leads to Hole 2. P3 leads to Hole 3. P4 leads to Hole 4. P5 leads to Hole 2 (a heavy line).](./assets/diagrams/pigeonhole-and-inclusion-exclusion-picture-1.svg)
 
 ## Why it works
 

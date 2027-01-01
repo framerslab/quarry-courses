@@ -174,7 +174,7 @@ params:
 caption: 'Three launches at 14 m/s: 30° and 60° both land at 17.3 m, and 45° lands at 20 m.'
 ```
 
-![Height (m) against distance (m)](./assets/diagrams/range-and-flight-time-picture-1.svg)
+![Height (m) against distance (m). Height (m) by Distance (m). Solid line: from 0 at 0 up to 2.5 at 8.66 and down to 0 at 17.32. Dashed line: from 0 at 0 up to 5 at 10 and down to 0 at 20. Dotted line: from 0 at 0 up to 7.5 at 8.66 and down to 0 at 17.32. Marked: 30°, 45° and 60°.](./assets/diagrams/range-and-flight-time-picture-1.svg)
 
 ## Why it works
 

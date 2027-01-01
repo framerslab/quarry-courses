@@ -68,7 +68,7 @@ params:
 caption: Sea level is 0. The floor starts 2.5 km down at the ridge and sinks to 5.3 km by 64 million years, fast at first and then slowly.
 ```
 
-![Sea floor height in km, by age](./assets/diagrams/ocean-floor-and-marine-geology-picture-1.svg)
+![Sea floor height in km, by age. Height (km) by Age in millions of years. From −2.5 at 0 down to −5.3 at 64.](./assets/diagrams/ocean-floor-and-marine-geology-picture-1.svg)
 
 ## Why it works
 

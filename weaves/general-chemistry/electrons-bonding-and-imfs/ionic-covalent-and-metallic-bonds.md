@@ -58,7 +58,7 @@ params:
 caption: How unevenly five pairs of atoms pull on electrons. Cl–Cl, 0, and C–H, 0.35, share about evenly. H–Cl, 0.96, and H–F, 1.78, share unevenly. In Na–Cl, 2.23, sodium has handed its electron over.
 ```
 
-![Difference in electronegativity](./assets/diagrams/ionic-covalent-and-metallic-bonds-picture-1.svg)
+![Difference in electronegativity. Difference by Bond. Cl–Cl 0, C–H 0.35, H–Cl 0.96, H–F 1.78 and Na–Cl 2.23.](./assets/diagrams/ionic-covalent-and-metallic-bonds-picture-1.svg)
 
 ## Why it works
 

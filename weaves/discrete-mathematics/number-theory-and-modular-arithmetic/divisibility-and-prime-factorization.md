@@ -41,7 +41,7 @@ params:
 caption: 'Splitting 84 in any order (starting with 4 · 21 or 7 · 12) always terminates at the exact same multiset of prime leaves: 2² · 3 · 7.'
 ```
 
-![One prime factor tree of 84 (unique multiset of prime leaves)](./assets/diagrams/divisibility-and-prime-factorization-picture-1.svg)
+![One prime factor tree of 84 (unique multiset of prime leaves). 84 leads to 4 and 21. 4 leads to the first 2 and the second 2. 21 leads to 3 and 7. The first 2, the second 2, 3 and 7 stand in circles.](./assets/diagrams/divisibility-and-prime-factorization-picture-1.svg)
 
 ## Why it works
 

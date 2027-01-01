@@ -75,7 +75,7 @@ drawing:
   alt: Horizontal flowchart showing an inferred or explicitly supplied type argument T checked against HasLen, using T in the return type or reporting a compile error.
 ```
 
-![Horizontal flowchart showing an inferred or explicitly supplied type argument T checked against HasLen, using T in the return type or reporting a compile error.](./assets/diagrams/generics-constraints-and-defaults-picture-1.svg)
+![Flowchart showing an inferred or explicitly supplied type argument T checked against HasLen, using T in the return type or reporting a compile error.](./assets/diagrams/generics-constraints-and-defaults-picture-1.svg)
 
 ## Why it works
 

@@ -80,7 +80,7 @@ drawing:
   alt: Horizontal diagram contrasting boolean type predicate branching (narrowing to User on true and excluding User on false where the original type allows narrowing) with throwing assertion function narrowing.
 ```
 
-![Horizontal diagram contrasting boolean type predicate branching (narrowing to User on true and excluding User on false where the original type allows narrowing) with throwing assertion function narrowing.](./assets/diagrams/type-predicates-and-assertion-functions-picture-1.svg)
+![Diagram contrasting boolean type predicate branching (narrowing to User on true and excluding User on false where the original type allows narrowing) with throwing assertion function narrowing.](./assets/diagrams/type-predicates-and-assertion-functions-picture-1.svg)
 
 ## Why it works
 

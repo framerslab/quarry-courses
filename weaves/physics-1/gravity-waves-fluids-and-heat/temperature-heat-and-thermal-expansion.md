@@ -77,7 +77,7 @@ params:
 caption: One kilogram of ice from −20 °C to water at 60 °C. The ice warms with 42 kJ, melts with 333 kJ while the temperature stands at 0 °C, and the water warms to 60 °C with another 251 kJ.
 ```
 
-![Heating 1 kg of ice](./assets/diagrams/temperature-heat-and-thermal-expansion-picture-1.svg)
+![Heating 1 kg of ice. Temperature (°C) by Heat added (kJ). −20 at 0, 0 at 42, 0 at 375 and 60 at 626. Marked: melting: 333 kJ and water.](./assets/diagrams/temperature-heat-and-thermal-expansion-picture-1.svg)
 
 ## Why it works
 

@@ -38,7 +38,7 @@ params:
 caption: One sample, two products to weigh. The CO₂ holds all of its carbon and the H₂O holds all of its hydrogen.
 ```
 
-![Combustion analysis](./assets/diagrams/formulas-from-combustion-analysis-picture-1.svg)
+![Combustion analysis. Sample leads to Burn it. Burn it leads to CO₂: all C and H₂O: all H.](./assets/diagrams/formulas-from-combustion-analysis-picture-1.svg)
 
 ## Why it works
 

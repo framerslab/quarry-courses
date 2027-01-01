@@ -92,7 +92,7 @@ drawing:
   alt: Top-down binary recursion tree showing a root subproblem splitting into smaller child subproblems across successive levels.
 ```
 
-![Top-down binary recursion tree showing a root subproblem splitting into smaller child subproblems across successive levels.](./assets/diagrams/recursion-and-amortized-analysis-picture-1.svg)
+![Binary recursion tree showing a root subproblem splitting into smaller child subproblems across successive levels.](./assets/diagrams/recursion-and-amortized-analysis-picture-1.svg)
 
 ## Why it works
 

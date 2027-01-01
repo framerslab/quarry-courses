@@ -79,7 +79,7 @@ params:
 caption: A 24 kg box of books on a level floor, the one worked out in the example below. Up to a limit, here 105.8 N, friction matches the push (solid line) and the box stays. Beyond it the box slides, and friction is 82.3 N (dashed line).
 ```
 
-![Friction (N) against push (N)](./assets/diagrams/friction-drag-and-terminal-velocity-picture-1.svg)
+![Friction (N) against push (N). Friction (N) by Push (N). Solid line: 0 at 0 and 105.84 at 105.84. Dashed line: 82.32 at 105.84 and 82.32 at 160.](./assets/diagrams/friction-drag-and-terminal-velocity-picture-1.svg)
 
 ## Why it works
 

@@ -108,7 +108,7 @@ drawing:
   alt: A top-down directory tree starting at the root directory /, leading to home/alex, then project, which contains notes.txt and README.md.
 ```
 
-![A top-down directory tree starting at the root directory /, leading to home/alex, then project, which contains notes.txt and README.md.](./assets/diagrams/navigating-paths-and-managing-files-picture-1.svg)
+![A directory tree starting at the root directory /, leading to home/alex, then project, which contains notes.txt and README.md.](./assets/diagrams/navigating-paths-and-managing-files-picture-1.svg)
 
 ## Why it works
 

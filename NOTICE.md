@@ -606,6 +606,32 @@ The lessons cite these pages as sources of facts. Each source keeps its own term
 - England Boxing. Sparring Resource. https://www.englandboxing.org/wp-content/uploads/2021/07/Sparring-Resource-Final.pdf
 - NHS. How to stretch after exercising. https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/
 - Medicine & Science in Sports & Exercise. American College of Sports Medicine position stand. Quantity and quality of exercise for developing and maintaining cardiorespiratory, musculoskeletal, and neuromotor fitness in apparently healthy adults: guidance for prescribing exercise. https://pubmed.ncbi.nlm.nih.gov/21694556/
+- AllSet Learning. Chinese Pronunciation Wiki: Tone changes for third tones. https://resources.allsetlearning.com/chinese/pronunciation/Tone_changes_for_third_tones (Creative Commons, non-commercial, with attribution. Cited for facts, in our own words.)
+- MIT OpenCourseWare. Julian K. Wheatley: Learning Chinese, sounds and symbols, an overview of pinyin. https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/MITRES_21G_003S11_pinyin.pdf (Creative Commons BY-NC-SA. Cited for facts, in our own words.)
+- MIT OpenCourseWare. Julian K. Wheatley: Learning Chinese, unit 1, sections 1.9 and 1.10. https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/MITRES_21G_003S11_unit01.pdf (Creative Commons BY-NC-SA. Cited for facts, in our own words.)
+- AllSet Learning. Chinese Pronunciation Wiki: Four tones. https://resources.allsetlearning.com/chinese/pronunciation/Four_tones (Creative Commons, non-commercial, with attribution. Cited for facts, in our own words.)
+- Hacking Chinese. Olle Linge: Chinese tones explained, the four Mandarin tones. https://www.hackingchinese.com/the-hacking-chinese-guide-to-mandarin-tones/ (© Hacking Chinese. Cited for facts, in our own words.)
+- AllSet Learning. Chinese Pronunciation Wiki: Tone changes for bu. https://resources.allsetlearning.com/chinese/pronunciation/Tone_changes_for_%22bu%22 (Creative Commons, non-commercial, with attribution. Cited for facts, in our own words.)
+- AllSet Learning. Chinese Pronunciation Wiki: The j, q and x sounds. https://resources.allsetlearning.com/chinese/pronunciation/The_%22j%22_%22q%22_and_%22x%22_sounds (Creative Commons, non-commercial, with attribution. Cited for facts, in our own words.)
+- AllSet Learning. Chinese Pronunciation Wiki: Neutral tone. https://resources.allsetlearning.com/chinese/pronunciation/Neutral_tone (Creative Commons, non-commercial, with attribution. Cited for facts, in our own words.)
+- BBC. Real Chinese: the ten topics and the language notes. https://www.bbc.co.uk/languages/chinese/real_chinese/languagenotes.shtml (© BBC. Cited for facts, in our own words.)
+- MIT OpenCourseWare. Julian K. Wheatley: Learning Chinese, unit 2. https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/MITRES_21G_003S11_unit02.pdf (Creative Commons BY-NC-SA. Cited for facts, in our own words.)
+- AllSet Learning. Chinese Grammar Wiki: Time words and word order. https://resources.allsetlearning.com/chinese/grammar/Time_words_and_word_order (Creative Commons, non-commercial, with attribution. Cited for facts, in our own words.)
+- Chinese Language Institute. Goodbye in Chinese: 再见, 拜拜 and 29 more ways. https://studycli.org/learn-chinese/goodbye-in-chinese/ (© Chinese Language Institute. Cited for facts, in our own words.)
+- Wiktionary. 拜拜. https://en.wiktionary.org/wiki/%E6%8B%9C%E6%8B%9C (CC BY-SA 4.0. Cited for facts, in our own words.)
+- AllSet Learning. Chinese Grammar Wiki: Using the verb 叫. https://resources.allsetlearning.com/chinese/grammar/Using_the_verb_%22jiao%22 (Creative Commons, non-commercial, with attribution. Cited for facts, in our own words.)
+- Chinese Language Institute. How Do I Say My Name in Chinese?. https://studycli.org/learn-chinese/my-name-in-chinese/ (© Chinese Language Institute. Cited for facts, in our own words.)
+- Hacking Chinese. Olle Linge: Learning the third tone in Mandarin Chinese. https://www.hackingchinese.com/learning-the-third-tone-mandarin-chinese/ (© Hacking Chinese. Cited for facts, in our own words.)
+- Wikibooks. Chinese (Mandarin), Lesson 1. https://en.wikibooks.org/wiki/Chinese_(Mandarin)/Lesson_1 (CC BY-SA 4.0. Cited for facts, in our own words.)
+- AllSet Learning. Chinese Grammar Wiki: Questions with 呢. https://resources.allsetlearning.com/chinese/grammar/Questions_with_%22ne%22 (Creative Commons, non-commercial, with attribution. Cited for facts, in our own words.)
+- AllSet Learning. Chinese Grammar Wiki: Placement of question words. https://resources.allsetlearning.com/chinese/grammar/Placement_of_question_words (Creative Commons, non-commercial, with attribution. Cited for facts, in our own words.)
+- AllSet Learning. Chinese Grammar Wiki: Using the verb 姓. https://resources.allsetlearning.com/chinese/grammar/Using_the_verb_%22xing%22 (Creative Commons, non-commercial, with attribution. Cited for facts, in our own words.)
+- ChinGram, Palacky University Olomouc and partner universities. Teacher's Guide: Interrogative pronoun 什么. https://chingram.upol.cz/grammar/interrogative-pronoun-shenme-%e4%bb%80%e4%b9%88-%e4%bb%80%e9%ba%bc-what-something-anything-any-every/teachers-guide-%e4%bb%80%e4%b9%88-%e4%bb%80%e9%ba%bc (© ChinGram. Cited for facts, in our own words.)
+- Google. Gboard Help: Type in a different language. https://support.google.com/gboard/answer/7068494 (© Google. Cited for facts, in our own words.)
+- Microsoft. Simplified Chinese IMEs. https://learn.microsoft.com/en-us/globalization/input/simplified-chinese-ime (© Microsoft. Cited for facts, in our own words.)
+- MIT OpenCourseWare. Julian K. Wheatley: Learning Chinese, character lesson 1. https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/MITRES_21G_003S11_char01.pdf (Creative Commons BY-NC-SA. Cited for facts, in our own words.)
+- ChinGram, Palacky University Olomouc and partner universities. Teacher's Guide: Personal Pronouns. https://chingram.upol.cz/grammar/personal-pronouns/teachers-guide-personal-pronouns (© ChinGram. Cited for facts, in our own words.)
+- ChinGram, Palacky University Olomouc and partner universities. Personal pronouns. https://chingram.upol.cz/grammar/personal-pronouns (© ChinGram. Cited for facts, in our own words.)
 - Pearson / InformIT. Jez Humble and David Farley: Continuous Delivery, chapter 5: Deployment Pipeline Practices. https://www.informit.com/articles/article.aspx?p=1621865&seqNum=3 (All rights reserved)
 - Pearson / InformIT. Jez Humble and David Farley: Continuous Delivery, chapter 5: The Commit Stage. https://www.informit.com/articles/article.aspx?p=1621865&seqNum=4 (All rights reserved)
 - Pearson / InformIT. Jez Humble and David Farley: Continuous Delivery, chapter 5: What Is a Deployment Pipeline?. https://www.informit.com/articles/article.aspx?p=1621865&seqNum=2 (All rights reserved)
@@ -1386,6 +1412,37 @@ The lessons cite these pages as sources of facts. Each source keeps its own term
 - Cambridge University Press / D2L.ai. Dive into Deep Learning: Attention Mechanisms and Transformers. https://d2l.ai/chapter_attention-mechanisms-and-transformers/index.html (CC BY-SA 4.0)
 - arXiv. RoFormer: Enhanced Transformer with Rotary Position Embedding (arXiv:2104.09864). https://arxiv.org/abs/2104.09864 (All rights reserved)
 - ICML / arXiv. On Layer Normalization in the Transformer Architecture (arXiv:2002.04745). https://arxiv.org/abs/2002.04745 (All rights reserved)
+- British Council. Irregular verbs. https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/irregular-verbs (© British Council. Cited for facts, in our own words.)
+- Excelsior Online Writing Lab. Basic Sentence Structure. https://owl.excelsior.edu/academic-writing/editing-polishing/check-punctuation/esl-basic-sentence-structure/
+- Capital Community College Foundation. Verbs and Verbals. https://guidetogrammar.org/grammar/verbs.htm
+- Department for Education, England. The national curriculum in England: English glossary. https://assets.publishing.service.gov.uk/media/5a7c8e4ded915d48c24108e2/English_Glossary.pdf (Open Government Licence v3.0. Cited for facts, in our own words.)
+- eCampusOntario. Essentials of Linguistics, 2nd edition: 6.2 Word order. https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/a-starting-point-word-order/ (CC BY-NC-SA 4.0. Cited for facts, in our own words.)
+- Capital Community College Foundation. The Subject. https://guidetogrammar.org/grammar/subjects.htm
+- Grammarphobia. When the subject is a dummy. https://grammarphobia.com/blog/2015/02/dummy.html
+- British Council. The verb ‘be’. https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/verb-be (© British Council. Cited for facts, in our own words.)
+- The Chicago Manual of Style, University of Chicago Press. Chicago Style for the Singular They. https://cmosshoptalk.com/2017/04/03/chicago-style-for-the-singular-they/ (© The University of Chicago. Cited for facts, in our own words.)
+- Excelsior Online Writing Lab. Linking Verbs. https://owl.excelsior.edu/grammar-essentials/parts-of-speech/verbs/linking-verbs/
+- The World Atlas of Language Structures Online. Zero Copula for Predicate Nominals. https://wals.info/chapter/120 (CC BY 4.0. Cited for facts, in our own words.)
+- British Council. Where adverbials go in a sentence. https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/where-adverbials-go-sentence (© British Council. Cited for facts, in our own words.)
+- British Council. Clause structure and verb patterns. https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/clause-structure-verb-patterns (© British Council. Cited for facts, in our own words.)
+- Cambridge Dictionary. Objects. https://dictionary.cambridge.org/grammar/british-grammar/objects (© Cambridge University Press & Assessment. Cited for facts, in our own words.)
+- Excelsior Online Writing Lab. Action Verbs. https://owl.excelsior.edu/grammar-essentials/parts-of-speech/verbs/action-verbs/
+- Germanna Community College, Academic Center for Excellence. Direct / Indirect Object. https://www.germanna.edu/wp-content/uploads/tutoring/handouts/Direct-and-Indirect-Objects.pdf (© Germanna Community College. Cited for facts, in our own words.)
+- Capital Community College Foundation. Predicates, Objects, Complements. https://guidetogrammar.org/grammar/objects.htm
+- Language Log. Nonintervention. https://languagelog.ldc.upenn.edu/nll/?p=114 (© the author. Cited for facts, in our own words.)
+- Cambridge Dictionary. Adverbs and adverb phrases: position. https://dictionary.cambridge.org/grammar/british-grammar/adverbs-and-adverb-phrases-position (© Cambridge University Press & Assessment. Cited for facts, in our own words.)
+- Excelsior Online Writing Lab. Order of Adverbs. https://owl.excelsior.edu/grammar-essentials/parts-of-speech/adverbs/order-of-adverbs/
+- Capital Community College Foundation. Adverbs. https://guidetogrammar.org/grammar/adverbs.htm
+- Excelsior Online Writing Lab. Exclamation Marks. https://owl.excelsior.edu/grammar-essentials/punctuation/exclamation-marks/
+- Capital Community College Foundation. Rules for Comma Usage. https://guidetogrammar.org/grammar/commas.htm (© Capital Community College Foundation. Cited for facts, in our own words.)
+- Capital Community College Foundation. The Period. https://guidetogrammar.org/grammar/marks/period.htm (© Capital Community College Foundation. Cited for facts, in our own words.)
+- Capital Community College Foundation. The Question Mark. https://guidetogrammar.org/grammar/marks/question.htm (© Capital Community College Foundation. Cited for facts, in our own words.)
+- Purdue Online Writing Lab. A Little Help with Capitals. https://owl.purdue.edu/owl/general_writing/mechanics/help_with_capitals.html
+- Wikipedia. Full stop. https://en.wikipedia.org/wiki/Full_stop (CC BY-SA 4.0. Cited for facts, in our own words.)
+- Cambridge Dictionary. Ellipsis. https://dictionary.cambridge.org/grammar/british-grammar/ellipsis (© Cambridge University Press & Assessment. Cited for facts, in our own words.)
+- The Writing Center, University of North Carolina at Chapel Hill. Fragments and Run-ons. https://writingcenter.unc.edu/tips-and-tools/fragments-and-run-ons/
+- The Blue Book of Grammar and Punctuation. Should You Use a Comma After Hello?. https://www.grammarbook.com/blog/commas/comma-after-hello/
+- The Writing Center, University of North Carolina at Chapel Hill. Effective Email Communication. https://writingcenter.unc.edu/tips-and-tools/effective-e-mail-communication/
 - Scott Chacon & Ben Straub / Git Project. Pro Git (2nd ed.): Basic Branching and Merging. https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging (CC BY-NC-SA 3.0)
 - Git Project. Git Reference Manual: git-switch. https://git-scm.com/docs/git-switch (GPL-2.0)
 - Scott Chacon & Ben Straub / Git Project. Pro Git (2nd ed.): Git Basics - Tagging. https://git-scm.com/book/en/v2/Git-Basics-Tagging (CC BY-NC-SA 3.0)
@@ -1567,6 +1624,37 @@ The lessons cite these pages as sources of facts. Each source keeps its own term
 - World Wide Web Consortium (W3C). Using ARIA. https://www.w3.org/TR/using-aria/#firstrule (W3C Software and Document License)
 - W3C Web Accessibility Initiative (WAI). ARIA Authoring Practices Guide: Radio Group Pattern. https://www.w3.org/WAI/ARIA/apg/patterns/radio/ (W3C Software and Document License)
 - W3C Web Accessibility Initiative (WAI). Forms Tutorial: Form Instructions. https://www.w3.org/WAI/tutorials/forms/instructions/ (W3C Software and Document License)
+- IMABI. Greeting phrases. https://imabi.org/greeting-phrases/ (© IMABI. Cited for facts, in our own words.)
+- The Japan Foundation. Irodori: Japanese for Life in Japan, Starter, lesson 1. https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L01.pdf (© The Japan Foundation. Cited for facts, in our own words.)
+- Agency for Cultural Affairs of Japan. Modern kana usage (cabinet notice), part 2: the particles. https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gendaikana/honbun_dai2.html (Public notice of the Government of Japan. Cited for facts, in our own words.)
+- National Institute for Japanese Language and Linguistics. 「こんにちは」. https://kotoba.ninjal.ac.jp/qa/yokuaru/qa-18/ (© National Institute for Japanese Language and Linguistics. Cited for facts, in our own words.)
+- Portland State University. Beginning Japanese for Professionals, Book 1: Greetings and Ritual Expressions. https://pdx.pressbooks.pub/beginningjapanese1/chapter/greetings-and-ritual-expressions/ (© Emiko Konomi, CC BY-NC 4.0. Cited for facts, in our own words.)
+- Tokyo University of Foreign Studies. TUFS Language Modules, Japanese pronunciation: 2.2.1 Long Vowels. https://www.coelang.tufs.ac.jp/ja/en/pmod/practical/02-02-01.php (© Tokyo University of Foreign Studies. Cited for facts, in our own words.)
+- Wikibooks. Japanese: Pronunciation. https://en.wikibooks.org/wiki/Japanese/Pronunciation (Creative Commons Attribution-ShareAlike. Cited for facts, in our own words.)
+- IMABI. Hiragana. https://imabi.org/hiragana%e3%80%80%e3%81%b2%e3%82%89%e3%81%8c%e3%81%aa/ (© IMABI. Cited for facts, in our own words.)
+- Japanese Professor. A Guide to Japanese Pronunciation. https://www.japaneseprofessor.com/lessons/beginning/a-guide-to-japanese-pronunciation/ (© Kenneth Hanson. Cited for facts, in our own words.)
+- Tofugu. い-Adjectives. https://www.tofugu.com/japanese-grammar/i-adjective/ (© Tofugu LLC. Cited for facts, in our own words.)
+- Tofugu. Japanese Pronunciation Guide. https://www.tofugu.com/japanese/japanese-pronunciation/ (© Tofugu LLC. Cited for facts, in our own words.)
+- Tokyo University of Foreign Studies. TUFS Language Modules, Japanese pronunciation: 1.7.1 Vowels. https://www.coelang.tufs.ac.jp/ja/en/pmod/practical/01-07-01.php (© Tokyo University of Foreign Studies. Cited for facts, in our own words.)
+- IMABI. Expressions of gratitude. https://imabi.org/expressions-of-gratitude/ (© IMABI. Cited for facts, in our own words.)
+- Tokyo University of Foreign Studies. TUFS Language Modules, Japanese pronunciation: 1.2.1 The ra column. https://www.coelang.tufs.ac.jp/ja/en/pmod/practical/01-02-01.php (© Tokyo University of Foreign Studies. Cited for facts, in our own words.)
+- Nihongo Benkyo. How to say goodbye in Japanese. https://nihongobenkyo.com/how-to-say-goodbye-in-japanese (© Nihongo Benkyo. Cited for facts, in our own words.)
+- Tae Kim's Guide to Learning Japanese. The Question Marker. https://guidetojapanese.org/learn/grammar/question (© Tae Kim. Cited for facts, in our own words.)
+- Tofugu. Learn Hiragana: Tofugu's Ultimate Guide. https://www.tofugu.com/japanese/learn-hiragana/ (© Tofugu LLC. Cited for facts, in our own words.)
+- Tokyo University of Foreign Studies. TUFS Language Modules, Japanese pronunciation: 2.11.1 Vowel Devoicing. https://www.coelang.tufs.ac.jp/ja/en/pmod/practical/02-11-01.php (© Tokyo University of Foreign Studies. Cited for facts, in our own words.)
+- Wiktionary. 牡蠣. https://en.wiktionary.org/wiki/%E7%89%A1%E8%A0%A3 (CC BY-SA 4.0. Cited for facts, in our own words.)
+- Wiktionary. 柿. https://en.wiktionary.org/wiki/%E6%9F%BF (CC BY-SA 4.0. Cited for facts, in our own words.)
+- IMABI. Greetings II: first encounters. https://imabi.org/greetings/ (© IMABI. Cited for facts, in our own words.)
+- The Japan Foundation. Irodori: Japanese for Life in Japan, Starter, lesson 3. https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L03.pdf (© The Japan Foundation. Cited for facts, in our own words.)
+- Tofugu. です: the word for politeness. https://www.tofugu.com/japanese-grammar/desu/ (© Tofugu LLC. Cited for facts, in our own words.)
+- Tofugu. First-person pronouns. https://www.tofugu.com/japanese-grammar/first-person-pronouns/ (© Tofugu LLC. Cited for facts, in our own words.)
+- Wikipedia. Japanese honorifics. https://en.wikipedia.org/wiki/Japanese_honorifics (Creative Commons Attribution-ShareAlike. Cited for facts, in our own words.)
+- Apple. Japanese Input Method User Guide: Set up a Japanese input source on Mac. https://support.apple.com/guide/japanese-input-method/set-up-the-input-source-jpim10267/mac (© Apple. Cited for facts, in our own words.)
+- Apple. Japanese Input Method User Guide: Enter Japanese text using a Japanese input source on Mac. https://support.apple.com/guide/japanese-input-method/enter-japanese-text-jpim10265/mac (© Apple. Cited for facts, in our own words.)
+- Apple. Japanese Input Method User Guide: Roman characters and corresponding kana for Japanese on Mac. https://support.apple.com/guide/japanese-input-method/roman-characters-and-corresponding-kana-jpim10277/mac (© Apple. Cited for facts, in our own words.)
+- Microsoft. Japanese IME. https://learn.microsoft.com/en-us/globalization/input/japanese-ime (© Microsoft. Cited for facts, in our own words.)
+- Wikipedia. Japanese punctuation. https://en.wikipedia.org/wiki/Japanese_punctuation (Creative Commons Attribution-ShareAlike. Cited for facts, in our own words.)
+- NHK World Radio Japan. Easy Japanese, Vocabulary List: Lesson 1. https://www3.nhk.or.jp/nhkworld/lesson/english/vocabulary/list/1_03.html (© NHK. Cited for facts, in our own words.)
 - Mozilla. MDN Web Docs: JavaScript execution model. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model (CC BY-SA 2.5)
 - Mozilla. MDN Web Docs: Using promises. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises
 - Mozilla. MDN Web Docs: Promise. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise (CC BY-SA 2.5)
@@ -2437,6 +2525,41 @@ The lessons cite these pages as sources of facts. Each source keeps its own term
 - Meta / React Core Team. React Docs: Sharing State Between Components. https://react.dev/learn/sharing-state-between-components
 - Meta / React Core Team. React Docs: Choosing the State Structure. https://react.dev/learn/choosing-the-state-structure
 - React (a Series of LF Projects, LLC). React Docs: You Might Not Need an Effect. https://react.dev/learn/you-might-not-need-an-effect#resetting-all-state-when-a-prop-changes (CC BY 4.0)
+- Instituto Cervantes. Plan curricular del Instituto Cervantes: Funciones, inventario A1-A2. https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/05_funciones_inventario_a1-a2.htm (© Instituto Cervantes. All rights reserved. Cited for facts, in our own words.)
+- Instituto Cervantes. Plan curricular del Instituto Cervantes: Ortografía, inventario A1-A2. https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/04_ortografia_inventario_a1-a2.htm (© Instituto Cervantes. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española. Diccionario de la lengua española: hola. https://dle.rae.es/hola (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española. Diccionario de la lengua española: noche. https://dle.rae.es/noche (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española. Diccionario de la lengua española: tarde. https://dle.rae.es/tarde (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española and Asociación de Academias de la Lengua Española. Diccionario panhispánico de dudas, 2nd edition: día. https://www.rae.es/dpd/d%C3%ADa (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española and Asociación de Academias de la Lengua Española. Diccionario panhispánico de dudas, 2nd edition: h. https://www.rae.es/dpd/h (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- FundéuRAE. Buenos días, buenas tardes: answer to a reader, 17 June 2010. https://www.fundeu.es/consulta/buenos-dias-buenas-tardes-2146/ (© FundéuRAE. Cited for facts, in our own words.)
+- Real Academia Española and Asociación de Academias de la Lengua Española. Glosario de términos gramaticales: género. https://www.rae.es/gtg/g%C3%A9nero (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Newcastle University. The Linguistics of Spanish: The allophonic rules of Spanish. https://www.staff.ncl.ac.uk/i.e.mackenzie/allophonr.htm (© Ian Mackenzie. Cited for facts, in our own words.)
+- University of Washington. I'm All Ears: The Spanish Vowels. https://uw.pressbooks.pub/jorgestextbook/chapter/chapter-2-the-spanish-vowels/ (CC BY-NC-ND 4.0. Cited for facts, in our own words.)
+- Instituto Cervantes. Plan curricular del Instituto Cervantes: Gramática, inventario A1-A2. https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm (© Instituto Cervantes. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española. Diccionario de la lengua española: llamar. https://dle.rae.es/llamar (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española and Asociación de Academias de la Lengua Española. Diccionario panhispánico de dudas, 2nd edition: yeísmo. https://www.rae.es/dpd/ye%C3%ADsmo (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Audaz Revista. Argentine Spanish: Why Vos Is Easier Than Tú. https://audazrevista.com/argentine-spanish-vos-voseo-guide/ (© Audaz Revista. Cited for facts, in our own words.)
+- Instituto Cervantes. Plan curricular del Instituto Cervantes: Pronunciación, inventario A1-A2. https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_a1-a2.htm (© Instituto Cervantes. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española and Asociación de Academias de la Lengua Española. Diccionario panhispánico de dudas, 2nd edition: usted. https://www.rae.es/dpd/usted (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española and Asociación de Academias de la Lengua Española. Diccionario panhispánico de dudas, 2nd edition: voseo. https://www.rae.es/dpd/voseo (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española. Diccionario de la lengua española: encantado, encantada. https://dle.rae.es/encantado (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española. Diccionario de la lengua española: gusto. https://dle.rae.es/gusto (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española. Diccionario de la lengua española: igualmente. https://dle.rae.es/igualmente (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Español Avanzado. Mucho gusto o encantado. https://espanolavanzado.com/mucho-gusto-o-encantado/ (© Español Avanzado. Cited for facts, in our own words.)
+- Real Academia Española and Asociación de Academias de la Lengua Española. Glosario de términos gramaticales: concordancia. https://www.rae.es/gtg/concordancia (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española and Asociación de Academias de la Lengua Española. Diccionario panhispánico de dudas, 2nd edition: estar. https://www.rae.es/dpd/estar (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española and Asociación de Academias de la Lengua Española. Diccionario panhispánico de dudas, 2nd edition: seseo. https://www.rae.es/dpd/seseo (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española and Asociación de Academias de la Lengua Española. Diccionario panhispánico de dudas, 2nd edition: tilde. https://www.rae.es/dpd/tilde (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Wiktionary. más o menos. https://en.wiktionary.org/wiki/m%C3%A1s_o_menos (CC BY-SA 4.0. Cited for facts, in our own words.)
+- Real Academia Española. Diccionario de la lengua española: chao. https://dle.rae.es/chao (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española. Diccionario de la lengua española: chau. https://dle.rae.es/chau (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española. Diccionario de la lengua española: luego. https://dle.rae.es/luego (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española. Diccionario de la lengua española: ver. https://dle.rae.es/ver (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- University of Washington. I'm All Ears: Occlusive Consonants: B, D, G. https://uw.pressbooks.pub/jorgestextbook/chapter/3-2-more-occlusive-consonants/ (CC BY-NC-ND 4.0. Cited for facts, in our own words.)
+- University of Washington. I'm All Ears: The letters “N” and “Ñ”. https://uw.pressbooks.pub/jorgestextbook/chapter/the-letter-n/ (CC BY-NC-ND 4.0. Cited for facts, in our own words.)
+- Real Academia Española. ¿Debe escribirse coma en las fórmulas de saludo, como en «Buenos días Ana»?. https://rae.es/leia/consultas/debe-escribirse-coma-en-las-formulas-de-saludo-como-en-buenos (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
+- Real Academia Española. Diccionario de la lengua española: también. https://dle.rae.es/tambi%C3%A9n (© Real Academia Española. All rights reserved. Cited for facts, in our own words.)
 - PostgreSQL Global Development Group. PostgreSQL Documentation: 2.7 Aggregate Functions. https://www.postgresql.org/docs/current/tutorial-agg.html (PostgreSQL License)
 - PostgreSQL Global Development Group. PostgreSQL Documentation: 7.2.3 The GROUP BY and HAVING Clauses. https://www.postgresql.org/docs/current/queries-table-expressions.html#QUERIES-GROUP (PostgreSQL License)
 - SQLite Consortium. SQLite Query Language: Built-in Aggregate Functions. https://www.sqlite.org/lang_aggfunc.html (Public Domain)
@@ -2688,6 +2811,26 @@ The lessons cite these pages as sources of facts. Each source keeps its own term
 - Microsoft. TypeScript Documentation: Enums. https://www.typescriptlang.org/docs/handbook/enums.html
 - Mozilla. MDN Web Docs: typeof operator. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof
 - Microsoft. TypeScript TSConfig Reference: strictNullChecks. https://www.typescriptlang.org/tsconfig/strictNullChecks.html
+- Headquarters, Department of the Army (a copy kept by ArmyWriter.com). Army Regulation 25-50, Preparing and Managing Correspondence (10 October 2020), paragraph 1-38: Standards for Army writing. https://www.armywriter.com/AR25-50.pdf
+- Digital.gov, U.S. General Services Administration. Organize the information. https://digital.gov/guides/plain-language/principles/organize
+- European Commission, Directorate-General for Translation. How to write clearly. https://publications.europa.eu/resource/cellar/725b7eb0-d92e-11e5-8fea-01aa75ed71a1.0004.03/DOC_1 (© European Union, 2015. It may be reproduced if the source is named.)
+- Google for Developers, Technical Writing One. Documents. https://developers.google.com/tech-writing/one/documents
+- Coventry University, Centre for Academic Writing. Tips for Polishing and Proofreading. https://libguides.coventry.ac.uk/CAWhomepage/tipsforproofreading (© Coventry University. Cited for facts, in our own words.)
+- Digital.gov, U.S. General Services Administration. Clear and short. https://digital.gov/guides/plain-language/writing/clear-short
+- Google for Developers, Technical Writing One. Short sentences. https://developers.google.com/tech-writing/one/short-sentences
+- Plain English Campaign (a copy kept by the MS Trust). How to write in plain English. https://mstrust.org.uk/sites/default/files/plain_english_campaign_how_to_write_plain.pdf
+- Digital.gov, U.S. General Services Administration. Writing for understanding. https://digital.gov/guides/plain-language/writing
+- Google for Developers, Technical Writing One. Active voice vs. passive voice. https://developers.google.com/tech-writing/one/active-voice
+- The Writing Center, University of North Carolina at Chapel Hill. Passive Voice. https://writingcenter.unc.edu/tips-and-tools/passive-voice/
+- Duke University Graduate School, Scientific Writing Resource. Lesson 1: Subjects and Actions. https://sites.duke.edu/scientificwriting/lesson-1-subjects-and-actions/
+- GOV.UK content and publishing guidance, Government Digital Service. Use clear language. https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-language/
+- Digital.gov, U.S. General Services Administration. Avoid jargon. https://digital.gov/guides/plain-language/principles/avoid-jargon
+- The Orwell Foundation. Politics and the English Language (1946) by George Orwell. https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/
+- The Scribes Journal of Legal Writing (a reprint by the Legal Writing Institute). The Public Speaks: An Empirical Study of Legal Communication (2012) by Christopher R. Trudeau. https://www.lwionline.org/sites/default/files/2024-11/Trudeau%20The%20Public%20Speaks.pdf (Reprinted there with permission. Cited for facts, in our own words.)
+- Cambridge Dictionary. about. https://dictionary.cambridge.org/us/dictionary/english/about (© Cambridge University Press & Assessment. Cited for facts, in our own words.)
+- Google for Developers, Technical Writing One. Clear sentences. https://developers.google.com/tech-writing/one/clear-sentences
+- Project Gutenberg. The Elements of Style by William Strunk Jr. (the edition of 1920). https://www.gutenberg.org/files/37134/37134-h/37134-h.htm
+- Duke University Graduate School, Scientific Writing Resource. Lesson 2: Cohesion, Coherence, and Emphasis. https://sites.duke.edu/scientificwriting/lesson-2-cohesion-coherence-and-emphasis/
 
 ## Safety
 

@@ -56,7 +56,7 @@ drawing:
   alt: Horizontal pipeline showing a mapped type iterating keys of T, updating modifiers, remapping keys with as, and outputting a derived type.
 ```
 
-![Horizontal pipeline showing a mapped type iterating keys of T, updating modifiers, remapping keys with as, and outputting a derived type.](./assets/diagrams/built-in-utility-types-and-mapped-types-picture-1.svg)
+![Pipeline showing a mapped type iterating keys of T, updating modifiers, remapping keys with as, and outputting a derived type.](./assets/diagrams/built-in-utility-types-and-mapped-types-picture-1.svg)
 
 ## Why it works
 

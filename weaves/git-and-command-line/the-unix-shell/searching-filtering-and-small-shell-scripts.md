@@ -107,7 +107,7 @@ drawing:
   alt: 'A top-down pipeline flowchart: grep ERROR log feeds into sort lines, then uniq -c count, then sort -nr rank, then head top.'
 ```
 
-![A top-down pipeline flowchart: grep ERROR log feeds into sort lines, then uniq -c count, then sort -nr rank, then head top.](./assets/diagrams/searching-filtering-and-small-shell-scripts-picture-1.svg)
+![A pipeline flowchart: grep ERROR log feeds into sort lines, then uniq -c count, then sort -nr rank, then head top.](./assets/diagrams/searching-filtering-and-small-shell-scripts-picture-1.svg)
 
 ## Why it works
 

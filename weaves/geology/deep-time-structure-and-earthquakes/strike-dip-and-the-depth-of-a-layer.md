@@ -102,7 +102,7 @@ params:
 caption: The well of the worked example, drawn to scale. The dashed line is the top of the sandstone, dipping 25° to the east. Under the farm, 300 m east, it lies about 140 m down.
 ```
 
-![Chart of Height (m) by Distance east (m)](./assets/diagrams/strike-dip-and-the-depth-of-a-layer-picture-1.svg)
+![Height (m) by Distance east (m). Solid line: 0 at 0 and 0 at 400. Dashed line: 0 at 0 and −186.5 at 400. Dotted line: 0 at 300 and −139.9 at 300.01. Marked: 25°, 300 m, farm, 140 m and top of sandstone.](./assets/diagrams/strike-dip-and-the-depth-of-a-layer-picture-1.svg)
 
 ## Why it works
 

@@ -135,7 +135,7 @@ drawing:
   alt: 'A left-to-right diagram: app.log and app.bak both point to sample Inode 48120 which points to Data blocks, while latest.log points to sample Inode 48125 (symlink) which references the path string app.log.'
 ```
 
-![A left-to-right diagram: app.log and app.bak both point to sample Inode 48120 which points to Data blocks, while latest.log points to sample Inode 48125 (symlink) which references the path string app.log.](./assets/diagrams/inodes-hard-links-and-symlinks-picture-1.svg)
+![A diagram: app.log and app.bak both point to sample Inode 48120 which points to Data blocks, while latest.log points to sample Inode 48125 (symlink) which references the path string app.log.](./assets/diagrams/inodes-hard-links-and-symlinks-picture-1.svg)
 
 ## Why it works
 

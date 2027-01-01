@@ -128,7 +128,7 @@ drawing:
   alt: Left-to-right hash table diagram showing two colliding keys mapping to the same bucket chain and a third key mapping to a separate bucket.
 ```
 
-![Left-to-right hash table diagram showing two colliding keys mapping to the same bucket chain and a third key mapping to a separate bucket.](./assets/diagrams/hash-tables-collisions-and-load-factor-picture-1.svg)
+![Hash table diagram showing two colliding keys mapping to the same bucket chain and a third key mapping to a separate bucket.](./assets/diagrams/hash-tables-collisions-and-load-factor-picture-1.svg)
 
 ## Why it works
 

@@ -1,0 +1,8 @@
+slug: galaxies-and-cosmology
+title: Galaxies and cosmology
+kind: unit
+summary: This unit goes from single galaxies to the universe as a whole.
+ordering: manual
+relationships:
+- targetSlug: solar-system-and-stars
+  type: extends

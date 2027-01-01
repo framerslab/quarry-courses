@@ -185,7 +185,7 @@ params:
 caption: Folded layers under ground worn flat at 30 m. Layer 1, the oldest, reaches the ground in the middle of the anticline. In the middle of the syncline lies a sliver of layer 4, the youngest, above the dotted line.
 ```
 
-![Chart of Height (m) by Distance (m)](./assets/diagrams/stress-strain-folds-and-faults-picture-1.svg)
+![Height (m) by Distance (m). 5 lines make the drawing. Marked: 1 oldest, 2, 2, 3, 4, anticline and syncline.](./assets/diagrams/stress-strain-folds-and-faults-picture-1.svg)
 
 ## Why it works
 

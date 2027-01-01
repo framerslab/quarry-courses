@@ -69,7 +69,7 @@ drawing:
   alt: A left-to-right flowchart showing an input tensor passing through a zero-padding step, entering a sliding multi-channel kernel with stride, and producing an output feature map tensor.
 ```
 
-![A left-to-right flowchart showing an input tensor passing through a zero-padding step, entering a sliding multi-channel kernel with stride, and producing an output feature map tensor.](./assets/diagrams/convolution-padding-stride-and-receptive-fields-picture-1.svg)
+![A flowchart showing an input tensor passing through a zero-padding step, entering a sliding multi-channel kernel with stride, and producing an output feature map tensor.](./assets/diagrams/convolution-padding-stride-and-receptive-fields-picture-1.svg)
 
 ## Why it works
 

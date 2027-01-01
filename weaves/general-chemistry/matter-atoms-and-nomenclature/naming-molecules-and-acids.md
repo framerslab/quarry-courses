@@ -42,7 +42,7 @@ params:
 caption: 'Some molecules keep an old name: water, ammonia, methane, hydrogen peroxide. For the other formulas of this lesson up to three questions choose the rule. The acid names of this lesson are for a compound dissolved in water, and its formula usually starts with H. If it is no acid, a metal or ammonium at the front means an ionic name. Hydrogen at the front of another formula, as in HCl gas or H₂S, means hydrogen and an -ide name with no prefixes. Any other molecule of nonmetals, or of a nonmetal with a metalloid such as boron, takes prefixes.'
 ```
 
-![Which naming rule?](./assets/diagrams/naming-molecules-and-acids-picture-1.svg)
+![Which naming rule? Formula leads to An acid, in water? An acid, in water? leads to Acid: use the anion (Yes) and Metal or NH4 first? (No). Metal or NH4 first? leads to Ionic: use the charge (Yes) and H first? (No). H first? leads to Hydrogen and -ide: no prefixes (Yes) and Nonmetals, or a metalloid with a nonmetal: prefixes (No). An acid, in water?, Metal or NH4 first? and H first? stand in diamonds.](./assets/diagrams/naming-molecules-and-acids-picture-1.svg)
 
 ## Why it works
 

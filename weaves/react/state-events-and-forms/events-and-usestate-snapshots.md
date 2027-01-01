@@ -93,7 +93,7 @@ drawing:
   alt: Flowchart from left to right showing User Event calling setState to Queue State, then Render Snapshot, Diff into Commit DOM, and finally Browser Paint. [src:react-state-snapshot] [src:react-render-commit]
 ```
 
-![Flowchart from left to right showing User Event calling setState to Queue State, then Render Snapshot, Diff into Commit DOM, and finally Browser Paint.](./assets/diagrams/events-and-usestate-snapshots-picture-1.svg)
+![Flowchart showing User Event calling setState to Queue State, then Render Snapshot, Diff into Commit DOM, and finally Browser Paint.](./assets/diagrams/events-and-usestate-snapshots-picture-1.svg)
 
 ## Why it works
 

@@ -37,7 +37,7 @@ params:
 caption: Direct, contrapositive, and contradiction each prove P → Q through a distinct starting assumption.
 ```
 
-![Three proof paths for P -> Q](./assets/diagrams/contrapositive-and-contradiction-picture-1.svg)
+![Three proof paths for P -> Q. Goal: P -> Q leads to Direct: P -> Q, Contrapositive: ~Q -> ~P and Contradiction: P and ~Q -> False.](./assets/diagrams/contrapositive-and-contradiction-picture-1.svg)
 
 ## Why it works
 

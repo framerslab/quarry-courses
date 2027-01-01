@@ -113,7 +113,7 @@ drawing:
   alt: A left-to-right feedforward network diagram showing inputs x1 and x2 connecting to hidden ReLU neurons h1 and h2, which combine into output y_hat.
 ```
 
-![A left-to-right feedforward network diagram showing inputs x1 and x2 connecting to hidden ReLU neurons h1 and h2, which combine into output y_hat.](./assets/diagrams/mlps-activations-and-forward-pass-picture-1.svg)
+![A feedforward network diagram showing inputs x1 and x2 connecting to hidden ReLU neurons h1 and h2, which combine into output y_hat.](./assets/diagrams/mlps-activations-and-forward-pass-picture-1.svg)
 
 ## Why it works
 

@@ -54,7 +54,7 @@ params:
 caption: For one mass and one radius, I is 0.40MR² for a solid ball, 0.50MR² for a disk, 0.67MR² for a thin hollow ball and 1.00MR² for a hoop. The farther out the mass lies, the taller the bar.
 ```
 
-![I ÷ MR² about a central axis](./assets/diagrams/moments-of-inertia-and-the-parallel-axis-theorem-picture-1.svg)
+![I ÷ MR² about a central axis. I ÷ MR² by Same mass, same radius. Ball 0.4, Disk 0.5, Shell 0.667 and Hoop 1.](./assets/diagrams/moments-of-inertia-and-the-parallel-axis-theorem-picture-1.svg)
 
 ## Why it works
 

@@ -174,7 +174,7 @@ drawing:
   alt: A top-down flowchart showing user space (shells and daemons) sending system calls to the Linux kernel, which connects to hardware (CPU, RAM, disks), virtual interfaces (/dev, /proc, /sys), and FHS directories (/etc and /var).
 ```
 
-![A top-down flowchart showing user space (shells and daemons) sending system calls to the Linux kernel, which connects to hardware (CPU, RAM, disks), virtual interfaces (/dev, /proc, /sys), and FHS directories (/etc and /var).](./assets/diagrams/kernel-userspace-and-fhs-picture-1.svg)
+![A flowchart showing user space (shells and daemons) sending system calls to the Linux kernel, which connects to hardware (CPU, RAM, disks), virtual interfaces (/dev, /proc, /sys), and FHS directories (/etc and /var).](./assets/diagrams/kernel-userspace-and-fhs-picture-1.svg)
 
 ## Why it works
 

@@ -93,7 +93,7 @@ params:
 caption: 'The freezing point of water as the ideal law gives it: it falls in a straight line as solute is added. Real salts stray from the line as the solution gets stronger. NaCl gives 2 ions, so its line is twice as steep as sugar''s. CaCl₂ gives 3, so its line is three times as steep.'
 ```
 
-![Chart of Freezing point (°C) by Molality (mol/kg)](./assets/diagrams/solutions-colligative-properties-colloids-picture-1.svg)
+![Freezing point (°C) by Molality (mol/kg). Solid line: 0 at 0 and −1.86 at 1. Dashed line: 0 at 0 and −3.72 at 1. Dotted line: 0 at 0 and −5.58 at 1. Marked: sugar, NaCl and CaCl₂.](./assets/diagrams/solutions-colligative-properties-colloids-picture-1.svg)
 
 ## Why it works
 

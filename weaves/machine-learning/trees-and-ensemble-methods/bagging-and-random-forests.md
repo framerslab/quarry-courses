@@ -116,7 +116,7 @@ drawing:
   alt: A left-to-right flowchart showing Training data splitting into three parallel Bootstrap + feature-subset branches (Tree 1, Tree 2, Tree B), whose predictions merge into an Average / Vote ensemble output.
 ```
 
-![A left-to-right flowchart showing Training data splitting into three parallel Bootstrap + feature-subset branches (Tree 1, Tree 2, Tree B), whose predictions merge into an Average / Vote ensemble output.](./assets/diagrams/bagging-and-random-forests-picture-1.svg)
+![A flowchart showing Training data splitting into three parallel Bootstrap + feature-subset branches (Tree 1, Tree 2, Tree B), whose predictions merge into an Average / Vote ensemble output.](./assets/diagrams/bagging-and-random-forests-picture-1.svg)
 
 ## Why it works
 

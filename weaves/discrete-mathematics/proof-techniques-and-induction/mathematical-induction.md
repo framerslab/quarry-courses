@@ -57,7 +57,7 @@ params:
 caption: Starting from S(1) = 1, each bar after the first adds (k + 1) to the preceding total k(k + 1)/2, landing on (k + 1)(k + 2)/2.
 ```
 
-![Triangular sum S(n) = n(n+1)/2](./assets/diagrams/mathematical-induction-picture-1.svg)
+![Triangular sum S(n) = n(n+1)/2. 1 + 2 + ... + n by n. 1 at 1, 3 at 2, 6 at 3, 10 at 4, 15 at 5 and 21 at 6.](./assets/diagrams/mathematical-induction-picture-1.svg)
 
 ## Why it works
 

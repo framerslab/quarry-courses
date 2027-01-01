@@ -126,7 +126,7 @@ params:
 caption: A ⇌ B starts with 0.90 M of A and no B. A falls toward 0.30 M and B climbs toward 0.60 M, and both lines level off. K = 0.60 ÷ 0.30 = 2.0.
 ```
 
-![Chart of Concentration, M by Time, s](./assets/diagrams/equilibrium-constants-and-the-reaction-quotient-picture-1.svg)
+![Concentration, M by Time, s. Solid line: from 0.9 at 0 down to 0.301 at 20. Dashed line: from 0 at 0 up to 0.599 at 20. Marked: B, 0.60 M and A, 0.30 M.](./assets/diagrams/equilibrium-constants-and-the-reaction-quotient-picture-1.svg)
 
 ## Why it works
 

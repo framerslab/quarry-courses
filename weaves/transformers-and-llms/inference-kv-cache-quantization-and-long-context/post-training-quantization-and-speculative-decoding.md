@@ -95,7 +95,7 @@ drawing:
   alt: A left-to-right flowchart showing a draft model node feeding a target model scoring node, followed by an acceptance decision diamond that branches either to accepting the drafted tokens with a bonus token or to keeping the accepted prefix and resampling from the normalized positive residual distribution.
 ```
 
-![A left-to-right flowchart showing a draft model node feeding a target model scoring node, followed by an acceptance decision diamond that branches either to accepting the drafted tokens with a bonus token or to keeping the accepted prefix and resampling from the normalized positive residual distribution.](./assets/diagrams/post-training-quantization-and-speculative-decoding-picture-1.svg)
+![A flowchart showing a draft model node feeding a target model scoring node, followed by an acceptance decision diamond that branches either to accepting the drafted tokens with a bonus token or to keeping the accepted prefix and resampling from the normalized positive residual distribution.](./assets/diagrams/post-training-quantization-and-speculative-decoding-picture-1.svg)
 
 ## Why it works
 

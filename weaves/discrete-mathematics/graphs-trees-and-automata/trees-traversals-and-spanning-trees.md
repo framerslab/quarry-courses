@@ -40,7 +40,7 @@ params:
 caption: This 7-node BST has 6 edges; inorder reads 2, 4, 6, 8, 10, 12, 14 and BFS reads 8, 4, 12, 2, 6, 10, 14.
 ```
 
-![Binary search tree (7 nodes, 6 edges)](./assets/diagrams/trees-traversals-and-spanning-trees-picture-1.svg)
+![Binary search tree (7 nodes, 6 edges). 8 leads to 4 and 12. 4 leads to 2 and 6. 12 leads to 10 and 14.](./assets/diagrams/trees-traversals-and-spanning-trees-picture-1.svg)
 
 ## Why it works
 

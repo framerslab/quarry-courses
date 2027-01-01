@@ -60,7 +60,7 @@ drawing:
   alt: Horizontal diagram showing a string union expanding through a Capitalize template literal type into onClick and onFocus.
 ```
 
-![Horizontal diagram showing a string union expanding through a Capitalize template literal type into onClick and onFocus.](./assets/diagrams/template-literal-types-and-recursive-shapes-picture-1.svg)
+![Diagram showing a string union expanding through a Capitalize template literal type into onClick and onFocus.](./assets/diagrams/template-literal-types-and-recursive-shapes-picture-1.svg)
 
 ## Why it works
 

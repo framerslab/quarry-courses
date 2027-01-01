@@ -136,7 +136,7 @@ drawing:
   alt: 'Left-to-right flowchart: PDF / Image branches into Layout + OCR and Vision encoder; both write to a Hybrid index database, which supplies top-k candidate pages or layout blocks to a Vision-language model (VLM) that produces a Grounded answer.'
 ```
 
-![Left-to-right flowchart: PDF / Image branches into Layout + OCR and Vision encoder; both write to a Hybrid index database, which supplies top-k candidate pages or layout blocks to a Vision-language model (VLM) that produces a Grounded answer.](./assets/diagrams/multimodal-models-and-rag-picture-1.svg)
+![Flowchart: PDF / Image branches into Layout + OCR and Vision encoder; both write to a Hybrid index database, which supplies top-k candidate pages or layout blocks to a Vision-language model (VLM) that produces a Grounded answer.](./assets/diagrams/multimodal-models-and-rag-picture-1.svg)
 
 ## Why it works
 

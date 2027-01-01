@@ -186,7 +186,7 @@ params:
 caption: The phase diagram of carbon dioxide. The borders meet at the triple point, 217 K and 5.1 atm. The border between liquid and gas ends at the critical point, 304 K and 72.8 atm.
 ```
 
-![Chart of Pressure (atm) by Temperature (K)](./assets/diagrams/phase-diagrams-solids-and-alloys-picture-1.svg)
+![Pressure (atm) by Temperature (K). Solid line: from 5.12 at 216.6 up to 72.8 at 304.1. Dashed line: from 0.27 at 180 up to 5.12 at 216.6. Dotted line: 5.12 at 216.6, 24 at 217, 47.2 at 217.5, 70.5 at 218 and 89.3 at 218.4. 5.12 at 216.6 and 72.8 at 304.1. Marked: solid, liquid, gas, triple point and critical point.](./assets/diagrams/phase-diagrams-solids-and-alloys-picture-1.svg)
 
 ## Why it works
 

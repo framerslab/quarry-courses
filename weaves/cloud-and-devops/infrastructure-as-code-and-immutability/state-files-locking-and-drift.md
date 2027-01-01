@@ -128,7 +128,7 @@ drawing:
   alt: 'Top-down flowchart showing a CI run that makes its own plan. It acquires a remote state lock, reads remote state, refreshes live cloud attributes, and branches at Run mode?: the Plan + apply path updates resources via the Cloud API, writes a new state version, and releases the lock, while the Refresh-only path reports any drift without writing a new state version and releases the lock.'
 ```
 
-![Top-down flowchart showing a CI run that makes its own plan. It acquires a remote state lock, reads remote state, refreshes live cloud attributes, and branches at Run mode?: the Plan + apply path updates resources via the Cloud API, writes a new state version, and releases the lock, while the Refresh-only path reports any drift without writing a new state version and releases the lock.](./assets/diagrams/state-files-locking-and-drift-picture-1.svg)
+![Flowchart showing a CI run that makes its own plan. It acquires a remote state lock, reads remote state, refreshes live cloud attributes, and branches at Run mode?: the Plan + apply path updates resources via the Cloud API, writes a new state version, and releases the lock, while the Refresh-only path reports any drift without writing a new state version and releases the lock.](./assets/diagrams/state-files-locking-and-drift-picture-1.svg)
 
 ## Why it works
 

@@ -46,7 +46,7 @@ params:
 caption: The pushes of water on a cube with sides of 0.10 m, its top 1.0 m below the surface. The side pushes cancel. The water under the cube pushes up with 107.8 N, the water above it pushes down with 98.0 N, and 9.8 N upward are left. That is the weight of 1 liter of water, the volume of the cube. These are the forces of the gauge pressure. The pressure of the air adds as much below as above, so it changes nothing.
 ```
 
-![Free-body force diagram with labels: 107.8 N up, 98.0 N down, side push, side push](./assets/diagrams/fluid-statics-and-dynamics-picture-1.svg)
+![Free-body force diagram: side push points to the right, 98.0 N down points down, side push points to the left, 107.8 N up points up](./assets/diagrams/fluid-statics-and-dynamics-picture-1.svg)
 
 ## Why it works
 

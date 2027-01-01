@@ -39,7 +39,7 @@ params:
 caption: Two checks on RREF decide whether Ax = b has 0, 1, or infinitely many solutions.
 ```
 
-![Classifying Ax = b from RREF](./assets/diagrams/pivot-columns-rank-and-solution-sets-picture-1.svg)
+![Classifying Ax = b from RREF. RREF of \[A | b\] leads to Pivot in b? Pivot in b? leads to No solution (Yes) and r equals n? (No). r equals n? leads to Unique x (Yes) and Infinitely many (No). Pivot in b? and r equals n? stand in diamonds.](./assets/diagrams/pivot-columns-rank-and-solution-sets-picture-1.svg)
 
 ## Why it works
 

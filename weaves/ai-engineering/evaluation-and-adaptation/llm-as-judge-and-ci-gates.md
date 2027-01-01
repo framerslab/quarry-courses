@@ -140,7 +140,7 @@ drawing:
   alt: 'Top-down flowchart: Prompt change flows to Run golden set, then decision Code checks pass?; no goes to Block release, while yes goes to Calibrated judge, then decision Statistically clear regression vs baseline?; yes goes to Block release and no goes to Merge change.'
 ```
 
-![Top-down flowchart: Prompt change flows to Run golden set, then decision Code checks pass?; no goes to Block release, while yes goes to Calibrated judge, then decision Statistically clear regression vs baseline?; yes goes to Block release and no goes to Merge change.](./assets/diagrams/llm-as-judge-and-ci-gates-picture-1.svg)
+![Flowchart: Prompt change flows to Run golden set, then decision Code checks pass?; no goes to Block release, while yes goes to Calibrated judge, then decision Statistically clear regression vs baseline?; yes goes to Block release and no goes to Merge change.](./assets/diagrams/llm-as-judge-and-ci-gates-picture-1.svg)
 
 ## Why it works
 

@@ -38,7 +38,7 @@ params:
 caption: Applying [T]_{B} translates B-coordinates via P, runs A, and translates back via P⁻¹.
 ```
 
-![Action of \[T\]_B = P^-1 A P](./assets/diagrams/change-of-basis-and-similarity-picture-1.svg)
+![Action of \[T\]_B = P^-1 A P. B-coords x leads to Std Px (P). Std Px leads to Std APx (A). Std APx leads to B-coords P^-1APx (P^-1).](./assets/diagrams/change-of-basis-and-similarity-picture-1.svg)
 
 ## Why it works
 

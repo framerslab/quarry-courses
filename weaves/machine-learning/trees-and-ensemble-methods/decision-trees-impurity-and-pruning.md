@@ -122,7 +122,7 @@ drawing:
   alt: 'A top-down decision tree flowchart starting at Root (Income <= 60k?): the Yes branch goes to Debt > 40%?, which splits into High risk and Medium risk leaves; the No branch goes directly to a leaf labeled Low risk.'
 ```
 
-![A top-down decision tree flowchart starting at Root (Income <= 60k?): the Yes branch goes to Debt > 40%?, which splits into High risk and Medium risk leaves; the No branch goes directly to a leaf labeled Low risk.](./assets/diagrams/decision-trees-impurity-and-pruning-picture-1.svg)
+![A decision tree flowchart starting at Root (Income <= 60k?): the Yes branch goes to Debt > 40%?, which splits into High risk and Medium risk leaves; the No branch goes directly to a leaf labeled Low risk.](./assets/diagrams/decision-trees-impurity-and-pruning-picture-1.svg)
 
 ## Why it works
 

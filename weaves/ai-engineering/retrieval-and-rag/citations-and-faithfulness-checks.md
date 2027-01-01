@@ -113,7 +113,7 @@ drawing:
   alt: 'Top-down flowchart: Draft claim leads to decision Supported by chunk?; yes branches to Attach chunk ID, and no branches to Abstain or revise.'
 ```
 
-![Top-down flowchart: Draft claim leads to decision Supported by chunk?; yes branches to Attach chunk ID, and no branches to Abstain or revise.](./assets/diagrams/citations-and-faithfulness-checks-picture-1.svg)
+![Flowchart: Draft claim leads to decision Supported by chunk?; yes branches to Attach chunk ID, and no branches to Abstain or revise.](./assets/diagrams/citations-and-faithfulness-checks-picture-1.svg)
 
 ## Why it works
 

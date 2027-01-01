@@ -57,7 +57,7 @@ drawing:
   alt: Flowchart from left to right showing UI Event calling dispatch to queue an action into Pure Reducer in Render with Prev State, checking Object.is equality on Next state to either proceed with rendering and commit DOM differences when unequal or skip the update when equal. [src:react-reducer] [src:react-use-reducer]
 ```
 
-![Flowchart from left to right showing UI Event calling dispatch to queue an action into Pure Reducer in Render with Prev State, checking Object.is equality on Next state to either proceed with rendering and commit DOM differences when unequal or skip the update when equal.](./assets/diagrams/complex-state-with-usereducer-picture-1.svg)
+![Flowchart showing UI Event calling dispatch to queue an action into Pure Reducer in Render with Prev State, checking Object.is equality on Next state to either proceed with rendering and commit DOM differences when unequal or skip the update when equal.](./assets/diagrams/complex-state-with-usereducer-picture-1.svg)
 
 ## Why it works
 

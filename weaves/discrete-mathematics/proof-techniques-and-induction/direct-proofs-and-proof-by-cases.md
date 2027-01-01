@@ -43,7 +43,7 @@ params:
 caption: Direct proof derives Q(x) from P(x) along one path; when cases are needed (for example, an integer parity split x = 2k or 2k + 1 with k ∈ ℤ), each branch derives Q(x) from P(x) before concluding P(x) → Q(x) for every x in the domain.
 ```
 
-![Direct proof and case analysis](./assets/diagrams/direct-proofs-and-proof-by-cases-picture-1.svg)
+![Direct proof and case analysis. Assume P(x) for arbitrary x leads to Single proof path? Single proof path? leads to Derive Q(x) directly from P(x) (Yes), Case 1 (x = 2k, k in Z): P(x) -> derive Q(x) (No, e.g. integer parity) and Case 2 (x = 2k+1, k in Z): P(x) -> derive Q(x) (No, e.g. integer parity). Derive Q(x) directly from P(x) leads to P(x) -> Q(x) for every x in domain. Case 1 (x = 2k, k in Z): P(x) -> derive Q(x) leads to All cases proved? Case 2 (x = 2k+1, k in Z): P(x) -> derive Q(x) leads to All cases proved? All cases proved? leads to P(x) -> Q(x) for every x in domain (Yes). Single proof path? and All cases proved? stand in diamonds. P(x) -> Q(x) for every x in domain has round ends.](./assets/diagrams/direct-proofs-and-proof-by-cases-picture-1.svg)
 
 ## Why it works
 

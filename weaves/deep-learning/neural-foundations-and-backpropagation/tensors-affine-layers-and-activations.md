@@ -97,7 +97,7 @@ drawing:
   alt: A left-to-right flowchart showing input tensor X entering the first affine layer Z1 = XW1 + b1, passing through elementwise ReLU to hidden tensor H1, and entering the output affine layer Y = H1W2 + b2.
 ```
 
-![A left-to-right flowchart showing input tensor X entering the first affine layer Z1 = XW1 + b1, passing through elementwise ReLU to hidden tensor H1, and entering the output affine layer Y = H1W2 + b2.](./assets/diagrams/tensors-affine-layers-and-activations-picture-1.svg)
+![A flowchart showing input tensor X entering the first affine layer Z1 = XW1 + b1, passing through elementwise ReLU to hidden tensor H1, and entering the output affine layer Y = H1W2 + b2.](./assets/diagrams/tensors-affine-layers-and-activations-picture-1.svg)
 
 ## Why it works
 

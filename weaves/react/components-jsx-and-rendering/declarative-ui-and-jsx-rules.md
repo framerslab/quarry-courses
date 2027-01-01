@@ -65,7 +65,7 @@ drawing:
   alt: 'Flowchart from left to right: JSX Markup compiles to JS Element Calls, which evaluate to React Elements that React reconciles and commits into DOM Changes. [src:react-jsx] [src:react-create-element]'
 ```
 
-![Flowchart from left to right: JSX Markup compiles to JS Element Calls, which evaluate to React Elements that React reconciles and commits into DOM Changes.](./assets/diagrams/declarative-ui-and-jsx-rules-picture-1.svg)
+![Flowchart: JSX Markup compiles to JS Element Calls, which evaluate to React Elements that React reconciles and commits into DOM Changes.](./assets/diagrams/declarative-ui-and-jsx-rules-picture-1.svg)
 
 ## Why it works
 

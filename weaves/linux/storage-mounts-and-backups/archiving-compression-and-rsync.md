@@ -64,7 +64,7 @@ drawing:
   alt: 'A left-to-right flowchart: top branch goes from Source dir through tar -czf to backup.tar.gz; bottom branch goes from Source dir through rsync -avh --dry-run to a Dry run OK decision, then removes --dry-run to run rsync -avh into Mirror dest.'
 ```
 
-![A left-to-right flowchart: top branch goes from Source dir through tar -czf to backup.tar.gz; bottom branch goes from Source dir through rsync -avh --dry-run to a Dry run OK decision, then removes --dry-run to run rsync -avh into Mirror dest.](./assets/diagrams/archiving-compression-and-rsync-picture-1.svg)
+![A flowchart: one branch goes from Source dir through tar -czf to backup.tar.gz; the other branch goes from Source dir through rsync -avh --dry-run to a Dry run OK decision, then removes --dry-run to run rsync -avh into Mirror dest.](./assets/diagrams/archiving-compression-and-rsync-picture-1.svg)
 
 ## Why it works
 

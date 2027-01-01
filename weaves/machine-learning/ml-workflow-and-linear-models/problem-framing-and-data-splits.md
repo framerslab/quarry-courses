@@ -110,7 +110,7 @@ drawing:
   alt: A left-to-right flowchart showing Raw data splitting into Train 70%, Val 15%, and Test 15%; Train 70% feeds Fit model, Fit model and Val 15% feed Val score into Tune params and back to Fit model, and Fit model and Test 15% both feed Final check.
 ```
 
-![A left-to-right flowchart showing Raw data splitting into Train 70%, Val 15%, and Test 15%; Train 70% feeds Fit model, Fit model and Val 15% feed Val score into Tune params and back to Fit model, and Fit model and Test 15% both feed Final check.](./assets/diagrams/problem-framing-and-data-splits-picture-1.svg)
+![A flowchart showing Raw data splitting into Train 70%, Val 15%, and Test 15%; Train 70% feeds Fit model, Fit model and Val 15% feed Val score into Tune params and back to Fit model, and Fit model and Test 15% both feed Final check.](./assets/diagrams/problem-framing-and-data-splits-picture-1.svg)
 
 ## Why it works
 

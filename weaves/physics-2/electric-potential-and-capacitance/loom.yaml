@@ -1,0 +1,8 @@
+slug: electric-potential-and-capacitance
+title: Electric potential and capacitance
+kind: unit
+summary: This unit gives every point in space a number, the electric potential, measured in volts.
+ordering: manual
+relationships:
+- targetSlug: electrostatics-and-electric-fields
+  type: extends

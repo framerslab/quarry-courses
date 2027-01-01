@@ -134,7 +134,7 @@ drawing:
   alt: Top-down flowchart showing System rules flowing into Task rubric, then Delimited data, then User request, and finally Model reply.
 ```
 
-![Top-down flowchart showing System rules flowing into Task rubric, then Delimited data, then User request, and finally Model reply.](./assets/diagrams/system-prompts-and-delimiters-picture-1.svg)
+![Flowchart showing System rules flowing into Task rubric, then Delimited data, then User request, and finally Model reply.](./assets/diagrams/system-prompts-and-delimiters-picture-1.svg)
 
 ## Why it works
 

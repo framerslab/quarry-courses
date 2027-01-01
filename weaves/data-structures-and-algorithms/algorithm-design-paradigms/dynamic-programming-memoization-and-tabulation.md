@@ -116,7 +116,7 @@ drawing:
   alt: Left-to-right directed acyclic graph of subproblem states showing upstream states feeding into shared downstream states.
 ```
 
-![Left-to-right directed acyclic graph of subproblem states showing upstream states feeding into shared downstream states.](./assets/diagrams/dynamic-programming-memoization-and-tabulation-picture-1.svg)
+![Directed acyclic graph of subproblem states showing upstream states feeding into shared downstream states.](./assets/diagrams/dynamic-programming-memoization-and-tabulation-picture-1.svg)
 
 ## Why it works
 

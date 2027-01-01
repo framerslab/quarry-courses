@@ -98,7 +98,7 @@ drawing:
   alt: Top-down Huffman binary tree diagram with binary bit-labeled edges leading from the root to symbol leaves placed at shallower depths for higher-frequency symbols and deeper depths for rarer symbols.
 ```
 
-![Top-down Huffman binary tree diagram with binary bit-labeled edges leading from the root to symbol leaves placed at shallower depths for higher-frequency symbols and deeper depths for rarer symbols.](./assets/diagrams/greedy-algorithms-huffman-and-backtracking-picture-1.svg)
+![Huffman binary tree diagram with binary bit-labeled edges leading from the root to symbol leaves placed at shallower depths for higher-frequency symbols and deeper depths for rarer symbols.](./assets/diagrams/greedy-algorithms-huffman-and-backtracking-picture-1.svg)
 
 ## Why it works
 

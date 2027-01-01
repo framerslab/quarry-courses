@@ -40,7 +40,7 @@ params:
 caption: A small loss of summer sun in the north starts a chain. The colder air lets more snow last, and the chain runs again.
 ```
 
-![From a nudge to an ice age](./assets/diagrams/ice-age-cycles-and-the-carbon-thermostat-picture-1.svg)
+![From a nudge to an ice age. Less summer sun leads to Snow lasts. Snow lasts leads to More white ice. More white ice leads to Light sent back. Light sent back leads to Colder again. Colder again leads to Snow lasts.](./assets/diagrams/ice-age-cycles-and-the-carbon-thermostat-picture-1.svg)
 
 ## Why it works
 

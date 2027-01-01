@@ -107,7 +107,7 @@ params:
 caption: Two routes from tin and oxygen to SnO₂. The staircase goes down 280.7 kJ and then 296.9 kJ. The dashed route goes down 577.6 kJ at once. Both end at the same level.
 ```
 
-![Chart of Enthalpy, kJ by Route](./assets/diagrams/enthalpy-hess-law-and-bond-energies-picture-1.svg)
+![Enthalpy, kJ by Route. Solid line: 0 at 0, 0 at 3, −280.7 at 3, −280.7 at 6, −577.6 at 6 and −577.6 at 10. Dashed line: 0 at 3, 0 at 9 and −577.6 at 9. Marked: Sn + O₂, SnO + ½ O₂ and SnO₂.](./assets/diagrams/enthalpy-hess-law-and-bond-energies-picture-1.svg)
 
 ## Why it works
 

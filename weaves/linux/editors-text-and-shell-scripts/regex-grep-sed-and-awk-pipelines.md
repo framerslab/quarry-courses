@@ -140,7 +140,7 @@ drawing:
   alt: Six-stage horizontal pipeline flowchart from Raw logs through grep -E, awk fields, sort, uniq -c, to sort -rn.
 ```
 
-![Six-stage horizontal pipeline flowchart from Raw logs through grep -E, awk fields, sort, uniq -c, to sort -rn.](./assets/diagrams/regex-grep-sed-and-awk-pipelines-picture-1.svg)
+![Six-stage pipeline flowchart from Raw logs through grep -E, awk fields, sort, uniq -c, to sort -rn.](./assets/diagrams/regex-grep-sed-and-awk-pipelines-picture-1.svg)
 
 ## Why it works
 

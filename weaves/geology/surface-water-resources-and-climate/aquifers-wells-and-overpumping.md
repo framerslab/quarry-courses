@@ -78,7 +78,7 @@ params:
 caption: 'A cone of depression, worked out for a made-up well at 0: the level drops only 0.3 m at 150 m away but 1.6 m at 5 m.'
 ```
 
-![Water level near a pumped well (m)](./assets/diagrams/aquifers-wells-and-overpumping-picture-1.svg)
+![Water level near a pumped well (m). Level (m) by Position along a line through the well (m). From 30 at −300 down to 28.37 at −5, level to 28.37 at 5 and up to 30 at 300.](./assets/diagrams/aquifers-wells-and-overpumping-picture-1.svg)
 
 ## Why it works
 

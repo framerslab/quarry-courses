@@ -41,7 +41,7 @@ params:
 caption: In ({1, 2, 3, 4, 6, 12}, ∣), 1 is least, 12 is greatest, and 4 and 6 are incomparable.
 ```
 
-![Hasse diagram: divisors of 12](./assets/diagrams/partial-orders-and-hasse-diagrams-picture-1.svg)
+![Hasse diagram: divisors of 12. 1 leads to 2 and 3. 2 leads to 4 and 6. 3 leads to 6. 4 leads to 12. 6 leads to 12.](./assets/diagrams/partial-orders-and-hasse-diagrams-picture-1.svg)
 
 ## Why it works
 

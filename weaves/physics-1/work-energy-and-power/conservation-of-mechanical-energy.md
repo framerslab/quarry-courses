@@ -104,7 +104,7 @@ params:
 caption: A 2 kg ball dropped from 5 m, with no air resistance. U falls from 98 J to 0 while K climbs from 0 to 98 J, and the sum stays level.
 ```
 
-![Energy (J) of a falling 2 kg ball](./assets/diagrams/conservation-of-mechanical-energy-picture-1.svg)
+![Energy (J) of a falling 2 kg ball. Energy (J) by Distance fallen (m). Solid line: 98 at 0 and 98 at 5. Dashed line: 98 at 0 and 0 at 5. Dotted line: 0 at 0 and 98 at 5. Marked: K + U = 98 J, U and K.](./assets/diagrams/conservation-of-mechanical-energy-picture-1.svg)
 
 ## Why it works
 

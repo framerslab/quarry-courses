@@ -39,7 +39,7 @@ params:
 caption: Alice shares (e, n) openly while keeping p, q, and d = e⁻¹ mod φ(n) strictly private.
 ```
 
-![RSA public-key protocol](./assets/diagrams/euler-totient-fermat-and-rsa-picture-1.svg)
+![RSA public-key protocol. Alice (p, q, d) to Bob: Public key (e, n). Bob to Alice (p, q, d): Ciphertext c = m^e mod n. Alice (p, q, d) to itself: Decrypt m = c^d mod n.](./assets/diagrams/euler-totient-fermat-and-rsa-picture-1.svg)
 
 ## Why it works
 

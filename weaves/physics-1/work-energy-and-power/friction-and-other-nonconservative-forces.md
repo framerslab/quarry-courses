@@ -73,7 +73,7 @@ params:
 caption: The parcel of this lesson's example on its chute. K + U falls by 27.84 J for each meter it slides, and 27.84 N is the friction force.
 ```
 
-![K + U (J) along the slide](./assets/diagrams/friction-and-other-nonconservative-forces-picture-1.svg)
+![K + U (J) along the slide. K + U (J) by Distance slid (m). 235.2 at 0 and 96 at 5. Marked: 235.2 J and 96 J.](./assets/diagrams/friction-and-other-nonconservative-forces-picture-1.svg)
 
 ## Why it works
 

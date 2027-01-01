@@ -290,7 +290,7 @@ params:
 caption: 'A contour map of one hill, seen from the air: rings at 110, 120, 130 and 140 m. The rings crowd together on the steep west side and spread out on the gentle east side.'
 ```
 
-![Chart of South to north (m) by West to east (m)](./assets/diagrams/contour-lines-and-topographic-maps-picture-1.svg)
+![South to north (m) by West to east (m). 8 lines make the drawing. Marked: 110, 120, 130 and 140.](./assets/diagrams/contour-lines-and-topographic-maps-picture-1.svg)
 
 ## Why it works
 

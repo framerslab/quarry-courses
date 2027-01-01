@@ -67,7 +67,7 @@ params:
 caption: The best-fit line y = 0.5 + 1.5t minimizes vertical squared errors to (0, 0), (1, 3), and (2, 3).
 ```
 
-![Least-squares line y = 0.5 + 1.5t](./assets/diagrams/least-squares-and-linear-regression-picture-1.svg)
+![Least-squares line y = 0.5 + 1.5t. y by t. 0.5 at 0, 2 at 1 and 3.5 at 2. 0 at 0, 3 at 1 and 3 at 2.](./assets/diagrams/least-squares-and-linear-regression-picture-1.svg)
 
 ## Why it works
 

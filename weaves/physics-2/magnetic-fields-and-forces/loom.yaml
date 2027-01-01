@@ -1,0 +1,8 @@
+slug: magnetic-fields-and-forces
+title: Magnetic fields and forces
+kind: unit
+summary: This unit is about the second field of electricity, the magnetic one.
+ordering: manual
+relationships:
+- targetSlug: dc-circuits-and-rc-transients
+  type: extends

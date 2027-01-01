@@ -81,7 +81,7 @@ params:
 caption: The velocity climbs from 4 to 16 m/s in 6 s. The slope is 12 ÷ 6 = 2 m/s², and the shaded area is 10 × 6 = 60 m.
 ```
 
-![Velocity (m/s) against time (s)](./assets/diagrams/motion-graphs-and-1d-kinematics-picture-1.svg)
+![Velocity (m/s) against time (s). Velocity (m/s) by Time (s). 4 at 0 and 16 at 6. Marked: area = 60 m and slope 2 m/s².](./assets/diagrams/motion-graphs-and-1d-kinematics-picture-1.svg)
 
 ## Why it works
 

@@ -120,7 +120,7 @@ drawing:
   alt: 'Left-to-right flow diagram splitting from Push/Enq into two paths: the LIFO path enters Stack top and pops the last item inserted; the FIFO path enters Queue and dequeues the first item inserted.'
 ```
 
-![Left-to-right flow diagram splitting from Push/Enq into two paths: the LIFO path enters Stack top and pops the last item inserted; the FIFO path enters Queue and dequeues the first item inserted.](./assets/diagrams/stacks-queues-prefix-sums-and-sliding-windows-picture-1.svg)
+![Flow diagram splitting from Push/Enq into two paths: the LIFO path enters Stack top and pops the last item inserted; the FIFO path enters Queue and dequeues the first item inserted.](./assets/diagrams/stacks-queues-prefix-sums-and-sliding-windows-picture-1.svg)
 
 ## Why it works
 

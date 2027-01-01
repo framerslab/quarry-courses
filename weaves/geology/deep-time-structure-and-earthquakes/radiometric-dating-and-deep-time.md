@@ -101,7 +101,7 @@ params:
 caption: In a closed crystal that began with no daughter, and where each decay leaves one daughter, the solid line of parents falls while the dashed line of daughters rises. They cross at one half-life, and together they always make 100%.
 ```
 
-![Chart of Percent of atoms by Half-lives gone by](./assets/diagrams/radiometric-dating-and-deep-time-picture-1.svg)
+![Percent of atoms by Half-lives gone by. Solid line: from 100 at 0 down to 6.25 at 4. Dashed line: from 0 at 0 up to 93.75 at 4. Marked: parents and daughters.](./assets/diagrams/radiometric-dating-and-deep-time-picture-1.svg)
 
 ## Why it works
 

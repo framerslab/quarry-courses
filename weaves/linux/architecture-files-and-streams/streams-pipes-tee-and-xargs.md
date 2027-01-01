@@ -110,7 +110,7 @@ drawing:
   alt: 'A left-to-right flowchart: Command outputs fd 1 stdout and fd 2 stderr; 2>&1 merges them; tee writes one copy to run.log and pipes the other into xargs.'
 ```
 
-![A left-to-right flowchart: Command outputs fd 1 stdout and fd 2 stderr; 2>&1 merges them; tee writes one copy to run.log and pipes the other into xargs.](./assets/diagrams/streams-pipes-tee-and-xargs-picture-1.svg)
+![A flowchart: Command outputs fd 1 stdout and fd 2 stderr; 2>&1 merges them; tee writes one copy to run.log and pipes the other into xargs.](./assets/diagrams/streams-pipes-tee-and-xargs-picture-1.svg)
 
 ## Why it works
 

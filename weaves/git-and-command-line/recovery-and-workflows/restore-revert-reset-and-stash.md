@@ -136,7 +136,7 @@ drawing:
   alt: 'Top-down flowchart decision tree: Committed? No leads to restore or stash; Yes leads to Shared?, where Yes leads to git revert and No leads to git reset.'
 ```
 
-![Top-down flowchart decision tree: Committed? No leads to restore or stash; Yes leads to Shared?, where Yes leads to git revert and No leads to git reset.](./assets/diagrams/restore-revert-reset-and-stash-picture-1.svg)
+![Flowchart decision tree: Committed? No leads to restore or stash; Yes leads to Shared?, where Yes leads to git revert and No leads to git reset.](./assets/diagrams/restore-revert-reset-and-stash-picture-1.svg)
 
 ## Why it works
 

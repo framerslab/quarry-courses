@@ -54,7 +54,7 @@ params:
 caption: 'From rest down a 0.90 m drop: a frictionless slider reaches 4.20 m/s, a rolling solid ball 3.55, a disk 3.43 and a hoop 2.97. The more of the energy goes into turning, the slower the body moves along.'
 ```
 
-![Speed after a 0.90 m drop (m/s)](./assets/diagrams/rotational-energy-and-angular-momentum-picture-1.svg)
+![Speed after a 0.90 m drop (m/s). Speed (m/s) by One slides, three roll. Slider 4.2, Ball 3.55, Disk 3.43 and Hoop 2.97.](./assets/diagrams/rotational-energy-and-angular-momentum-picture-1.svg)
 
 ## Why it works
 

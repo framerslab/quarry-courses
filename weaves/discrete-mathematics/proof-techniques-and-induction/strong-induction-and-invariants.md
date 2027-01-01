@@ -37,7 +37,7 @@ params:
 caption: When a composite k + 1 splits into smaller factors a and b anywhere in 2..k, strong induction supplies prime factorizations for both at once.
 ```
 
-![Strong induction on composite factors](./assets/diagrams/strong-induction-and-invariants-picture-1.svg)
+![Strong induction on composite factors. Base: 2 is prime leads to Assume every j in 2..k factors into primes. Assume every j in 2..k factors into primes leads to Both factors a, b lie in 2..k (k + 1 composite: a * b). Both factors a, b lie in 2..k leads to Concatenate prime lists for k + 1 (a heavy line). Concatenate prime lists for k + 1 has round ends.](./assets/diagrams/strong-induction-and-invariants-picture-1.svg)
 
 ## Why it works
 

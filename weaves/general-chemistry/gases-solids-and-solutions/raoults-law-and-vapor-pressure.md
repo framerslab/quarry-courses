@@ -88,7 +88,7 @@ params:
 caption: Water vapor above an ideal solution at 25 °C, as Raoult's law gives it. Strong sugar water strays from this line. Pure water has 23.8 torr. At a mole fraction of 0.9 the law gives 21.4 torr, and at 0.8 it gives 19.0 torr.
 ```
 
-![Chart of Pressure (torr) by Mole fraction of water](./assets/diagrams/raoults-law-and-vapor-pressure-picture-1.svg)
+![Pressure (torr) by Mole fraction of water. 16.66 at 0.7 and 23.8 at 1. 19 at 0.8, 21.4 at 0.9 and 23.8 at 1. Marked: 19.0, 21.4 and 23.8.](./assets/diagrams/raoults-law-and-vapor-pressure-picture-1.svg)
 
 ## Why it works
 

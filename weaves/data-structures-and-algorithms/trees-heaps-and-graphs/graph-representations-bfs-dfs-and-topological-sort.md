@@ -142,7 +142,7 @@ drawing:
   alt: Left-to-right directed acyclic graph with edges A to B, A to C, B to D, C to D, and D to E. Valid topological orderings include A, B, C, D, E and A, C, B, D, E.
 ```
 
-![Left-to-right directed acyclic graph with edges A to B, A to C, B to D, C to D, and D to E. Valid topological orderings include A, B, C, D, E and A, C, B, D, E.](./assets/diagrams/graph-representations-bfs-dfs-and-topological-sort-picture-1.svg)
+![Directed acyclic graph with edges A to B, A to C, B to D, C to D, and D to E. Valid topological orderings include A, B, C, D, E and A, C, B, D, E.](./assets/diagrams/graph-representations-bfs-dfs-and-topological-sort-picture-1.svg)
 
 ## Why it works
 

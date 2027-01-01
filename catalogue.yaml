@@ -19,6 +19,9 @@ subjects:
 - id: physical-science
   title: Physical science
   broader: []
+- id: languages
+  title: Languages and writing
+  broader: []
 entries:
 - slug: college-algebra
   home: mathematics
@@ -138,6 +141,12 @@ entries:
   subjects:
   - physical-science
   requires: []
+- slug: astronomy
+  home: physical-science
+  subjects:
+  - physical-science
+  requires:
+  - college-algebra
 - slug: cloud-and-devops
   home: computing
   subjects:
@@ -162,6 +171,11 @@ entries:
   - computing
   requires:
   - computer-science-foundations
+- slug: writing-and-composition
+  home: languages
+  subjects:
+  - languages
+  requires: []
 - slug: backend-development
   home: computing
   subjects:
@@ -185,6 +199,23 @@ entries:
   - statistics
   - linear-algebra
   - programming-in-python
+- slug: japanese-1
+  home: languages
+  subjects:
+  - languages
+  requires: []
+- slug: physics-2
+  home: physical-science
+  subjects:
+  - physical-science
+  requires:
+  - physics-1
+  - calculus-1
+- slug: spanish-1
+  home: languages
+  subjects:
+  - languages
+  requires: []
 - slug: transformers-and-llms
   home: computing
   subjects:
@@ -206,3 +237,13 @@ entries:
   - machine-learning
   - linear-algebra
   - calculus-1
+- slug: chinese-1
+  home: languages
+  subjects:
+  - languages
+  requires: []
+- slug: english-grammar
+  home: languages
+  subjects:
+  - languages
+  requires: []

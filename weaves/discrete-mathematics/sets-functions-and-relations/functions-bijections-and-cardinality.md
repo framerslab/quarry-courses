@@ -38,7 +38,7 @@ params:
 caption: Setting dₙ = 7 when the n-th digit of row n is 3 and dₙ = 3 otherwise (here yielding d = 0.373... ∈ (0, 1)) avoids 0 and 9, preventing equivalent decimal expansions and guaranteeing a real number absent from every row.
 ```
 
-![Cantor diagonal construction](./assets/diagrams/functions-bijections-and-cardinality-picture-1.svg)
+![Cantor diagonal construction. r1: 0.5 1 4 ... leads to d_n = 7 if digit = 3, else 3. d_n = 7 if digit = 3, else 3 leads to d = 0.373... misses every row (a heavy line). r2: 0.2 3 8 ... leads to d_n = 7 if digit = 3, else 3. r3: 0.7 0 6 ... leads to d_n = 7 if digit = 3, else 3. d = 0.373... misses every row has round ends.](./assets/diagrams/functions-bijections-and-cardinality-picture-1.svg)
 
 ## Why it works
 

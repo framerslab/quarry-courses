@@ -141,7 +141,7 @@ drawing:
   alt: Top-down diagram of a complete binary min-heap tree showing each node labeled with its array index and key, with every parent key less than or equal to its children.
 ```
 
-![Top-down diagram of a complete binary min-heap tree showing each node labeled with its array index and key, with every parent key less than or equal to its children.](./assets/diagrams/heaps-priority-queues-and-tries-picture-1.svg)
+![Diagram of a complete binary min-heap tree showing each node labeled with its array index and key, with every parent key less than or equal to its children.](./assets/diagrams/heaps-priority-queues-and-tries-picture-1.svg)
 
 ## Why it works
 

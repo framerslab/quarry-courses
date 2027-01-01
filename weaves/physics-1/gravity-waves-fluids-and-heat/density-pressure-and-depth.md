@@ -103,7 +103,7 @@ params:
 caption: The pressure in fresh water at the surface and at 10, 20 and 30 m. At the surface it is that of the air, about 101 kPa (1 kPa is 1,000 newtons on each square meter). Every 10 m of depth adds 98 kPa.
 ```
 
-![Pressure in a lake (kPa)](./assets/diagrams/density-pressure-and-depth-picture-1.svg)
+![Pressure in a lake (kPa). Pressure (kPa) by Depth (m). 101.3 at 0, 199.3 at 10, 297.3 at 20, 395.3 at 30 and 493.3 at 40. Marked: 0 m: 101 kPa, 10 m: 199 kPa, 20 m: 297 kPa and 30 m: 395 kPa.](./assets/diagrams/density-pressure-and-depth-picture-1.svg)
 
 ## Why it works
 

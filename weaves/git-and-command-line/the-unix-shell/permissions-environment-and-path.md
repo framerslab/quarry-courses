@@ -133,7 +133,7 @@ drawing:
   alt: 'A top-down flowchart: running git checks /usr/local/bin first; on not here, it checks /usr/bin; on found with execute permission, it runs /usr/bin/git.'
 ```
 
-![A top-down flowchart: running git checks /usr/local/bin first; on not here, it checks /usr/bin; on found with execute permission, it runs /usr/bin/git.](./assets/diagrams/permissions-environment-and-path-picture-1.svg)
+![A flowchart: running git checks /usr/local/bin first; on not here, it checks /usr/bin; on found with execute permission, it runs /usr/bin/git.](./assets/diagrams/permissions-environment-and-path-picture-1.svg)
 
 ## Why it works
 

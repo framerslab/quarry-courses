@@ -122,7 +122,7 @@ drawing:
   alt: 'Left-to-right flowchart: User query branches to BM25 lexical and Vector search; both flow into RRF fusion, which outputs Top-k chunks.'
 ```
 
-![Left-to-right flowchart: User query branches to BM25 lexical and Vector search; both flow into RRF fusion, which outputs Top-k chunks.](./assets/diagrams/chunking-and-hybrid-search-picture-1.svg)
+![Flowchart: User query branches to BM25 lexical and Vector search; both flow into RRF fusion, which outputs Top-k chunks.](./assets/diagrams/chunking-and-hybrid-search-picture-1.svg)
 
 ## Why it works
 

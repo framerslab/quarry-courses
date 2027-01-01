@@ -39,7 +39,7 @@ params:
 caption: An implication matches its contrapositive and ~p ∨ q, while converse and inverse pair separately.
 ```
 
-![Implication and its three variants](./assets/diagrams/propositional-logic-and-truth-tables-picture-1.svg)
+![Implication and its three variants. p -> q leads to ~p OR q (equivalent), ~q -> ~p (equivalent) and q -> p (NOT equiv, a dashed line). q -> p leads to ~p -> ~q (equivalent).](./assets/diagrams/propositional-logic-and-truth-tables-picture-1.svg)
 
 ## Why it works
 

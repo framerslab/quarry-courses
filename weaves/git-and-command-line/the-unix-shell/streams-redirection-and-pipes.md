@@ -81,7 +81,7 @@ drawing:
   alt: 'A left-to-right flowchart: stdin 0 feeds into command; solid arrow stdout 1 leads to pipe or >, while dashed arrow stderr 2 leads to terminal/2>.'
 ```
 
-![A left-to-right flowchart: stdin 0 feeds into command; solid arrow stdout 1 leads to pipe or >, while dashed arrow stderr 2 leads to terminal/2>.](./assets/diagrams/streams-redirection-and-pipes-picture-1.svg)
+![A flowchart: stdin 0 feeds into command; solid arrow stdout 1 leads to pipe or >, while dashed arrow stderr 2 leads to terminal/2>.](./assets/diagrams/streams-redirection-and-pipes-picture-1.svg)
 
 ## Why it works
 

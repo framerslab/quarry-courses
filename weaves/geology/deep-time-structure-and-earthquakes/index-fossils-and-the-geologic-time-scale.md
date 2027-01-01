@@ -114,7 +114,7 @@ params:
 caption: The ranges of species P, Q and R, with older on the left. Only between the two dashed lines, from 444 to 441 million years ago, are all three alive.
 ```
 
-![Chart of Species by Million years ago](./assets/diagrams/index-fossils-and-the-geologic-time-scale-picture-1.svg)
+![Million years ago by Species. Solid line: P from 455 to 430. An upright dashed line at 444 and an upright dashed line at 441. Solid line: Q from 448 to 441. Solid line: R from 444 to 410. Marked: 455, 430, 448, 441, 444 and 410.](./assets/diagrams/index-fossils-and-the-geologic-time-scale-picture-1.svg)
 
 ## Why it works
 

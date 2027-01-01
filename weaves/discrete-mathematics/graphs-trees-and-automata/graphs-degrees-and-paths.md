@@ -42,7 +42,7 @@ params:
 caption: With exactly two odd-degree vertices (B and C), an Euler path traces all 5 edges starting at B and ending at C.
 ```
 
-![Euler path graph (2 odd degrees)](./assets/diagrams/graphs-degrees-and-paths-picture-1.svg)
+![Euler path graph (2 odd degrees). A:2 is joined to B:3 and C:3. B:3 is joined to C:3 and D:2. C:3 is joined to D:2.](./assets/diagrams/graphs-degrees-and-paths-picture-1.svg)
 
 ## Why it works
 

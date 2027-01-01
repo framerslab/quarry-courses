@@ -71,7 +71,7 @@ drawing:
   alt: Top-down binary decision diagram showing a half-open index interval splitting at its midpoint into a lower range on True or an upper range on False at each step.
 ```
 
-![Top-down binary decision diagram showing a half-open index interval splitting at its midpoint into a lower range on True or an upper range on False at each step.](./assets/diagrams/binary-search-and-invariants-picture-1.svg)
+![Binary decision diagram showing a half-open index interval splitting at its midpoint into a lower range on True or an upper range on False at each step.](./assets/diagrams/binary-search-and-invariants-picture-1.svg)
 
 ## Why it works
 

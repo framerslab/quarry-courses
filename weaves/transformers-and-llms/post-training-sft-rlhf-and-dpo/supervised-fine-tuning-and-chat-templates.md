@@ -120,7 +120,7 @@ drawing:
   alt: A left-to-right linear flowchart showing multi-turn dialogue passing to chat-template tokens, then prompt-label masking, and then assistant-only cross-entropy loss.
 ```
 
-![A left-to-right linear flowchart showing multi-turn dialogue passing to chat-template tokens, then prompt-label masking, and then assistant-only cross-entropy loss.](./assets/diagrams/supervised-fine-tuning-and-chat-templates-picture-1.svg)
+![A linear flowchart showing multi-turn dialogue passing to chat-template tokens, then prompt-label masking, and then assistant-only cross-entropy loss.](./assets/diagrams/supervised-fine-tuning-and-chat-templates-picture-1.svg)
 
 ## Why it works
 

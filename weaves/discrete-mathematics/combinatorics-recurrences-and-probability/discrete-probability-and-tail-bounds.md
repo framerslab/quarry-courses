@@ -68,7 +68,7 @@ params:
 caption: Binomial(6, 0.5) concentrates tightly around its mean μ = 3 (solid line), with small tail mass at 0 and 6.
 ```
 
-![Binomial(n=6, p=0.5) with mean 3](./assets/diagrams/discrete-probability-and-tail-bounds-picture-1.svg)
+![Binomial(n=6, p=0.5) with mean 3. P(X = k) by Heads k. 0.015625 at 0, 0.09375 at 1, 0.234375 at 2, 0.3125 at 3, 0.234375 at 4, 0.09375 at 5 and 0.015625 at 6. An upright line at 3.](./assets/diagrams/discrete-probability-and-tail-bounds-picture-1.svg)
 
 ## Why it works
 
